@@ -1,0 +1,149 @@
+/**
+ * โหลด /data ตอน build (ฝั่ง server เท่านั้น) + validate ด้วย zod แล้วตัดให้เหลือเฉพาะฟิลด์ที่หน้าเว็บใช้ (ลดขนาด JS ที่ส่งไปมือถือ)
+ */
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import type { z } from 'zod';
+import * as S from '@/data/schemas.ts';
+import { isAttackSkill } from '@/engine/combat.ts';
+
+function list<T extends z.ZodTypeAny>(name: string, schema: T): z.infer<T>[] {
+  const raw = JSON.parse(readFileSync(join(process.cwd(), 'data', `${name}.json`), 'utf8'));
+  return S.Envelope(schema).parse(raw).items as z.infer<T>[];
+}
+
+export interface SourceRef { title: string; url: string; fetchedAt: string }
+
+export function getCombatData() {
+  const monsters = list('monsters', S.Monster).map((m) => ({
+    name: m.name, category: m.category, zone: m.zone, level: m.level, maxHp: m.maxHp, exp: m.exp, race: m.race, size: m.size,
+    defenceElement: m.defenceElement, attackElement: m.attackElement, active: m.active, stats: m.stats, source: m.source as SourceRef,
+  }));
+  const skills = list('skills', S.Skill).filter(isAttackSkill).map((s) => ({
+    name: s.name, group: s.group, job: s.job, type: s.type, damageType: s.damageType, element: s.element, scalingStat: s.scalingStat,
+    levels: s.levels.map((l) => ({ level: l.level, statRequired: l.statRequired, cooldown: l.cooldown, damagePct: l.damagePct, mpCost: l.mpCost, projectiles: l.projectiles, extra: l.extra })),
+    source: s.source as SourceRef,
+  }));
+  const stones = list('spirit-stones', S.SpiritStone).map((s) => ({
+    name: s.name, equipSlot: s.equipSlot, vsRace: s.vsRace, vsSize: s.vsSize, grantsElement: s.grantsElement, passive: s.passive, proc: s.proc, source: s.source as SourceRef,
+  }));
+  const jobs = list('jobs', S.Job).map((j) => ({ name: j.name, primaryStat: j.primaryStat, role: j.role, source: j.source as SourceRef }));
+  return { monsters, skills, stones, jobs, images: getImageMap() };
+}
+export type CombatData = ReturnType<typeof getCombatData>;
+export type MonsterRow = CombatData['monsters'][number];
+export type SkillRow = CombatData['skills'][number];
+export type StoneRow = CombatData['stones'][number];
+
+/** หน้ากฎที่ engine ใช้ (เครดิตสูตร) */
+export const RULE_PAGES: SourceRef[] = ['Derived Stats', 'Elements and Races', 'Weapon Rules'].map((t) => ({
+  title: t, url: `https://roblox-the-portal.fandom.com/wiki/${t.replace(/ /g, '_')}`, fetchedAt: '',
+}));
+
+/** ช่องที่หน้า Build ใช้ (ชื่อตามวิกิ) */
+export const GEAR_SLOTS = ['Upper Headgear', 'Middle Headgear', 'Lower Headgear', 'Head', 'Hands', 'Chest', 'Legs', 'Feet', 'Necklace', 'Bracelet', 'Main Hand', 'Off Hand', 'Bag', 'Wing'] as const;
+
+export function getBuildData() {
+  const slots = new Set<string>(GEAR_SLOTS);
+  const items = list('equipment', S.Equipment).filter((i) => i.slot && slots.has(i.slot) && i.type !== 'Tool').map((i) => ({
+    name: i.name, slot: i.slot, type: i.type, tier: i.tier, weaponType: i.weaponType, handType: i.handType, statRequirement: i.statRequirement, stats: i.stats, source: i.source as SourceRef,
+  }));
+  const pets = list('pets', S.Pet).map((p) => ({ name: p.name, rarity: p.rarity, bonusStat: p.bonusStat, bonusTable: p.bonusTable, source: p.source as SourceRef }));
+  const mounts = list('mounts', S.Mount).map((m) => ({ name: m.name, rarity: m.rarity, moveSpeed: m.moveSpeed, source: m.source as SourceRef }));
+  const titles = list('titles', S.Title).filter((x) => x.bonus.length).map((x) => ({ name: x.name, rarity: x.rarity, bonus: x.bonus }));
+  const races = list('races', S.Race).map((r) => ({ name: r.name, stats: r.stats, source: r.source as SourceRef }));
+  // สกิล passive (Mastery) สำหรับรวมสเตต
+  const passiveSkills = list('skills', S.Skill).filter((s) => s.type === 'Passive').map((s) => ({
+    name: s.name, group: s.group, type: s.type, weaponRequired: s.weaponRequired, scalingStat: s.scalingStat,
+    levels: s.levels.map((l) => ({ level: l.level, damagePct: l.damagePct, extra: l.extra })), source: s.source as SourceRef,
+  }));
+  const images = getImageMap();
+  const idRaw = JSON.parse(readFileSync(join(process.cwd(), 'data', 'identify.json'), 'utf8'));
+  const identify = S.SingleEnvelope(S.Identify).parse(idRaw).data;
+  // บัฟ: อาหาร (หมวด ATK/DEF/Speed) + สกิลบัฟ (มีค่า Buff/Stat Bonus ในตาราง)
+  const buffFoods = list('buff-foods', S.BuffFood).map((f) => ({ name: f.name, effect: f.effect, affects: f.affects, durationSec: f.durationSec, source: f.source as SourceRef }));
+  const buffSkills = list('skills', S.Skill).filter((s) => s.levels.some((l) => 'Buff' in l.extra || 'Stat Bonus' in l.extra))
+    .map((s) => ({ name: s.name, job: s.job, group: s.group, scalingStat: s.scalingStat, levels: s.levels.map((l) => ({ level: l.level, extra: l.extra })), source: s.source as SourceRef }));
+  return {
+    items, pets, mounts, titles, races, passiveSkills, images, buffFoods, buffSkills,
+    identify: { slots: identify.slots, stats: identify.statChance.map((x) => x.stat), valueByRarity: identify.valueByRarity, source: identify.source as SourceRef },
+    titleSource: { title: 'Title', url: 'https://roblox-the-portal.fandom.com/wiki/Title', fetchedAt: '' } as SourceRef,
+  };
+}
+export type BuildPageData = ReturnType<typeof getBuildData>;
+
+export function getBossData() {
+  const single = <T extends z.ZodTypeAny>(name: string, schema: T) =>
+    (S.SingleEnvelope(schema).parse(JSON.parse(readFileSync(join(process.cwd(), 'data', `${name}.json`), 'utf8'))) as { data: z.infer<T> }).data;
+  // จับเวลาเฉพาะมินิบอส (user ขอ 2026-12-03)
+  const bosses = list('monsters', S.Monster).filter((m) => m.category === 'MiniBoss').map((m) => ({
+    name: m.name, respawnSec: m.respawnSec, active: m.active, zone: m.zone, category: m.category, level: m.level, source: m.source as SourceRef,
+  }));
+  return { images: getImageMap(), bosses };
+}
+export type BossPageData = ReturnType<typeof getBossData>;
+
+export function getPlannerData() {
+  const skills = list('skills', S.Skill).map((s) => ({
+    name: s.name, group: s.group, job: s.job, type: s.type, damageType: s.damageType, element: s.element, scalingStat: s.scalingStat,
+    levels: s.levels.map((l) => ({ level: l.level, statRequired: l.statRequired, cooldown: l.cooldown, damagePct: l.damagePct, mpCost: l.mpCost, projectiles: l.projectiles, extra: l.extra })),
+    source: s.source as SourceRef,
+  }));
+  const books = list('skill-books', S.SkillBook).map((b) => ({ name: b.name, tier: b.tier, teaches: b.teaches, buyPrice: b.buyPrice, drops: b.drops.map((d) => ({ monster: d.monster, ratePct: d.ratePct })), sources: b.sources, source: b.source as SourceRef }));
+  return { skills, books };
+}
+export type PlannerData = ReturnType<typeof getPlannerData>;
+
+export function getGearData() {
+  const single = <T extends z.ZodTypeAny>(name: string, schema: T) =>
+    (S.SingleEnvelope(schema).parse(JSON.parse(readFileSync(join(process.cwd(), 'data', `${name}.json`), 'utf8'))) as { data: z.infer<T> }).data;
+  const up = single('upgrade', S.Upgrade), tm = single('transmute', S.Transmute), idf = single('identify', S.Identify), ab = single('abyss', S.Abyss);
+  const recipes = list('recipes', S.Recipe).filter((r) => r.station === 'Smelting').map((r) => ({ station: r.station, result: r.result, materials: r.materials, makes: r.makes, time: r.time }));
+  return {
+    upgrade: { levels: up.levels, downChance: up.downChance, tierBaseCost: up.tierBaseCost, source: up.source as SourceRef },
+    transmute: { eligible: tm.eligibleItems, results: tm.results, forms: tm.forms, source: tm.source as SourceRef },
+    identify: { statChance: idf.statChance, rarityChance: idf.rarityChance, valueByRarity: idf.valueByRarity, slots: idf.slots, source: idf.source as SourceRef },
+    abyss: { pools: ab.monsterPools, bossGates: ab.bossGates, source: ab.source as SourceRef },
+    recipes,
+  };
+}
+export type GearData = ReturnType<typeof getGearData>;
+
+/** แผนที่ภาพแบบย่อ: ชื่อหน้า → "a/ab/File.png|cb" (ItemIcon ประกอบ URL เต็มเอง) */
+let imageCache: Record<string, string> | null = null;
+export function getImageMap(): Record<string, string> {
+  if (imageCache) return imageCache;
+  const raw = (S.SingleEnvelope(S.Images).parse(JSON.parse(readFileSync(join(process.cwd(), 'data', 'images.json'), 'utf8'))) as { data: { map: Record<string, string> } }).data.map;
+  const out: Record<string, string> = {};
+  for (const [k, url] of Object.entries(raw)) {
+    const m = /\/roblox-the-portal\/images\/(.+?)\/revision\/latest(?:\/scale-to-width-down\/\d+)?(?:\?cb=(\d+))?/.exec(url);
+    if (m) out[k] = m[2] ? `${m[1]}|${m[2]}` : m[1];
+  }
+  return (imageCache = out);
+}
+
+export function getToolsData() {
+  const single = <T extends z.ZodTypeAny>(name: string, schema: T) =>
+    (S.SingleEnvelope(schema).parse(JSON.parse(readFileSync(join(process.cwd(), 'data', `${name}.json`), 'utf8'))) as { data: z.infer<T> }).data;
+  const monsters = list('monsters', S.Monster).map((m) => ({
+    name: m.name, level: m.level, dropSlots: m.dropSlots.filter((d): d is { slots: number; chancePct: number } => d.slots != null && d.chancePct != null), drops: m.drops.filter((d) => d.ratePct != null), everyKillRolls: m.everyKillRolls.filter((d) => d.ratePct != null), source: m.source as SourceRef,
+  }));
+  const crops = list('crops', S.Crop).map((c) => ({ name: c.name, harvestRange: c.harvestRange, growthHours: c.growthHours, regrows: c.regrows, seasons: c.seasons, sellPrice: c.sellPrice, source: c.source as SourceRef }));
+  const cr = single('crop-rules', S.CropRules);
+  const sm = single('smelting-rules', S.SmeltingRules);
+  const w = single('weather', S.Weather);
+  const recipes = list('recipes', S.Recipe).filter((r) => r.station === 'Smelting').map((r) => ({ station: r.station, result: r.result, materials: r.materials, makes: r.makes, time: r.time }));
+  const electricals = list('electricals', S.Electrical).map((e) => ({ name: e.name, kind: e.kind, watts: e.watts, storageWh: e.storageWh, maxPerPlot: e.maxPerPlot, func: e.func, source: e.source as SourceRef }));
+  const buffFoods = list('buff-foods', S.BuffFood).map((b) => ({ name: b.name, affects: b.affects, durationSec: b.durationSec }));
+  return {
+    images: getImageMap(), monsters, crops, cropRules: { weights: cr.weights, mutations: cr.mutations, source: cr.source as SourceRef },
+    smelting: { crucibles: sm.crucibles, fuelTankHours: sm.fuelTankHours, noBlowerMult: sm.noBlowerMult, fuels: sm.fuels, source: sm.source as SourceRef }, recipes,
+    electricals, buffFoods, weather: [...w.normal, ...w.special.map((x) => ({ name: x.name, effects: x.effects }))], weatherSource: w.source as SourceRef,
+  };
+}
+export type ToolsData = ReturnType<typeof getToolsData>;
+
+/** วันที่ดึงข้อมูลวิกิล่าสุด (จาก meta ของ monsters.json) — ใช้ในเครดิต footer */
+export function getDataDate(): string {
+  try { return JSON.parse(readFileSync(join(process.cwd(), 'data', 'monsters.json'), 'utf8')).meta.generatedAt as string; } catch { return ''; }
+}

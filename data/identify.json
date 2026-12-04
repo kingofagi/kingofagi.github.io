@@ -1,0 +1,824 @@
+{
+ "meta": {
+  "dataset": "identify",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:39:46.905Z"
+ },
+ "data": {
+  "source": {
+   "title": "Identify",
+   "url": "https://roblox-the-portal.fandom.com/wiki/Identify",
+   "fetchedAt": "2026-12-02T13:39:46.892Z"
+  },
+  "tables": [
+   {
+    "heading": "Stat Chance",
+    "headers": [
+     "Stat",
+     "Chance"
+    ],
+    "rows": [
+     {
+      "Stat": "DEF",
+      "Chance": "8.33%"
+     },
+     {
+      "Stat": "HP/s",
+      "Chance": "8.33%"
+     },
+     {
+      "Stat": "MDEF",
+      "Chance": "8.33%"
+     },
+     {
+      "Stat": "MP/s",
+      "Chance": "8.33%"
+     },
+     {
+      "Stat": "Max HP",
+      "Chance": "8.33%"
+     },
+     {
+      "Stat": "Max MP",
+      "Chance": "8.33%"
+     },
+     {
+      "Stat": "Atk Spd",
+      "Chance": "6.25%"
+     },
+     {
+      "Stat": "M.ATK",
+      "Chance": "6.25%"
+     },
+     {
+      "Stat": "Move Spd",
+      "Chance": "6.25%"
+     },
+     {
+      "Stat": "P.ATK",
+      "Chance": "6.25%"
+     },
+     {
+      "Stat": "Block",
+      "Chance": "4.17%"
+     },
+     {
+      "Stat": "Cast Spd",
+      "Chance": "4.17%"
+     },
+     {
+      "Stat": "Crit Dmg",
+      "Chance": "4.17%"
+     },
+     {
+      "Stat": "Dmg Up",
+      "Chance": "4.17%"
+     },
+     {
+      "Stat": "Crit Rate",
+      "Chance": "2.08%"
+     },
+     {
+      "Stat": "Ign DEF",
+      "Chance": "2.08%"
+     },
+     {
+      "Stat": "P.Block",
+      "Chance": "2.08%"
+     },
+     {
+      "Stat": "Pierce",
+      "Chance": "2.08%"
+     }
+    ]
+   },
+   {
+    "heading": "Rarity Chance",
+    "headers": [
+     "Rarity",
+     "Chance"
+    ],
+    "rows": [
+     {
+      "Rarity": "Common",
+      "Chance": "50%"
+     },
+     {
+      "Rarity": "Uncommon",
+      "Chance": "27%"
+     },
+     {
+      "Rarity": "Rare",
+      "Chance": "15%"
+     },
+     {
+      "Rarity": "Epic",
+      "Chance": "7%"
+     },
+     {
+      "Rarity": "Legendary",
+      "Chance": "1%"
+     }
+    ]
+   },
+   {
+    "heading": "What It Can Identify",
+    "headers": [
+     "Slot",
+     "Where it is worn"
+    ],
+    "rows": [
+     {
+      "Slot": "Bracelet",
+      "Where it is worn": "Accessory"
+     },
+     {
+      "Slot": "Necklace",
+      "Where it is worn": "Accessory"
+     },
+     {
+      "Slot": "Gloves",
+      "Where it is worn": "Gloves"
+     },
+     {
+      "Slot": "Shoes",
+      "Where it is worn": "Shoes"
+     },
+     {
+      "Slot": "Upper Headgear",
+      "Where it is worn": "Headgear"
+     },
+     {
+      "Slot": "Middle Headgear",
+      "Where it is worn": "Headgear"
+     },
+     {
+      "Slot": "Lower Headgear",
+      "Where it is worn": "Headgear"
+     }
+    ]
+   },
+   {
+    "heading": "Value by Rarity",
+    "headers": [
+     "Stat",
+     "Common",
+     "Uncommon",
+     "Rare",
+     "Epic",
+     "Legendary"
+    ],
+    "rows": [
+     {
+      "Stat": "Atk Spd",
+      "Common": "0.01 ~ 0.015",
+      "Uncommon": "0.015 ~ 0.02",
+      "Rare": "0.02 ~ 0.025",
+      "Epic": "0.025 ~ 0.03",
+      "Legendary": "0.03 ~ 0.04"
+     },
+     {
+      "Stat": "Block",
+      "Common": "1 ~ 1.4",
+      "Uncommon": "1.4 ~ 1.8",
+      "Rare": "1.8 ~ 2.2",
+      "Epic": "2.2 ~ 2.6",
+      "Legendary": "2.6 ~ 3"
+     },
+     {
+      "Stat": "Cast Spd",
+      "Common": "0.005 ~ 0.01",
+      "Uncommon": "0.01 ~ 0.015",
+      "Rare": "0.015 ~ 0.02",
+      "Epic": "0.02 ~ 0.025",
+      "Legendary": "0.025 ~ 0.03"
+     },
+     {
+      "Stat": "Crit Dmg",
+      "Common": "1 ~ 2",
+      "Uncommon": "2 ~ 3",
+      "Rare": "3 ~ 4",
+      "Epic": "4 ~ 5",
+      "Legendary": "5 ~ 6"
+     },
+     {
+      "Stat": "Crit Rate",
+      "Common": "0.4 ~ 0.6",
+      "Uncommon": "0.6 ~ 0.9",
+      "Rare": "0.9 ~ 1.1",
+      "Epic": "1.1 ~ 1.4",
+      "Legendary": "1.4 ~ 1.6"
+     },
+     {
+      "Stat": "DEF",
+      "Common": "1 ~ 3",
+      "Uncommon": "3 ~ 5",
+      "Rare": "5 ~ 8",
+      "Epic": "8 ~ 10",
+      "Legendary": "10 ~ 12"
+     },
+     {
+      "Stat": "Dmg Up",
+      "Common": "0.4 ~ 0.8",
+      "Uncommon": "0.8 ~ 1.2",
+      "Rare": "1.2 ~ 1.6",
+      "Epic": "1.6 ~ 2",
+      "Legendary": "2 ~ 2.4"
+     },
+     {
+      "Stat": "HP/s",
+      "Common": "1",
+      "Uncommon": "2",
+      "Rare": "3",
+      "Epic": "4",
+      "Legendary": "5"
+     },
+     {
+      "Stat": "Ign DEF",
+      "Common": "1",
+      "Uncommon": "1 ~ 2",
+      "Rare": "2 ~ 3",
+      "Epic": "3 ~ 4",
+      "Legendary": "4 ~ 5"
+     },
+     {
+      "Stat": "M.ATK",
+      "Common": "1 ~ 3",
+      "Uncommon": "3 ~ 4",
+      "Rare": "4 ~ 6",
+      "Epic": "6 ~ 7",
+      "Legendary": "7 ~ 9"
+     },
+     {
+      "Stat": "MDEF",
+      "Common": "1",
+      "Uncommon": "1 ~ 2",
+      "Rare": "2 ~ 3",
+      "Epic": "3 ~ 4",
+      "Legendary": "4 ~ 5"
+     },
+     {
+      "Stat": "MP/s",
+      "Common": "1",
+      "Uncommon": "2",
+      "Rare": "3",
+      "Epic": "4",
+      "Legendary": "5"
+     },
+     {
+      "Stat": "Max HP",
+      "Common": "4 ~ 12",
+      "Uncommon": "12 ~ 19",
+      "Rare": "19 ~ 27",
+      "Epic": "27 ~ 34",
+      "Legendary": "34 ~ 42"
+     },
+     {
+      "Stat": "Max MP",
+      "Common": "1 ~ 8",
+      "Uncommon": "8 ~ 16",
+      "Rare": "16 ~ 24",
+      "Epic": "24 ~ 32",
+      "Legendary": "32 ~ 40"
+     },
+     {
+      "Stat": "Move Spd",
+      "Common": "0.05 ~ 0.1",
+      "Uncommon": "0.1 ~ 0.15",
+      "Rare": "0.15 ~ 0.2",
+      "Epic": "0.2 ~ 0.25",
+      "Legendary": "0.25 ~ 0.3"
+     },
+     {
+      "Stat": "P.ATK",
+      "Common": "1 ~ 4",
+      "Uncommon": "4 ~ 7",
+      "Rare": "7 ~ 11",
+      "Epic": "11 ~ 14",
+      "Legendary": "14 ~ 17"
+     },
+     {
+      "Stat": "P.Block",
+      "Common": "1 ~ 1.4",
+      "Uncommon": "1.4 ~ 1.8",
+      "Rare": "1.8 ~ 2.2",
+      "Epic": "2.2 ~ 2.6",
+      "Legendary": "2.6 ~ 3"
+     },
+     {
+      "Stat": "Pierce",
+      "Common": "1 ~ 1.4",
+      "Uncommon": "1.4 ~ 1.8",
+      "Rare": "1.8 ~ 2.2",
+      "Epic": "2.2 ~ 2.6",
+      "Legendary": "2.6 ~ 3"
+     }
+    ]
+   }
+  ],
+  "statChance": [
+   {
+    "stat": "DEF",
+    "pct": 8.33
+   },
+   {
+    "stat": "HP/s",
+    "pct": 8.33
+   },
+   {
+    "stat": "MDEF",
+    "pct": 8.33
+   },
+   {
+    "stat": "MP/s",
+    "pct": 8.33
+   },
+   {
+    "stat": "Max HP",
+    "pct": 8.33
+   },
+   {
+    "stat": "Max MP",
+    "pct": 8.33
+   },
+   {
+    "stat": "Atk Spd",
+    "pct": 6.25
+   },
+   {
+    "stat": "M.ATK",
+    "pct": 6.25
+   },
+   {
+    "stat": "Move Spd",
+    "pct": 6.25
+   },
+   {
+    "stat": "P.ATK",
+    "pct": 6.25
+   },
+   {
+    "stat": "Block",
+    "pct": 4.17
+   },
+   {
+    "stat": "Cast Spd",
+    "pct": 4.17
+   },
+   {
+    "stat": "Crit Dmg",
+    "pct": 4.17
+   },
+   {
+    "stat": "Dmg Up",
+    "pct": 4.17
+   },
+   {
+    "stat": "Crit Rate",
+    "pct": 2.08
+   },
+   {
+    "stat": "Ign DEF",
+    "pct": 2.08
+   },
+   {
+    "stat": "P.Block",
+    "pct": 2.08
+   },
+   {
+    "stat": "Pierce",
+    "pct": 2.08
+   }
+  ],
+  "rarityChance": [
+   {
+    "rarity": "Common",
+    "pct": 50
+   },
+   {
+    "rarity": "Uncommon",
+    "pct": 27
+   },
+   {
+    "rarity": "Rare",
+    "pct": 15
+   },
+   {
+    "rarity": "Epic",
+    "pct": 7
+   },
+   {
+    "rarity": "Legendary",
+    "pct": 1
+   }
+  ],
+  "slots": [
+   "Bracelet",
+   "Necklace",
+   "Gloves",
+   "Shoes",
+   "Upper Headgear",
+   "Middle Headgear",
+   "Lower Headgear"
+  ],
+  "valueByRarity": {
+   "Atk Spd": {
+    "Common": {
+     "min": 0.01,
+     "max": 0.015
+    },
+    "Uncommon": {
+     "min": 0.015,
+     "max": 0.02
+    },
+    "Rare": {
+     "min": 0.02,
+     "max": 0.025
+    },
+    "Epic": {
+     "min": 0.025,
+     "max": 0.03
+    },
+    "Legendary": {
+     "min": 0.03,
+     "max": 0.04
+    }
+   },
+   "Block": {
+    "Common": {
+     "min": 1,
+     "max": 1.4
+    },
+    "Uncommon": {
+     "min": 1.4,
+     "max": 1.8
+    },
+    "Rare": {
+     "min": 1.8,
+     "max": 2.2
+    },
+    "Epic": {
+     "min": 2.2,
+     "max": 2.6
+    },
+    "Legendary": {
+     "min": 2.6,
+     "max": 3
+    }
+   },
+   "Cast Spd": {
+    "Common": {
+     "min": 0.005,
+     "max": 0.01
+    },
+    "Uncommon": {
+     "min": 0.01,
+     "max": 0.015
+    },
+    "Rare": {
+     "min": 0.015,
+     "max": 0.02
+    },
+    "Epic": {
+     "min": 0.02,
+     "max": 0.025
+    },
+    "Legendary": {
+     "min": 0.025,
+     "max": 0.03
+    }
+   },
+   "Crit Dmg": {
+    "Common": {
+     "min": 1,
+     "max": 2
+    },
+    "Uncommon": {
+     "min": 2,
+     "max": 3
+    },
+    "Rare": {
+     "min": 3,
+     "max": 4
+    },
+    "Epic": {
+     "min": 4,
+     "max": 5
+    },
+    "Legendary": {
+     "min": 5,
+     "max": 6
+    }
+   },
+   "Crit Rate": {
+    "Common": {
+     "min": 0.4,
+     "max": 0.6
+    },
+    "Uncommon": {
+     "min": 0.6,
+     "max": 0.9
+    },
+    "Rare": {
+     "min": 0.9,
+     "max": 1.1
+    },
+    "Epic": {
+     "min": 1.1,
+     "max": 1.4
+    },
+    "Legendary": {
+     "min": 1.4,
+     "max": 1.6
+    }
+   },
+   "DEF": {
+    "Common": {
+     "min": 1,
+     "max": 3
+    },
+    "Uncommon": {
+     "min": 3,
+     "max": 5
+    },
+    "Rare": {
+     "min": 5,
+     "max": 8
+    },
+    "Epic": {
+     "min": 8,
+     "max": 10
+    },
+    "Legendary": {
+     "min": 10,
+     "max": 12
+    }
+   },
+   "Dmg Up": {
+    "Common": {
+     "min": 0.4,
+     "max": 0.8
+    },
+    "Uncommon": {
+     "min": 0.8,
+     "max": 1.2
+    },
+    "Rare": {
+     "min": 1.2,
+     "max": 1.6
+    },
+    "Epic": {
+     "min": 1.6,
+     "max": 2
+    },
+    "Legendary": {
+     "min": 2,
+     "max": 2.4
+    }
+   },
+   "HP/s": {
+    "Common": {
+     "min": 1,
+     "max": 1
+    },
+    "Uncommon": {
+     "min": 2,
+     "max": 2
+    },
+    "Rare": {
+     "min": 3,
+     "max": 3
+    },
+    "Epic": {
+     "min": 4,
+     "max": 4
+    },
+    "Legendary": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "Ign DEF": {
+    "Common": {
+     "min": 1,
+     "max": 1
+    },
+    "Uncommon": {
+     "min": 1,
+     "max": 2
+    },
+    "Rare": {
+     "min": 2,
+     "max": 3
+    },
+    "Epic": {
+     "min": 3,
+     "max": 4
+    },
+    "Legendary": {
+     "min": 4,
+     "max": 5
+    }
+   },
+   "M.ATK": {
+    "Common": {
+     "min": 1,
+     "max": 3
+    },
+    "Uncommon": {
+     "min": 3,
+     "max": 4
+    },
+    "Rare": {
+     "min": 4,
+     "max": 6
+    },
+    "Epic": {
+     "min": 6,
+     "max": 7
+    },
+    "Legendary": {
+     "min": 7,
+     "max": 9
+    }
+   },
+   "MDEF": {
+    "Common": {
+     "min": 1,
+     "max": 1
+    },
+    "Uncommon": {
+     "min": 1,
+     "max": 2
+    },
+    "Rare": {
+     "min": 2,
+     "max": 3
+    },
+    "Epic": {
+     "min": 3,
+     "max": 4
+    },
+    "Legendary": {
+     "min": 4,
+     "max": 5
+    }
+   },
+   "MP/s": {
+    "Common": {
+     "min": 1,
+     "max": 1
+    },
+    "Uncommon": {
+     "min": 2,
+     "max": 2
+    },
+    "Rare": {
+     "min": 3,
+     "max": 3
+    },
+    "Epic": {
+     "min": 4,
+     "max": 4
+    },
+    "Legendary": {
+     "min": 5,
+     "max": 5
+    }
+   },
+   "Max HP": {
+    "Common": {
+     "min": 4,
+     "max": 12
+    },
+    "Uncommon": {
+     "min": 12,
+     "max": 19
+    },
+    "Rare": {
+     "min": 19,
+     "max": 27
+    },
+    "Epic": {
+     "min": 27,
+     "max": 34
+    },
+    "Legendary": {
+     "min": 34,
+     "max": 42
+    }
+   },
+   "Max MP": {
+    "Common": {
+     "min": 1,
+     "max": 8
+    },
+    "Uncommon": {
+     "min": 8,
+     "max": 16
+    },
+    "Rare": {
+     "min": 16,
+     "max": 24
+    },
+    "Epic": {
+     "min": 24,
+     "max": 32
+    },
+    "Legendary": {
+     "min": 32,
+     "max": 40
+    }
+   },
+   "Move Spd": {
+    "Common": {
+     "min": 0.05,
+     "max": 0.1
+    },
+    "Uncommon": {
+     "min": 0.1,
+     "max": 0.15
+    },
+    "Rare": {
+     "min": 0.15,
+     "max": 0.2
+    },
+    "Epic": {
+     "min": 0.2,
+     "max": 0.25
+    },
+    "Legendary": {
+     "min": 0.25,
+     "max": 0.3
+    }
+   },
+   "P.ATK": {
+    "Common": {
+     "min": 1,
+     "max": 4
+    },
+    "Uncommon": {
+     "min": 4,
+     "max": 7
+    },
+    "Rare": {
+     "min": 7,
+     "max": 11
+    },
+    "Epic": {
+     "min": 11,
+     "max": 14
+    },
+    "Legendary": {
+     "min": 14,
+     "max": 17
+    }
+   },
+   "P.Block": {
+    "Common": {
+     "min": 1,
+     "max": 1.4
+    },
+    "Uncommon": {
+     "min": 1.4,
+     "max": 1.8
+    },
+    "Rare": {
+     "min": 1.8,
+     "max": 2.2
+    },
+    "Epic": {
+     "min": 2.2,
+     "max": 2.6
+    },
+    "Legendary": {
+     "min": 2.6,
+     "max": 3
+    }
+   },
+   "Pierce": {
+    "Common": {
+     "min": 1,
+     "max": 1.4
+    },
+    "Uncommon": {
+     "min": 1.4,
+     "max": 1.8
+    },
+    "Rare": {
+     "min": 1.8,
+     "max": 2.2
+    },
+    "Epic": {
+     "min": 2.2,
+     "max": 2.6
+    },
+    "Legendary": {
+     "min": 2.6,
+     "max": 3
+    }
+   }
+  }
+ }
+}

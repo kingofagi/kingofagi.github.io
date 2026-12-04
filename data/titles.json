@@ -1,0 +1,3115 @@
+{
+ "meta": {
+  "dataset": "titles",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:40:01.734Z",
+  "count": 148
+ },
+ "items": [
+  {
+   "name": "All Grown Up",
+   "rarity": "Common",
+   "condition": "Finish Chapter 1. Look at you, all grown up.",
+   "statBonus": "+1 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Floor Inspector",
+   "rarity": "Common",
+   "condition": "Die 100 times. The floor appreciates your dedication.",
+   "statBonus": "+1 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Free Taxi",
+   "rarity": "Common",
+   "condition": "Carry another player. No coin needed, hop on.",
+   "statBonus": "+1 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Giddy Up",
+   "rarity": "Common",
+   "condition": "Summon your mount for the first time. Try not to fall off.",
+   "statBonus": "+1 AGI",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Green Thumb",
+   "rarity": "Common",
+   "condition": "Harvest 10 crops. Dirt under the nails already.",
+   "statBonus": "+1 INT",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Has Friends Now",
+   "rarity": "Common",
+   "condition": "Form a party with another player. Someone's got your back now.",
+   "statBonus": "+1 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Impulse Buyer",
+   "rarity": "Common",
+   "condition": "Spend 10,000 Tria in total. It was all necessary. Sure.",
+   "statBonus": "+1 STR",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "It Moved First",
+   "rarity": "Common",
+   "condition": "Defeat your very first monster. It started it, honest.",
+   "statBonus": "+1 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Lucky Grab",
+   "rarity": "Common",
+   "condition": "Win your first claw machine prize. Pure skill, obviously.",
+   "statBonus": "+1 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Luggage",
+   "rarity": "Common",
+   "condition": "Get carried by another player. Comfortable up there?",
+   "statBonus": "+1 INT",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Lumberjacked",
+   "rarity": "Common",
+   "condition": "Chop 100 trees. The forest is keeping count.",
+   "statBonus": "+1 STR",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Not a Fish",
+   "rarity": "Common",
+   "condition": "Swim for 10 total minutes. Still not a fish.",
+   "statBonus": "+1 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Not a Scammer",
+   "rarity": "Common",
+   "condition": "Complete a trade with another player. Fair and square, of course.",
+   "statBonus": "+1 STR",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Pocket Money",
+   "rarity": "Common",
+   "condition": "Earn 10,000 Tria in total. Pocket money secured.",
+   "statBonus": "+1 INT",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Polite Violence",
+   "rarity": "Common",
+   "condition": "Win your first duel. Bruised, but polite about it.",
+   "statBonus": "+1 STR",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rock Bottom",
+   "rarity": "Common",
+   "condition": "Mine 50 ore nodes. Rocks fear the sound of your pickaxe.",
+   "statBonus": "+1 STR",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Someone Noticed",
+   "rarity": "Common",
+   "condition": "Receive your first like. Someone out there gets you.",
+   "statBonus": "+1 INT",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Something Bit",
+   "rarity": "Common",
+   "condition": "Catch 500 fish. The fish tell stories about you now.",
+   "statBonus": "+1 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Speed Bump",
+   "rarity": "Common",
+   "condition": "Get knocked off your feet 100 times. Please stop standing there.",
+   "statBonus": "+1 AGI",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Barn Boss",
+   "rarity": "Uncommon",
+   "condition": "Raise 10 animals to adulthood. The barn respects you.",
+   "statBonus": "+2 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Bonk Enthusiast",
+   "rarity": "Uncommon",
+   "condition": "Defeat 100 monsters. They are starting to notice you.",
+   "statBonus": "+1 DEX · +1 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Fake Bird",
+   "rarity": "Uncommon",
+   "condition": "Glide for 5 total minutes. The birds are unimpressed.",
+   "statBonus": "+2 AGI",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Financially OK",
+   "rarity": "Uncommon",
+   "condition": "Earn 50,000 Tria in total. Look at those savings.",
+   "statBonus": "+1 DEX · +1 INT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "INT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Fish Whisperer",
+   "rarity": "Uncommon",
+   "condition": "Catch 2,500 fish. Technically you own the pond.",
+   "statBonus": "+1 AGI · +1 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Floor Regular",
+   "rarity": "Uncommon",
+   "condition": "Die 500 times. The floor knows you by name now.",
+   "statBonus": "+1 VIT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Gatebreaker",
+   "rarity": "Uncommon",
+   "condition": "Clear Gate 10 in the Timeless Abyss. The gates keep opening for you.",
+   "statBonus": "+1 VIT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Getting Hooked",
+   "rarity": "Uncommon",
+   "condition": "Win 10 claw machine prizes. Luck had nothing to do with it.",
+   "statBonus": "+1 AGI · +1 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Guild Vanguard",
+   "rarity": "Uncommon",
+   "condition": "Be in a guild that reaches level 3. The hall tree is getting taller.",
+   "statBonus": "+1 VIT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "It Glows Now",
+   "rarity": "Uncommon",
+   "condition": "Harvest your first mutated crop. That is not normal. Keep it.",
+   "statBonus": "+1 AGI · +1 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Locally Famous",
+   "rarity": "Uncommon",
+   "condition": "Receive 10 likes from other players. Fame at last.",
+   "statBonus": "+1 INT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Log Lord",
+   "rarity": "Uncommon",
+   "condition": "Chop 500 trees. The birds went looking for new homes.",
+   "statBonus": "+1 DEX · +1 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Lucky Elbow",
+   "rarity": "Uncommon",
+   "condition": "Land 250 critical hits. Right in the weak spot.",
+   "statBonus": "+1 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Mine All Mine",
+   "rarity": "Uncommon",
+   "condition": "Mine 250 ore nodes. The caves echo your name.",
+   "statBonus": "+1 STR · +1 VIT",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 1
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "One of the Village",
+   "rarity": "Uncommon",
+   "condition": "Help Dewdrop through its four errands. The village counts you as one of its own now.",
+   "statBonus": "+2 WIS",
+   "bonus": [
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Plant Parent",
+   "rarity": "Uncommon",
+   "condition": "Harvest 100 crops. They grow up so fast.",
+   "statBonus": "+1 INT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Problem Player",
+   "rarity": "Uncommon",
+   "condition": "Win 10 duels. People whisper when you draw your weapon.",
+   "statBonus": "+1 AGI · +2 STR",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Proud Parent",
+   "rarity": "Uncommon",
+   "condition": "Evolve one of your animals into a pet. It grew up beautifully.",
+   "statBonus": "+1 INT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Retail Therapy",
+   "rarity": "Uncommon",
+   "condition": "Spend 50,000 Tria in total. Nothing cheers you like spending it.",
+   "statBonus": "+1 STR · +1 VIT",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 1
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Semi Aquatic",
+   "rarity": "Uncommon",
+   "condition": "Swim for 30 total minutes, still without gills, which feels rude.",
+   "statBonus": "+2 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Sworn Member",
+   "rarity": "Uncommon",
+   "condition": "Join or found a guild. You have people to answer to now.",
+   "statBonus": "+2 WIS",
+   "bonus": [
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "To Be Continued",
+   "rarity": "Uncommon",
+   "condition": "Finish Chapter 4. Not done with you yet.",
+   "statBonus": "+1 INT · +1 STR",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 1
+    },
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Tourist",
+   "rarity": "Uncommon",
+   "condition": "Visit the Farm, Dewdrop Village, and the Goblin Junkyard.",
+   "statBonus": "+2 AGI",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "1 Percenter",
+   "rarity": "Rare",
+   "condition": "Pick up loot that rolls a bonus spirit stone slot. Luck chose you.",
+   "statBonus": "+3 AGI",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Abyss Walker",
+   "rarity": "Rare",
+   "condition": "Clear Gate 25 in the Timeless Abyss. You lost count of the monsters.",
+   "statBonus": "+2 VIT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Anatomy Student",
+   "rarity": "Rare",
+   "condition": "Land 1,000 critical hits. The weak spots find you now.",
+   "statBonus": "+2 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Big Spender",
+   "rarity": "Rare",
+   "condition": "Spend 1,000 Robux in the shop. A generous patron appears.",
+   "statBonus": "+3 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Bridge Duelist",
+   "rarity": "Rare",
+   "condition": "Win 10 Tribridge matches. The crowd has started learning your name.",
+   "statBonus": "+1 DEX · +2 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Budget Icon",
+   "rarity": "Rare",
+   "condition": "Own all 21 Tier 0 starter pieces once. Poor, but well dressed.",
+   "statBonus": "+1 DEX · +1 INT · +1 VIT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "INT",
+     "value": 1
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Built Different",
+   "rarity": "Rare",
+   "condition": "Forge 10 pieces of equipment. The anvil knows your name.",
+   "statBonus": "+2 DEX · +1 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Can Opener",
+   "rarity": "Rare",
+   "condition": "Damage the Tin Tortoise and be there when its shell finally cracks.",
+   "statBonus": "+3 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Dirt Rich",
+   "rarity": "Rare",
+   "condition": "Harvest 1,000 crops. You're half soil at this point.",
+   "statBonus": "+2 INT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Fish Landlord",
+   "rarity": "Rare",
+   "condition": "Catch 10,000 fish. The ocean files a formal complaint.",
+   "statBonus": "+1 AGI · +2 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "DEX",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Floor Furniture",
+   "rarity": "Rare",
+   "condition": "Die 1,000 times. Consider standing somewhere safer.",
+   "statBonus": "+1 AGI · +1 VIT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Gordon Who?",
+   "rarity": "Rare",
+   "condition": "Cook 100 dishes without poisoning anyone, as far as you know.",
+   "statBonus": "+2 DEX · +1 INT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "INT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Grip Strength",
+   "rarity": "Rare",
+   "condition": "Win 50 claw machine prizes. The claw obeys you.",
+   "statBonus": "+1 AGI · +2 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "DEX",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Hall Warden",
+   "rarity": "Rare",
+   "condition": "Be in a guild that reaches level 5. The flags look prouder now.",
+   "statBonus": "+2 VIT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Honorary Fish",
+   "rarity": "Rare",
+   "condition": "Swim for 2 total hours. The fish accepted you as family.",
+   "statBonus": "+3 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Human Drill",
+   "rarity": "Rare",
+   "condition": "Mine 1,000 ore nodes. The mountain's getting nervous.",
+   "statBonus": "+2 STR · +1 VIT",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 2
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Knightfall",
+   "rarity": "Rare",
+   "condition": "Damage Sir Brankal and be there when the stone knight falls.",
+   "statBonus": "+3 STR",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Main Character",
+   "rarity": "Rare",
+   "condition": "Finish Chapter 5. It was your story all along.",
+   "statBonus": "+1 DEX · +1 INT · +1 VIT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "INT",
+     "value": 1
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Milk Mogul",
+   "rarity": "Rare",
+   "condition": "Collect 500 animal products. Breakfast is served, forever.",
+   "statBonus": "+3 AGI",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Monster Nerd",
+   "rarity": "Rare",
+   "condition": "Record 5 monsters in the Codex. Studying pays off.",
+   "statBonus": "+2 INT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Nailed It",
+   "rarity": "Rare",
+   "condition": "Craft 100 decorations. Your house is filling up nicely.",
+   "statBonus": "+1 AGI · +2 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "DEX",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Night Florist",
+   "rarity": "Rare",
+   "condition": "Damage Queen Bakung and be there when the lily queen falls.",
+   "statBonus": "+3 INT",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Old Money",
+   "rarity": "Rare",
+   "condition": "Earn 200,000 Tria in total. Wealth looks good on you.",
+   "statBonus": "+1 DEX · +2 INT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "INT",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "People Person",
+   "rarity": "Rare",
+   "condition": "Receive 50 likes. Strangers wave at you now.",
+   "statBonus": "+2 INT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Shopaholic",
+   "rarity": "Rare",
+   "condition": "Spend 200,000 Tria in total. The shops love you.",
+   "statBonus": "+2 STR · +1 VIT",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 2
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Sky Camper",
+   "rarity": "Rare",
+   "condition": "Glide for 30 total minutes. The sky's starting to feel like home.",
+   "statBonus": "+2 AGI · +1 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Sorry, Forest",
+   "rarity": "Rare",
+   "condition": "Chop 2,000 trees. The forest sends its regards.",
+   "statBonus": "+1 DEX · +2 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Stablemaster",
+   "rarity": "Rare",
+   "condition": "Own 4 different mounts. There is a ride for every mood now.",
+   "statBonus": "+2 AGI · +1 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "The Little One",
+   "rarity": "Rare",
+   "condition": "Finish Chapter 3. The goblins call you a friend now.",
+   "statBonus": "+2 AGI · +1 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Touch Grass",
+   "rarity": "Rare",
+   "condition": "Win 100 duels. Maybe let someone else win one.",
+   "statBonus": "+2 AGI · +2 STR",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Trash Royalty",
+   "rarity": "Rare",
+   "condition": "Damage the Junk King and stay for the grand finale.",
+   "statBonus": "+2 STR · +1 VIT",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 2
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Truffle Hunter",
+   "rarity": "Rare",
+   "condition": "Dig up 100 truffles with a Truffle Trowel.",
+   "statBonus": "+2 DEX · +1 INT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "INT",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Walking Hazard",
+   "rarity": "Rare",
+   "condition": "Defeat 1,000 monsters. Mothers warn their kids about you.",
+   "statBonus": "+2 DEX · +1 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Wayfarer",
+   "rarity": "Rare",
+   "condition": "Visit the Farm, Dewdrop, Junkyard, Cogtown and Enchanted Forest.",
+   "statBonus": "+3 AGI",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Agribusiness",
+   "rarity": "Epic",
+   "condition": "Harvest 10,000 crops. You've stopped washing off the dirt.",
+   "statBonus": "+2 INT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Anatomy Teacher",
+   "rarity": "Epic",
+   "condition": "Land 5,000 critical hits. Monsters started wearing armor.",
+   "statBonus": "+3 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Anvil Buddy",
+   "rarity": "Epic",
+   "condition": "Learn Breda's whole day. You could run the smithy by now.",
+   "statBonus": "+4 STR",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Apex Predator",
+   "rarity": "Epic",
+   "condition": "Defeat 10,000 monsters. The woods go quiet when you pass.",
+   "statBonus": "+2 DEX · +2 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Arena Champion",
+   "rarity": "Epic",
+   "condition": "Win 50 Tribridge matches. Your corridor feels like home now.",
+   "statBonus": "+2 DEX · +2 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Banner Knight",
+   "rarity": "Epic",
+   "condition": "Be in a guild that reaches level 7. Your icon gets a grander frame.",
+   "statBonus": "+2 VIT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Barfly",
+   "rarity": "Epic",
+   "condition": "Learn Rendall's whole day. Your usual is already poured.",
+   "statBonus": "+4 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Big Cheese",
+   "rarity": "Epic",
+   "condition": "Collect 250 goods from your processing machines.",
+   "statBonus": "+2 DEX · +2 INT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "INT",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Cozy Architect",
+   "rarity": "Epic",
+   "condition": "Craft 250 decorations. The neighbors are taking notes.",
+   "statBonus": "+2 AGI · +2 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    },
+    {
+     "stat": "DEX",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Crane Operator",
+   "rarity": "Epic",
+   "condition": "Win 100 claw machine prizes. This is a profession now.",
+   "statBonus": "+1 AGI · +3 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "DEX",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Dairy Tycoon",
+   "rarity": "Epic",
+   "condition": "Collect 2,500 animal products. The barn runs on schedule.",
+   "statBonus": "+3 AGI · +1 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Economy Mover",
+   "rarity": "Epic",
+   "condition": "Spend 500,000 Tria in total. You move markets.",
+   "statBonus": "+2 STR · +2 VIT",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 2
+    },
+    {
+     "stat": "VIT",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Elder's Shadow",
+   "rarity": "Epic",
+   "condition": "Learn Theron's whole day. The Elder has no secrets left.",
+   "statBonus": "+1 INT · +3 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Enchanted",
+   "rarity": "Epic",
+   "condition": "Buy the Premium Battle Pass during Season 2 (September 2026). No longer obtainable.",
+   "statBonus": "+2 VIT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Fan Favorite",
+   "rarity": "Epic",
+   "condition": "Receive 100 likes. The village has a favorite.",
+   "statBonus": "+2 INT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Filthy Rich",
+   "rarity": "Epic",
+   "condition": "Earn 500,000 Tria in total. You are filthy rich now.",
+   "statBonus": "+2 DEX · +2 INT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "INT",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Forge Regular",
+   "rarity": "Epic",
+   "condition": "Learn Eren's whole day. The forge schedule is your schedule.",
+   "statBonus": "+4 VIT",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Garden Gnome",
+   "rarity": "Epic",
+   "condition": "Learn Leaf's whole day. The garden waves back at you now.",
+   "statBonus": "+3 INT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Getting Greedy",
+   "rarity": "Epic",
+   "condition": "Upgrade a piece of equipment to +5. It only gets riskier.",
+   "statBonus": "+2 INT · +2 STR",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Gravity Denier",
+   "rarity": "Epic",
+   "condition": "Glide for 2 total hours. The ground gave up waiting for you.",
+   "statBonus": "+3 AGI · +1 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Head Chef",
+   "rarity": "Epic",
+   "condition": "Cook 250 dishes. The kitchen bows when you enter.",
+   "statBonus": "+2 DEX · +2 INT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "INT",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "High Roller",
+   "rarity": "Epic",
+   "condition": "Spend 5,000 Robux in the shop. The shopkeeper knows your name.",
+   "statBonus": "+4 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Library Card",
+   "rarity": "Epic",
+   "condition": "Learn Neria's whole day. She saves your favorite seat.",
+   "statBonus": "+4 INT",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Loyal Customer",
+   "rarity": "Epic",
+   "condition": "Learn Arlette's whole day. You know the stock before she does.",
+   "statBonus": "+4 WIS",
+   "bonus": [
+    {
+     "stat": "WIS",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Master Rider",
+   "rarity": "Epic",
+   "condition": "Own 8 different mounts. Every road has a ride waiting for you.",
+   "statBonus": "+2 AGI · +2 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    },
+    {
+     "stat": "DEX",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Monster PhD",
+   "rarity": "Epic",
+   "condition": "Record 11 monsters in the Codex. A proper scholar now.",
+   "statBonus": "+3 INT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Moonstruck",
+   "rarity": "Epic",
+   "condition": "Buy the Premium Battle Pass during Season 4 (November 2026). No longer obtainable.",
+   "statBonus": "+2 STR · +2 VIT",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 2
+    },
+    {
+     "stat": "VIT",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Overclocked",
+   "rarity": "Epic",
+   "condition": "Buy the Premium Battle Pass during Season 1 (August 2026). No longer obtainable.",
+   "statBonus": "+2 INT · +2 STR",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Ranch Hand",
+   "rarity": "Epic",
+   "condition": "Learn Hogan's whole day. The animals treat you like staff.",
+   "statBonus": "+4 AGI",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rising Star",
+   "rarity": "Epic",
+   "condition": "Earn 150 Fame in the arena. People point. Politely.",
+   "statBonus": "+1 AGI · +1 DEX · +1 INT · +1 STR · +1 VIT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "INT",
+     "value": 1
+    },
+    {
+     "stat": "STR",
+     "value": 1
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "The Undertaker",
+   "rarity": "Epic",
+   "condition": "Buy the Premium Battle Pass during Season 3 (October 2026). No longer obtainable.",
+   "statBonus": "+2 AGI · +2 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    },
+    {
+     "stat": "DEX",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Timebender",
+   "rarity": "Epic",
+   "condition": "Clear Gate 50 in the Timeless Abyss. Time has lost track of you.",
+   "statBonus": "+2 VIT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Warranty Voider",
+   "rarity": "Epic",
+   "condition": "Forge 100 pieces of equipment, and none has broken on you so far.",
+   "statBonus": "+2 DEX · +2 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Whiteout",
+   "rarity": "Epic",
+   "condition": "Buy the Premium Battle Pass this season (Season 5, December 2026).",
+   "statBonus": "+2 INT · +2 VIT",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 2
+    },
+    {
+     "stat": "VIT",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Before the Portal",
+   "rarity": "Legendary",
+   "condition": "Played the game before its full release.",
+   "statBonus": "+1 AGI · +1 DEX · +1 INT · +1 STR · +1 VIT · +1 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 1
+    },
+    {
+     "stat": "DEX",
+     "value": 1
+    },
+    {
+     "stat": "INT",
+     "value": 1
+    },
+    {
+     "stat": "STR",
+     "value": 1
+    },
+    {
+     "stat": "VIT",
+     "value": 1
+    },
+    {
+     "stat": "WIS",
+     "value": 1
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Big Yogurt",
+   "rarity": "Legendary",
+   "condition": "Collect 10,000 animal products. Half the village eats because of you.",
+   "statBonus": "+3 AGI · +3 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "DEX",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Certified Whale",
+   "rarity": "Legendary",
+   "condition": "Spend 10,000 Robux in the shop. The ocean welcomes you.",
+   "statBonus": "+6 DEX",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 6
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Chef's Kiss",
+   "rarity": "Legendary",
+   "condition": "Cook 1,000 dishes. The whole village eats well tonight.",
+   "statBonus": "+3 DEX · +3 INT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 3
+    },
+    {
+     "stat": "INT",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Claw Whisperer",
+   "rarity": "Legendary",
+   "condition": "Win 250 claw machine prizes. The machine fears you.",
+   "statBonus": "+2 AGI · +4 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    },
+    {
+     "stat": "DEX",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Extinction",
+   "rarity": "Legendary",
+   "condition": "Defeat 100,000 monsters. The bards ran out of words for you.",
+   "statBonus": "+2 DEX · +4 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Force of Nature",
+   "rarity": "Legendary",
+   "condition": "Harvest 100,000 crops. The land works for you now.",
+   "statBonus": "+3 INT · +3 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Furniture Lord",
+   "rarity": "Legendary",
+   "condition": "Craft 1,000 decorations. Furniture outnumbers people now.",
+   "statBonus": "+3 AGI · +3 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "DEX",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Guild Paragon",
+   "rarity": "Legendary",
+   "condition": "Be in a guild that reaches level 9, as high as a guild can grow.",
+   "statBonus": "+3 VIT · +3 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Knows Too Much",
+   "rarity": "Legendary",
+   "condition": "Learn the whole day of all eight villagers and every secret in it.",
+   "statBonus": "+3 INT · +3 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Lionheart",
+   "rarity": "Legendary",
+   "condition": "Earn 450 Fame in the arena. The heralds practice your name.",
+   "statBonus": "+2 AGI · +2 DEX · +2 INT · +2 STR · +2 VIT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 2
+    },
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "INT",
+     "value": 2
+    },
+    {
+     "stat": "STR",
+     "value": 2
+    },
+    {
+     "stat": "VIT",
+     "value": 2
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Living Legend",
+   "rarity": "Legendary",
+   "condition": "Receive 250 likes. Statues have been proposed.",
+   "statBonus": "+4 INT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 4
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Lord of Bridges",
+   "rarity": "Legendary",
+   "condition": "Win 200 Tribridge matches. The arena should carry your name by now.",
+   "statBonus": "+3 DEX · +3 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 3
+    },
+    {
+     "stat": "STR",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Lord of Mounts",
+   "rarity": "Legendary",
+   "condition": "Own 12 different mounts. Hogan stopped asking where you keep them.",
+   "statBonus": "+3 AGI · +3 DEX",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "DEX",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Lycaros Undertaker",
+   "rarity": "Legendary",
+   "condition": "Be there when Lycaros falls, after the whole village watched it run.",
+   "statBonus": "+3 VIT · +3 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Mass Producer",
+   "rarity": "Legendary",
+   "condition": "Forge 250 pieces of equipment. The forge asked for a day off.",
+   "statBonus": "+3 DEX · +3 STR",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 3
+    },
+    {
+     "stat": "STR",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Millionaire",
+   "rarity": "Legendary",
+   "condition": "Earn 1,000,000 Tria in total. That is one whole million Tria.",
+   "statBonus": "+2 DEX · +4 INT",
+   "bonus": [
+    {
+     "stat": "DEX",
+     "value": 2
+    },
+    {
+     "stat": "INT",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Monster Sage",
+   "rarity": "Legendary",
+   "condition": "Record 28 monsters in the Codex. They should study you instead.",
+   "statBonus": "+4 INT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 4
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "One More Tap",
+   "rarity": "Legendary",
+   "condition": "Upgrade a piece of equipment to +10. One more can't hurt, right?",
+   "statBonus": "+3 INT · +3 STR",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 3
+    },
+    {
+     "stat": "STR",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "The Timeless",
+   "rarity": "Legendary",
+   "condition": "Clear Gate 100 in the Timeless Abyss. There are no more gates left.",
+   "statBonus": "+4 VIT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "VIT",
+     "value": 4
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Walking Wallet",
+   "rarity": "Legendary",
+   "condition": "Spend 1,000,000 Tria in total. The market toasts your name.",
+   "statBonus": "+2 STR · +4 VIT",
+   "bonus": [
+    {
+     "stat": "STR",
+     "value": 2
+    },
+    {
+     "stat": "VIT",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 1 Warrior",
+   "rarity": "Special",
+   "condition": "Hold place 1 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+5 AGI · +5 DEX · +5 STR",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 5
+    },
+    {
+     "stat": "DEX",
+     "value": 5
+    },
+    {
+     "stat": "STR",
+     "value": 5
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 2 Warrior",
+   "rarity": "Special",
+   "condition": "Hold place 2 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+4 AGI · +4 DEX · +4 STR",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 4
+    },
+    {
+     "stat": "DEX",
+     "value": 4
+    },
+    {
+     "stat": "STR",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 3 Warrior",
+   "rarity": "Special",
+   "condition": "Hold place 3 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+3 AGI · +3 DEX · +3 STR",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "DEX",
+     "value": 3
+    },
+    {
+     "stat": "STR",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 1 Defender",
+   "rarity": "Special",
+   "condition": "Hold place 1 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+5 AGI · +5 VIT · +5 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 5
+    },
+    {
+     "stat": "VIT",
+     "value": 5
+    },
+    {
+     "stat": "WIS",
+     "value": 5
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 2 Defender",
+   "rarity": "Special",
+   "condition": "Hold place 2 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+4 AGI · +4 VIT · +4 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 4
+    },
+    {
+     "stat": "VIT",
+     "value": 4
+    },
+    {
+     "stat": "WIS",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 3 Defender",
+   "rarity": "Special",
+   "condition": "Hold place 3 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+3 AGI · +3 VIT · +3 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "VIT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 1 Cleric",
+   "rarity": "Special",
+   "condition": "Hold place 1 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+5 AGI · +5 INT · +5 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 5
+    },
+    {
+     "stat": "INT",
+     "value": 5
+    },
+    {
+     "stat": "WIS",
+     "value": 5
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 2 Cleric",
+   "rarity": "Special",
+   "condition": "Hold place 2 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+4 AGI · +4 INT · +4 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 4
+    },
+    {
+     "stat": "INT",
+     "value": 4
+    },
+    {
+     "stat": "WIS",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 3 Cleric",
+   "rarity": "Special",
+   "condition": "Hold place 3 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+3 AGI · +3 INT · +3 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "INT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 1 Enchanter",
+   "rarity": "Special",
+   "condition": "Hold place 1 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+5 AGI · +5 DEX · +5 INT",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 5
+    },
+    {
+     "stat": "DEX",
+     "value": 5
+    },
+    {
+     "stat": "INT",
+     "value": 5
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 2 Enchanter",
+   "rarity": "Special",
+   "condition": "Hold place 2 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+4 AGI · +4 DEX · +4 INT",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 4
+    },
+    {
+     "stat": "DEX",
+     "value": 4
+    },
+    {
+     "stat": "INT",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Rank 3 Enchanter",
+   "rarity": "Special",
+   "condition": "Hold place 3 for your job on the Combat Power board when it locks at the daily reset. You keep it until the next reset.",
+   "statBonus": "+3 AGI · +3 DEX · +3 INT",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "DEX",
+     "value": 3
+    },
+    {
+     "stat": "INT",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Monarch",
+   "rarity": "Special",
+   "condition": "Earn 6,000 Fame in the arena. The council would like a word.",
+   "statBonus": "+5 AGI · +5 DEX · +5 INT · +5 STR · +5 VIT · +5 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 5
+    },
+    {
+     "stat": "DEX",
+     "value": 5
+    },
+    {
+     "stat": "INT",
+     "value": 5
+    },
+    {
+     "stat": "STR",
+     "value": 5
+    },
+    {
+     "stat": "VIT",
+     "value": 5
+    },
+    {
+     "stat": "WIS",
+     "value": 5
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Sovereign",
+   "rarity": "Special",
+   "condition": "Reach level 50. There is no level 51, we checked.",
+   "statBonus": "+3 AGI · +3 DEX · +3 INT · +3 STR · +3 VIT · +3 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "DEX",
+     "value": 3
+    },
+    {
+     "stat": "INT",
+     "value": 3
+    },
+    {
+     "stat": "STR",
+     "value": 3
+    },
+    {
+     "stat": "VIT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "The Detective",
+   "rarity": "Special",
+   "condition": "Finish Chapter 3 before 10 September 2026, on your own.",
+   "statBonus": "+3 INT · +2 WIS",
+   "bonus": [
+    {
+     "stat": "INT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 2
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Vanguard",
+   "rarity": "Special",
+   "condition": "Earn 1,200 Fame in the arena. Every kitchen knows your name.",
+   "statBonus": "+3 AGI · +3 DEX · +3 INT · +3 STR · +3 VIT · +3 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 3
+    },
+    {
+     "stat": "DEX",
+     "value": 3
+    },
+    {
+     "stat": "INT",
+     "value": 3
+    },
+    {
+     "stat": "STR",
+     "value": 3
+    },
+    {
+     "stat": "VIT",
+     "value": 3
+    },
+    {
+     "stat": "WIS",
+     "value": 3
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  },
+  {
+   "name": "Warlord",
+   "rarity": "Special",
+   "condition": "Earn 3,000 Fame in the arena. The tiltyard bows to you now.",
+   "statBonus": "+4 AGI · +4 DEX · +4 INT · +4 STR · +4 VIT · +4 WIS",
+   "bonus": [
+    {
+     "stat": "AGI",
+     "value": 4
+    },
+    {
+     "stat": "DEX",
+     "value": 4
+    },
+    {
+     "stat": "INT",
+     "value": 4
+    },
+    {
+     "stat": "STR",
+     "value": 4
+    },
+    {
+     "stat": "VIT",
+     "value": 4
+    },
+    {
+     "stat": "WIS",
+     "value": 4
+    }
+   ],
+   "source": {
+    "title": "Title",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Title",
+    "fetchedAt": "2026-12-02T13:40:01.698Z"
+   }
+  }
+ ]
+}

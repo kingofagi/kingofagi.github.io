@@ -1,0 +1,191 @@
+{
+ "meta": {
+  "dataset": "crops",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T18:30:38.259Z",
+  "count": 9
+ },
+ "items": [
+  {
+   "name": "Carrot",
+   "harvestRange": {
+    "min": 1,
+    "max": 1
+   },
+   "growthHours": 0.5,
+   "regrows": "No",
+   "harvestExp": 10,
+   "seasons": [
+    "Spring",
+    "Autumn"
+   ],
+   "sellPrice": 10,
+   "source": {
+    "title": "Crops",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+    "fetchedAt": "2026-12-02T18:30:33.649Z"
+   }
+  },
+  {
+   "name": "Corn",
+   "harvestRange": {
+    "min": 3,
+    "max": 5
+   },
+   "growthHours": 1,
+   "regrows": "Yes, every 1 hour",
+   "harvestExp": 4,
+   "seasons": [
+    "Summer",
+    "Autumn"
+   ],
+   "sellPrice": 16,
+   "source": {
+    "title": "Crops",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+    "fetchedAt": "2026-12-02T18:30:33.649Z"
+   }
+  },
+  {
+   "name": "Golden Fruit",
+   "harvestRange": {
+    "min": 1,
+    "max": 1
+   },
+   "growthHours": 2,
+   "regrows": "No",
+   "harvestExp": 20,
+   "seasons": [
+    "Autumn"
+   ],
+   "sellPrice": 20,
+   "source": {
+    "title": "Crops",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+    "fetchedAt": "2026-12-02T18:30:33.649Z"
+   }
+  },
+  {
+   "name": "Magic Berry",
+   "harvestRange": {
+    "min": 2,
+    "max": 4
+   },
+   "growthHours": 0.67,
+   "regrows": "Yes, every 0.67 hours",
+   "harvestExp": 1,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn"
+   ],
+   "sellPrice": 2,
+   "source": {
+    "title": "Crops",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+    "fetchedAt": "2026-12-02T18:30:33.649Z"
+   }
+  },
+  {
+   "name": "Pumpkin",
+   "harvestRange": {
+    "min": 1,
+    "max": 1
+   },
+   "growthHours": 1,
+   "regrows": "No",
+   "harvestExp": 15,
+   "seasons": [
+    "Summer",
+    "Autumn"
+   ],
+   "sellPrice": 15,
+   "source": {
+    "title": "Crops",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+    "fetchedAt": "2026-12-02T18:30:33.649Z"
+   }
+  },
+  {
+   "name": "Rare Herb",
+   "harvestRange": {
+    "min": 1,
+    "max": 1
+   },
+   "growthHours": 1,
+   "regrows": "No",
+   "harvestExp": 15,
+   "seasons": [
+    "Summer"
+   ],
+   "sellPrice": 15,
+   "source": {
+    "title": "Crops",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+    "fetchedAt": "2026-12-02T18:30:33.649Z"
+   }
+  },
+  {
+   "name": "Sunflower",
+   "harvestRange": {
+    "min": 1,
+    "max": 1
+   },
+   "growthHours": 3,
+   "regrows": "Yes, every 3 hours",
+   "harvestExp": 20,
+   "seasons": [
+    "Spring",
+    "Summer",
+    "Autumn",
+    "Winter"
+   ],
+   "sellPrice": 15,
+   "source": {
+    "title": "Crops",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+    "fetchedAt": "2026-12-02T18:30:33.649Z"
+   }
+  },
+  {
+   "name": "Tomato",
+   "harvestRange": {
+    "min": 4,
+    "max": 8
+   },
+   "growthHours": 1,
+   "regrows": "Yes, every 1 hour",
+   "harvestExp": 2,
+   "seasons": [
+    "Summer"
+   ],
+   "sellPrice": 5,
+   "source": {
+    "title": "Crops",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+    "fetchedAt": "2026-12-02T18:30:33.649Z"
+   }
+  },
+  {
+   "name": "Wheat",
+   "harvestRange": {
+    "min": 1,
+    "max": 1
+   },
+   "growthHours": 0.33,
+   "regrows": "No",
+   "harvestExp": 5,
+   "seasons": [
+    "Spring",
+    "Autumn"
+   ],
+   "sellPrice": 5,
+   "source": {
+    "title": "Crops",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+    "fetchedAt": "2026-12-02T18:30:33.649Z"
+   }
+  }
+ ]
+}

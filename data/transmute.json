@@ -1,0 +1,309 @@
+{
+ "meta": {
+  "dataset": "transmute",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:39:47.412Z"
+ },
+ "data": {
+  "source": {
+   "title": "Transmute",
+   "url": "https://roblox-the-portal.fandom.com/wiki/Transmute",
+   "fetchedAt": "2026-12-02T13:39:47.397Z"
+  },
+  "tables": [
+   {
+    "heading": "What It Costs",
+    "headers": [
+     "Item",
+     "Kind",
+     "Hearts needed"
+    ],
+    "rows": [
+     {
+      "Item": "Damascus Dirk",
+      "Kind": "1H Dagger",
+      "Hearts needed": "2"
+     },
+     {
+      "Item": "Damascus Blade",
+      "Kind": "1H Sword",
+      "Hearts needed": "4"
+     },
+     {
+      "Item": "Damascus Greatsword",
+      "Kind": "2H Sword",
+      "Hearts needed": "6"
+     },
+     {
+      "Item": "Tempered Hammer",
+      "Kind": "1H Blunt",
+      "Hearts needed": "4"
+     },
+     {
+      "Item": "Tempered Poleaxe",
+      "Kind": "2H Blunt",
+      "Hearts needed": "6"
+     },
+     {
+      "Item": "Electrum Scepter",
+      "Kind": "1H Staff",
+      "Hearts needed": "4"
+     },
+     {
+      "Item": "Electrum Orrery",
+      "Kind": "2H Staff",
+      "Hearts needed": "6"
+     },
+     {
+      "Item": "Ravencrest",
+      "Kind": "Shield",
+      "Hearts needed": "4"
+     }
+    ]
+   },
+   {
+    "heading": "Forms",
+    "headers": [
+     "Form",
+     "Heart",
+     "Weapon bonus",
+     "Shield bonus"
+    ],
+    "rows": [
+     {
+      "Form": "Azrael",
+      "Heart": "Wraith Heart",
+      "Weapon bonus": "Crit Dmg +30%, Crit Rate +15%",
+      "Shield bonus": "Max HP +10%"
+     },
+     {
+      "Form": "Behemoth",
+      "Heart": "Warblood Heart",
+      "Weapon bonus": "PvE Dmg +20%",
+      "Shield bonus": "PvE Resist +10%"
+     },
+     {
+      "Form": "Leviathan",
+      "Heart": "Tidal Heart",
+      "Weapon bonus": "Ign DEF +10%",
+      "Shield bonus": "DEF +10%"
+     },
+     {
+      "Form": "Seraph",
+      "Heart": "Sunrune Heart",
+      "Weapon bonus": "PvP Dmg +20%",
+      "Shield bonus": "PvP Resist +10%"
+     }
+    ]
+   },
+   {
+    "heading": "Every Result",
+    "headers": [
+     "Item",
+     "Azrael",
+     "Behemoth",
+     "Leviathan",
+     "Seraph"
+    ],
+    "rows": [
+     {
+      "Item": "Damascus Dirk",
+      "Azrael": "Azrael Dagger",
+      "Behemoth": "Behemoth Dagger",
+      "Leviathan": "Leviathan Dagger",
+      "Seraph": "Seraph Dagger"
+     },
+     {
+      "Item": "Damascus Blade",
+      "Azrael": "Azrael Sword",
+      "Behemoth": "Behemoth Sword",
+      "Leviathan": "Leviathan Cutlass",
+      "Seraph": "Seraph Sword"
+     },
+     {
+      "Item": "Damascus Greatsword",
+      "Azrael": "Azrael Greatsword",
+      "Behemoth": "Behemoth Greatsword",
+      "Leviathan": "Leviathan Greatsword",
+      "Seraph": "Seraph Greatsword"
+     },
+     {
+      "Item": "Tempered Hammer",
+      "Azrael": "Azrael Mace",
+      "Behemoth": "Behemoth Mace",
+      "Leviathan": "Leviathan Hammer",
+      "Seraph": "Seraph Mace"
+     },
+     {
+      "Item": "Tempered Poleaxe",
+      "Azrael": "Azrael Maul",
+      "Behemoth": "Behemoth Maul",
+      "Leviathan": "Leviathan Maul",
+      "Seraph": "Seraph Maul"
+     },
+     {
+      "Item": "Electrum Scepter",
+      "Azrael": "Azrael Wand",
+      "Behemoth": "Behemoth Wand",
+      "Leviathan": "Leviathan Wand",
+      "Seraph": "Seraph Wand"
+     },
+     {
+      "Item": "Electrum Orrery",
+      "Azrael": "Azrael Staff",
+      "Behemoth": "Behemoth Staff",
+      "Leviathan": "Leviathan Trident",
+      "Seraph": "Seraph Staff"
+     },
+     {
+      "Item": "Ravencrest",
+      "Azrael": "Azrael Shield",
+      "Behemoth": "Behemoth Shield",
+      "Leviathan": "Leviathan Shield",
+      "Seraph": "Seraph Shield"
+     }
+    ]
+   },
+   {
+    "heading": "What Stays With The Item",
+    "headers": [
+     "Kept",
+     "What it means"
+    ],
+    "rows": [
+     {
+      "Kept": "Upgrade level",
+      "What it means": "The upgrade level carries over as it is."
+     },
+     {
+      "Kept": "Spirit stones and slots",
+      "What it means": "Every socketed stone and every open slot carries over."
+     },
+     {
+      "Kept": "Roll quality",
+      "What it means": "The rolled stats are worked out again on the new form's numbers, keeping how good the roll was. A high roll stays a high roll."
+     }
+    ]
+   }
+  ],
+  "eligibleItems": [
+   {
+    "item": "Damascus Dirk",
+    "kind": "1H Dagger",
+    "heartsNeeded": 2
+   },
+   {
+    "item": "Damascus Blade",
+    "kind": "1H Sword",
+    "heartsNeeded": 4
+   },
+   {
+    "item": "Damascus Greatsword",
+    "kind": "2H Sword",
+    "heartsNeeded": 6
+   },
+   {
+    "item": "Tempered Hammer",
+    "kind": "1H Blunt",
+    "heartsNeeded": 4
+   },
+   {
+    "item": "Tempered Poleaxe",
+    "kind": "2H Blunt",
+    "heartsNeeded": 6
+   },
+   {
+    "item": "Electrum Scepter",
+    "kind": "1H Staff",
+    "heartsNeeded": 4
+   },
+   {
+    "item": "Electrum Orrery",
+    "kind": "2H Staff",
+    "heartsNeeded": 6
+   },
+   {
+    "item": "Ravencrest",
+    "kind": "Shield",
+    "heartsNeeded": 4
+   }
+  ],
+  "forms": [
+   {
+    "form": "Azrael",
+    "heart": "Wraith Heart",
+    "weaponBonus": "Crit Dmg +30%, Crit Rate +15%",
+    "shieldBonus": "Max HP +10%"
+   },
+   {
+    "form": "Behemoth",
+    "heart": "Warblood Heart",
+    "weaponBonus": "PvE Dmg +20%",
+    "shieldBonus": "PvE Resist +10%"
+   },
+   {
+    "form": "Leviathan",
+    "heart": "Tidal Heart",
+    "weaponBonus": "Ign DEF +10%",
+    "shieldBonus": "DEF +10%"
+   },
+   {
+    "form": "Seraph",
+    "heart": "Sunrune Heart",
+    "weaponBonus": "PvP Dmg +20%",
+    "shieldBonus": "PvP Resist +10%"
+   }
+  ],
+  "results": {
+   "Damascus Dirk": {
+    "Azrael": "Azrael Dagger",
+    "Behemoth": "Behemoth Dagger",
+    "Leviathan": "Leviathan Dagger",
+    "Seraph": "Seraph Dagger"
+   },
+   "Damascus Blade": {
+    "Azrael": "Azrael Sword",
+    "Behemoth": "Behemoth Sword",
+    "Leviathan": "Leviathan Cutlass",
+    "Seraph": "Seraph Sword"
+   },
+   "Damascus Greatsword": {
+    "Azrael": "Azrael Greatsword",
+    "Behemoth": "Behemoth Greatsword",
+    "Leviathan": "Leviathan Greatsword",
+    "Seraph": "Seraph Greatsword"
+   },
+   "Tempered Hammer": {
+    "Azrael": "Azrael Mace",
+    "Behemoth": "Behemoth Mace",
+    "Leviathan": "Leviathan Hammer",
+    "Seraph": "Seraph Mace"
+   },
+   "Tempered Poleaxe": {
+    "Azrael": "Azrael Maul",
+    "Behemoth": "Behemoth Maul",
+    "Leviathan": "Leviathan Maul",
+    "Seraph": "Seraph Maul"
+   },
+   "Electrum Scepter": {
+    "Azrael": "Azrael Wand",
+    "Behemoth": "Behemoth Wand",
+    "Leviathan": "Leviathan Wand",
+    "Seraph": "Seraph Wand"
+   },
+   "Electrum Orrery": {
+    "Azrael": "Azrael Staff",
+    "Behemoth": "Behemoth Staff",
+    "Leviathan": "Leviathan Trident",
+    "Seraph": "Seraph Staff"
+   },
+   "Ravencrest": {
+    "Azrael": "Azrael Shield",
+    "Behemoth": "Behemoth Shield",
+    "Leviathan": "Leviathan Shield",
+    "Seraph": "Seraph Shield"
+   }
+  }
+ }
+}

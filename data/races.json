@@ -1,0 +1,251 @@
+{
+ "meta": {
+  "dataset": "races",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:40:09.480Z",
+  "count": 12
+ },
+ "items": [
+  {
+   "name": "Beastmen Cat",
+   "family": "Demi-Human",
+   "subrace": "Beastmen",
+   "rollChance": 45,
+   "rare": false,
+   "stats": {
+    "STR": 1,
+    "VIT": 1,
+    "AGI": 3,
+    "DEX": 3,
+    "INT": 1,
+    "WIS": 1
+   },
+   "source": {
+    "title": "Beastmen Cat",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Beastmen_Cat",
+    "fetchedAt": "2026-12-02T13:40:03.413Z"
+   }
+  },
+  {
+   "name": "Beastmen Fox",
+   "family": "Demi-Human",
+   "subrace": "Beastmen",
+   "rollChance": 5,
+   "rare": true,
+   "stats": {
+    "STR": 1,
+    "VIT": 1,
+    "AGI": 4,
+    "DEX": 4,
+    "INT": 1,
+    "WIS": 1
+   },
+   "source": {
+    "title": "Beastmen Fox",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Beastmen_Fox",
+    "fetchedAt": "2026-12-02T13:40:04.003Z"
+   }
+  },
+  {
+   "name": "Beastmen Red Panda",
+   "family": "Demi-Human",
+   "subrace": "Beastmen",
+   "rollChance": 5,
+   "rare": true,
+   "stats": {
+    "STR": 4,
+    "VIT": 1,
+    "AGI": 1,
+    "DEX": 4,
+    "INT": 1,
+    "WIS": 1
+   },
+   "source": {
+    "title": "Beastmen Red Panda",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Beastmen_Red_Panda",
+    "fetchedAt": "2026-12-02T13:40:04.591Z"
+   }
+  },
+  {
+   "name": "Beastmen Wolf",
+   "family": "Demi-Human",
+   "subrace": "Beastmen",
+   "rollChance": 45,
+   "rare": false,
+   "stats": {
+    "STR": 3,
+    "VIT": 1,
+    "AGI": 1,
+    "DEX": 3,
+    "INT": 1,
+    "WIS": 1
+   },
+   "source": {
+    "title": "Beastmen Wolf",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Beastmen_Wolf",
+    "fetchedAt": "2026-12-02T13:40:05.197Z"
+   }
+  },
+  {
+   "name": "Corrupted Human",
+   "family": "Demi-Human",
+   "subrace": "Human",
+   "rollChance": 5,
+   "rare": true,
+   "stats": {
+    "STR": 4,
+    "VIT": 4,
+    "AGI": 1,
+    "DEX": 1,
+    "INT": 1,
+    "WIS": 1
+   },
+   "source": {
+    "title": "Corrupted Human",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Corrupted_Human",
+    "fetchedAt": "2026-12-02T13:40:05.763Z"
+   }
+  },
+  {
+   "name": "Dark Elf",
+   "family": "Demi-Human",
+   "subrace": "Elf",
+   "rollChance": 45,
+   "rare": false,
+   "stats": {
+    "STR": 1,
+    "VIT": 1,
+    "AGI": 1,
+    "DEX": 3,
+    "INT": 3,
+    "WIS": 1
+   },
+   "source": {
+    "title": "Dark Elf",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Dark_Elf",
+    "fetchedAt": "2026-12-02T13:40:06.444Z"
+   }
+  },
+  {
+   "name": "Dwarf",
+   "family": "Demi-Human",
+   "subrace": "Human",
+   "rollChance": 5,
+   "rare": true,
+   "stats": {
+    "STR": 1,
+    "VIT": 4,
+    "AGI": 1,
+    "DEX": 1,
+    "INT": 1,
+    "WIS": 4
+   },
+   "source": {
+    "title": "Dwarf",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Dwarf",
+    "fetchedAt": "2026-12-02T13:40:06.952Z"
+   }
+  },
+  {
+   "name": "Elf",
+   "family": "Demi-Human",
+   "subrace": "Elf",
+   "rollChance": 45,
+   "rare": false,
+   "stats": {
+    "STR": 1,
+    "VIT": 1,
+    "AGI": 1,
+    "DEX": 1,
+    "INT": 3,
+    "WIS": 3
+   },
+   "source": {
+    "title": "Elf",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Elf",
+    "fetchedAt": "2026-12-02T13:40:06.956Z"
+   }
+  },
+  {
+   "name": "Gnome",
+   "family": "Demi-Human",
+   "subrace": "Human",
+   "rollChance": 45,
+   "rare": false,
+   "stats": {
+    "STR": 1,
+    "VIT": 3,
+    "AGI": 1,
+    "DEX": 1,
+    "INT": 1,
+    "WIS": 3
+   },
+   "source": {
+    "title": "Gnome",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Gnome",
+    "fetchedAt": "2026-12-02T13:40:07.689Z"
+   }
+  },
+  {
+   "name": "High Elf",
+   "family": "Demi-Human",
+   "subrace": "Elf",
+   "rollChance": 5,
+   "rare": true,
+   "stats": {
+    "STR": 1,
+    "VIT": 1,
+    "AGI": 1,
+    "DEX": 1,
+    "INT": 4,
+    "WIS": 4
+   },
+   "source": {
+    "title": "High Elf",
+    "url": "https://roblox-the-portal.fandom.com/wiki/High_Elf",
+    "fetchedAt": "2026-12-02T13:40:08.157Z"
+   }
+  },
+  {
+   "name": "Human",
+   "family": "Demi-Human",
+   "subrace": "Human",
+   "rollChance": 45,
+   "rare": false,
+   "stats": {
+    "STR": 3,
+    "VIT": 3,
+    "AGI": 1,
+    "DEX": 1,
+    "INT": 1,
+    "WIS": 1
+   },
+   "source": {
+    "title": "Human",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Human",
+    "fetchedAt": "2026-12-02T13:40:08.970Z"
+   }
+  },
+  {
+   "name": "Night Elf",
+   "family": "Demi-Human",
+   "subrace": "Elf",
+   "rollChance": 5,
+   "rare": true,
+   "stats": {
+    "STR": 1,
+    "VIT": 1,
+    "AGI": 1,
+    "DEX": 4,
+    "INT": 4,
+    "WIS": 1
+   },
+   "source": {
+    "title": "Night Elf",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Night_Elf",
+    "fetchedAt": "2026-12-02T13:40:09.470Z"
+   }
+  }
+ ]
+}

@@ -1,0 +1,5287 @@
+{
+ "meta": {
+  "dataset": "skill-books",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T14:22:01.118Z",
+  "count": 104
+ },
+ "items": [
+  {
+   "name": "Aqua Bloom I",
+   "teaches": "Aqua Bloom",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Enchanter",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cup Snail",
+     "ratePct": 0.5,
+     "text": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 0.5,
+     "text": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Aqua Bloom I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Aqua_Bloom_I",
+    "fetchedAt": "2026-12-02T14:20:58.194Z"
+   }
+  },
+  {
+   "name": "Aqua Bloom II",
+   "teaches": "Aqua Bloom",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Enchanter",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.3451846738004833,
+     "text": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Aqua Bloom II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Aqua_Bloom_II",
+    "fetchedAt": "2026-12-02T14:20:58.727Z"
+   }
+  },
+  {
+   "name": "Aqua Bloom III",
+   "teaches": "Aqua Bloom",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Enchanter",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Aqua Bloom III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Aqua_Bloom_III",
+    "fetchedAt": "2026-12-02T14:20:59.334Z"
+   }
+  },
+  {
+   "name": "Aqua Bloom IV",
+   "teaches": "Aqua Bloom",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Enchanter",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Aqua Bloom IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Aqua_Bloom_IV",
+    "fetchedAt": "2026-12-02T14:20:59.876Z"
+   }
+  },
+  {
+   "name": "Aurora Wave I",
+   "teaches": "Aurora Wave",
+   "tier": "I",
+   "rarity": "Uncommon",
+   "job": "Cleric",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "49,700 Tria",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 10 chance to bring 1, all year"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    }
+   ],
+   "source": {
+    "title": "Aurora Wave I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Aurora_Wave_I",
+    "fetchedAt": "2026-12-02T14:21:00.536Z"
+   }
+  },
+  {
+   "name": "Aurora Wave II",
+   "teaches": "Aurora Wave",
+   "tier": "II",
+   "rarity": "Rare",
+   "job": "Cleric",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Queen Bakung",
+     "ratePct": 0.25,
+     "text": "Queen Bakung, 1 in 400 per drop slot"
+    },
+    {
+     "monster": "Sir Brankal",
+     "ratePct": 0.25,
+     "text": "Sir Brankal, 1 in 400 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Queen Bakung, 1 in 400 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sir Brankal, 1 in 400 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 0.21% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Aurora Wave II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Aurora_Wave_II",
+    "fetchedAt": "2026-12-02T14:21:01.218Z"
+   }
+  },
+  {
+   "name": "Aurora Wave III",
+   "teaches": "Aurora Wave",
+   "tier": "III",
+   "rarity": "Epic",
+   "job": "Cleric",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": "150 PvP Coin, 150 Guild Coin or 150 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 150 PvP Coin, 150 Guild Coin or 150 Lumen. That copy cannot be traded. A tradeable copy costs 300 PvP Coin, 300 Guild Coin or 300 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Aurora Wave III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Aurora_Wave_III",
+    "fetchedAt": "2026-12-02T14:21:01.762Z"
+   }
+  },
+  {
+   "name": "Bash I",
+   "teaches": "Bash",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Bash I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bash_I",
+    "fetchedAt": "2026-12-02T14:21:02.351Z"
+   }
+  },
+  {
+   "name": "Bash II",
+   "teaches": "Bash",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Bash II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bash_II",
+    "fetchedAt": "2026-12-02T14:21:02.359Z"
+   }
+  },
+  {
+   "name": "Bash III",
+   "teaches": "Bash",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Bash III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bash_III",
+    "fetchedAt": "2026-12-02T14:21:02.995Z"
+   }
+  },
+  {
+   "name": "Bash IV",
+   "teaches": "Bash",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Bash IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bash_IV",
+    "fetchedAt": "2026-12-02T14:21:03.578Z"
+   }
+  },
+  {
+   "name": "Battle Cry I",
+   "teaches": "Battle Cry",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Warrior",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.24283632831471588,
+     "text": "Patch Hound, 1 in 411.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 411.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Battle Cry I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Battle_Cry_I",
+    "fetchedAt": "2026-12-02T14:21:04.176Z"
+   }
+  },
+  {
+   "name": "Battle Cry II",
+   "teaches": "Battle Cry",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Warrior",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 0.5,
+     "text": "Critter Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Battle Cry II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Battle_Cry_II",
+    "fetchedAt": "2026-12-02T14:21:04.699Z"
+   }
+  },
+  {
+   "name": "Battle Cry III",
+   "teaches": "Battle Cry",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Warrior",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Battle Cry III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Battle_Cry_III",
+    "fetchedAt": "2026-12-02T14:21:05.341Z"
+   }
+  },
+  {
+   "name": "Battle Cry IV",
+   "teaches": "Battle Cry",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Warrior",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Battle Cry IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Battle_Cry_IV",
+    "fetchedAt": "2026-12-02T14:21:05.972Z"
+   }
+  },
+  {
+   "name": "Blade Circuit I",
+   "teaches": "Blade Circuit",
+   "tier": "I",
+   "rarity": "Uncommon",
+   "job": "Warrior",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "49,700 Tria",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 10 chance to bring 1, all year"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    }
+   ],
+   "source": {
+    "title": "Blade Circuit I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Circuit_I",
+    "fetchedAt": "2026-12-02T14:21:06.773Z"
+   }
+  },
+  {
+   "name": "Blade Circuit II",
+   "teaches": "Blade Circuit",
+   "tier": "II",
+   "rarity": "Rare",
+   "job": "Warrior",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Queen Bakung",
+     "ratePct": 0.25,
+     "text": "Queen Bakung, 1 in 400 per drop slot"
+    },
+    {
+     "monster": "Sir Brankal",
+     "ratePct": 0.25,
+     "text": "Sir Brankal, 1 in 400 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Queen Bakung, 1 in 400 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sir Brankal, 1 in 400 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 0.21% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Blade Circuit II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Circuit_II",
+    "fetchedAt": "2026-12-02T14:21:07.261Z"
+   }
+  },
+  {
+   "name": "Blade Circuit III",
+   "teaches": "Blade Circuit",
+   "tier": "III",
+   "rarity": "Epic",
+   "job": "Warrior",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": "150 PvP Coin, 150 Guild Coin or 150 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 150 PvP Coin, 150 Guild Coin or 150 Lumen. That copy cannot be traded. A tradeable copy costs 300 PvP Coin, 300 Guild Coin or 300 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Blade Circuit III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Circuit_III",
+    "fetchedAt": "2026-12-02T14:21:07.780Z"
+   }
+  },
+  {
+   "name": "Blade Fury I",
+   "teaches": "Blade Fury",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Warrior",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.24283632831471588,
+     "text": "Patch Hound, 1 in 411.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 411.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Blade Fury I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Fury_I",
+    "fetchedAt": "2026-12-02T14:21:08.404Z"
+   }
+  },
+  {
+   "name": "Blade Fury II",
+   "teaches": "Blade Fury",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Warrior",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 0.5,
+     "text": "Critter Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Blade Fury II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Fury_II",
+    "fetchedAt": "2026-12-02T14:21:09.052Z"
+   }
+  },
+  {
+   "name": "Blade Fury III",
+   "teaches": "Blade Fury",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Warrior",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Blade Fury III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Fury_III",
+    "fetchedAt": "2026-12-02T14:21:09.661Z"
+   }
+  },
+  {
+   "name": "Blade Fury IV",
+   "teaches": "Blade Fury",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Warrior",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Blade Fury IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Fury_IV",
+    "fetchedAt": "2026-12-02T14:21:11.165Z"
+   }
+  },
+  {
+   "name": "Blade Rush I",
+   "teaches": "Blade Rush",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Warrior",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.24283632831471588,
+     "text": "Patch Hound, 1 in 411.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 411.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Blade Rush I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Rush_I",
+    "fetchedAt": "2026-12-02T14:21:11.582Z"
+   }
+  },
+  {
+   "name": "Blade Rush II",
+   "teaches": "Blade Rush",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Warrior",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 0.5,
+     "text": "Critter Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Blade Rush II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Rush_II",
+    "fetchedAt": "2026-12-02T14:21:12.233Z"
+   }
+  },
+  {
+   "name": "Blade Rush III",
+   "teaches": "Blade Rush",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Warrior",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Blade Rush III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Rush_III",
+    "fetchedAt": "2026-12-02T14:21:12.840Z"
+   }
+  },
+  {
+   "name": "Blade Rush IV",
+   "teaches": "Blade Rush",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Warrior",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Blade Rush IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Rush_IV",
+    "fetchedAt": "2026-12-02T14:21:13.721Z"
+   }
+  },
+  {
+   "name": "Bless I",
+   "teaches": "Bless",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Bless I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bless_I",
+    "fetchedAt": "2026-12-02T14:21:14.180Z"
+   }
+  },
+  {
+   "name": "Bless II",
+   "teaches": "Bless",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Bless II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bless_II",
+    "fetchedAt": "2026-12-02T14:21:14.848Z"
+   }
+  },
+  {
+   "name": "Bless III",
+   "teaches": "Bless",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Bless III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bless_III",
+    "fetchedAt": "2026-12-02T14:21:15.417Z"
+   }
+  },
+  {
+   "name": "Bless IV",
+   "teaches": "Bless",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Bless IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bless_IV",
+    "fetchedAt": "2026-12-02T14:21:15.969Z"
+   }
+  },
+  {
+   "name": "Blunt Mastery I",
+   "teaches": "Blunt Mastery",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Blunt Mastery I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blunt_Mastery_I",
+    "fetchedAt": "2026-12-02T14:21:16.575Z"
+   }
+  },
+  {
+   "name": "Blunt Mastery II",
+   "teaches": "Blunt Mastery",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Blunt Mastery II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blunt_Mastery_II",
+    "fetchedAt": "2026-12-02T14:21:17.256Z"
+   }
+  },
+  {
+   "name": "Blunt Mastery III",
+   "teaches": "Blunt Mastery",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Blunt Mastery III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blunt_Mastery_III",
+    "fetchedAt": "2026-12-02T14:21:17.768Z"
+   }
+  },
+  {
+   "name": "Blunt Mastery IV",
+   "teaches": "Blunt Mastery",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Blunt Mastery IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blunt_Mastery_IV",
+    "fetchedAt": "2026-12-02T14:21:18.431Z"
+   }
+  },
+  {
+   "name": "Body Slam I",
+   "teaches": "Body Slam",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Defender",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.4319654427645788,
+     "text": "Cog Crab, 1 in 231.5 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.36205648081100655,
+     "text": "Kettle Beetle, 1 in 276.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 231.5 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 276.2 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Body Slam I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Body_Slam_I",
+    "fetchedAt": "2026-12-02T14:21:19.030Z"
+   }
+  },
+  {
+   "name": "Body Slam II",
+   "teaches": "Body Slam",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Defender",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 0.5,
+     "text": "Buckethead Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Body Slam II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Body_Slam_II",
+    "fetchedAt": "2026-12-02T14:21:19.609Z"
+   }
+  },
+  {
+   "name": "Body Slam III",
+   "teaches": "Body Slam",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Defender",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Body Slam III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Body_Slam_III",
+    "fetchedAt": "2026-12-02T14:21:20.283Z"
+   }
+  },
+  {
+   "name": "Body Slam IV",
+   "teaches": "Body Slam",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Defender",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Body Slam IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Body_Slam_IV",
+    "fetchedAt": "2026-12-02T14:21:20.789Z"
+   }
+  },
+  {
+   "name": "Critical Mastery I",
+   "teaches": "Critical Mastery",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Critical Mastery I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Critical_Mastery_I",
+    "fetchedAt": "2026-12-02T14:21:21.474Z"
+   }
+  },
+  {
+   "name": "Critical Mastery II",
+   "teaches": "Critical Mastery",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Critical Mastery II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Critical_Mastery_II",
+    "fetchedAt": "2026-12-02T14:21:22.168Z"
+   }
+  },
+  {
+   "name": "Critical Mastery III",
+   "teaches": "Critical Mastery",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Critical Mastery III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Critical_Mastery_III",
+    "fetchedAt": "2026-12-02T14:21:22.626Z"
+   }
+  },
+  {
+   "name": "Critical Mastery IV",
+   "teaches": "Critical Mastery",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Critical Mastery IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Critical_Mastery_IV",
+    "fetchedAt": "2026-12-02T14:21:22.637Z"
+   }
+  },
+  {
+   "name": "Dagger Mastery I",
+   "teaches": "Dagger Mastery",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Dagger Mastery I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Dagger_Mastery_I",
+    "fetchedAt": "2026-12-02T14:21:23.294Z"
+   }
+  },
+  {
+   "name": "Dagger Mastery II",
+   "teaches": "Dagger Mastery",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Dagger Mastery II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Dagger_Mastery_II",
+    "fetchedAt": "2026-12-02T14:21:24.173Z"
+   }
+  },
+  {
+   "name": "Dagger Mastery III",
+   "teaches": "Dagger Mastery",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Dagger Mastery III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Dagger_Mastery_III",
+    "fetchedAt": "2026-12-02T14:21:24.668Z"
+   }
+  },
+  {
+   "name": "Dagger Mastery IV",
+   "teaches": "Dagger Mastery",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Dagger Mastery IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Dagger_Mastery_IV",
+    "fetchedAt": "2026-12-02T14:21:25.185Z"
+   }
+  },
+  {
+   "name": "Doombell I",
+   "teaches": "Doombell",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Cleric",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cup Snail",
+     "ratePct": 0.5,
+     "text": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 0.5,
+     "text": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Doombell I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Doombell_I",
+    "fetchedAt": "2026-12-02T14:21:25.850Z"
+   }
+  },
+  {
+   "name": "Doombell II",
+   "teaches": "Doombell",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Cleric",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.3451846738004833,
+     "text": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Doombell II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Doombell_II",
+    "fetchedAt": "2026-12-02T14:21:26.527Z"
+   }
+  },
+  {
+   "name": "Doombell III",
+   "teaches": "Doombell",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Cleric",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Doombell III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Doombell_III",
+    "fetchedAt": "2026-12-02T14:21:27.021Z"
+   }
+  },
+  {
+   "name": "Doombell IV",
+   "teaches": "Doombell",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Cleric",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Doombell IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Doombell_IV",
+    "fetchedAt": "2026-12-02T14:21:27.658Z"
+   }
+  },
+  {
+   "name": "Enchant Weapon I",
+   "teaches": "Enchant Weapon",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Enchanter",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cup Snail",
+     "ratePct": 0.5,
+     "text": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 0.5,
+     "text": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Enchant Weapon I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Enchant_Weapon_I",
+    "fetchedAt": "2026-12-02T14:21:28.380Z"
+   }
+  },
+  {
+   "name": "Enchant Weapon II",
+   "teaches": "Enchant Weapon",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Enchanter",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.3451846738004833,
+     "text": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Enchant Weapon II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Enchant_Weapon_II",
+    "fetchedAt": "2026-12-02T14:21:28.857Z"
+   }
+  },
+  {
+   "name": "Enchant Weapon III",
+   "teaches": "Enchant Weapon",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Enchanter",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Enchant Weapon III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Enchant_Weapon_III",
+    "fetchedAt": "2026-12-02T14:21:29.456Z"
+   }
+  },
+  {
+   "name": "Enchant Weapon IV",
+   "teaches": "Enchant Weapon",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Enchanter",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Enchant Weapon IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Enchant_Weapon_IV",
+    "fetchedAt": "2026-12-02T14:21:30.078Z"
+   }
+  },
+  {
+   "name": "Entangle I",
+   "teaches": "Entangle",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Enchanter",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cup Snail",
+     "ratePct": 0.5,
+     "text": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 0.5,
+     "text": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Entangle I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Entangle_I",
+    "fetchedAt": "2026-12-02T14:21:30.702Z"
+   }
+  },
+  {
+   "name": "Entangle II",
+   "teaches": "Entangle",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Enchanter",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.3451846738004833,
+     "text": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Entangle II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Entangle_II",
+    "fetchedAt": "2026-12-02T14:21:31.373Z"
+   }
+  },
+  {
+   "name": "Entangle III",
+   "teaches": "Entangle",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Enchanter",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Entangle III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Entangle_III",
+    "fetchedAt": "2026-12-02T14:21:31.960Z"
+   }
+  },
+  {
+   "name": "Entangle IV",
+   "teaches": "Entangle",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Enchanter",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Entangle IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Entangle_IV",
+    "fetchedAt": "2026-12-02T14:21:32.643Z"
+   }
+  },
+  {
+   "name": "Heal I",
+   "teaches": "Heal",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Cleric",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cup Snail",
+     "ratePct": 0.5,
+     "text": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 0.5,
+     "text": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Heal I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Heal_I",
+    "fetchedAt": "2026-12-02T14:21:33.184Z"
+   }
+  },
+  {
+   "name": "Heal II",
+   "teaches": "Heal",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Cleric",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.3451846738004833,
+     "text": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Heal II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Heal_II",
+    "fetchedAt": "2026-12-02T14:21:33.784Z"
+   }
+  },
+  {
+   "name": "Heal III",
+   "teaches": "Heal",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Cleric",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Heal III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Heal_III",
+    "fetchedAt": "2026-12-02T14:21:34.360Z"
+   }
+  },
+  {
+   "name": "Heal IV",
+   "teaches": "Heal",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Cleric",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Heal IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Heal_IV",
+    "fetchedAt": "2026-12-02T14:21:35.103Z"
+   }
+  },
+  {
+   "name": "Holy Wounds I",
+   "teaches": "Holy Wounds",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Cleric",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cup Snail",
+     "ratePct": 0.5,
+     "text": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 0.5,
+     "text": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Holy Wounds I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Holy_Wounds_I",
+    "fetchedAt": "2026-12-02T14:21:35.615Z"
+   }
+  },
+  {
+   "name": "Holy Wounds II",
+   "teaches": "Holy Wounds",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Cleric",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.3451846738004833,
+     "text": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Holy Wounds II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Holy_Wounds_II",
+    "fetchedAt": "2026-12-02T14:21:36.171Z"
+   }
+  },
+  {
+   "name": "Holy Wounds III",
+   "teaches": "Holy Wounds",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Cleric",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Holy Wounds III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Holy_Wounds_III",
+    "fetchedAt": "2026-12-02T14:21:36.799Z"
+   }
+  },
+  {
+   "name": "Holy Wounds IV",
+   "teaches": "Holy Wounds",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Cleric",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Holy Wounds IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Holy_Wounds_IV",
+    "fetchedAt": "2026-12-02T14:21:37.416Z"
+   }
+  },
+  {
+   "name": "Iron Wall I",
+   "teaches": "Iron Wall",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Defender",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.4319654427645788,
+     "text": "Cog Crab, 1 in 231.5 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.36205648081100655,
+     "text": "Kettle Beetle, 1 in 276.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 231.5 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 276.2 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Iron Wall I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Wall_I",
+    "fetchedAt": "2026-12-02T14:21:38.027Z"
+   }
+  },
+  {
+   "name": "Iron Wall II",
+   "teaches": "Iron Wall",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Defender",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 0.5,
+     "text": "Buckethead Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Iron Wall II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Wall_II",
+    "fetchedAt": "2026-12-02T14:21:38.575Z"
+   }
+  },
+  {
+   "name": "Iron Wall III",
+   "teaches": "Iron Wall",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Defender",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Iron Wall III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Wall_III",
+    "fetchedAt": "2026-12-02T14:21:39.339Z"
+   }
+  },
+  {
+   "name": "Iron Wall IV",
+   "teaches": "Iron Wall",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Defender",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Iron Wall IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Wall_IV",
+    "fetchedAt": "2026-12-02T14:21:39.836Z"
+   }
+  },
+  {
+   "name": "Mana Shield I",
+   "teaches": "Mana Shield",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Mana Shield I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mana_Shield_I",
+    "fetchedAt": "2026-12-02T14:21:40.511Z"
+   }
+  },
+  {
+   "name": "Mana Shield II",
+   "teaches": "Mana Shield",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Mana Shield II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mana_Shield_II",
+    "fetchedAt": "2026-12-02T14:21:41.024Z"
+   }
+  },
+  {
+   "name": "Mana Shield III",
+   "teaches": "Mana Shield",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Mana Shield III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mana_Shield_III",
+    "fetchedAt": "2026-12-02T14:21:41.752Z"
+   }
+  },
+  {
+   "name": "Mana Shield IV",
+   "teaches": "Mana Shield",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Mana Shield IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mana_Shield_IV",
+    "fetchedAt": "2026-12-02T14:21:42.294Z"
+   }
+  },
+  {
+   "name": "Meteor Shower I",
+   "teaches": "Meteor Shower",
+   "tier": "I",
+   "rarity": "Uncommon",
+   "job": "Enchanter",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "49,700 Tria",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 10 chance to bring 1, all year"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    }
+   ],
+   "source": {
+    "title": "Meteor Shower I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Meteor_Shower_I",
+    "fetchedAt": "2026-12-02T14:21:42.862Z"
+   }
+  },
+  {
+   "name": "Meteor Shower II",
+   "teaches": "Meteor Shower",
+   "tier": "II",
+   "rarity": "Rare",
+   "job": "Enchanter",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Queen Bakung",
+     "ratePct": 0.25,
+     "text": "Queen Bakung, 1 in 400 per drop slot"
+    },
+    {
+     "monster": "Sir Brankal",
+     "ratePct": 0.25,
+     "text": "Sir Brankal, 1 in 400 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Queen Bakung, 1 in 400 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sir Brankal, 1 in 400 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 0.21% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Meteor Shower II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Meteor_Shower_II",
+    "fetchedAt": "2026-12-02T14:21:43.575Z"
+   }
+  },
+  {
+   "name": "Meteor Shower III",
+   "teaches": "Meteor Shower",
+   "tier": "III",
+   "rarity": "Epic",
+   "job": "Enchanter",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": "150 PvP Coin, 150 Guild Coin or 150 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 150 PvP Coin, 150 Guild Coin or 150 Lumen. That copy cannot be traded. A tradeable copy costs 300 PvP Coin, 300 Guild Coin or 300 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Meteor Shower III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Meteor_Shower_III",
+    "fetchedAt": "2026-12-02T14:21:44.078Z"
+   }
+  },
+  {
+   "name": "Sacrifice I",
+   "teaches": "Sacrifice",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Sacrifice I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sacrifice_I",
+    "fetchedAt": "2026-12-02T14:21:44.674Z"
+   }
+  },
+  {
+   "name": "Sacrifice II",
+   "teaches": "Sacrifice",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Sacrifice II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sacrifice_II",
+    "fetchedAt": "2026-12-02T14:21:45.380Z"
+   }
+  },
+  {
+   "name": "Sacrifice III",
+   "teaches": "Sacrifice",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Sacrifice III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sacrifice_III",
+    "fetchedAt": "2026-12-02T14:21:45.894Z"
+   }
+  },
+  {
+   "name": "Sacrifice IV",
+   "teaches": "Sacrifice",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Sacrifice IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sacrifice_IV",
+    "fetchedAt": "2026-12-02T14:21:46.561Z"
+   }
+  },
+  {
+   "name": "Smite I",
+   "teaches": "Smite",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Smite I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smite_I",
+    "fetchedAt": "2026-12-02T14:21:47.141Z"
+   }
+  },
+  {
+   "name": "Smite II",
+   "teaches": "Smite",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Smite II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smite_II",
+    "fetchedAt": "2026-12-02T14:21:47.746Z"
+   }
+  },
+  {
+   "name": "Smite III",
+   "teaches": "Smite",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Smite III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smite_III",
+    "fetchedAt": "2026-12-02T14:21:48.910Z"
+   }
+  },
+  {
+   "name": "Smite IV",
+   "teaches": "Smite",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Smite IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smite_IV",
+    "fetchedAt": "2026-12-02T14:21:49.342Z"
+   }
+  },
+  {
+   "name": "Staff Mastery I",
+   "teaches": "Staff Mastery",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Staff Mastery I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Staff_Mastery_I",
+    "fetchedAt": "2026-12-02T14:21:49.975Z"
+   }
+  },
+  {
+   "name": "Staff Mastery II",
+   "teaches": "Staff Mastery",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Staff Mastery II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Staff_Mastery_II",
+    "fetchedAt": "2026-12-02T14:21:50.571Z"
+   }
+  },
+  {
+   "name": "Staff Mastery III",
+   "teaches": "Staff Mastery",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Staff Mastery III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Staff_Mastery_III",
+    "fetchedAt": "2026-12-02T14:21:51.245Z"
+   }
+  },
+  {
+   "name": "Staff Mastery IV",
+   "teaches": "Staff Mastery",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Staff Mastery IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Staff_Mastery_IV",
+    "fetchedAt": "2026-12-02T14:21:52.056Z"
+   }
+  },
+  {
+   "name": "Sword Mastery I",
+   "teaches": "Sword Mastery",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Any job",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "350 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.8635578583765112,
+     "text": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "monster": "Cup Snail",
+     "ratePct": 1,
+     "text": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.7241129616220131,
+     "text": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "monster": "Patch Hound",
+     "ratePct": 0.7283321194464675,
+     "text": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 1,
+     "text": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 115.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 138.1 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 137.3 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 100 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Sword Mastery I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sword_Mastery_I",
+    "fetchedAt": "2026-12-02T14:21:52.523Z"
+   }
+  },
+  {
+   "name": "Sword Mastery II",
+   "teaches": "Sword Mastery",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Any job",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "2,450 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 2,
+     "text": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 1,
+     "text": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Critter Goblin",
+     "ratePct": 1,
+     "text": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.6906077348066297,
+     "text": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 2 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 50 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 144.8 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Sword Mastery II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sword_Mastery_II",
+    "fetchedAt": "2026-12-02T14:21:53.070Z"
+   }
+  },
+  {
+   "name": "Sword Mastery III",
+   "teaches": "Sword Mastery",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Any job",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Anemone",
+     "ratePct": 0.9242144177449167,
+     "text": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Bellrope",
+     "ratePct": 0.9689922480620154,
+     "text": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "monster": "Brittlecap",
+     "ratePct": 0.9505703422053232,
+     "text": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Ghostfrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Glasscap",
+     "ratePct": 0.9505703422053232,
+     "text": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Inklash",
+     "ratePct": 0.9505703422053232,
+     "text": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Lilac",
+     "ratePct": 0.9242144177449167,
+     "text": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "monster": "Rootlash",
+     "ratePct": 0.9505703422053232,
+     "text": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "monster": "Sagefrog",
+     "ratePct": 0.7923930269413629,
+     "text": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "monster": "Spigot",
+     "ratePct": 0.9689922480620154,
+     "text": "Spigot, 1 in 103.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 108.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 105.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 126.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 103.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 5.63% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Sword Mastery III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sword_Mastery_III",
+    "fetchedAt": "2026-12-02T14:21:53.803Z"
+   }
+  },
+  {
+   "name": "Sword Mastery IV",
+   "teaches": "Sword Mastery",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Any job",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "45 PvP Coin, 45 Guild Coin or 45 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 45 PvP Coin, 45 Guild Coin or 45 Lumen. That copy cannot be traded. A tradeable copy costs 90 PvP Coin, 90 Guild Coin or 90 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Sword Mastery IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sword_Mastery_IV",
+    "fetchedAt": "2026-12-02T14:21:54.289Z"
+   }
+  },
+  {
+   "name": "Tailwind I",
+   "teaches": "Tailwind",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Enchanter",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cup Snail",
+     "ratePct": 0.5,
+     "text": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "monster": "Spore Deer",
+     "ratePct": 0.5,
+     "text": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 200 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Tailwind I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Tailwind_I",
+    "fetchedAt": "2026-12-02T14:21:54.902Z"
+   }
+  },
+  {
+   "name": "Tailwind II",
+   "teaches": "Tailwind",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Enchanter",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Scarecrow Goblin",
+     "ratePct": 0.3451846738004833,
+     "text": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 289.7 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Tailwind II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Tailwind_II",
+    "fetchedAt": "2026-12-02T14:21:55.519Z"
+   }
+  },
+  {
+   "name": "Tailwind III",
+   "teaches": "Tailwind",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Enchanter",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Tailwind III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Tailwind_III",
+    "fetchedAt": "2026-12-02T14:21:56.134Z"
+   }
+  },
+  {
+   "name": "Tailwind IV",
+   "teaches": "Tailwind",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Enchanter",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Tailwind IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Tailwind_IV",
+    "fetchedAt": "2026-12-02T14:21:56.831Z"
+   }
+  },
+  {
+   "name": "Timber Charge I",
+   "teaches": "Timber Charge",
+   "tier": "I",
+   "rarity": "Uncommon",
+   "job": "Defender",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "49,700 Tria",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 10 chance to bring 1, all year"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    }
+   ],
+   "source": {
+    "title": "Timber Charge I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Timber_Charge_I",
+    "fetchedAt": "2026-12-02T14:21:57.310Z"
+   }
+  },
+  {
+   "name": "Timber Charge II",
+   "teaches": "Timber Charge",
+   "tier": "II",
+   "rarity": "Rare",
+   "job": "Defender",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Queen Bakung",
+     "ratePct": 0.25,
+     "text": "Queen Bakung, 1 in 400 per drop slot"
+    },
+    {
+     "monster": "Sir Brankal",
+     "ratePct": 0.25,
+     "text": "Sir Brankal, 1 in 400 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Queen Bakung, 1 in 400 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Sir Brankal, 1 in 400 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 0.21% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Timber Charge II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Timber_Charge_II",
+    "fetchedAt": "2026-12-02T14:21:58.004Z"
+   }
+  },
+  {
+   "name": "Timber Charge III",
+   "teaches": "Timber Charge",
+   "tier": "III",
+   "rarity": "Epic",
+   "job": "Defender",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": "150 PvP Coin, 150 Guild Coin or 150 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 150 PvP Coin, 150 Guild Coin or 150 Lumen. That copy cannot be traded. A tradeable copy costs 300 PvP Coin, 300 Guild Coin or 300 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Timber Charge III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Timber_Charge_III",
+    "fetchedAt": "2026-12-02T14:21:58.526Z"
+   }
+  },
+  {
+   "name": "Whirlwind I",
+   "teaches": "Whirlwind",
+   "tier": "I",
+   "rarity": "Common",
+   "job": "Defender",
+   "levels": {
+    "min": 1,
+    "max": 6
+   },
+   "buyPrice": "700 Tria",
+   "drops": [
+    {
+     "monster": "Cog Crab",
+     "ratePct": 0.4319654427645788,
+     "text": "Cog Crab, 1 in 231.5 per drop slot"
+    },
+    {
+     "monster": "Kettle Beetle",
+     "ratePct": 0.36205648081100655,
+     "text": "Kettle Beetle, 1 in 276.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and every restock brings 6, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 231.5 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 276.2 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Whirlwind I",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Whirlwind_I",
+    "fetchedAt": "2026-12-02T14:21:59.141Z"
+   }
+  },
+  {
+   "name": "Whirlwind II",
+   "teaches": "Whirlwind",
+   "tier": "II",
+   "rarity": "Uncommon",
+   "job": "Defender",
+   "levels": {
+    "min": 7,
+    "max": 12
+   },
+   "buyPrice": "4,900 Tria",
+   "drops": [
+    {
+     "monster": "Barrel Champion",
+     "ratePct": 1,
+     "text": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "monster": "Buckethead Goblin",
+     "ratePct": 0.5,
+     "text": "Buckethead Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Neria, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 200 per drop slot"
+    }
+   ],
+   "source": {
+    "title": "Whirlwind II",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Whirlwind_II",
+    "fetchedAt": "2026-12-02T14:21:59.932Z"
+   }
+  },
+  {
+   "name": "Whirlwind III",
+   "teaches": "Whirlwind",
+   "tier": "III",
+   "rarity": "Rare",
+   "job": "Defender",
+   "levels": {
+    "min": 13,
+    "max": 18
+   },
+   "buyPrice": null,
+   "drops": [
+    {
+     "monster": "Clinker",
+     "ratePct": 0.7396449704142013,
+     "text": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "monster": "Nocturne",
+     "ratePct": 0.728862973760933,
+     "text": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Parasol",
+     "ratePct": 0.728862973760933,
+     "text": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "monster": "Splinter",
+     "ratePct": 0.7396449704142013,
+     "text": "Splinter, 1 in 135.2 per drop slot"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 137.2 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 135.2 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 2.17% per rolled prize."
+    }
+   ],
+   "source": {
+    "title": "Whirlwind III",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Whirlwind_III",
+    "fetchedAt": "2026-12-02T14:22:00.369Z"
+   }
+  },
+  {
+   "name": "Whirlwind IV",
+   "teaches": "Whirlwind",
+   "tier": "IV",
+   "rarity": "Epic",
+   "job": "Defender",
+   "levels": {
+    "min": 19,
+    "max": 24
+   },
+   "buyPrice": "65 PvP Coin, 65 Guild Coin or 65 Lumen in the Coin Shop",
+   "drops": [],
+   "sources": [
+    {
+     "source": "Coin Shop",
+     "details": "Bought in the Coin Shop for 65 PvP Coin, 65 Guild Coin or 65 Lumen. That copy cannot be traded. A tradeable copy costs 130 PvP Coin, 130 Guild Coin or 130 Lumen."
+    }
+   ],
+   "source": {
+    "title": "Whirlwind IV",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Whirlwind_IV",
+    "fetchedAt": "2026-12-02T14:22:01.110Z"
+   }
+  }
+ ]
+}

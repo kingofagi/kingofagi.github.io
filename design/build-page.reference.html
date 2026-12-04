@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<title>Build Planner</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&amp;family=Noto+Serif+Thai:wght@500;700&amp;family=Noto+Sans+Thai:wght@400;500&amp;family=Inter:wght@400;500&amp;display=swap">
+<style>
+body{margin:0;background:#0b0e13}
+a{color:#e9d6b4}a:hover{color:#3fd0bd}
+.pad{padding-left:72px;padding-right:72px}
+.oct{clip-path:polygon(14px 0,calc(100% - 14px) 0,100% 14px,100% calc(100% - 14px),calc(100% - 14px) 100%,14px 100%,0 calc(100% - 14px),0 14px)}
+.oct-sm{clip-path:polygon(8px 0,calc(100% - 8px) 0,100% 8px,100% calc(100% - 8px),calc(100% - 8px) 100%,8px 100%,0 calc(100% - 8px),0 8px)}
+.hex{clip-path:polygon(16px 0,calc(100% - 16px) 0,100% 50%,calc(100% - 16px) 100%,16px 100%,0 50%)}
+.slot{transition:transform .18s ease,filter .18s ease}
+.slot:hover{transform:translateY(-3px);filter:drop-shadow(0 0 10px rgba(63,208,189,.35))}
+.slot:focus-visible{outline:2px solid #3fd0bd;outline-offset:4px}
+.btn{transition:filter .15s ease,transform .15s ease}
+.btn:hover{filter:brightness(1.15)}
+.btn:focus-visible{outline:2px solid #3fd0bd;outline-offset:3px}
+.navlink:hover{color:#3fd0bd}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes pulse{0%,100%{opacity:.55}50%{opacity:.9}}
+.ring-a{animation:spin 60s linear infinite}
+.ring-b{animation:spinr 90s linear infinite}
+.glow{animation:pulse 5s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.ring-a,.ring-b,.glow{animation:none}}
+@media (max-width:760px){.pad{padding-left:16px;padding-right:16px}.hide-sm{display:none}}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #0b0e13; color: #ece4d4; font-family: Inter, 'Noto Sans Thai', system-ui, sans-serif; font-size: 16px; line-height: 1.55">
+
+<header class="pad" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 32px; min-height: 72px; background: #0e1218; border-bottom: 1px solid #4a3826">
+<a href="#top" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #ece4d4">
+<svg width="28" height="28" viewBox="0 0 28 28" aria-hidden="true"><path d="M14 2 L25 14 L14 26 L3 14 Z" fill="#1f7f75" stroke="#3fd0bd" stroke-width="1.5"></path><path d="M14 7 L20 14 L14 21 L8 14 Z" fill="#3fd0bd"></path></svg>
+<span style="font-family: Cinzel, serif; font-weight: 700; font-size: 20px; letter-spacing: 0.12em">PORTAL TOOLKIT</span>
+</a>
+<nav aria-label="เมนูหลัก" style="display: flex; flex: 1; gap: 4px; overflow-x: auto; min-width: 0">
+<a class="navlink" href="#build" aria-current="page" style="display: flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 14px; white-space: nowrap; text-decoration: none; color: #3fd0bd; border-bottom: 2px solid #3fd0bd; font-weight: 500"><svg width="8" height="8" viewBox="0 0 8 8" aria-hidden="true"><path d="M4 0 8 4 4 8 0 4Z" fill="#3fd0bd"></path></svg>ช่องใส่ของ</a>
+<a class="navlink" href="#planner" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; white-space: nowrap; text-decoration: none; color: #d9ccb6">วางแผน</a>
+<a class="navlink" href="#gear" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; white-space: nowrap; text-decoration: none; color: #d9ccb6">ของใส่</a>
+<a class="navlink" href="#damage" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; white-space: nowrap; text-decoration: none; color: #d9ccb6">คำนวณดาเมจ</a>
+<a class="navlink" href="#farm" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; white-space: nowrap; text-decoration: none; color: #d9ccb6">ตารางฟาร์ม</a>
+<a class="navlink" href="#boss" style="display: flex; align-items: center; min-height: 44px; padding: 0 14px; white-space: nowrap; text-decoration: none; color: #d9ccb6">Boss Timer</a>
+</nav>
+<button type="button" class="btn oct-sm" style="min-height: 40px; padding: 0 16px; border: 0; background: #1b232c; color: #e9d6b4; font: inherit; font-size: 14px; cursor: pointer">ไทย / EN</button>
+</header>
+
+<section id="top" class="pad" style="position: relative; padding-top: 48px; padding-bottom: 24px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; background: radial-gradient(ellipse 60% 100% at 50% 0%, rgba(63,208,189,0.10), rgba(11,14,19,0) 70%)">
+<div style="display: flex; align-items: center; gap: 12px; color: #c08a52; font-family: Cinzel, serif; font-size: 13px; letter-spacing: 0.3em">
+<span style="width: 72px; height: 1px; background: #c08a52"></span><span>BUILD PLANNER</span><span style="width: 72px; height: 1px; background: #c08a52"></span>
+</div>
+<div class="hex" style="background: #c08a52; padding: 2px; max-width: 100%">
+<div class="hex" style="background: #121820; padding: 10px 56px">
+<h1 style="margin: 0; font-family: Cinzel, 'Noto Serif Thai', serif; font-weight: 700; font-size: 40px; line-height: 1.3; letter-spacing: 0.04em; color: #f3ead8">Warrior <span style="color: #3fd0bd">·</span> สายดาบโล่</h1>
+</div>
+</div>
+<p style="margin: 8px 0 0; max-width: 620px; font-size: 17px; color: #d9ccb6">ใส่ของทีละช่อง ดูค่าสเตตรวมได้ทันที แล้วแชร์เป็นลิงก์ให้เพื่อนในกิลด์เปิดดู build เดียวกัน</p>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 4px">
+<sc-for list="{{chips}}" as="c" hint-placeholder-count="4">
+<span class="oct-sm" style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; background: #1b232c; font-size: 13px; color: #e9d6b4"><svg width="8" height="8" viewBox="0 0 8 8" aria-hidden="true"><path d="M4 0 8 4 4 8 0 4Z" fill="#3fd0bd"></path></svg>{{c}}</span>
+</sc-for>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 12px">
+<button type="button" class="btn hex" style="min-height: 48px; padding: 0 36px; border: 0; background: #3fd0bd; color: #071311; font: inherit; font-weight: 500; cursor: pointer">คัดลอกลิงก์แชร์</button>
+<span class="hex" style="display: inline-flex; background: #c08a52; padding: 1px"><button type="button" class="btn hex" style="min-height: 46px; padding: 0 32px; border: 0; background: #121820; color: #e9d6b4; font: inherit; cursor: pointer">เทียบ build</button></span>
+<span class="hex" style="display: inline-flex; background: #c08a52; padding: 1px"><button type="button" class="btn hex" style="min-height: 46px; padding: 0 32px; border: 0; background: #121820; color: #e9d6b4; font: inherit; cursor: pointer">บันทึกลงคลัง</button></span>
+</div>
+</section>
+
+<main id="build" class="pad" style="padding-top: 32px; padding-bottom: 88px; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
+
+<section aria-label="ช่องใส่ของ" style="flex: 999 1 640px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div style="display: grid; grid-template-columns: minmax(0, 108px) minmax(0, 1fr) minmax(0, 108px); gap: 16px">
+<div style="display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{left}}" as="s" hint-placeholder-count="5">
+<button type="button" class="slot" onClick="{{s.pick}}" aria-pressed="{{s.pressed}}" aria-label="{{s.aria}}" style="all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: stretch; gap: 6px; min-width: 0; {{s.glow}}">
+<span class="oct" style="position: relative; display: block; aspect-ratio: 1 / 1; padding: 3px; background: {{s.frame}}">
+<span class="oct" style="display: block; width: 100%; height: 100%; background: #efe6d6; overflow: hidden">
+<img src="{{s.icon}}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; {{s.dim}}">
+</span>
+<sc-if value="{{s.plus}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: 6px; left: 8px; font-family: Cinzel, serif; font-weight: 700; font-size: 14px; color: #0b0e13">{{s.plus}}</span></sc-if>
+<sc-if value="{{s.tier}}" hint-placeholder-val="{{ false }}"><span class="oct-sm" style="position: absolute; right: 6px; bottom: 6px; padding: 0 6px; background: #0b0e13; color: #3fd0bd; font-size: 11px; line-height: 18px; font-weight: 500">{{s.tier}}</span></sc-if>
+</span>
+<span style="font-family: Cinzel, 'Noto Serif Thai', serif; font-size: 12px; letter-spacing: 0.06em; color: #c08a52; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{s.label}}</span>
+<span style="margin-top: -6px; font-size: 12px; color: #e9e0cf; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{s.itemName}}</span>
+</button>
+</sc-for>
+</div>
+
+<figure style="position: relative; margin: 0; min-height: 600px; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; border-top: 1px solid #4a3826; border-bottom: 1px solid #4a3826; background: radial-gradient(circle at 50% 44%, #11302d 0%, #0d1a1d 32%, #0b0e13 64%)">
+<div class="glow" aria-hidden="true" style="position: absolute; left: 50%; top: 44%; width: 74%; aspect-ratio: 1 / 1; transform: translate(-50%, -50%); border-radius: 50%; background: radial-gradient(circle, rgba(63,208,189,0.28) 0%, rgba(63,208,189,0.06) 45%, rgba(63,208,189,0) 70%)"></div>
+<div aria-hidden="true" style="position: absolute; left: 50%; top: 44%; width: 82%; aspect-ratio: 1 / 1; transform: translate(-50%, -50%)">
+<div class="ring-a" style="position: absolute; inset: 0; border-radius: 50%; border: 1px dashed rgba(192,138,82,0.55)"></div>
+<div class="ring-b" style="position: absolute; inset: 7%; border-radius: 50%; border: 2px dotted rgba(63,208,189,0.45)"></div>
+<div style="position: absolute; inset: 14%; border-radius: 50%; border: 1px solid rgba(192,138,82,0.35)"></div>
+<svg width="16" height="16" viewBox="0 0 8 8" style="position: absolute; left: -8px; top: calc(50% - 8px)"><path d="M4 0 8 4 4 8 0 4Z" fill="#3fd0bd"></path></svg>
+<svg width="16" height="16" viewBox="0 0 8 8" style="position: absolute; right: -8px; top: calc(50% - 8px)"><path d="M4 0 8 4 4 8 0 4Z" fill="#3fd0bd"></path></svg>
+<svg width="12" height="12" viewBox="0 0 8 8" style="position: absolute; left: calc(50% - 6px); top: -6px"><path d="M4 0 8 4 4 8 0 4Z" fill="#c08a52"></path></svg>
+</div>
+<div aria-hidden="true" style="position: absolute; left: 50%; bottom: 34px; width: 56%; height: 34px; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(ellipse, rgba(63,208,189,0.35), rgba(63,208,189,0) 70%)"></div>
+<img src="/_blob/8d8c28789d3e6a4a329f2deb5379b0ea" alt="ตัวละครนักผจญภัยชุดดำขอบเขียว ยืนเต็มตัว" style="position: relative; display: block; height: 88%; max-height: 560px; max-width: 92%; object-fit: contain; margin-bottom: 44px; filter: drop-shadow(0 0 24px rgba(63,208,189,0.25))">
+<figcaption style="position: absolute; left: 12px; right: 12px; top: 12px; display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; font-size: 12px">
+<span class="oct-sm" style="padding: 4px 12px; background: rgba(11,14,19,0.85); color: #e9d6b4">ลากเพื่อหมุนตัวละคร</span>
+<span class="oct-sm" style="padding: 4px 12px; background: rgba(11,14,19,0.85); color: #3fd0bd">ใส่แล้ว {{filled}} / 16 ช่อง</span>
+</figcaption>
+</figure>
+
+<div style="display: flex; flex-direction: column; gap: 14px">
+<sc-for list="{{right}}" as="s" hint-placeholder-count="5">
+<button type="button" class="slot" onClick="{{s.pick}}" aria-pressed="{{s.pressed}}" aria-label="{{s.aria}}" style="all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: stretch; gap: 6px; min-width: 0; {{s.glow}}">
+<span class="oct" style="position: relative; display: block; aspect-ratio: 1 / 1; padding: 3px; background: {{s.frame}}">
+<span class="oct" style="display: block; width: 100%; height: 100%; background: #efe6d6; overflow: hidden">
+<img src="{{s.icon}}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; {{s.dim}}">
+</span>
+<sc-if value="{{s.plus}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: 6px; left: 8px; font-family: Cinzel, serif; font-weight: 700; font-size: 14px; color: #0b0e13">{{s.plus}}</span></sc-if>
+<sc-if value="{{s.tier}}" hint-placeholder-val="{{ false }}"><span class="oct-sm" style="position: absolute; right: 6px; bottom: 6px; padding: 0 6px; background: #0b0e13; color: #3fd0bd; font-size: 11px; line-height: 18px; font-weight: 500">{{s.tier}}</span></sc-if>
+</span>
+<span style="font-family: Cinzel, 'Noto Serif Thai', serif; font-size: 12px; letter-spacing: 0.06em; color: #c08a52; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{s.label}}</span>
+<span style="margin-top: -6px; font-size: 12px; color: #e9e0cf; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{s.itemName}}</span>
+</button>
+</sc-for>
+</div>
+</div>
+
+<div style="display: flex; align-items: center; gap: 12px; color: #c08a52; font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.25em">
+<span style="flex: 1; height: 1px; background: #4a3826"></span><span>COMPANIONS · COSMETICS</span><span style="flex: 1; height: 1px; background: #4a3826"></span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(92px, 1fr)); gap: 16px">
+<sc-for list="{{bottom}}" as="s" hint-placeholder-count="6">
+<button type="button" class="slot" onClick="{{s.pick}}" aria-pressed="{{s.pressed}}" aria-label="{{s.aria}}" style="all: unset; cursor: pointer; display: flex; flex-direction: column; align-items: stretch; gap: 6px; min-width: 0; {{s.glow}}">
+<span class="oct" style="position: relative; display: block; aspect-ratio: 1 / 1; padding: 3px; background: {{s.frame}}">
+<span class="oct" style="display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; background: {{s.inner}}; overflow: hidden">
+<sc-if value="{{s.icon}}" hint-placeholder-val="{{ true }}"><img src="{{s.icon}}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; {{s.dim}}"></sc-if>
+<sc-if value="{{s.noIcon}}" hint-placeholder-val="{{ false }}"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c08a52" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M12 3 21 12 12 21 3 12Z"></path><path d="M12 9v6M9 12h6"></path></svg></sc-if>
+</span>
+</span>
+<span style="font-family: Cinzel, 'Noto Serif Thai', serif; font-size: 12px; letter-spacing: 0.06em; color: #c08a52; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{s.label}}</span>
+<span style="margin-top: -6px; font-size: 12px; color: #e9e0cf; text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis">{{s.itemName}}</span>
+</button>
+</sc-for>
+</div>
+</section>
+
+<aside style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<div class="oct" style="background: linear-gradient(160deg, #c08a52, #5a4330 45%, #1f7f75); padding: 2px">
+<section class="oct" aria-live="polite" style="background: #121820; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+<span style="font-family: Cinzel, 'Noto Serif Thai', serif; font-size: 12px; letter-spacing: 0.2em; color: #c08a52">ช่องที่เลือก · {{sel.label}}</span>
+<sc-if value="{{sel.plus}}" hint-placeholder-val="{{ false }}"><span class="oct-sm" style="padding: 2px 10px; background: #3fd0bd; color: #071311; font-family: Cinzel, serif; font-weight: 700; font-size: 13px">{{sel.plus}}</span></sc-if>
+</div>
+<sc-if value="{{sel.item}}" hint-placeholder-val="{{ true }}">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; gap: 16px; align-items: center">
+<span class="oct" style="flex: none; width: 76px; height: 76px; padding: 2px; background: #c08a52"><img class="oct" src="{{sel.icon}}" alt="" style="display: block; width: 100%; height: 100%; object-fit: cover; background: #efe6d6"></span>
+<div style="display: flex; flex-direction: column; min-width: 0; gap: 2px">
+<h2 style="margin: 0; font-family: Cinzel, serif; font-weight: 700; font-size: 24px; line-height: 1.25; color: #f3ead8">{{sel.item.name}}</h2>
+<span style="font-size: 13px; color: #d9ccb6">{{sel.item.meta}}</span>
+</div>
+</div>
+<dl style="margin: 0; display: flex; flex-direction: column; border-top: 1px solid #4a3826">
+<sc-for list="{{sel.item.rows}}" as="r" hint-placeholder-count="4">
+<div style="display: flex; align-items: center; gap: 10px; padding: 8px 0; border-bottom: 1px solid #222b35; font-size: 14px">
+<svg width="7" height="7" viewBox="0 0 8 8" aria-hidden="true" style="flex: none"><path d="M4 0 8 4 4 8 0 4Z" fill="#c08a52"></path></svg>
+<dt style="flex: 1">{{r.stat}}</dt>
+<dd style="margin: 0; text-align: right; color: #3fd0bd; font-variant-numeric: tabular-nums">{{r.range}}</dd>
+</div>
+</sc-for>
+</dl>
+<span style="font-size: 12px; color: #b9ad98">ช่วงค่าสุ่มจากวิกิ (ต่ำสุด – สูงสุด)</span>
+</div>
+</sc-if>
+<sc-if value="{{sel.empty}}" hint-placeholder-val="{{ false }}">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-family: Cinzel, 'Noto Serif Thai', serif; font-weight: 700; font-size: 24px; color: #f3ead8">ช่องว่าง</h2>
+<p style="margin: 0; color: #d9ccb6">เลือกของจากรายการ {{sel.label}} ในวิกิ แล้วสเตตรวมจะอัปเดตทันที</p>
+</div>
+</sc-if>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<button type="button" class="btn hex" style="min-height: 46px; padding: 0 28px; border: 0; background: #3fd0bd; color: #071311; font: inherit; font-weight: 500; cursor: pointer">{{sel.cta}}</button>
+<sc-if value="{{sel.item}}" hint-placeholder-val="{{ true }}"><span class="hex" style="display: inline-flex; background: #c08a52; padding: 1px"><button type="button" class="btn hex" onClick="{{unequip}}" style="min-height: 44px; padding: 0 26px; border: 0; background: #121820; color: #e9d6b4; font: inherit; cursor: pointer">ถอดออก</button></span></sc-if>
+</div>
+</section>
+</div>
+
+<section class="oct" style="background: #121820; padding: 24px; display: flex; flex-direction: column; gap: 16px">
+<div>
+<h2 style="margin: 0; font-family: Cinzel, 'Noto Serif Thai', serif; font-weight: 700; font-size: 22px; letter-spacing: 0.04em; color: #f3ead8">ค่าสเตตจากของใส่</h2>
+<p style="margin: 4px 0 0; font-size: 13px; color: #b9ad98">รวมค่าสูงสุดของทุกชิ้น ยังไม่รวมสเตตตัวละครและการตีบวก</p>
+</div>
+<sc-for list="{{groups}}" as="g" hint-placeholder-count="3">
+<div style="display: flex; flex-direction: column; gap: 8px">
+<div style="display: flex; align-items: center; gap: 10px; font-family: Cinzel, serif; font-size: 12px; letter-spacing: 0.25em; color: #c08a52"><span>{{g.name}}</span><span style="flex: 1; height: 1px; background: #4a3826"></span></div>
+<dl style="margin: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px">
+<sc-for list="{{g.rows}}" as="t" hint-placeholder-count="4">
+<div class="oct-sm" style="display: flex; flex-direction: column; padding: 8px 12px; background: #1b232c">
+<dt style="font-size: 12px; color: #d9ccb6">{{t.stat}}</dt>
+<dd style="margin: 0; font-family: Cinzel, serif; font-weight: 700; font-size: 20px; color: {{t.color}}; font-variant-numeric: tabular-nums">{{t.value}}</dd>
+</div>
+</sc-for>
+</dl>
+</div>
+</sc-for>
+</section>
+</aside>
+</main>
+
+<section id="skills" class="pad" style="padding-top: 64px; padding-bottom: 96px; background: #0e1218; border-top: 1px solid #4a3826">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; margin-bottom: 40px">
+<div style="display: flex; align-items: center; gap: 12px; color: #c08a52; font-family: Cinzel, serif; font-size: 13px; letter-spacing: 0.3em"><span style="width: 56px; height: 1px; background: #c08a52"></span><span>SKILL TOME</span><span style="width: 56px; height: 1px; background: #c08a52"></span></div>
+<h2 style="margin: 0; font-family: Cinzel, 'Noto Serif Thai', serif; font-weight: 700; font-size: 32px; color: #f3ead8">สกิลของ Warrior</h2>
+<p style="margin: 0; color: #d9ccb6">ทุกสกิลคิดดาเมจจาก STR · ใส่สเตตตัวละครในหน้าวางแผนเพื่อดูดาเมจรายสกิล</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px">
+<sc-for list="{{skills}}" as="k" hint-placeholder-count="5">
+<article class="oct" style="background: #4a3826; padding: 1px">
+<div class="oct" style="height: 100%; box-sizing: border-box; background: #121820; padding: 20px; display: flex; flex-direction: column; gap: 12px">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden="true" style="flex: none"><circle cx="22" cy="22" r="20" stroke="#c08a52" stroke-width="1"></circle><circle cx="22" cy="22" r="15" stroke="#3fd0bd" stroke-width="1" stroke-dasharray="2 3"></circle><path d="M15 29 29 15M26 14h4v4M17 25l2 2M14 30l2-2" stroke="#3fd0bd" stroke-width="1.6" stroke-linecap="round"></path></svg>
+<div style="display: flex; flex-direction: column">
+<h3 style="margin: 0; font-family: Cinzel, serif; font-weight: 700; font-size: 18px; color: #f3ead8">{{k.name}}</h3>
+<span style="font-size: 12px; color: #3fd0bd">{{k.tag}}</span>
+</div>
+</div>
+<p style="margin: 0; font-size: 14px; color: #d9ccb6">{{k.desc}}</p>
+</div>
+</article>
+</sc-for>
+</div>
+</section>
+
+<footer class="pad" style="padding-top: 56px; padding-bottom: 56px; background: #0b0e13; border-top: 1px solid #4a3826; font-size: 14px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: Cinzel, serif; font-weight: 700; letter-spacing: 0.12em; color: #c08a52">เครื่องมือ</span>
+<a href="#build">ช่องใส่ของ</a><a href="#compare">เทียบ 3 build</a><a href="#gear">จำลองตีบวก</a><a href="#boss">Boss Timer</a>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px">
+<span style="font-family: Cinzel, serif; font-weight: 700; letter-spacing: 0.12em; color: #c08a52">ข้อมูลเกม</span>
+<a href="https://roblox-the-portal.fandom.com">The Portal Wiki</a>
+<a href="https://creativecommons.org/licenses/by-sa/3.0/">สัญญาอนุญาต CC BY-SA 3.0</a>
+<span style="color: #d9ccb6">ดึงข้อมูลล่าสุด 2 ธ.ค. 2026</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; grid-column: span 2">
+<span style="font-family: Cinzel, serif; font-weight: 700; letter-spacing: 0.12em; color: #c08a52">เกี่ยวกับ</span>
+<p style="margin: 0; max-width: 520px; color: #d9ccb6">โปรเจกต์แฟนเมด ไม่เกี่ยวข้องกับผู้พัฒนาเกมหรือ Roblox ไม่อ่านหรือแก้ไคลเอนต์เกม ข้อมูลไอเท็มและสกิลมาจากผู้ร่วมเขียนวิกิ</p>
+</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2200}}'>
+var IC = {
+  hat: '/_blob/6ab6149c8a545effd08b63f7438fbf05', chest: '/_blob/0b486580cab0be4bf4f75980526aedd5', gloves: '/_blob/72969bb08f68a73d41b484b619ba3b18',
+  pants: '/_blob/c6cc5aec978fc99f075a89b7441a8e8d', boots: '/_blob/85f5a1c99e39a9616f7abeee7c4347e8', amulet: '/_blob/bebd20819432453c8fe23922f1a46273',
+  bangle: '/_blob/5c889658cd94edb5d98e15d713545add', weapon: '/_blob/ab91474490a64dbe25d657c45bdf9cbc', shield: '/_blob/659c15b709c743479cec191b7bcf2c04',
+  bag: '/_blob/71b65ae76dacdf477ca67f06448f7e6f', pet: '/_blob/d0ba29613e4cc5b2bd6fb3c0c75ed86d', mount: '/_blob/5074c95b337da13395adeaf378755c98'
+};
+function S(stat, min, max, pct) { return { stat: stat, min: min, max: max, pct: !!pct }; }
+var ITEMS = {
+  'Upper Headgear': { name: 'Bandit Hat', tier: 'T4', meta: 'T4 · หมวก', stats: [S('Physical Damage', 10, 10), S('Ignore DEF', 3, 3)] },
+  'Hands': { name: 'Raven Gauntlets', tier: 'T4', meta: 'T4 · ถุงมือ', stats: [S('Physical Defense', 15, 15), S('Magic Defense', 4, 8), S('Attack Speed', 0.07, 0.07), S('Cast Speed', 0.07, 0.07)] },
+  'Chest': { name: 'Raven Cuirass', tier: 'T4', meta: 'T4 · เสื้อ', stats: [S('Physical Defense', 58, 116), S('Magic Defense', 14, 28), S('Max HP', 315, 630), S('Max MP', 38, 76), S('HP Regen', 4, 8), S('MP Regen', 2, 4), S('Move Speed', -1, -1)] },
+  'Legs': { name: 'Raven Tassets', tier: 'T4', meta: 'T4 · กางเกง', stats: [S('Physical Defense', 46, 92), S('Magic Defense', 12, 24), S('Max HP', 255, 510), S('Max MP', 30, 60), S('HP Regen', 3, 6), S('MP Regen', 2, 4), S('Move Speed', -1, -1)] },
+  'Feet': { name: 'Raven Sabatons', tier: 'T4', meta: 'T4 · รองเท้า', stats: [S('Physical Defense', 35, 70), S('Magic Defense', 8, 8), S('Move Speed', 1, 1)] },
+  'Necklace': { name: 'Emerald Amulet', tier: 'T3', meta: 'T3 · สร้อยคอ', stats: [S('Physical Damage', 20, 20), S('Physical Defense', 20, 20), S('Max HP', 200, 200), S('Crit Rate', 5, 5)] },
+  'Main Hand': { name: 'Azrael Sword', tier: 'T4', meta: 'T4 · Sword มือเดียว · ต้องการ STR 45', stats: [S('Physical Damage', 105.6, 211), S('Max MP', 72, 144), S('MP Regen', 3.6, 7), S('Damage Bonus', 15.6, 31), S('Attack Speed', 0.09, 0.09)] },
+  'Off Hand': { name: 'Azrael Shield', tier: 'T4', meta: 'T4 · โล่', stats: [S('Physical Defense', 96, 192), S('Magic Defense', 14.4, 29), S('Max HP', 180, 360), S('HP Regen', 3.6, 7), S('Block Chance', 21.6, 43, true), S('Perfect Block', 25, 25, true)] },
+  'Bag': { name: 'Wayfarer Pack', tier: 'T4', meta: 'T4 · กระเป๋า', stats: [S('Extra Bag Slots', 20, 20)] },
+  'Mount': { name: 'Blackbean', tier: 'T3', meta: 'T3 · Rare · พาหนะ', stats: [S('Move Speed', 40, 40)], noSum: true },
+  'Pet': { name: 'Bandit Chick', tier: '', meta: 'Epic · เลเวลสูงสุด 20 · เผ่า Brute', stats: [] }
+};
+var UPG = { 'Main Hand': '+7', 'Off Hand': '+5' };
+var LEFT = [['Upper Headgear', 'หมวก', 'hat'], ['Hands', 'ถุงมือ', 'gloves'], ['Chest', 'เสื้อ', 'chest'], ['Legs', 'กางเกง', 'pants'], ['Feet', 'รองเท้า', 'boots']];
+var RIGHT = [['Necklace', 'สร้อยคอ', 'amulet'], ['Bracelet', 'กำไล', 'bangle'], ['Main Hand', 'อาวุธ', 'weapon'], ['Off Hand', 'มือรอง', 'shield'], ['Bag', 'กระเป๋า', 'bag']];
+var BOTTOM = [['Mount', 'พาหนะ', 'mount'], ['Pet', 'สัตว์เลี้ยง', 'pet'], ['Wing', 'ปีก', null], ['Head', 'หมวกเกราะ', null], ['Middle Headgear', 'หน้ากาก', null], ['Lower Headgear', 'ปิดปาก', null]];
+var GROUPS = [
+  { name: 'ATTACK', color: '#3fd0bd', keys: ['Physical Damage', 'Damage Bonus', 'Crit Rate', 'Ignore DEF', 'Attack Speed', 'Cast Speed'] },
+  { name: 'DEFENSE', color: '#e9b77f', keys: ['Physical Defense', 'Magic Defense', 'Max HP', 'Max MP', 'HP Regen', 'MP Regen', 'Block Chance', 'Perfect Block'] },
+  { name: 'UTILITY', color: '#ece4d4', keys: ['Move Speed', 'Extra Bag Slots'] }
+];
+var PCT = { 'Block Chance': 1, 'Perfect Block': 1 };
+function fmt(v) { var r = Math.round(v * 100) / 100; return (r > 0 ? '+' : '') + r.toLocaleString('en-US'); }
+function num(v) { return (Math.round(v * 100) / 100).toLocaleString('en-US'); }
+var SKILLS = [
+  { name: 'Battle Cry', desc: 'ตะโกนปลุกใจ เพิ่มพลังโจมตีให้ทั้งปาร์ตี้' },
+  { name: 'Blade Circuit', desc: 'หายตัวแล้วฟันศัตรูหลายตัว ระหว่างนั้นไม่มีอะไรโจมตีโดน' },
+  { name: 'Blade Fury', desc: 'ฟัน 3 ครั้ง คมดาบพุ่งไปข้างหน้า โดนทุกตัวที่ขวางทาง' },
+  { name: 'Blade Rush', desc: 'พุ่งทะลุศัตรูพร้อมฟัน สะสมได้ 2 ครั้ง พุ่งต่อกันได้เร็ว' },
+  { name: 'Cripple', desc: 'สกิลติดตัว ขว้างหินใส่ขาศัตรู 100% P.Atk ทำให้วิ่งและกระโดดไม่ได้ชั่วครู่' }
+];
+class Component extends DCLogic {
+  constructor(p) { super(p); this.state = { sel: 'Main Hand', removed: {} }; }
+  renderVals() {
+    var self = this, st = this.state;
+    var item = function (id) { return st.removed[id] ? null : (ITEMS[id] || null); };
+    var mk = function (row) {
+      var id = row[0], it = item(id), on = st.sel === id;
+      return {
+        id: id, label: row[1], icon: row[2] ? IC[row[2]] : '', noIcon: !row[2],
+        itemName: it ? it.name : 'ว่าง', plus: it ? (UPG[id] || '') : '', tier: it ? it.tier : '',
+        pressed: on ? 'true' : 'false', aria: row[1] + ': ' + (it ? it.name : 'ว่าง'),
+        frame: on ? 'linear-gradient(135deg, #7ff5e4, #3fd0bd 40%, #1f7f75)' : (it ? 'linear-gradient(135deg, #e0aa6c, #c08a52 40%, #5a4330)' : '#2a333d'),
+        glow: on ? 'filter: drop-shadow(0 0 12px rgba(63,208,189,0.55));' : '',
+        inner: it ? '#efe6d6' : '#141a21',
+        dim: it ? '' : 'opacity: 0.25; filter: grayscale(1);',
+        pick: function () { self.setState({ sel: id }); }
+      };
+    };
+    var all = LEFT.concat(RIGHT, BOTTOM);
+    var selRow = all.filter(function (r) { return r[0] === st.sel; })[0];
+    var selItem = item(st.sel);
+    var sums = {};
+    Object.keys(ITEMS).forEach(function (id) {
+      var it = item(id); if (!it || it.noSum) return;
+      it.stats.forEach(function (s) { sums[s.stat] = (sums[s.stat] || 0) + s.max; });
+    });
+    var groups = GROUPS.map(function (g) {
+      return { name: g.name, rows: g.keys.filter(function (k) { return sums[k] !== undefined; }).map(function (k) {
+        return { stat: k, value: fmt(sums[k]) + (PCT[k] ? '%' : ''), color: g.color };
+      }) };
+    }).filter(function (g) { return g.rows.length; });
+    var filled = all.filter(function (r) { return item(r[0]); }).length;
+    return {
+      chips: ['Warrior · Burst DPS', 'สเตตหลัก STR', 'เผ่า Human', 'อาวุธมือเดียว + โล่'],
+      left: LEFT.map(mk), right: RIGHT.map(mk), bottom: BOTTOM.map(mk), filled: filled, groups: groups,
+      sel: {
+        label: selRow[1], icon: selRow[2] ? IC[selRow[2]] : IC.bag, plus: selItem ? (UPG[st.sel] || '') : '',
+        empty: !selItem, cta: selItem ? 'เปลี่ยนของ' : 'เลือกของ',
+        item: selItem ? {
+          name: selItem.name, meta: selItem.meta,
+          rows: selItem.stats.length ? selItem.stats.map(function (s) {
+            var u = s.pct ? '%' : '';
+            return { stat: s.stat, range: s.min === s.max ? fmt(s.max) + u : num(s.min) + u + ' – ' + num(s.max) + u };
+          }) : [{ stat: 'สเตตสัตว์เลี้ยง', range: 'ดูตามเลเวล' }]
+        } : null
+      },
+      unequip: function () { var r = Object.assign({}, st.removed); r[st.sel] = true; self.setState({ removed: r }); },
+      skills: SKILLS.map(function (k) { return { name: k.name, desc: k.desc, tag: 'Active · STR' }; })
+    };
+  }
+}
+</script>
+</body>
+</html>

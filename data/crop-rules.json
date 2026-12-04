@@ -1,0 +1,438 @@
+{
+ "meta": {
+  "dataset": "crop-rules",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T18:30:29.721Z"
+ },
+ "data": {
+  "source": {
+   "title": "Crops",
+   "url": "https://roblox-the-portal.fandom.com/wiki/Crops",
+   "fetchedAt": "2026-12-02T18:30:29.678Z"
+  },
+  "tables": [
+   {
+    "heading": "Watering",
+    "headers": [
+     "Field",
+     "Value"
+    ],
+    "rows": [
+     {
+      "Field": "How long soil stays wet",
+      "Value": "4 game hours"
+     },
+     {
+      "Field": "Watering can holds",
+      "Value": "100"
+     },
+     {
+      "Field": "Cost per tile",
+      "Value": "5"
+     },
+     {
+      "Field": "Tiles per full can",
+      "Value": "20"
+     },
+     {
+      "Field": "Watering range",
+      "Value": "3 studs"
+     },
+     {
+      "Field": "Sprinkler wets soil after",
+      "Value": "10 seconds"
+     },
+     {
+      "Field": "Crops per plot",
+      "Value": "100"
+     }
+    ]
+   },
+   {
+    "heading": "Harvest Weight",
+    "headers": [
+     "Weight (kg)",
+     "Chance",
+     "Sell price",
+     "Growth time",
+     "Crop size"
+    ],
+    "rows": [
+     {
+      "Weight (kg)": "1",
+      "Chance": "50.0%",
+      "Sell price": "1x",
+      "Growth time": "1x",
+      "Crop size": "1x"
+     },
+     {
+      "Weight (kg)": "2",
+      "Chance": "25.0%",
+      "Sell price": "1.5x",
+      "Growth time": "1.5x",
+      "Crop size": "1.11x"
+     },
+     {
+      "Weight (kg)": "3",
+      "Chance": "12.5%",
+      "Sell price": "2x",
+      "Growth time": "2x",
+      "Crop size": "1.22x"
+     },
+     {
+      "Weight (kg)": "4",
+      "Chance": "6.26%",
+      "Sell price": "2.5x",
+      "Growth time": "2.5x",
+      "Crop size": "1.33x"
+     },
+     {
+      "Weight (kg)": "5",
+      "Chance": "3.13%",
+      "Sell price": "3x",
+      "Growth time": "3x",
+      "Crop size": "1.44x"
+     },
+     {
+      "Weight (kg)": "6",
+      "Chance": "1.56%",
+      "Sell price": "3.5x",
+      "Growth time": "3.5x",
+      "Crop size": "1.56x"
+     },
+     {
+      "Weight (kg)": "7",
+      "Chance": "0.78%",
+      "Sell price": "4x",
+      "Growth time": "4x",
+      "Crop size": "1.67x"
+     },
+     {
+      "Weight (kg)": "8",
+      "Chance": "0.39%",
+      "Sell price": "4.5x",
+      "Growth time": "4.5x",
+      "Crop size": "1.78x"
+     },
+     {
+      "Weight (kg)": "9",
+      "Chance": "0.20%",
+      "Sell price": "5x",
+      "Growth time": "5x",
+      "Crop size": "1.89x"
+     },
+     {
+      "Weight (kg)": "10",
+      "Chance": "0.10%",
+      "Sell price": "5.5x",
+      "Growth time": "5.5x",
+      "Crop size": "2x"
+     }
+    ]
+   },
+   {
+    "heading": "Mutations",
+    "headers": [
+     "Element",
+     "Tier",
+     "Value multiplier",
+     "Adds to the total"
+    ],
+    "rows": [
+     {
+      "Element": "Earth",
+      "Tier": "Basic",
+      "Value multiplier": "1.25x",
+      "Adds to the total": "+0.25"
+     },
+     {
+      "Element": "Fire",
+      "Tier": "Basic",
+      "Value multiplier": "1.25x",
+      "Adds to the total": "+0.25"
+     },
+     {
+      "Element": "Water",
+      "Tier": "Basic",
+      "Value multiplier": "1.25x",
+      "Adds to the total": "+0.25"
+     },
+     {
+      "Element": "Wind",
+      "Tier": "Basic",
+      "Value multiplier": "1.25x",
+      "Adds to the total": "+0.25"
+     },
+     {
+      "Element": "Poison",
+      "Tier": "Uncommon",
+      "Value multiplier": "2x",
+      "Adds to the total": "+1"
+     },
+     {
+      "Element": "Undead",
+      "Tier": "Uncommon",
+      "Value multiplier": "2x",
+      "Adds to the total": "+1"
+     },
+     {
+      "Element": "Holy",
+      "Tier": "Rare",
+      "Value multiplier": "2.65x",
+      "Adds to the total": "+1.65"
+     },
+     {
+      "Element": "Shadow",
+      "Tier": "Rare",
+      "Value multiplier": "2.65x",
+      "Adds to the total": "+1.65"
+     },
+     {
+      "Element": "Ghost",
+      "Tier": "Epic",
+      "Value multiplier": "3.7x",
+      "Adds to the total": "+2.7"
+     }
+    ]
+   },
+   {
+    "heading": "What a Harvest Sells For",
+    "headers": [
+     "Step",
+     "Rule"
+    ],
+    "rows": [
+     {
+      "Step": "Start",
+      "Rule": "The crop's base sell price"
+     },
+     {
+      "Step": "Weight",
+      "Rule": "Multiply by 1 + (kg - 1) x 0.5"
+     },
+     {
+      "Step": "Mutation",
+      "Rule": "Multiply by 1 plus the sum of every element's bonus"
+     },
+     {
+      "Step": "Example",
+      "Rule": "A 4 kg Fire crop sells for base x 2.5 x 1.25 = base x 3.125"
+     }
+    ]
+   },
+   {
+    "heading": "Every Crop (9)",
+    "headers": [
+     "Crop",
+     "Harvest per crop",
+     "Growth time at 1 kg",
+     "Regrows",
+     "Harvest EXP",
+     "Seasons"
+    ],
+    "rows": [
+     {
+      "Crop": "Carrot",
+      "Harvest per crop": "1",
+      "Growth time at 1 kg": "0.5 hours",
+      "Regrows": "No",
+      "Harvest EXP": "10",
+      "Seasons": "Spring, Autumn"
+     },
+     {
+      "Crop": "Corn",
+      "Harvest per crop": "3 to 5",
+      "Growth time at 1 kg": "1 hour",
+      "Regrows": "Yes, every 1 hour",
+      "Harvest EXP": "4",
+      "Seasons": "Summer, Autumn"
+     },
+     {
+      "Crop": "Golden Fruit",
+      "Harvest per crop": "1",
+      "Growth time at 1 kg": "2 hours",
+      "Regrows": "No",
+      "Harvest EXP": "20",
+      "Seasons": "Autumn"
+     },
+     {
+      "Crop": "Magic Berry",
+      "Harvest per crop": "2 to 4",
+      "Growth time at 1 kg": "0.67 hours",
+      "Regrows": "Yes, every 0.67 hours",
+      "Harvest EXP": "1",
+      "Seasons": "Spring, Summer, Autumn"
+     },
+     {
+      "Crop": "Pumpkin",
+      "Harvest per crop": "1",
+      "Growth time at 1 kg": "1 hour",
+      "Regrows": "No",
+      "Harvest EXP": "15",
+      "Seasons": "Summer, Autumn"
+     },
+     {
+      "Crop": "Rare Herb",
+      "Harvest per crop": "1",
+      "Growth time at 1 kg": "1 hour",
+      "Regrows": "No",
+      "Harvest EXP": "15",
+      "Seasons": "Summer"
+     },
+     {
+      "Crop": "Sunflower",
+      "Harvest per crop": "1",
+      "Growth time at 1 kg": "3 hours",
+      "Regrows": "Yes, every 3 hours",
+      "Harvest EXP": "20",
+      "Seasons": "Spring, Summer, Autumn, Winter"
+     },
+     {
+      "Crop": "Tomato",
+      "Harvest per crop": "4 to 8",
+      "Growth time at 1 kg": "1 hour",
+      "Regrows": "Yes, every 1 hour",
+      "Harvest EXP": "2",
+      "Seasons": "Summer"
+     },
+     {
+      "Crop": "Wheat",
+      "Harvest per crop": "1",
+      "Growth time at 1 kg": "0.33 hours",
+      "Regrows": "No",
+      "Harvest EXP": "5",
+      "Seasons": "Spring, Autumn"
+     }
+    ]
+   }
+  ],
+  "weights": [
+   {
+    "kg": 1,
+    "chancePct": 50,
+    "priceMult": 1,
+    "growthMult": 1
+   },
+   {
+    "kg": 2,
+    "chancePct": 25,
+    "priceMult": 1.5,
+    "growthMult": 1.5
+   },
+   {
+    "kg": 3,
+    "chancePct": 12.5,
+    "priceMult": 2,
+    "growthMult": 2
+   },
+   {
+    "kg": 4,
+    "chancePct": 6.26,
+    "priceMult": 2.5,
+    "growthMult": 2.5
+   },
+   {
+    "kg": 5,
+    "chancePct": 3.13,
+    "priceMult": 3,
+    "growthMult": 3
+   },
+   {
+    "kg": 6,
+    "chancePct": 1.56,
+    "priceMult": 3.5,
+    "growthMult": 3.5
+   },
+   {
+    "kg": 7,
+    "chancePct": 0.78,
+    "priceMult": 4,
+    "growthMult": 4
+   },
+   {
+    "kg": 8,
+    "chancePct": 0.39,
+    "priceMult": 4.5,
+    "growthMult": 4.5
+   },
+   {
+    "kg": 9,
+    "chancePct": 0.2,
+    "priceMult": 5,
+    "growthMult": 5
+   },
+   {
+    "kg": 10,
+    "chancePct": 0.1,
+    "priceMult": 5.5,
+    "growthMult": 5.5
+   }
+  ],
+  "mutations": [
+   {
+    "element": "Earth",
+    "tier": "Basic",
+    "multiplier": 1.25,
+    "adds": 0.25
+   },
+   {
+    "element": "Fire",
+    "tier": "Basic",
+    "multiplier": 1.25,
+    "adds": 0.25
+   },
+   {
+    "element": "Water",
+    "tier": "Basic",
+    "multiplier": 1.25,
+    "adds": 0.25
+   },
+   {
+    "element": "Wind",
+    "tier": "Basic",
+    "multiplier": 1.25,
+    "adds": 0.25
+   },
+   {
+    "element": "Poison",
+    "tier": "Uncommon",
+    "multiplier": 2,
+    "adds": 1
+   },
+   {
+    "element": "Undead",
+    "tier": "Uncommon",
+    "multiplier": 2,
+    "adds": 1
+   },
+   {
+    "element": "Holy",
+    "tier": "Rare",
+    "multiplier": 2.65,
+    "adds": 1.65
+   },
+   {
+    "element": "Shadow",
+    "tier": "Rare",
+    "multiplier": 2.65,
+    "adds": 1.65
+   },
+   {
+    "element": "Ghost",
+    "tier": "Epic",
+    "multiplier": 3.7,
+    "adds": 2.7
+   }
+  ],
+  "watering": {
+   "How long soil stays wet": "4 game hours",
+   "Watering can holds": "100",
+   "Cost per tile": "5",
+   "Tiles per full can": "20",
+   "Watering range": "3 studs",
+   "Sprinkler wets soil after": "10 seconds",
+   "Crops per plot": "100"
+  }
+ }
+}

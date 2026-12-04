@@ -1,0 +1,103 @@
+'use client';
+/** /compare/: เทียบ 2–3 build ข้างกัน (สเตต, DPS ต่อบอส, TTK) — สเปก 9 */
+import { useEffect, useMemo, useState } from 'react';
+import type { BuildPageData, CombatData, PlannerData } from '@/lib/data.ts';
+import { useBuild } from '@/lib/build-store.ts';
+import { decodeCode, raceLookup, webFromState } from '@/lib/build-io.ts';
+import { statsOf, dpsOf } from '@/lib/build-eval.ts';
+import type { BuildData, BuildStats } from '@/engine/build-stats.ts';
+import type { WebBuild } from '@/engine/build-share.ts';
+import { monsterTarget, type SkillData, type Target } from '@/engine/combat.ts';
+import type { DerivedKey } from '@/engine/stats.ts';
+import { Card, fmtDuration, fmt } from '../ui.tsx';
+import { WikiCredit } from '../WikiCredit.tsx';
+import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
+
+const inp = 'min-h-10 w-full min-w-0 rounded-lg border border-bronze-dim bg-panel px-2 text-sm ';
+const KEYS: DerivedKey[] = ['M.ATK', 'P.ATK', 'Crit Rate', 'Crit Dmg', 'Dmg Up', 'Ign DEF', 'Cast Spd', 'Atk Spd', 'Max HP', 'Max MP', 'MP/s', 'DEF', 'MDEF', 'Move Spd', 'PvE Dmg', 'PvP Dmg', 'PvP Resist'];
+const LOWER_IS_BETTER = new Set(['TTK']);
+
+export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageData; combat: CombatData; plan: PlannerData }) {
+  setImageMap(bd.images);
+  const [ready, setReady] = useState(false);
+  const [hashCode, setHashCode] = useState('');
+  useEffect(() => {
+    Promise.resolve(useBuild.persist.rehydrate()).finally(() => setReady(true));
+    const h = decodeURIComponent(location.hash.replace(/^#/, ''));
+    if (h) setHashCode(h);
+  }, []);
+  const b = useBuild();
+  const [picks, setPicks] = useState<string[]>(['current', '', '']);
+  const [pasted, setPasted] = useState<string[]>(['', '', '']);
+  useEffect(() => { if (hashCode) setPicks((p) => [p[0], 'hash', p[2]]); }, [hashCode]);
+
+  const data = useMemo<BuildData>(() => ({ items: bd.items as never, stones: combat.stones as never, pets: bd.pets, mounts: bd.mounts, titles: bd.titles, skills: bd.passiveSkills, buffFoods: bd.buffFoods, buffSkills: bd.buffSkills }), [bd, combat.stones]);
+  const options = [{ v: '', l: '— ไม่เลือก —' }, { v: 'current', l: `ตอนนี้: ${b.name}` }, ...(hashCode ? [{ v: 'hash', l: 'จากลิงก์ที่เปิดมา' }] : []), ...b.library.map((e) => ({ v: `lib:${e.id}`, l: `คลัง: ${e.name}` })), { v: 'paste', l: 'วางโค้ดเอง…' }];
+
+  const builds = useMemo(() => picks.map((p, i): { w: WebBuild | null; err?: string } => {
+    if (!p) return { w: null };
+    if (p === 'current') return { w: webFromState(b) };
+    const code = p === 'hash' ? hashCode : p === 'paste' ? pasted[i] : b.library.find((e) => `lib:${e.id}` === p)?.code ?? '';
+    if (!code) return { w: null, err: p === 'paste' ? undefined : 'ไม่พบใน คลัง' };
+    const r = decodeCode(code, bd.races);
+    return r.ok ? { w: r.build } : { w: null, err: r.error };
+  }), [picks, pasted, b, hashCode, bd.races]);
+
+  const bosses = useMemo(() => combat.monsters.filter((m) => m.category === 'MiniBoss' || m.category === 'Boss'), [combat.monsters]);
+  const results = useMemo(() => builds.map(({ w }) => {
+    if (!w) return null;
+    const st: BuildStats = statsOf(w, raceLookup(bd.races)(w.race), data);
+    const perBoss = bosses.map((m) => { const t: Target = monsterTarget(m as never); return { m: m.name, ...dpsOf(w, st, plan.skills as SkillData[], t) }; });
+    return { w, st, perBoss };
+  }), [builds, bd.races, data, bosses, plan.skills]);
+  const cols = results.map((r, i) => ({ r, i })).filter((x) => x.r);
+
+  const row = (label: string, vals: (number | null)[], f: (v: number) => string = (v) => fmt(v, 1), icon?: React.ReactNode) => {
+    const nums = vals.filter((v): v is number => v != null && Number.isFinite(v));
+    const tie = nums.length > 1 && Math.max(...nums) - Math.min(...nums) < 1e-9;
+    const best = nums.length > 1 && !tie ? (LOWER_IS_BETTER.has(label.split(' ')[0]) ? Math.min(...nums) : Math.max(...nums)) : null;
+    return (
+      <tr key={label} className="border-t border-rune ">
+        <th className="py-1 pr-2 text-left text-xs font-normal text-faint break-words">{icon}{label}</th>
+        {vals.map((v, j) => <td key={j} className={`text-right tabular-nums ${best != null && v === best ? 'font-bold text-gem' : ''}`}>{v == null || !Number.isFinite(v) ? '—' : f(v)}</td>)}
+      </tr>
+    );
+  };
+
+  return (
+    <div className={`space-y-4 ${ready ? '' : 'opacity-60'}`}>
+      <Card title="เลือก build (สูงสุด 3)">
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          {[0, 1, 2].map((i) => (
+            <div key={i} className="min-w-0">
+              <select className={inp} value={picks[i]} onChange={(e) => setPicks(picks.map((p, j) => (j === i ? e.target.value : p)))} aria-label={`build ที่ ${i + 1}`}>
+                {options.map((o) => <option key={o.v} value={o.v}>{o.l}</option>)}
+              </select>
+              {picks[i] === 'paste' && <input className={`${inp} mt-1`} placeholder="วางโค้ด/ลิงก์" value={pasted[i]} onChange={(e) => setPasted(pasted.map((p, j) => (j === i ? e.target.value.trim() : p)))} />}
+              {builds[i].err && <p className="mt-1 text-xs text-danger">{builds[i].err}</p>}
+              {builds[i].w && <p className="mt-1 text-xs text-faint break-words">{builds[i].w!.race} · {builds[i].w!.job} · Lv.{builds[i].w!.level}</p>}
+            </div>
+          ))}
+        </div>
+      </Card>
+      {cols.length === 0 ? <p className="text-sm text-faint">เลือกอย่างน้อย 1 build — บันทึก build ลงคลังได้ที่หน้าจัดชุดตัวละคร</p> : (
+        <Card title="เทียบ">
+          <table className="w-full table-fixed text-sm">
+            <colgroup><col className="w-[34%]" />{cols.map((c) => <col key={c.i} />)}</colgroup>
+            <thead><tr><th />{cols.map((c) => <th key={c.i} className="pb-1 text-right text-xs break-words">{c.r!.w.name}</th>)}</tr></thead>
+            <tbody>
+              <tr><th colSpan={cols.length + 1} className="pt-2 text-left text-xs font-semibold">DPS (สกิลที่ลงไว้รวมกัน) / TTK (สกิลแรงสุด)</th></tr>
+              {bosses.map((m, k) => row(`${m.name}`, cols.map((c) => c.r!.perBoss[k].total), (v) => fmt(v), <ItemIcon name={m.name} size={20} className="mr-1 align-middle" />))}
+              {bosses.map((m, k) => row(`TTK ${m.name}`, cols.map((c) => c.r!.perBoss[k].ttk), (v) => fmtDuration(v)))}
+              <tr><th colSpan={cols.length + 1} className="pt-2 text-left text-xs font-semibold">สเตต</th></tr>
+              {KEYS.map((k) => row(k, cols.map((c) => c.r!.st.derived[k].value)))}
+              {row('ปัญหาที่ตรวจพบ', cols.map((c) => c.r!.st.warnings.length), (v) => String(v))}
+            </tbody>
+          </table>
+          <p className="mt-2 text-xs text-faint">ตัวหนาสีเขียว = ดีที่สุดในแถว · DPS แต่ละ build คิดจากสกิลที่ build นั้นลงไว้ · ยังไม่รวมบัฟ/สกิล passive</p>
+        </Card>
+      )}
+      <WikiCredit sources={bosses.map((m) => m.source)} />
+    </div>
+  );
+}

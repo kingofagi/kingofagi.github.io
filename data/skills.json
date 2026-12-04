@@ -1,0 +1,9073 @@
+{
+ "meta": {
+  "dataset": "skills",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T18:30:33.627Z",
+  "count": 34
+ },
+ "items": [
+  {
+   "name": "Aqua Bloom",
+   "group": "Job",
+   "job": "Enchanter",
+   "availableTo": "Enchanter",
+   "type": "Active",
+   "scalingStat": "INT",
+   "damageType": "Magic",
+   "element": "Water",
+   "castType": "Cast bar",
+   "range": 80,
+   "attack": "Ranged",
+   "weaponRequired": null,
+   "description": "Aqua Bloom is an Enchanter Active skill. It scales with INT.",
+   "books": [
+    {
+     "book": "Aqua Bloom I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Aqua Bloom II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Aqua Bloom III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Aqua Bloom IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 1,
+     "damagePct": 35,
+     "mpCost": 25,
+     "projectiles": 3,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 1,
+     "damagePct": 37,
+     "mpCost": 28,
+     "projectiles": 3,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 1,
+     "damagePct": 40,
+     "mpCost": 31,
+     "projectiles": 3,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 1,
+     "damagePct": 63,
+     "mpCost": 34,
+     "projectiles": 4,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 1,
+     "damagePct": 66,
+     "mpCost": 37,
+     "projectiles": 4,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 1,
+     "damagePct": 85,
+     "mpCost": 39,
+     "projectiles": 4,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 2,
+     "damagePct": 111,
+     "mpCost": 45,
+     "projectiles": 5,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 2,
+     "damagePct": 115,
+     "mpCost": 48,
+     "projectiles": 5,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 2,
+     "damagePct": 119,
+     "mpCost": 51,
+     "projectiles": 5,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 2,
+     "damagePct": 123,
+     "mpCost": 54,
+     "projectiles": 5,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 2,
+     "damagePct": 142,
+     "mpCost": 57,
+     "projectiles": 6,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 2,
+     "damagePct": 153,
+     "mpCost": 60,
+     "projectiles": 6,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 3,
+     "damagePct": 162,
+     "mpCost": 65,
+     "projectiles": 6,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 3,
+     "damagePct": 167,
+     "mpCost": 68,
+     "projectiles": 6,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 3,
+     "damagePct": 184,
+     "mpCost": 71,
+     "projectiles": 7,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 3,
+     "damagePct": 188,
+     "mpCost": 74,
+     "projectiles": 7,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 3,
+     "damagePct": 194,
+     "mpCost": 77,
+     "projectiles": 7,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 3,
+     "damagePct": 211,
+     "mpCost": 80,
+     "projectiles": 7,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 4,
+     "damagePct": 233,
+     "mpCost": 86,
+     "projectiles": 8,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 4,
+     "damagePct": 238,
+     "mpCost": 88,
+     "projectiles": 8,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 4,
+     "damagePct": 243,
+     "mpCost": 91,
+     "projectiles": 8,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 4,
+     "damagePct": 290,
+     "mpCost": 94,
+     "projectiles": 8,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 4,
+     "damagePct": 296,
+     "mpCost": 97,
+     "projectiles": 8,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 4,
+     "damagePct": 311,
+     "mpCost": 100,
+     "projectiles": 8,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    }
+   ],
+   "source": {
+    "title": "Aqua Bloom",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Aqua_Bloom",
+    "fetchedAt": "2026-12-02T18:30:33.265Z"
+   }
+  },
+  {
+   "name": "Aurora Wave",
+   "group": "Job",
+   "job": "Cleric",
+   "availableTo": "Cleric",
+   "type": "Active",
+   "scalingStat": "WIS",
+   "damageType": "Magic",
+   "element": "Ghost",
+   "castType": "Cast bar",
+   "range": 80,
+   "attack": "Ranged",
+   "weaponRequired": null,
+   "description": "Aurora Wave is a Cleric Active skill. It scales with WIS.",
+   "books": [
+    {
+     "book": "Aurora Wave I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Aurora Wave II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Aurora Wave III",
+     "tier": "III",
+     "levels": "13-18"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 15,
+     "damagePct": 180,
+     "mpCost": 100,
+     "projectiles": 12,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 15,
+     "damagePct": 189,
+     "mpCost": 112,
+     "projectiles": 12,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 15,
+     "damagePct": 197,
+     "mpCost": 123,
+     "projectiles": 13,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 15,
+     "damagePct": 206,
+     "mpCost": 135,
+     "projectiles": 13,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 15,
+     "damagePct": 214,
+     "mpCost": 146,
+     "projectiles": 14,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 15,
+     "damagePct": 223,
+     "mpCost": 158,
+     "projectiles": 14,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 16,
+     "damagePct": 241,
+     "mpCost": 181,
+     "projectiles": 15,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 16,
+     "damagePct": 249,
+     "mpCost": 192,
+     "projectiles": 16,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 16,
+     "damagePct": 258,
+     "mpCost": 204,
+     "projectiles": 16,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 16,
+     "damagePct": 266,
+     "mpCost": 215,
+     "projectiles": 17,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 16,
+     "damagePct": 275,
+     "mpCost": 227,
+     "projectiles": 17,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 16,
+     "damagePct": 284,
+     "mpCost": 238,
+     "projectiles": 18,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 17,
+     "damagePct": 302,
+     "mpCost": 262,
+     "projectiles": 18,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 17,
+     "damagePct": 310,
+     "mpCost": 273,
+     "projectiles": 19,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 17,
+     "damagePct": 319,
+     "mpCost": 285,
+     "projectiles": 19,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 17,
+     "damagePct": 327,
+     "mpCost": 296,
+     "projectiles": 20,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 17,
+     "damagePct": 336,
+     "mpCost": 308,
+     "projectiles": 20,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 17,
+     "damagePct": 345,
+     "mpCost": 319,
+     "projectiles": 21,
+     "extra": {
+      "Explosion Radius": 10
+     }
+    }
+   ],
+   "source": {
+    "title": "Aurora Wave",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Aurora_Wave",
+    "fetchedAt": "2026-12-02T18:30:33.283Z"
+   }
+  },
+  {
+   "name": "Bash",
+   "group": "General",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Active",
+   "scalingStat": "STR",
+   "damageType": "Physical",
+   "element": "Neutral",
+   "castType": "Instant",
+   "range": null,
+   "attack": "Melee",
+   "weaponRequired": null,
+   "description": "Bash is a General Active skill. It scales with STR.",
+   "books": [
+    {
+     "book": "Bash I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Bash II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Bash III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Bash IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 5,
+     "damagePct": 150,
+     "mpCost": 10,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 3,
+      "Slow": 20,
+      "Stun": 1
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 5,
+     "damagePct": 163,
+     "mpCost": 12,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 3.1,
+      "Slow": 22,
+      "Stun": 1.1
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 5,
+     "damagePct": 175,
+     "mpCost": 14,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 3.2,
+      "Slow": 24,
+      "Stun": 1.2
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 5,
+     "damagePct": 188,
+     "mpCost": 15,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 3.3,
+      "Slow": 26,
+      "Stun": 1.3
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 5,
+     "damagePct": 200,
+     "mpCost": 17,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 3.5,
+      "Slow": 28,
+      "Stun": 1.5
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 5,
+     "damagePct": 213,
+     "mpCost": 19,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 3.6,
+      "Slow": 30,
+      "Stun": 1.6
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 5,
+     "damagePct": 239,
+     "mpCost": 22,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 3.8,
+      "Slow": 33,
+      "Stun": 1.8
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 5,
+     "damagePct": 247,
+     "mpCost": 24,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 3.9,
+      "Slow": 35,
+      "Stun": 1.9
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 5,
+     "damagePct": 256,
+     "mpCost": 26,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 4,
+      "Slow": 37,
+      "Stun": 2
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 5,
+     "damagePct": 265,
+     "mpCost": 28,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 4.2,
+      "Slow": 39,
+      "Stun": 2.2
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 5,
+     "damagePct": 365,
+     "mpCost": 29,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 4.3,
+      "Slow": 41,
+      "Stun": 2.3
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 5,
+     "damagePct": 392,
+     "mpCost": 31,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 4.4,
+      "Slow": 43,
+      "Stun": 2.4
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 5,
+     "damagePct": 446,
+     "mpCost": 35,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 4.6,
+      "Slow": 47,
+      "Stun": 2.6
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 5,
+     "damagePct": 473,
+     "mpCost": 37,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 4.7,
+      "Slow": 49,
+      "Stun": 2.7
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 5,
+     "damagePct": 550,
+     "mpCost": 38,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 4.8,
+      "Slow": 51,
+      "Stun": 2.8
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 5,
+     "damagePct": 566,
+     "mpCost": 40,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 5,
+      "Slow": 53,
+      "Stun": 3
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 5,
+     "damagePct": 580,
+     "mpCost": 42,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 5.1,
+      "Slow": 55,
+      "Stun": 3.1
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 5,
+     "damagePct": 634,
+     "mpCost": 44,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 5.2,
+      "Slow": 57,
+      "Stun": 3.2
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 5,
+     "damagePct": 797,
+     "mpCost": 47,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 5.4,
+      "Slow": 60,
+      "Stun": 3.4
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 5,
+     "damagePct": 815,
+     "mpCost": 49,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 5.5,
+      "Slow": 62,
+      "Stun": 3.5
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 5,
+     "damagePct": 833,
+     "mpCost": 51,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 5.7,
+      "Slow": 64,
+      "Stun": 3.7
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 5,
+     "damagePct": 993,
+     "mpCost": 52,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 5.8,
+      "Slow": 66,
+      "Stun": 3.8
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 5,
+     "damagePct": 1014,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 5.9,
+      "Slow": 68,
+      "Stun": 3.9
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 5,
+     "damagePct": 1067,
+     "mpCost": 56,
+     "projectiles": null,
+     "extra": {
+      "Slow Duration": 6,
+      "Slow": 70,
+      "Stun": 4
+     }
+    }
+   ],
+   "source": {
+    "title": "Bash",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bash",
+    "fetchedAt": "2026-12-02T18:30:33.293Z"
+   }
+  },
+  {
+   "name": "Battle Cry",
+   "group": "Job",
+   "job": "Warrior",
+   "availableTo": "Warrior",
+   "type": "Active",
+   "scalingStat": "STR",
+   "damageType": null,
+   "element": null,
+   "castType": "Toggle",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Battle Cry is a Warrior Active skill. It scales with STR.",
+   "books": [
+    {
+     "book": "Battle Cry I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Battle Cry II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Battle Cry III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Battle Cry IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 5,
+      "MP Drain/s": 1
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 6,
+      "MP Drain/s": 1
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 7,
+      "MP Drain/s": 2
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 8,
+      "MP Drain/s": 2
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 9,
+      "MP Drain/s": 2
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 10,
+      "MP Drain/s": 2
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 12,
+      "MP Drain/s": 3
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 13,
+      "MP Drain/s": 3
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 14,
+      "MP Drain/s": 3
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 15,
+      "MP Drain/s": 4
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 16,
+      "MP Drain/s": 4
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 17,
+      "MP Drain/s": 4
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 18,
+      "MP Drain/s": 5
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 19,
+      "MP Drain/s": 5
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 20,
+      "MP Drain/s": 5
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 21,
+      "MP Drain/s": 6
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 22,
+      "MP Drain/s": 6
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 23,
+      "MP Drain/s": 6
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 25,
+      "MP Drain/s": 7
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 26,
+      "MP Drain/s": 7
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 27,
+      "MP Drain/s": 7
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 28,
+      "MP Drain/s": 7
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 29,
+      "MP Drain/s": 8
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Buff": 30,
+      "MP Drain/s": 8
+     }
+    }
+   ],
+   "source": {
+    "title": "Battle Cry",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Battle_Cry",
+    "fetchedAt": "2026-12-02T18:30:33.307Z"
+   }
+  },
+  {
+   "name": "Blade Circuit",
+   "group": "Job",
+   "job": "Warrior",
+   "availableTo": "Warrior",
+   "type": "Active",
+   "scalingStat": "STR",
+   "damageType": "Physical",
+   "element": "Neutral",
+   "castType": "Cast bar",
+   "range": 80,
+   "attack": "Melee",
+   "weaponRequired": null,
+   "description": "Blade Circuit is a Warrior Active skill. It scales with STR.",
+   "books": [
+    {
+     "book": "Blade Circuit I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Blade Circuit II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Blade Circuit III",
+     "tier": "III",
+     "levels": "13-18"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 15,
+     "damagePct": 200,
+     "mpCost": 42,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 12
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 15,
+     "damagePct": 210,
+     "mpCost": 46,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 12
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 15,
+     "damagePct": 219,
+     "mpCost": 50,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 13
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 15,
+     "damagePct": 229,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 13
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 15,
+     "damagePct": 238,
+     "mpCost": 59,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 14
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 15,
+     "damagePct": 248,
+     "mpCost": 63,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 14
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 17,
+     "damagePct": 267,
+     "mpCost": 71,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 15
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 17,
+     "damagePct": 277,
+     "mpCost": 75,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 16
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 17,
+     "damagePct": 287,
+     "mpCost": 79,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 16
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 17,
+     "damagePct": 296,
+     "mpCost": 84,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 17
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 17,
+     "damagePct": 306,
+     "mpCost": 88,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 17
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 17,
+     "damagePct": 315,
+     "mpCost": 92,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 18
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 19,
+     "damagePct": 335,
+     "mpCost": 100,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 18
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 19,
+     "damagePct": 344,
+     "mpCost": 104,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 19
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 19,
+     "damagePct": 354,
+     "mpCost": 108,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 19
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 19,
+     "damagePct": 363,
+     "mpCost": 113,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 20
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 19,
+     "damagePct": 373,
+     "mpCost": 117,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 20
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 19,
+     "damagePct": 383,
+     "mpCost": 121,
+     "projectiles": null,
+     "extra": {
+      "Slashes": 21
+     }
+    }
+   ],
+   "source": {
+    "title": "Blade Circuit",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Circuit",
+    "fetchedAt": "2026-12-02T18:30:33.318Z"
+   }
+  },
+  {
+   "name": "Blade Fury",
+   "group": "Job",
+   "job": "Warrior",
+   "availableTo": "Warrior",
+   "type": "Active",
+   "scalingStat": "STR",
+   "damageType": "Physical",
+   "element": "Neutral",
+   "castType": "Instant",
+   "range": null,
+   "attack": "Melee",
+   "weaponRequired": null,
+   "description": "Blade Fury is a Warrior Active skill. It scales with STR.",
+   "books": [
+    {
+     "book": "Blade Fury I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Blade Fury II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Blade Fury III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Blade Fury IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 5,
+     "damagePct": 150,
+     "mpCost": 20,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 5,
+     "damagePct": 160,
+     "mpCost": 22,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 5,
+     "damagePct": 169,
+     "mpCost": 25,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 5,
+     "damagePct": 179,
+     "mpCost": 27,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 5,
+     "damagePct": 188,
+     "mpCost": 30,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 5,
+     "damagePct": 198,
+     "mpCost": 32,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 5,
+     "damagePct": 218,
+     "mpCost": 37,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 5,
+     "damagePct": 227,
+     "mpCost": 40,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 5,
+     "damagePct": 237,
+     "mpCost": 42,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 5,
+     "damagePct": 246,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 5,
+     "damagePct": 256,
+     "mpCost": 47,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 5,
+     "damagePct": 265,
+     "mpCost": 50,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 5,
+     "damagePct": 285,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 5,
+     "damagePct": 294,
+     "mpCost": 57,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 5,
+     "damagePct": 306,
+     "mpCost": 59,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 5,
+     "damagePct": 314,
+     "mpCost": 62,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 5,
+     "damagePct": 323,
+     "mpCost": 64,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 5,
+     "damagePct": 352,
+     "mpCost": 67,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 5,
+     "damagePct": 443,
+     "mpCost": 72,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 5,
+     "damagePct": 453,
+     "mpCost": 74,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 5,
+     "damagePct": 463,
+     "mpCost": 77,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 5,
+     "damagePct": 552,
+     "mpCost": 79,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 5,
+     "damagePct": 564,
+     "mpCost": 82,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 5,
+     "damagePct": 593,
+     "mpCost": 84,
+     "projectiles": null,
+     "extra": {}
+    }
+   ],
+   "source": {
+    "title": "Blade Fury",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Fury",
+    "fetchedAt": "2026-12-02T18:30:33.331Z"
+   }
+  },
+  {
+   "name": "Blade Rush",
+   "group": "Job",
+   "job": "Warrior",
+   "availableTo": "Warrior",
+   "type": "Active",
+   "scalingStat": "STR",
+   "damageType": "Physical",
+   "element": "Neutral",
+   "castType": "Instant",
+   "range": null,
+   "attack": "Melee",
+   "weaponRequired": null,
+   "description": "Blade Rush is a Warrior Active skill. It scales with STR.",
+   "books": [
+    {
+     "book": "Blade Rush I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Blade Rush II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Blade Rush III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Blade Rush IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 7,
+     "damagePct": 150,
+     "mpCost": 20,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 7,
+     "damagePct": 163,
+     "mpCost": 22,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 7,
+     "damagePct": 175,
+     "mpCost": 25,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 7,
+     "damagePct": 188,
+     "mpCost": 27,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 7,
+     "damagePct": 200,
+     "mpCost": 30,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 7,
+     "damagePct": 213,
+     "mpCost": 32,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 7,
+     "damagePct": 239,
+     "mpCost": 37,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 7,
+     "damagePct": 247,
+     "mpCost": 40,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 7,
+     "damagePct": 256,
+     "mpCost": 42,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 7,
+     "damagePct": 265,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 7,
+     "damagePct": 365,
+     "mpCost": 47,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 7,
+     "damagePct": 392,
+     "mpCost": 50,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 7,
+     "damagePct": 446,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 7,
+     "damagePct": 473,
+     "mpCost": 57,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 7,
+     "damagePct": 550,
+     "mpCost": 59,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 7,
+     "damagePct": 566,
+     "mpCost": 62,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 7,
+     "damagePct": 580,
+     "mpCost": 64,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 7,
+     "damagePct": 634,
+     "mpCost": 67,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 7,
+     "damagePct": 797,
+     "mpCost": 72,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 7,
+     "damagePct": 815,
+     "mpCost": 74,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 7,
+     "damagePct": 833,
+     "mpCost": 77,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 7,
+     "damagePct": 993,
+     "mpCost": 79,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 7,
+     "damagePct": 1014,
+     "mpCost": 82,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 7,
+     "damagePct": 1067,
+     "mpCost": 84,
+     "projectiles": null,
+     "extra": {}
+    }
+   ],
+   "source": {
+    "title": "Blade Rush",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Rush",
+    "fetchedAt": "2026-12-02T18:30:33.341Z"
+   }
+  },
+  {
+   "name": "Bless",
+   "group": "General",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Active",
+   "scalingStat": "WIS",
+   "damageType": null,
+   "element": null,
+   "castType": "Cast bar",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Bless is a General Active skill. It scales with WIS.",
+   "books": [
+    {
+     "book": "Bless I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Bless II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Bless III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Bless IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 15,
+     "damagePct": null,
+     "mpCost": 40,
+     "projectiles": null,
+     "extra": {
+      "Duration": 30,
+      "Stat Bonus": 1
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 16,
+     "damagePct": null,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {
+      "Duration": 35,
+      "Stat Bonus": 2
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 16,
+     "damagePct": null,
+     "mpCost": 49,
+     "projectiles": null,
+     "extra": {
+      "Duration": 39,
+      "Stat Bonus": 3
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 17,
+     "damagePct": null,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {
+      "Duration": 44,
+      "Stat Bonus": 4
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 17,
+     "damagePct": null,
+     "mpCost": 58,
+     "projectiles": null,
+     "extra": {
+      "Duration": 48,
+      "Stat Bonus": 5
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 18,
+     "damagePct": null,
+     "mpCost": 63,
+     "projectiles": null,
+     "extra": {
+      "Duration": 53,
+      "Stat Bonus": 6
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 19,
+     "damagePct": null,
+     "mpCost": 72,
+     "projectiles": null,
+     "extra": {
+      "Duration": 62,
+      "Stat Bonus": 7
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 77,
+     "projectiles": null,
+     "extra": {
+      "Duration": 67,
+      "Stat Bonus": 8
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 82,
+     "projectiles": null,
+     "extra": {
+      "Duration": 72,
+      "Stat Bonus": 9
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 86,
+     "projectiles": null,
+     "extra": {
+      "Duration": 76,
+      "Stat Bonus": 10
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 91,
+     "projectiles": null,
+     "extra": {
+      "Duration": 81,
+      "Stat Bonus": 11
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 22,
+     "damagePct": null,
+     "mpCost": 95,
+     "projectiles": null,
+     "extra": {
+      "Duration": 85,
+      "Stat Bonus": 12
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 23,
+     "damagePct": null,
+     "mpCost": 105,
+     "projectiles": null,
+     "extra": {
+      "Duration": 95,
+      "Stat Bonus": 13
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 24,
+     "damagePct": null,
+     "mpCost": 109,
+     "projectiles": null,
+     "extra": {
+      "Duration": 99,
+      "Stat Bonus": 14
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 24,
+     "damagePct": null,
+     "mpCost": 114,
+     "projectiles": null,
+     "extra": {
+      "Duration": 104,
+      "Stat Bonus": 15
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 25,
+     "damagePct": null,
+     "mpCost": 118,
+     "projectiles": null,
+     "extra": {
+      "Duration": 108,
+      "Stat Bonus": 16
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 25,
+     "damagePct": null,
+     "mpCost": 123,
+     "projectiles": null,
+     "extra": {
+      "Duration": 113,
+      "Stat Bonus": 17
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 26,
+     "damagePct": null,
+     "mpCost": 128,
+     "projectiles": null,
+     "extra": {
+      "Duration": 118,
+      "Stat Bonus": 18
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 27,
+     "damagePct": null,
+     "mpCost": 137,
+     "projectiles": null,
+     "extra": {
+      "Duration": 127,
+      "Stat Bonus": 20
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 28,
+     "damagePct": null,
+     "mpCost": 142,
+     "projectiles": null,
+     "extra": {
+      "Duration": 132,
+      "Stat Bonus": 21
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 28,
+     "damagePct": null,
+     "mpCost": 146,
+     "projectiles": null,
+     "extra": {
+      "Duration": 136,
+      "Stat Bonus": 22
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 29,
+     "damagePct": null,
+     "mpCost": 151,
+     "projectiles": null,
+     "extra": {
+      "Duration": 141,
+      "Stat Bonus": 23
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 29,
+     "damagePct": null,
+     "mpCost": 155,
+     "projectiles": null,
+     "extra": {
+      "Duration": 145,
+      "Stat Bonus": 24
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 30,
+     "damagePct": null,
+     "mpCost": 160,
+     "projectiles": null,
+     "extra": {
+      "Duration": 150,
+      "Stat Bonus": 25
+     }
+    }
+   ],
+   "source": {
+    "title": "Bless",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bless",
+    "fetchedAt": "2026-12-02T18:30:33.352Z"
+   }
+  },
+  {
+   "name": "Blunt Mastery",
+   "group": "Mastery",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Passive",
+   "scalingStat": "VIT",
+   "damageType": null,
+   "element": null,
+   "castType": null,
+   "range": null,
+   "attack": null,
+   "weaponRequired": "Blunt",
+   "description": "Blunt Mastery is a Mastery Passive skill. It scales with VIT.",
+   "books": [
+    {
+     "book": "Blunt Mastery I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Blunt Mastery II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Blunt Mastery III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Blunt Mastery IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": null,
+     "damagePct": 1,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 1
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": null,
+     "damagePct": 3,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 2
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": null,
+     "damagePct": 5,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 3
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": null,
+     "damagePct": 6,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 4
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": null,
+     "damagePct": 8,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 5
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": null,
+     "damagePct": 10,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 6
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": null,
+     "damagePct": 14,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 7
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": null,
+     "damagePct": 15,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 8
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": null,
+     "damagePct": 17,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 9
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": null,
+     "damagePct": 19,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 10
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": null,
+     "damagePct": 21,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 11
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": null,
+     "damagePct": 23,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 12
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": null,
+     "damagePct": 26,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 14
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": null,
+     "damagePct": 28,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 15
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": null,
+     "damagePct": 30,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 16
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": null,
+     "damagePct": 32,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 17
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": null,
+     "damagePct": 34,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 18
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": null,
+     "damagePct": 35,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 19
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": null,
+     "damagePct": 39,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 20
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": null,
+     "damagePct": 41,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 21
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": null,
+     "damagePct": 43,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 22
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": null,
+     "damagePct": 44,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 23
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": null,
+     "damagePct": 46,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 24
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": null,
+     "damagePct": 48,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Ignore DEF": 25
+     }
+    }
+   ],
+   "source": {
+    "title": "Blunt Mastery",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blunt_Mastery",
+    "fetchedAt": "2026-12-02T18:30:33.363Z"
+   }
+  },
+  {
+   "name": "Body Slam",
+   "group": "Job",
+   "job": "Defender",
+   "availableTo": "Defender",
+   "type": "Active",
+   "scalingStat": "VIT",
+   "damageType": "Physical",
+   "element": "Earth",
+   "castType": "Cast bar",
+   "range": null,
+   "attack": "Melee",
+   "weaponRequired": null,
+   "description": "Body Slam is a Defender Active skill. It scales with VIT.",
+   "books": [
+    {
+     "book": "Body Slam I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Body Slam II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Body Slam III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Body Slam IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 8,
+     "damagePct": 100,
+     "mpCost": 24,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 1,
+      "Jump Range": 30
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 8,
+     "damagePct": 142,
+     "mpCost": 26,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 1.1,
+      "Jump Range": 31
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 8,
+     "damagePct": 185,
+     "mpCost": 29,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 1.2,
+      "Jump Range": 32
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 8,
+     "damagePct": 227,
+     "mpCost": 31,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 1.3,
+      "Jump Range": 32
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 8,
+     "damagePct": 269,
+     "mpCost": 34,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 1.5,
+      "Jump Range": 33
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 8,
+     "damagePct": 311,
+     "mpCost": 36,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 1.6,
+      "Jump Range": 34
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 8,
+     "damagePct": 396,
+     "mpCost": 41,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 1.8,
+      "Jump Range": 35
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 8,
+     "damagePct": 411,
+     "mpCost": 43,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 1.9,
+      "Jump Range": 36
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 8,
+     "damagePct": 426,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 2,
+      "Jump Range": 37
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 8,
+     "damagePct": 441,
+     "mpCost": 48,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 2.2,
+      "Jump Range": 38
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 8,
+     "damagePct": 608,
+     "mpCost": 50,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 2.3,
+      "Jump Range": 38
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 8,
+     "damagePct": 654,
+     "mpCost": 53,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 2.4,
+      "Jump Range": 39
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 8,
+     "damagePct": 746,
+     "mpCost": 57,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 2.6,
+      "Jump Range": 41
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 8,
+     "damagePct": 792,
+     "mpCost": 60,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 2.7,
+      "Jump Range": 42
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 8,
+     "damagePct": 918,
+     "mpCost": 62,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 2.8,
+      "Jump Range": 42
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 8,
+     "damagePct": 942,
+     "mpCost": 65,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 3,
+      "Jump Range": 43
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 8,
+     "damagePct": 968,
+     "mpCost": 67,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 3.1,
+      "Jump Range": 44
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 8,
+     "damagePct": 1058,
+     "mpCost": 69,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 3.2,
+      "Jump Range": 45
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 8,
+     "damagePct": 1329,
+     "mpCost": 74,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 3.4,
+      "Jump Range": 46
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 8,
+     "damagePct": 1359,
+     "mpCost": 76,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 3.5,
+      "Jump Range": 47
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 8,
+     "damagePct": 1389,
+     "mpCost": 79,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 3.7,
+      "Jump Range": 48
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 8,
+     "damagePct": 1656,
+     "mpCost": 81,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 3.8,
+      "Jump Range": 48
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 8,
+     "damagePct": 1690,
+     "mpCost": 84,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 3.9,
+      "Jump Range": 49
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 8,
+     "damagePct": 1778,
+     "mpCost": 86,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 30,
+      "Stun": 4,
+      "Jump Range": 50
+     }
+    }
+   ],
+   "source": {
+    "title": "Body Slam",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Body_Slam",
+    "fetchedAt": "2026-12-02T18:30:33.376Z"
+   }
+  },
+  {
+   "name": "Cripple",
+   "group": "Job",
+   "job": "Defender",
+   "availableTo": "Defender",
+   "type": "Active",
+   "scalingStat": "VIT",
+   "damageType": "Physical",
+   "element": "Neutral",
+   "castType": "Cast bar",
+   "range": 80,
+   "attack": "Melee",
+   "weaponRequired": null,
+   "description": "Cripple is available to more than one job: Defender and Warrior. The two versions share a name but have their own values, listed separately below.",
+   "books": [],
+   "levels": [],
+   "source": {
+    "title": "Cripple",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cripple",
+    "fetchedAt": "2026-12-02T18:30:33.388Z"
+   }
+  },
+  {
+   "name": "Critical Mastery",
+   "group": "Mastery",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Passive",
+   "scalingStat": "DEX",
+   "damageType": null,
+   "element": null,
+   "castType": null,
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Critical Mastery is a Mastery Passive skill. It scales with DEX.",
+   "books": [
+    {
+     "book": "Critical Mastery I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Critical Mastery II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Critical Mastery III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Critical Mastery IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 2,
+      "Crit Rate": 1
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 4,
+      "Crit Rate": 2
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 6,
+      "Crit Rate": 3
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 8,
+      "Crit Rate": 4
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 9,
+      "Crit Rate": 5
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 11,
+      "Crit Rate": 6
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 15,
+      "Crit Rate": 7
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 17,
+      "Crit Rate": 8
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 19,
+      "Crit Rate": 9
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 20,
+      "Crit Rate": 10
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 22,
+      "Crit Rate": 11
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 24,
+      "Crit Rate": 12
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 28,
+      "Crit Rate": 13
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 30,
+      "Crit Rate": 14
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 32,
+      "Crit Rate": 15
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 33,
+      "Crit Rate": 16
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 35,
+      "Crit Rate": 17
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 37,
+      "Crit Rate": 18
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 41,
+      "Crit Rate": 19
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 43,
+      "Crit Rate": 20
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 44,
+      "Crit Rate": 21
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 46,
+      "Crit Rate": 22
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 48,
+      "Crit Rate": 23
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": null,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit DMG": 50,
+      "Crit Rate": 24
+     }
+    }
+   ],
+   "source": {
+    "title": "Critical Mastery",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Critical_Mastery",
+    "fetchedAt": "2026-12-02T18:30:33.395Z"
+   }
+  },
+  {
+   "name": "Crystal Shell",
+   "group": "Wing",
+   "job": null,
+   "availableTo": "Equipment",
+   "type": "Active",
+   "scalingStat": null,
+   "damageType": null,
+   "element": null,
+   "castType": "Instant",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Crystal Shell is an Equipment Active skill.",
+   "books": [],
+   "levels": [],
+   "source": {
+    "title": "Crystal Shell",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crystal_Shell",
+    "fetchedAt": "2026-12-02T18:30:33.402Z"
+   }
+  },
+  {
+   "name": "Dagger Mastery",
+   "group": "Mastery",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Passive",
+   "scalingStat": "DEX",
+   "damageType": null,
+   "element": null,
+   "castType": null,
+   "range": null,
+   "attack": null,
+   "weaponRequired": "Dagger",
+   "description": "Dagger Mastery is a Mastery Passive skill. It scales with DEX.",
+   "books": [
+    {
+     "book": "Dagger Mastery I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Dagger Mastery II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Dagger Mastery III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Dagger Mastery IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": null,
+     "damagePct": 2,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 1
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": null,
+     "damagePct": 4,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 2
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": null,
+     "damagePct": 6,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 3
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": null,
+     "damagePct": 8,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 4
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": null,
+     "damagePct": 9,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 5
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": null,
+     "damagePct": 11,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 6
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": null,
+     "damagePct": 15,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 7
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": null,
+     "damagePct": 17,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 8
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": null,
+     "damagePct": 19,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 9
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": null,
+     "damagePct": 20,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 10
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": null,
+     "damagePct": 22,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 11
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": null,
+     "damagePct": 24,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 12
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": null,
+     "damagePct": 28,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 13
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": null,
+     "damagePct": 30,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 14
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": null,
+     "damagePct": 32,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 15
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": null,
+     "damagePct": 33,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 16
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": null,
+     "damagePct": 35,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 17
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": null,
+     "damagePct": 37,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 18
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": null,
+     "damagePct": 41,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 19
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": null,
+     "damagePct": 43,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 20
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": null,
+     "damagePct": 44,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 21
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": null,
+     "damagePct": 46,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 22
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": null,
+     "damagePct": 48,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 23
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": null,
+     "damagePct": 50,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "Crit Rate": 24
+     }
+    }
+   ],
+   "source": {
+    "title": "Dagger Mastery",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Dagger_Mastery",
+    "fetchedAt": "2026-12-02T18:30:33.405Z"
+   }
+  },
+  {
+   "name": "Doombell",
+   "group": "Job",
+   "job": "Cleric",
+   "availableTo": "Cleric",
+   "type": "Active",
+   "scalingStat": "WIS",
+   "damageType": "Magic",
+   "element": "Fire",
+   "castType": "Cast bar",
+   "range": 80,
+   "attack": "Ranged",
+   "weaponRequired": null,
+   "description": "Doombell is a Cleric Active skill. It scales with WIS.",
+   "books": [
+    {
+     "book": "Doombell I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Doombell II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Doombell III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Doombell IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 9,
+     "damagePct": 150,
+     "mpCost": 60,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 3,
+      "Bell Duration": 6
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 9,
+     "damagePct": 160,
+     "mpCost": 67,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 3.1,
+      "Bell Duration": 6.1
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 9,
+     "damagePct": 169,
+     "mpCost": 74,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 3.2,
+      "Bell Duration": 6.2
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 9,
+     "damagePct": 179,
+     "mpCost": 81,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 3.3,
+      "Bell Duration": 6.3
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 9,
+     "damagePct": 188,
+     "mpCost": 88,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 3.5,
+      "Bell Duration": 6.5
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 9,
+     "damagePct": 198,
+     "mpCost": 95,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 3.6,
+      "Bell Duration": 6.6
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 10,
+     "damagePct": 217,
+     "mpCost": 109,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 3.8,
+      "Bell Duration": 6.8
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 10,
+     "damagePct": 227,
+     "mpCost": 115,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 3.9,
+      "Bell Duration": 6.9
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 10,
+     "damagePct": 237,
+     "mpCost": 122,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 4,
+      "Bell Duration": 7
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 10,
+     "damagePct": 246,
+     "mpCost": 129,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 4.2,
+      "Bell Duration": 7.2
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 10,
+     "damagePct": 256,
+     "mpCost": 136,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 4.3,
+      "Bell Duration": 7.3
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 10,
+     "damagePct": 265,
+     "mpCost": 143,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 4.4,
+      "Bell Duration": 7.4
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 11,
+     "damagePct": 285,
+     "mpCost": 157,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 4.6,
+      "Bell Duration": 7.6
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 11,
+     "damagePct": 294,
+     "mpCost": 164,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 4.7,
+      "Bell Duration": 7.7
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 11,
+     "damagePct": 304,
+     "mpCost": 171,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 4.8,
+      "Bell Duration": 7.8
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 11,
+     "damagePct": 313,
+     "mpCost": 178,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 5,
+      "Bell Duration": 8
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 11,
+     "damagePct": 323,
+     "mpCost": 185,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 5.1,
+      "Bell Duration": 8.1
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 11,
+     "damagePct": 333,
+     "mpCost": 191,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 5.2,
+      "Bell Duration": 8.2
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 12,
+     "damagePct": 352,
+     "mpCost": 205,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 5.4,
+      "Bell Duration": 8.4
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 12,
+     "damagePct": 362,
+     "mpCost": 212,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 5.5,
+      "Bell Duration": 8.5
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 12,
+     "damagePct": 371,
+     "mpCost": 219,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 5.7,
+      "Bell Duration": 8.7
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 12,
+     "damagePct": 381,
+     "mpCost": 226,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 5.8,
+      "Bell Duration": 8.8
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 12,
+     "damagePct": 390,
+     "mpCost": 233,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 5.9,
+      "Bell Duration": 8.9
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 12,
+     "damagePct": 400,
+     "mpCost": 240,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Stun": 6,
+      "Bell Duration": 9
+     }
+    }
+   ],
+   "source": {
+    "title": "Doombell",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Doombell",
+    "fetchedAt": "2026-12-02T18:30:33.414Z"
+   }
+  },
+  {
+   "name": "Enchant Weapon",
+   "group": "Job",
+   "job": "Enchanter",
+   "availableTo": "Enchanter",
+   "type": "Active",
+   "scalingStat": "INT",
+   "damageType": null,
+   "element": null,
+   "castType": "Cast bar",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Enchant Weapon is an Enchanter Active skill. It scales with INT.",
+   "books": [
+    {
+     "book": "Enchant Weapon I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Enchant Weapon II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Enchant Weapon III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Enchant Weapon IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 15,
+     "damagePct": null,
+     "mpCost": 40,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 10,
+      "Buff": 8,
+      "Duration": 60
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 16,
+     "damagePct": null,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 11,
+      "Buff": 10,
+      "Duration": 65
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 16,
+     "damagePct": null,
+     "mpCost": 49,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 11,
+      "Buff": 12,
+      "Duration": 69
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 17,
+     "damagePct": null,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 12,
+      "Buff": 13,
+      "Duration": 74
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 17,
+     "damagePct": null,
+     "mpCost": 58,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 12,
+      "Buff": 15,
+      "Duration": 78
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 18,
+     "damagePct": null,
+     "mpCost": 63,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 13,
+      "Buff": 17,
+      "Duration": 83
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 19,
+     "damagePct": null,
+     "mpCost": 72,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 14,
+      "Buff": 20,
+      "Duration": 92
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 77,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 15,
+      "Buff": 22,
+      "Duration": 97
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 82,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 15,
+      "Buff": 24,
+      "Duration": 102
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 86,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 16,
+      "Buff": 26,
+      "Duration": 106
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 91,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 16,
+      "Buff": 27,
+      "Duration": 111
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 22,
+     "damagePct": null,
+     "mpCost": 95,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 17,
+      "Buff": 29,
+      "Duration": 115
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 23,
+     "damagePct": null,
+     "mpCost": 105,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 18,
+      "Buff": 33,
+      "Duration": 125
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 24,
+     "damagePct": null,
+     "mpCost": 109,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 19,
+      "Buff": 35,
+      "Duration": 129
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 24,
+     "damagePct": null,
+     "mpCost": 114,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 19,
+      "Buff": 36,
+      "Duration": 134
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 25,
+     "damagePct": null,
+     "mpCost": 118,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Buff": 38,
+      "Duration": 138
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 25,
+     "damagePct": null,
+     "mpCost": 123,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Buff": 40,
+      "Duration": 143
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 26,
+     "damagePct": null,
+     "mpCost": 128,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 21,
+      "Buff": 42,
+      "Duration": 148
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 27,
+     "damagePct": null,
+     "mpCost": 137,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 22,
+      "Buff": 45,
+      "Duration": 157
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 28,
+     "damagePct": null,
+     "mpCost": 142,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 23,
+      "Buff": 47,
+      "Duration": 162
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 28,
+     "damagePct": null,
+     "mpCost": 146,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 23,
+      "Buff": 49,
+      "Duration": 166
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 29,
+     "damagePct": null,
+     "mpCost": 151,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 24,
+      "Buff": 50,
+      "Duration": 171
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 29,
+     "damagePct": null,
+     "mpCost": 155,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 24,
+      "Buff": 52,
+      "Duration": 175
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 30,
+     "damagePct": null,
+     "mpCost": 160,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 25,
+      "Buff": 54,
+      "Duration": 180
+     }
+    }
+   ],
+   "source": {
+    "title": "Enchant Weapon",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Enchant_Weapon",
+    "fetchedAt": "2026-12-02T18:30:33.428Z"
+   }
+  },
+  {
+   "name": "Entangle",
+   "group": "Job",
+   "job": "Enchanter",
+   "availableTo": "Enchanter",
+   "type": "Active",
+   "scalingStat": "INT",
+   "damageType": "Magic",
+   "element": "Earth",
+   "castType": "Cast bar",
+   "range": 80,
+   "attack": "Ranged",
+   "weaponRequired": null,
+   "description": "Entangle is an Enchanter Active skill. It scales with INT.",
+   "books": [
+    {
+     "book": "Entangle I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Entangle II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Entangle III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Entangle IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 1,
+     "damagePct": 150,
+     "mpCost": 25,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 5,
+      "Root Chance": 40,
+      "Root": 1
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 1,
+     "damagePct": 174,
+     "mpCost": 28,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 5,
+      "Root Chance": 41,
+      "Root": 1.08
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 1,
+     "damagePct": 198,
+     "mpCost": 31,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 6,
+      "Root Chance": 42,
+      "Root": 1.15
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 1,
+     "damagePct": 222,
+     "mpCost": 34,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 6,
+      "Root Chance": 43,
+      "Root": 1.23
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 1,
+     "damagePct": 245,
+     "mpCost": 37,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 7,
+      "Root Chance": 45,
+      "Root": 1.31
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 1,
+     "damagePct": 269,
+     "mpCost": 39,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 7,
+      "Root Chance": 46,
+      "Root": 1.38
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 2,
+     "damagePct": 317,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 9,
+      "Root Chance": 48,
+      "Root": 1.54
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 2,
+     "damagePct": 329,
+     "mpCost": 48,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 9,
+      "Root Chance": 49,
+      "Root": 1.62
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 2,
+     "damagePct": 341,
+     "mpCost": 51,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 10,
+      "Root Chance": 50,
+      "Root": 1.69
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 2,
+     "damagePct": 353,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 10,
+      "Root Chance": 52,
+      "Root": 1.77
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 2,
+     "damagePct": 486,
+     "mpCost": 57,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 11,
+      "Root Chance": 53,
+      "Root": 1.85
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 2,
+     "damagePct": 523,
+     "mpCost": 60,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 11,
+      "Root Chance": 54,
+      "Root": 1.92
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 3,
+     "damagePct": 597,
+     "mpCost": 65,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 13,
+      "Root Chance": 56,
+      "Root": 2.08
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 3,
+     "damagePct": 613,
+     "mpCost": 68,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 13,
+      "Root Chance": 57,
+      "Root": 2.15
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 3,
+     "damagePct": 734,
+     "mpCost": 71,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 14,
+      "Root Chance": 58,
+      "Root": 2.23
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 3,
+     "damagePct": 754,
+     "mpCost": 74,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 14,
+      "Root Chance": 60,
+      "Root": 2.31
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 3,
+     "damagePct": 774,
+     "mpCost": 77,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 15,
+      "Root Chance": 61,
+      "Root": 2.38
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 3,
+     "damagePct": 846,
+     "mpCost": 80,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 15,
+      "Root Chance": 62,
+      "Root": 2.46
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 4,
+     "damagePct": 1063,
+     "mpCost": 86,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 18,
+      "Root Chance": 64,
+      "Root": 2.62
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 4,
+     "damagePct": 1087,
+     "mpCost": 88,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 18,
+      "Root Chance": 65,
+      "Root": 2.69
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 4,
+     "damagePct": 1111,
+     "mpCost": 91,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 19,
+      "Root Chance": 67,
+      "Root": 2.77
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 4,
+     "damagePct": 1324,
+     "mpCost": 94,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 19,
+      "Root Chance": 68,
+      "Root": 2.85
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 4,
+     "damagePct": 1352,
+     "mpCost": 97,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Root Chance": 69,
+      "Root": 2.92
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 4,
+     "damagePct": 1422,
+     "mpCost": 100,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 20,
+      "Root Chance": 70,
+      "Root": 3
+     }
+    }
+   ],
+   "source": {
+    "title": "Entangle",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Entangle",
+    "fetchedAt": "2026-12-02T18:30:33.443Z"
+   }
+  },
+  {
+   "name": "Heal",
+   "group": "Job",
+   "job": "Cleric",
+   "availableTo": "Cleric",
+   "type": "Active",
+   "scalingStat": "WIS",
+   "damageType": null,
+   "element": null,
+   "castType": "Cast bar",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Heal is a Cleric Active skill. It scales with WIS.",
+   "books": [
+    {
+     "book": "Heal I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Heal II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Heal III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Heal IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 2,
+     "damagePct": null,
+     "mpCost": 30,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 5,
+      "Heal Flat": 10,
+      "Heal": 45
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 2,
+     "damagePct": null,
+     "mpCost": 34,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 7,
+      "Heal Flat": 15,
+      "Heal": 54
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 2,
+     "damagePct": null,
+     "mpCost": 38,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 8,
+      "Heal Flat": 21,
+      "Heal": 63
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 2,
+     "damagePct": null,
+     "mpCost": 42,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 10,
+      "Heal Flat": 26,
+      "Heal": 72
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 2,
+     "damagePct": null,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 12,
+      "Heal Flat": 32,
+      "Heal": 81
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 3,
+     "damagePct": null,
+     "mpCost": 49,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 14,
+      "Heal Flat": 37,
+      "Heal": 87
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 3,
+     "damagePct": null,
+     "mpCost": 57,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 17,
+      "Heal Flat": 48,
+      "Heal": 105
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 3,
+     "damagePct": null,
+     "mpCost": 61,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 19,
+      "Heal Flat": 53,
+      "Heal": 114
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 3,
+     "damagePct": null,
+     "mpCost": 65,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 21,
+      "Heal Flat": 58,
+      "Heal": 123
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 3,
+     "damagePct": null,
+     "mpCost": 68,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 22,
+      "Heal Flat": 64,
+      "Heal": 132
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 3,
+     "damagePct": null,
+     "mpCost": 72,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 24,
+      "Heal Flat": 69,
+      "Heal": 141
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 3,
+     "damagePct": null,
+     "mpCost": 76,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 26,
+      "Heal Flat": 75,
+      "Heal": 150
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 4,
+     "damagePct": null,
+     "mpCost": 84,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 29,
+      "Heal Flat": 85,
+      "Heal": 165
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 4,
+     "damagePct": null,
+     "mpCost": 88,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 31,
+      "Heal Flat": 91,
+      "Heal": 174
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 4,
+     "damagePct": null,
+     "mpCost": 92,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 33,
+      "Heal Flat": 96,
+      "Heal": 183
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 4,
+     "damagePct": null,
+     "mpCost": 95,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 34,
+      "Heal Flat": 102,
+      "Heal": 192
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 4,
+     "damagePct": null,
+     "mpCost": 99,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 36,
+      "Heal Flat": 107,
+      "Heal": 201
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 4,
+     "damagePct": null,
+     "mpCost": 103,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 38,
+      "Heal Flat": 112,
+      "Heal": 210
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 4,
+     "damagePct": null,
+     "mpCost": 111,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 41,
+      "Heal Flat": 123,
+      "Heal": 228
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": 115,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 43,
+      "Heal Flat": 128,
+      "Heal": 234
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": 118,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 45,
+      "Heal Flat": 134,
+      "Heal": 243
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": 122,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 47,
+      "Heal Flat": 139,
+      "Heal": 252
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": 126,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 48,
+      "Heal Flat": 145,
+      "Heal": 261
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 5,
+     "damagePct": null,
+     "mpCost": 130,
+     "projectiles": null,
+     "extra": {
+      "AoE Radius": 50,
+      "Heal Flat": 150,
+      "Heal": 270
+     }
+    }
+   ],
+   "source": {
+    "title": "Heal",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Heal",
+    "fetchedAt": "2026-12-02T18:30:33.455Z"
+   }
+  },
+  {
+   "name": "Holy Aegis",
+   "group": "Wing",
+   "job": null,
+   "availableTo": "Equipment",
+   "type": "Active",
+   "scalingStat": null,
+   "damageType": null,
+   "element": null,
+   "castType": "Instant",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Holy Aegis is an Equipment Active skill.",
+   "books": [],
+   "levels": [],
+   "source": {
+    "title": "Holy Aegis",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Holy_Aegis",
+    "fetchedAt": "2026-12-02T18:30:33.469Z"
+   }
+  },
+  {
+   "name": "Holy Wounds",
+   "group": "Job",
+   "job": "Cleric",
+   "availableTo": "Cleric",
+   "type": "Active",
+   "scalingStat": "WIS",
+   "damageType": "Magic",
+   "element": "Holy",
+   "castType": "Cast bar",
+   "range": 80,
+   "attack": "Ranged",
+   "weaponRequired": null,
+   "description": "Holy Wounds is a Cleric Active skill. It scales with WIS.",
+   "books": [
+    {
+     "book": "Holy Wounds I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Holy Wounds II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Holy Wounds III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Holy Wounds IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 1,
+     "damagePct": 150,
+     "mpCost": 15,
+     "projectiles": 1,
+     "extra": {}
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 1,
+     "damagePct": 160,
+     "mpCost": 18,
+     "projectiles": 1,
+     "extra": {}
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 1,
+     "damagePct": 170,
+     "mpCost": 20,
+     "projectiles": 1,
+     "extra": {}
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 1,
+     "damagePct": 180,
+     "mpCost": 23,
+     "projectiles": 2,
+     "extra": {}
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 1,
+     "damagePct": 190,
+     "mpCost": 26,
+     "projectiles": 2,
+     "extra": {}
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 1,
+     "damagePct": 244,
+     "mpCost": 28,
+     "projectiles": 2,
+     "extra": {}
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 2,
+     "damagePct": 264,
+     "mpCost": 34,
+     "projectiles": 3,
+     "extra": {}
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 2,
+     "damagePct": 274,
+     "mpCost": 37,
+     "projectiles": 3,
+     "extra": {}
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 2,
+     "damagePct": 284,
+     "mpCost": 39,
+     "projectiles": 3,
+     "extra": {}
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 2,
+     "damagePct": 294,
+     "mpCost": 42,
+     "projectiles": 3,
+     "extra": {}
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 2,
+     "damagePct": 304,
+     "mpCost": 45,
+     "projectiles": 4,
+     "extra": {}
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 2,
+     "damagePct": 327,
+     "mpCost": 47,
+     "projectiles": 4,
+     "extra": {}
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 3,
+     "damagePct": 347,
+     "mpCost": 53,
+     "projectiles": 4,
+     "extra": {}
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 3,
+     "damagePct": 357,
+     "mpCost": 55,
+     "projectiles": 4,
+     "extra": {}
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 3,
+     "damagePct": 367,
+     "mpCost": 58,
+     "projectiles": 5,
+     "extra": {}
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 3,
+     "damagePct": 377,
+     "mpCost": 61,
+     "projectiles": 5,
+     "extra": {}
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 3,
+     "damagePct": 387,
+     "mpCost": 63,
+     "projectiles": 5,
+     "extra": {}
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 3,
+     "damagePct": 423,
+     "mpCost": 66,
+     "projectiles": 5,
+     "extra": {}
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 4,
+     "damagePct": 443,
+     "mpCost": 72,
+     "projectiles": 6,
+     "extra": {}
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 4,
+     "damagePct": 453,
+     "mpCost": 74,
+     "projectiles": 6,
+     "extra": {}
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 4,
+     "damagePct": 463,
+     "mpCost": 77,
+     "projectiles": 6,
+     "extra": {}
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 4,
+     "damagePct": 473,
+     "mpCost": 80,
+     "projectiles": 7,
+     "extra": {}
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 4,
+     "damagePct": 483,
+     "mpCost": 82,
+     "projectiles": 7,
+     "extra": {}
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 4,
+     "damagePct": 508,
+     "mpCost": 85,
+     "projectiles": 7,
+     "extra": {}
+    }
+   ],
+   "source": {
+    "title": "Holy Wounds",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Holy_Wounds",
+    "fetchedAt": "2026-12-02T18:30:33.476Z"
+   }
+  },
+  {
+   "name": "Iron Wall",
+   "group": "Job",
+   "job": "Defender",
+   "availableTo": "Defender",
+   "type": "Active",
+   "scalingStat": "VIT",
+   "damageType": null,
+   "element": null,
+   "castType": "Cast bar",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Iron Wall is a Defender Active skill. It scales with VIT.",
+   "books": [
+    {
+     "book": "Iron Wall I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Iron Wall II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Iron Wall III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Iron Wall IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 15,
+     "damagePct": null,
+     "mpCost": 24,
+     "projectiles": null,
+     "extra": {
+      "Buff": 8,
+      "Duration": 60
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 16,
+     "damagePct": null,
+     "mpCost": 26,
+     "projectiles": null,
+     "extra": {
+      "Buff": 10,
+      "Duration": 65
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 16,
+     "damagePct": null,
+     "mpCost": 29,
+     "projectiles": null,
+     "extra": {
+      "Buff": 12,
+      "Duration": 69
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 17,
+     "damagePct": null,
+     "mpCost": 31,
+     "projectiles": null,
+     "extra": {
+      "Buff": 13,
+      "Duration": 74
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 17,
+     "damagePct": null,
+     "mpCost": 34,
+     "projectiles": null,
+     "extra": {
+      "Buff": 15,
+      "Duration": 78
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 18,
+     "damagePct": null,
+     "mpCost": 36,
+     "projectiles": null,
+     "extra": {
+      "Buff": 17,
+      "Duration": 83
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 19,
+     "damagePct": null,
+     "mpCost": 41,
+     "projectiles": null,
+     "extra": {
+      "Buff": 20,
+      "Duration": 92
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 43,
+     "projectiles": null,
+     "extra": {
+      "Buff": 22,
+      "Duration": 97
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {
+      "Buff": 24,
+      "Duration": 102
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 48,
+     "projectiles": null,
+     "extra": {
+      "Buff": 26,
+      "Duration": 106
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 50,
+     "projectiles": null,
+     "extra": {
+      "Buff": 27,
+      "Duration": 111
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 22,
+     "damagePct": null,
+     "mpCost": 53,
+     "projectiles": null,
+     "extra": {
+      "Buff": 29,
+      "Duration": 115
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 23,
+     "damagePct": null,
+     "mpCost": 57,
+     "projectiles": null,
+     "extra": {
+      "Buff": 33,
+      "Duration": 125
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 24,
+     "damagePct": null,
+     "mpCost": 60,
+     "projectiles": null,
+     "extra": {
+      "Buff": 35,
+      "Duration": 129
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 24,
+     "damagePct": null,
+     "mpCost": 62,
+     "projectiles": null,
+     "extra": {
+      "Buff": 36,
+      "Duration": 134
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 25,
+     "damagePct": null,
+     "mpCost": 65,
+     "projectiles": null,
+     "extra": {
+      "Buff": 38,
+      "Duration": 138
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 25,
+     "damagePct": null,
+     "mpCost": 67,
+     "projectiles": null,
+     "extra": {
+      "Buff": 40,
+      "Duration": 143
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 26,
+     "damagePct": null,
+     "mpCost": 69,
+     "projectiles": null,
+     "extra": {
+      "Buff": 42,
+      "Duration": 148
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 27,
+     "damagePct": null,
+     "mpCost": 74,
+     "projectiles": null,
+     "extra": {
+      "Buff": 45,
+      "Duration": 157
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 28,
+     "damagePct": null,
+     "mpCost": 76,
+     "projectiles": null,
+     "extra": {
+      "Buff": 47,
+      "Duration": 162
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 28,
+     "damagePct": null,
+     "mpCost": 79,
+     "projectiles": null,
+     "extra": {
+      "Buff": 49,
+      "Duration": 166
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 29,
+     "damagePct": null,
+     "mpCost": 81,
+     "projectiles": null,
+     "extra": {
+      "Buff": 50,
+      "Duration": 171
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 29,
+     "damagePct": null,
+     "mpCost": 84,
+     "projectiles": null,
+     "extra": {
+      "Buff": 52,
+      "Duration": 175
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 30,
+     "damagePct": null,
+     "mpCost": 86,
+     "projectiles": null,
+     "extra": {
+      "Buff": 54,
+      "Duration": 180
+     }
+    }
+   ],
+   "source": {
+    "title": "Iron Wall",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Wall",
+    "fetchedAt": "2026-12-02T18:30:33.486Z"
+   }
+  },
+  {
+   "name": "Mana Shield",
+   "group": "General",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Active",
+   "scalingStat": "INT",
+   "damageType": null,
+   "element": null,
+   "castType": "Cast bar",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Mana Shield is a General Active skill. It scales with INT.",
+   "books": [
+    {
+     "book": "Mana Shield I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Mana Shield II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Mana Shield III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Mana Shield IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 6,
+     "damagePct": null,
+     "mpCost": 40,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 4,
+      "Duration": 3
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 6,
+     "damagePct": null,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 4,
+      "Duration": 4
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 7,
+     "damagePct": null,
+     "mpCost": 51,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 5,
+      "Duration": 5
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 7,
+     "damagePct": null,
+     "mpCost": 56,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 5,
+      "Duration": 6
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 8,
+     "damagePct": null,
+     "mpCost": 62,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 5,
+      "Duration": 7
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 8,
+     "damagePct": null,
+     "mpCost": 67,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 6,
+      "Duration": 8
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 9,
+     "damagePct": null,
+     "mpCost": 78,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 6,
+      "Duration": 10
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 10,
+     "damagePct": null,
+     "mpCost": 83,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 6,
+      "Duration": 11
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 10,
+     "damagePct": null,
+     "mpCost": 88,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 7,
+      "Duration": 12
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 11,
+     "damagePct": null,
+     "mpCost": 94,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 7,
+      "Duration": 13
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 11,
+     "damagePct": null,
+     "mpCost": 99,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 7,
+      "Duration": 14
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 12,
+     "damagePct": null,
+     "mpCost": 105,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 8,
+      "Duration": 15
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 12,
+     "damagePct": null,
+     "mpCost": 115,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 8,
+      "Duration": 18
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 13,
+     "damagePct": null,
+     "mpCost": 121,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 9,
+      "Duration": 19
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 13,
+     "damagePct": null,
+     "mpCost": 126,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 9,
+      "Duration": 20
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 14,
+     "damagePct": null,
+     "mpCost": 132,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 9,
+      "Duration": 21
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 14,
+     "damagePct": null,
+     "mpCost": 137,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 10,
+      "Duration": 22
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 15,
+     "damagePct": null,
+     "mpCost": 142,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 10,
+      "Duration": 23
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 16,
+     "damagePct": null,
+     "mpCost": 153,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 10,
+      "Duration": 25
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 16,
+     "damagePct": null,
+     "mpCost": 158,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 11,
+      "Duration": 26
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 17,
+     "damagePct": null,
+     "mpCost": 164,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 11,
+      "Duration": 27
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 17,
+     "damagePct": null,
+     "mpCost": 169,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 11,
+      "Duration": 28
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 18,
+     "damagePct": null,
+     "mpCost": 175,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 12,
+      "Duration": 29
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 18,
+     "damagePct": null,
+     "mpCost": 180,
+     "projectiles": null,
+     "extra": {
+      "Blocks": 12,
+      "Duration": 30
+     }
+    }
+   ],
+   "source": {
+    "title": "Mana Shield",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mana_Shield",
+    "fetchedAt": "2026-12-02T18:30:33.495Z"
+   }
+  },
+  {
+   "name": "Meteor Shower",
+   "group": "Job",
+   "job": "Enchanter",
+   "availableTo": "Enchanter",
+   "type": "Active",
+   "scalingStat": "INT",
+   "damageType": "Magic",
+   "element": "Fire",
+   "castType": "Cast bar",
+   "range": 80,
+   "attack": "Ranged",
+   "weaponRequired": null,
+   "description": "Meteor Shower is an Enchanter Active skill. It scales with INT.",
+   "books": [
+    {
+     "book": "Meteor Shower I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Meteor Shower II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Meteor Shower III",
+     "tier": "III",
+     "levels": "13-18"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 15,
+     "damagePct": 201,
+     "mpCost": 100,
+     "projectiles": 12,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 15,
+     "damagePct": 211,
+     "mpCost": 112,
+     "projectiles": 12,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 15,
+     "damagePct": 220,
+     "mpCost": 123,
+     "projectiles": 13,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 15,
+     "damagePct": 230,
+     "mpCost": 135,
+     "projectiles": 13,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 15,
+     "damagePct": 239,
+     "mpCost": 146,
+     "projectiles": 14,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 15,
+     "damagePct": 249,
+     "mpCost": 158,
+     "projectiles": 14,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 16,
+     "damagePct": 269,
+     "mpCost": 181,
+     "projectiles": 15,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 16,
+     "damagePct": 278,
+     "mpCost": 192,
+     "projectiles": 16,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 16,
+     "damagePct": 288,
+     "mpCost": 204,
+     "projectiles": 16,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 16,
+     "damagePct": 297,
+     "mpCost": 215,
+     "projectiles": 17,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 16,
+     "damagePct": 307,
+     "mpCost": 227,
+     "projectiles": 17,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 16,
+     "damagePct": 316,
+     "mpCost": 238,
+     "projectiles": 18,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 17,
+     "damagePct": 336,
+     "mpCost": 262,
+     "projectiles": 18,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 17,
+     "damagePct": 345,
+     "mpCost": 273,
+     "projectiles": 19,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 17,
+     "damagePct": 355,
+     "mpCost": 285,
+     "projectiles": 19,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 17,
+     "damagePct": 364,
+     "mpCost": 296,
+     "projectiles": 20,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 17,
+     "damagePct": 374,
+     "mpCost": 308,
+     "projectiles": 20,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 17,
+     "damagePct": 384,
+     "mpCost": 319,
+     "projectiles": 21,
+     "extra": {
+      "Explosion Radius": 20
+     }
+    }
+   ],
+   "source": {
+    "title": "Meteor Shower",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Meteor_Shower",
+    "fetchedAt": "2026-12-02T18:30:33.506Z"
+   }
+  },
+  {
+   "name": "Recall",
+   "group": "Job",
+   "job": "Enchanter",
+   "availableTo": "Enchanter",
+   "type": "Active",
+   "scalingStat": "INT",
+   "damageType": null,
+   "element": null,
+   "castType": "Cast bar",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Recall is an Enchanter Active skill. It scales with INT. It is an innate skill. It is granted with the job once you finish A Path of Your Own, and it costs no skill point.",
+   "books": [],
+   "levels": [],
+   "source": {
+    "title": "Recall",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Recall",
+    "fetchedAt": "2026-12-02T18:30:33.515Z"
+   }
+  },
+  {
+   "name": "Resurrect",
+   "group": "Job",
+   "job": "Cleric",
+   "availableTo": "Cleric",
+   "type": "Active",
+   "scalingStat": "WIS",
+   "damageType": null,
+   "element": null,
+   "castType": "Cast bar",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Resurrect is a Cleric Active skill. It scales with WIS. It is an innate skill. It is granted with the job once you finish A Path of Your Own, and it costs no skill point.",
+   "books": [],
+   "levels": [],
+   "source": {
+    "title": "Resurrect",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Resurrect",
+    "fetchedAt": "2026-12-02T18:30:33.519Z"
+   }
+  },
+  {
+   "name": "Sacrifice",
+   "group": "General",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Active",
+   "scalingStat": "INT",
+   "damageType": null,
+   "element": null,
+   "castType": "Instant",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Sacrifice is a General Active skill. It scales with INT.",
+   "books": [
+    {
+     "book": "Sacrifice I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Sacrifice II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Sacrifice III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Sacrifice IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 15,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 8
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 15,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 9
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 15,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 10
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 14,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 11
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 14,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 12
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 14,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 13
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 14,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 15
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 13,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 16
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 13,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 17
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 13,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 18
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 13,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 19
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 13,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 20
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 12,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 21
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 12,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 22
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 12,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 23
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 12,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 24
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 12,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 25
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 11,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 26
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 11,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 28
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 11,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 29
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 11,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 30
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 10,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 31
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 10,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 32
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 10,
+     "damagePct": null,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "HP Cost": 20,
+      "MP Gain": 33
+     }
+    }
+   ],
+   "source": {
+    "title": "Sacrifice",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sacrifice",
+    "fetchedAt": "2026-12-02T18:30:33.523Z"
+   }
+  },
+  {
+   "name": "Smite",
+   "group": "General",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Active",
+   "scalingStat": "WIS",
+   "damageType": "Magic",
+   "element": "Holy",
+   "castType": "Cast bar",
+   "range": 80,
+   "attack": "Ranged",
+   "weaponRequired": null,
+   "description": "Smite is a General Active skill. It scales with WIS.",
+   "books": [
+    {
+     "book": "Smite I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Smite II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Smite III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Smite IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 8,
+     "damagePct": 120,
+     "mpCost": 25,
+     "projectiles": null,
+     "extra": {
+      "Stun": 1
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 8,
+     "damagePct": 130,
+     "mpCost": 28,
+     "projectiles": null,
+     "extra": {
+      "Stun": 1.1
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 8,
+     "damagePct": 140,
+     "mpCost": 31,
+     "projectiles": null,
+     "extra": {
+      "Stun": 1.2
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 8,
+     "damagePct": 150,
+     "mpCost": 34,
+     "projectiles": null,
+     "extra": {
+      "Stun": 1.3
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 8,
+     "damagePct": 160,
+     "mpCost": 37,
+     "projectiles": null,
+     "extra": {
+      "Stun": 1.5
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 8,
+     "damagePct": 170,
+     "mpCost": 39,
+     "projectiles": null,
+     "extra": {
+      "Stun": 1.6
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 8,
+     "damagePct": 191,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {
+      "Stun": 1.8
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 8,
+     "damagePct": 198,
+     "mpCost": 48,
+     "projectiles": null,
+     "extra": {
+      "Stun": 1.9
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 8,
+     "damagePct": 205,
+     "mpCost": 51,
+     "projectiles": null,
+     "extra": {
+      "Stun": 2
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 8,
+     "damagePct": 212,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {
+      "Stun": 2.2
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 8,
+     "damagePct": 292,
+     "mpCost": 57,
+     "projectiles": null,
+     "extra": {
+      "Stun": 2.3
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 8,
+     "damagePct": 314,
+     "mpCost": 60,
+     "projectiles": null,
+     "extra": {
+      "Stun": 2.4
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 8,
+     "damagePct": 357,
+     "mpCost": 65,
+     "projectiles": null,
+     "extra": {
+      "Stun": 2.6
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 8,
+     "damagePct": 378,
+     "mpCost": 68,
+     "projectiles": null,
+     "extra": {
+      "Stun": 2.7
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 8,
+     "damagePct": 440,
+     "mpCost": 71,
+     "projectiles": null,
+     "extra": {
+      "Stun": 2.8
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 8,
+     "damagePct": 453,
+     "mpCost": 74,
+     "projectiles": null,
+     "extra": {
+      "Stun": 3
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 8,
+     "damagePct": 464,
+     "mpCost": 77,
+     "projectiles": null,
+     "extra": {
+      "Stun": 3.1
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 8,
+     "damagePct": 507,
+     "mpCost": 80,
+     "projectiles": null,
+     "extra": {
+      "Stun": 3.2
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 8,
+     "damagePct": 638,
+     "mpCost": 86,
+     "projectiles": null,
+     "extra": {
+      "Stun": 3.4
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 8,
+     "damagePct": 652,
+     "mpCost": 88,
+     "projectiles": null,
+     "extra": {
+      "Stun": 3.5
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 8,
+     "damagePct": 666,
+     "mpCost": 91,
+     "projectiles": null,
+     "extra": {
+      "Stun": 3.7
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 8,
+     "damagePct": 794,
+     "mpCost": 94,
+     "projectiles": null,
+     "extra": {
+      "Stun": 3.8
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 8,
+     "damagePct": 811,
+     "mpCost": 97,
+     "projectiles": null,
+     "extra": {
+      "Stun": 3.9
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 8,
+     "damagePct": 854,
+     "mpCost": 100,
+     "projectiles": null,
+     "extra": {
+      "Stun": 4
+     }
+    }
+   ],
+   "source": {
+    "title": "Smite",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smite",
+    "fetchedAt": "2026-12-02T18:30:33.548Z"
+   }
+  },
+  {
+   "name": "Snowman Hex",
+   "group": "Wing",
+   "job": null,
+   "availableTo": "Equipment",
+   "type": "Active",
+   "scalingStat": null,
+   "damageType": null,
+   "element": null,
+   "castType": "Instant",
+   "range": 50,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Snowman Hex is an Equipment Active skill.",
+   "books": [],
+   "levels": [],
+   "source": {
+    "title": "Snowman Hex",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Snowman_Hex",
+    "fetchedAt": "2026-12-02T18:30:33.561Z"
+   }
+  },
+  {
+   "name": "Staff Mastery",
+   "group": "Mastery",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Passive",
+   "scalingStat": "INT",
+   "damageType": null,
+   "element": null,
+   "castType": null,
+   "range": null,
+   "attack": null,
+   "weaponRequired": "Staff",
+   "description": "Staff Mastery is a Mastery Passive skill. It scales with INT.",
+   "books": [
+    {
+     "book": "Staff Mastery I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Staff Mastery II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Staff Mastery III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Staff Mastery IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": null,
+     "damagePct": 1,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 0.5
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": null,
+     "damagePct": 3,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 0.9
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": null,
+     "damagePct": 5,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 1.4
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": null,
+     "damagePct": 6,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 1.8
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": null,
+     "damagePct": 8,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 2.3
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": null,
+     "damagePct": 10,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 2.7
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": null,
+     "damagePct": 14,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 3.6
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": null,
+     "damagePct": 15,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 4
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": null,
+     "damagePct": 17,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 4.5
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": null,
+     "damagePct": 19,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 4.9
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": null,
+     "damagePct": 21,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 5.4
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": null,
+     "damagePct": 23,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 5.8
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": null,
+     "damagePct": 26,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 6.7
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": null,
+     "damagePct": 28,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 7.1
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": null,
+     "damagePct": 30,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 7.6
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": null,
+     "damagePct": 32,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 8
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": null,
+     "damagePct": 34,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 8.5
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": null,
+     "damagePct": 35,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 8.9
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": null,
+     "damagePct": 39,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 9.8
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": null,
+     "damagePct": 41,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 10.2
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": null,
+     "damagePct": 43,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 10.7
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": null,
+     "damagePct": 44,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 11.1
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": null,
+     "damagePct": 46,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 11.6
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": null,
+     "damagePct": 48,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {
+      "MP Regen": 12
+     }
+    }
+   ],
+   "source": {
+    "title": "Staff Mastery",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Staff_Mastery",
+    "fetchedAt": "2026-12-02T18:30:33.564Z"
+   }
+  },
+  {
+   "name": "Sword Mastery",
+   "group": "Mastery",
+   "job": null,
+   "availableTo": "Any job",
+   "type": "Passive",
+   "scalingStat": "STR",
+   "damageType": null,
+   "element": null,
+   "castType": null,
+   "range": null,
+   "attack": null,
+   "weaponRequired": "Sword",
+   "description": "Sword Mastery is a Mastery Passive skill. It scales with STR.",
+   "books": [
+    {
+     "book": "Sword Mastery I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Sword Mastery II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Sword Mastery III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Sword Mastery IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": null,
+     "damagePct": 2,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": null,
+     "damagePct": 4,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": null,
+     "damagePct": 6,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": null,
+     "damagePct": 8,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": null,
+     "damagePct": 9,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": null,
+     "damagePct": 11,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": null,
+     "damagePct": 15,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": null,
+     "damagePct": 17,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": null,
+     "damagePct": 19,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": null,
+     "damagePct": 20,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": null,
+     "damagePct": 22,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": null,
+     "damagePct": 24,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": null,
+     "damagePct": 28,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": null,
+     "damagePct": 30,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": null,
+     "damagePct": 32,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": null,
+     "damagePct": 33,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": null,
+     "damagePct": 35,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": null,
+     "damagePct": 37,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": null,
+     "damagePct": 41,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": null,
+     "damagePct": 43,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": null,
+     "damagePct": 44,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": null,
+     "damagePct": 46,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": null,
+     "damagePct": 48,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": null,
+     "damagePct": 50,
+     "mpCost": null,
+     "projectiles": null,
+     "extra": {}
+    }
+   ],
+   "source": {
+    "title": "Sword Mastery",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sword_Mastery",
+    "fetchedAt": "2026-12-02T18:30:33.578Z"
+   }
+  },
+  {
+   "name": "Tailwind",
+   "group": "Job",
+   "job": "Enchanter",
+   "availableTo": "Enchanter",
+   "type": "Active",
+   "scalingStat": "INT",
+   "damageType": "Magic",
+   "element": "Wind",
+   "castType": "Instant",
+   "range": null,
+   "attack": "Ranged",
+   "weaponRequired": null,
+   "description": "Tailwind is an Enchanter Active skill. It scales with INT.",
+   "books": [
+    {
+     "book": "Tailwind I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Tailwind II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Tailwind III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Tailwind IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 8,
+     "damagePct": 150,
+     "mpCost": 50,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 8,
+     "damagePct": 185,
+     "mpCost": 52,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 8,
+     "damagePct": 220,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 8,
+     "damagePct": 255,
+     "mpCost": 56,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 8,
+     "damagePct": 291,
+     "mpCost": 58,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 8,
+     "damagePct": 326,
+     "mpCost": 60,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 8,
+     "damagePct": 396,
+     "mpCost": 64,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 8,
+     "damagePct": 411,
+     "mpCost": 66,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 8,
+     "damagePct": 426,
+     "mpCost": 68,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 8,
+     "damagePct": 441,
+     "mpCost": 70,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 8,
+     "damagePct": 608,
+     "mpCost": 72,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 8,
+     "damagePct": 654,
+     "mpCost": 74,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 8,
+     "damagePct": 746,
+     "mpCost": 77,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 8,
+     "damagePct": 792,
+     "mpCost": 79,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 8,
+     "damagePct": 918,
+     "mpCost": 81,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 8,
+     "damagePct": 942,
+     "mpCost": 83,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 8,
+     "damagePct": 968,
+     "mpCost": 85,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 8,
+     "damagePct": 1058,
+     "mpCost": 87,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 8,
+     "damagePct": 1329,
+     "mpCost": 90,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 8,
+     "damagePct": 1359,
+     "mpCost": 92,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 8,
+     "damagePct": 1389,
+     "mpCost": 94,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 8,
+     "damagePct": 1656,
+     "mpCost": 96,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 8,
+     "damagePct": 1690,
+     "mpCost": 98,
+     "projectiles": null,
+     "extra": {}
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 8,
+     "damagePct": 1778,
+     "mpCost": 100,
+     "projectiles": null,
+     "extra": {}
+    }
+   ],
+   "source": {
+    "title": "Tailwind",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Tailwind",
+    "fetchedAt": "2026-12-02T18:30:33.591Z"
+   }
+  },
+  {
+   "name": "Timber Charge",
+   "group": "Job",
+   "job": "Defender",
+   "availableTo": "Defender",
+   "type": "Active",
+   "scalingStat": "VIT",
+   "damageType": "Physical",
+   "element": "Neutral",
+   "castType": "Instant",
+   "range": null,
+   "attack": "Melee",
+   "weaponRequired": null,
+   "description": "Timber Charge is a Defender Active skill. It scales with VIT.",
+   "books": [
+    {
+     "book": "Timber Charge I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Timber Charge II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Timber Charge III",
+     "tier": "III",
+     "levels": "13-18"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 42,
+     "projectiles": null,
+     "extra": {
+      "Duration": 10,
+      "Move Spd": 20,
+      "Damage (% of Max HP)": 40
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 46,
+     "projectiles": null,
+     "extra": {
+      "Duration": 10,
+      "Move Spd": 20,
+      "Damage (% of Max HP)": 41
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 50,
+     "projectiles": null,
+     "extra": {
+      "Duration": 10,
+      "Move Spd": 20,
+      "Damage (% of Max HP)": 42
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 54,
+     "projectiles": null,
+     "extra": {
+      "Duration": 11,
+      "Move Spd": 20,
+      "Damage (% of Max HP)": 43
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 59,
+     "projectiles": null,
+     "extra": {
+      "Duration": 11,
+      "Move Spd": 21,
+      "Damage (% of Max HP)": 44
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 20,
+     "damagePct": null,
+     "mpCost": 63,
+     "projectiles": null,
+     "extra": {
+      "Duration": 11,
+      "Move Spd": 21,
+      "Damage (% of Max HP)": 45
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 71,
+     "projectiles": null,
+     "extra": {
+      "Duration": 11,
+      "Move Spd": 21,
+      "Damage (% of Max HP)": 47
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 75,
+     "projectiles": null,
+     "extra": {
+      "Duration": 12,
+      "Move Spd": 21,
+      "Damage (% of Max HP)": 48
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 79,
+     "projectiles": null,
+     "extra": {
+      "Duration": 12,
+      "Move Spd": 21,
+      "Damage (% of Max HP)": 49
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 84,
+     "projectiles": null,
+     "extra": {
+      "Duration": 12,
+      "Move Spd": 22,
+      "Damage (% of Max HP)": 50
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 88,
+     "projectiles": null,
+     "extra": {
+      "Duration": 12,
+      "Move Spd": 22,
+      "Damage (% of Max HP)": 51
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 21,
+     "damagePct": null,
+     "mpCost": 92,
+     "projectiles": null,
+     "extra": {
+      "Duration": 12,
+      "Move Spd": 22,
+      "Damage (% of Max HP)": 52
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 22,
+     "damagePct": null,
+     "mpCost": 100,
+     "projectiles": null,
+     "extra": {
+      "Duration": 13,
+      "Move Spd": 22,
+      "Damage (% of Max HP)": 55
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 22,
+     "damagePct": null,
+     "mpCost": 104,
+     "projectiles": null,
+     "extra": {
+      "Duration": 13,
+      "Move Spd": 22,
+      "Damage (% of Max HP)": 58
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 22,
+     "damagePct": null,
+     "mpCost": 108,
+     "projectiles": null,
+     "extra": {
+      "Duration": 13,
+      "Move Spd": 22,
+      "Damage (% of Max HP)": 61
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 22,
+     "damagePct": null,
+     "mpCost": 113,
+     "projectiles": null,
+     "extra": {
+      "Duration": 13,
+      "Move Spd": 23,
+      "Damage (% of Max HP)": 63
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 22,
+     "damagePct": null,
+     "mpCost": 117,
+     "projectiles": null,
+     "extra": {
+      "Duration": 13,
+      "Move Spd": 23,
+      "Damage (% of Max HP)": 66
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 22,
+     "damagePct": null,
+     "mpCost": 121,
+     "projectiles": null,
+     "extra": {
+      "Duration": 14,
+      "Move Spd": 23,
+      "Damage (% of Max HP)": 69
+     }
+    }
+   ],
+   "source": {
+    "title": "Timber Charge",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Timber_Charge",
+    "fetchedAt": "2026-12-02T18:30:33.599Z"
+   }
+  },
+  {
+   "name": "Warp",
+   "group": "Wing",
+   "job": null,
+   "availableTo": "Equipment",
+   "type": "Active",
+   "scalingStat": null,
+   "damageType": null,
+   "element": null,
+   "castType": "Instant",
+   "range": null,
+   "attack": null,
+   "weaponRequired": null,
+   "description": "Warp is an Equipment Active skill.",
+   "books": [],
+   "levels": [],
+   "source": {
+    "title": "Warp",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Warp",
+    "fetchedAt": "2026-12-02T18:30:33.607Z"
+   }
+  },
+  {
+   "name": "Whirlwind",
+   "group": "Job",
+   "job": "Defender",
+   "availableTo": "Defender",
+   "type": "Active",
+   "scalingStat": "VIT",
+   "damageType": "Physical",
+   "element": "Wind",
+   "castType": "Instant",
+   "range": null,
+   "attack": "Melee",
+   "weaponRequired": null,
+   "description": "Whirlwind is a Defender Active skill. It scales with VIT.",
+   "books": [
+    {
+     "book": "Whirlwind I",
+     "tier": "I",
+     "levels": "1-6"
+    },
+    {
+     "book": "Whirlwind II",
+     "tier": "II",
+     "levels": "7-12"
+    },
+    {
+     "book": "Whirlwind III",
+     "tier": "III",
+     "levels": "13-18"
+    },
+    {
+     "book": "Whirlwind IV",
+     "tier": "IV",
+     "levels": "19-24"
+    }
+   ],
+   "levels": [
+    {
+     "level": 1,
+     "tier": "I",
+     "statRequired": 3,
+     "cooldown": 5,
+     "damagePct": 100,
+     "mpCost": 24,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 5,
+      "Threat Bonus": 500
+     }
+    },
+    {
+     "level": 2,
+     "tier": "I",
+     "statRequired": 6,
+     "cooldown": 5,
+     "damagePct": 131,
+     "mpCost": 26,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 5,
+      "Threat Bonus": 512
+     }
+    },
+    {
+     "level": 3,
+     "tier": "I",
+     "statRequired": 9,
+     "cooldown": 5,
+     "damagePct": 162,
+     "mpCost": 29,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 5,
+      "Threat Bonus": 523
+     }
+    },
+    {
+     "level": 4,
+     "tier": "I",
+     "statRequired": 12,
+     "cooldown": 5,
+     "damagePct": 193,
+     "mpCost": 31,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 5,
+      "Threat Bonus": 535
+     }
+    },
+    {
+     "level": 5,
+     "tier": "I",
+     "statRequired": 15,
+     "cooldown": 5,
+     "damagePct": 224,
+     "mpCost": 34,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 5,
+      "Threat Bonus": 546
+     }
+    },
+    {
+     "level": 6,
+     "tier": "I",
+     "statRequired": 18,
+     "cooldown": 5,
+     "damagePct": 255,
+     "mpCost": 36,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 6,
+      "Threat Bonus": 558
+     }
+    },
+    {
+     "level": 7,
+     "tier": "II",
+     "statRequired": 21,
+     "cooldown": 5,
+     "damagePct": 317,
+     "mpCost": 41,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 6,
+      "Threat Bonus": 581
+     }
+    },
+    {
+     "level": 8,
+     "tier": "II",
+     "statRequired": 24,
+     "cooldown": 5,
+     "damagePct": 329,
+     "mpCost": 43,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 6,
+      "Threat Bonus": 592
+     }
+    },
+    {
+     "level": 9,
+     "tier": "II",
+     "statRequired": 27,
+     "cooldown": 5,
+     "damagePct": 341,
+     "mpCost": 45,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 6,
+      "Threat Bonus": 604
+     }
+    },
+    {
+     "level": 10,
+     "tier": "II",
+     "statRequired": 30,
+     "cooldown": 5,
+     "damagePct": 353,
+     "mpCost": 48,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 6,
+      "Threat Bonus": 615
+     }
+    },
+    {
+     "level": 11,
+     "tier": "II",
+     "statRequired": 33,
+     "cooldown": 5,
+     "damagePct": 486,
+     "mpCost": 50,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 6,
+      "Threat Bonus": 627
+     }
+    },
+    {
+     "level": 12,
+     "tier": "II",
+     "statRequired": 36,
+     "cooldown": 5,
+     "damagePct": 523,
+     "mpCost": 53,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 6,
+      "Threat Bonus": 638
+     }
+    },
+    {
+     "level": 13,
+     "tier": "III",
+     "statRequired": 39,
+     "cooldown": 5,
+     "damagePct": 597,
+     "mpCost": 57,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 7,
+      "Threat Bonus": 662
+     }
+    },
+    {
+     "level": 14,
+     "tier": "III",
+     "statRequired": 42,
+     "cooldown": 5,
+     "damagePct": 634,
+     "mpCost": 60,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 7,
+      "Threat Bonus": 673
+     }
+    },
+    {
+     "level": 15,
+     "tier": "III",
+     "statRequired": 45,
+     "cooldown": 5,
+     "damagePct": 734,
+     "mpCost": 62,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 7,
+      "Threat Bonus": 685
+     }
+    },
+    {
+     "level": 16,
+     "tier": "III",
+     "statRequired": 48,
+     "cooldown": 5,
+     "damagePct": 754,
+     "mpCost": 65,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 7,
+      "Threat Bonus": 696
+     }
+    },
+    {
+     "level": 17,
+     "tier": "III",
+     "statRequired": 51,
+     "cooldown": 5,
+     "damagePct": 774,
+     "mpCost": 67,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 7,
+      "Threat Bonus": 708
+     }
+    },
+    {
+     "level": 18,
+     "tier": "III",
+     "statRequired": 54,
+     "cooldown": 5,
+     "damagePct": 846,
+     "mpCost": 69,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 7,
+      "Threat Bonus": 719
+     }
+    },
+    {
+     "level": 19,
+     "tier": "IV",
+     "statRequired": 57,
+     "cooldown": 5,
+     "damagePct": 1063,
+     "mpCost": 74,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 7,
+      "Threat Bonus": 742
+     }
+    },
+    {
+     "level": 20,
+     "tier": "IV",
+     "statRequired": 60,
+     "cooldown": 5,
+     "damagePct": 1087,
+     "mpCost": 76,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 8,
+      "Threat Bonus": 754
+     }
+    },
+    {
+     "level": 21,
+     "tier": "IV",
+     "statRequired": 63,
+     "cooldown": 5,
+     "damagePct": 1111,
+     "mpCost": 79,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 8,
+      "Threat Bonus": 765
+     }
+    },
+    {
+     "level": 22,
+     "tier": "IV",
+     "statRequired": 66,
+     "cooldown": 5,
+     "damagePct": 1324,
+     "mpCost": 81,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 8,
+      "Threat Bonus": 777
+     }
+    },
+    {
+     "level": 23,
+     "tier": "IV",
+     "statRequired": 69,
+     "cooldown": 5,
+     "damagePct": 1352,
+     "mpCost": 84,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 8,
+      "Threat Bonus": 788
+     }
+    },
+    {
+     "level": 24,
+     "tier": "IV",
+     "statRequired": 72,
+     "cooldown": 5,
+     "damagePct": 1422,
+     "mpCost": 86,
+     "projectiles": null,
+     "extra": {
+      "Taunt": 8,
+      "Threat Bonus": 800
+     }
+    }
+   ],
+   "source": {
+    "title": "Whirlwind",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Whirlwind",
+    "fetchedAt": "2026-12-02T18:30:33.611Z"
+   }
+  }
+ ]
+}

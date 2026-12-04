@@ -1,0 +1,355 @@
+{
+ "meta": {
+  "dataset": "upgrade",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T14:37:39.782Z"
+ },
+ "data": {
+  "source": {
+   "title": "Upgrade",
+   "url": "https://roblox-the-portal.fandom.com/wiki/Upgrade",
+   "fetchedAt": "2026-12-02T14:37:39.716Z"
+  },
+  "tables": [
+   {
+    "heading": "Upgrade Table",
+    "headers": [
+     "Level",
+     "Stat multiplier",
+     "Stones needed",
+     "Solite success",
+     "Lumite success",
+     "Aurorite success",
+     "Bonus slot",
+     "Risk on failure"
+    ],
+    "rows": [
+     {
+      "Level": "1",
+      "Stat multiplier": "x1.1",
+      "Stones needed": "1",
+      "Solite success": "100%",
+      "Lumite success": "100%",
+      "Aurorite success": "100%",
+      "Bonus slot": "-",
+      "Risk on failure": "safe"
+     },
+     {
+      "Level": "2",
+      "Stat multiplier": "x1.2",
+      "Stones needed": "2",
+      "Solite success": "95%",
+      "Lumite success": "100%",
+      "Aurorite success": "100%",
+      "Bonus slot": "-",
+      "Risk on failure": "safe"
+     },
+     {
+      "Level": "3",
+      "Stat multiplier": "x1.3",
+      "Stones needed": "3",
+      "Solite success": "85%",
+      "Lumite success": "95%",
+      "Aurorite success": "100%",
+      "Bonus slot": "-",
+      "Risk on failure": "safe"
+     },
+     {
+      "Level": "4",
+      "Stat multiplier": "x1.4",
+      "Stones needed": "4",
+      "Solite success": "75%",
+      "Lumite success": "85%",
+      "Aurorite success": "95%",
+      "Bonus slot": "-",
+      "Risk on failure": "safe"
+     },
+     {
+      "Level": "5",
+      "Stat multiplier": "x1.5",
+      "Stones needed": "5",
+      "Solite success": "60%",
+      "Lumite success": "75%",
+      "Aurorite success": "85%",
+      "Bonus slot": "yes",
+      "Risk on failure": "safe"
+     },
+     {
+      "Level": "6",
+      "Stat multiplier": "x1.6",
+      "Stones needed": "6",
+      "Solite success": "40%",
+      "Lumite success": "55%",
+      "Aurorite success": "70%",
+      "Bonus slot": "-",
+      "Risk on failure": "safe"
+     },
+     {
+      "Level": "7",
+      "Stat multiplier": "x1.7",
+      "Stones needed": "7",
+      "Solite success": "30%",
+      "Lumite success": "45%",
+      "Aurorite success": "60%",
+      "Bonus slot": "-",
+      "Risk on failure": "can drop a level"
+     },
+     {
+      "Level": "8",
+      "Stat multiplier": "x1.8",
+      "Stones needed": "8",
+      "Solite success": "20%",
+      "Lumite success": "35%",
+      "Aurorite success": "50%",
+      "Bonus slot": "-",
+      "Risk on failure": "can drop a level"
+     },
+     {
+      "Level": "9",
+      "Stat multiplier": "x1.9",
+      "Stones needed": "9",
+      "Solite success": "12%",
+      "Lumite success": "25%",
+      "Aurorite success": "40%",
+      "Bonus slot": "-",
+      "Risk on failure": "can break"
+     },
+     {
+      "Level": "10",
+      "Stat multiplier": "x2",
+      "Stones needed": "10",
+      "Solite success": "5%",
+      "Lumite success": "15%",
+      "Aurorite success": "30%",
+      "Bonus slot": "yes",
+      "Risk on failure": "can break"
+     }
+    ]
+   },
+   {
+    "heading": "Failure",
+    "headers": [
+     "Field",
+     "Value"
+    ],
+    "rows": [
+     {
+      "Field": "Lowest item level that can drop a level on a failed attempt",
+      "Value": "6 (the attempt for +7)"
+     },
+     {
+      "Field": "Levels lost",
+      "Value": "1"
+     },
+     {
+      "Field": "Spirit stones lost on a downgrade",
+      "Value": "None. A downgrade never takes an item below level 5, so every bonus slot it has earned stays, stones included"
+     },
+     {
+      "Field": "Downgrade chance with Solite",
+      "Value": "70%"
+     },
+     {
+      "Field": "Downgrade chance with Lumite",
+      "Value": "60%"
+     },
+     {
+      "Field": "Downgrade chance with Aurorite",
+      "Value": "50%"
+     }
+    ]
+   },
+   {
+    "heading": "Base Tria Cost by Tier",
+    "headers": [
+     "Tier",
+     "Base cost"
+    ],
+    "rows": [
+     {
+      "Tier": "T0",
+      "Base cost": "520"
+     },
+     {
+      "Tier": "T1",
+      "Base cost": "1,040"
+     },
+     {
+      "Tier": "T2",
+      "Base cost": "3,915"
+     },
+     {
+      "Tier": "T3",
+      "Base cost": "9,785"
+     },
+     {
+      "Tier": "T4",
+      "Base cost": "20,000"
+     }
+    ]
+   },
+   {
+    "heading": "Spirit Stone Slots",
+    "headers": [
+     "Slots at drop or craft",
+     "Chance"
+    ],
+    "rows": [
+     {
+      "Slots at drop or craft": "2",
+      "Chance": "1%"
+     },
+     {
+      "Slots at drop or craft": "1",
+      "Chance": "10%"
+     },
+     {
+      "Slots at drop or craft": "0",
+      "Chance": "the rest of the time"
+     }
+    ]
+   }
+  ],
+  "levels": [
+   {
+    "level": 1,
+    "multiplier": 1.1,
+    "stones": 1,
+    "successBySolite": 100,
+    "successByLumite": 100,
+    "successByAurorite": 100,
+    "bonusSlot": false,
+    "risk": "safe"
+   },
+   {
+    "level": 2,
+    "multiplier": 1.2,
+    "stones": 2,
+    "successBySolite": 95,
+    "successByLumite": 100,
+    "successByAurorite": 100,
+    "bonusSlot": false,
+    "risk": "safe"
+   },
+   {
+    "level": 3,
+    "multiplier": 1.3,
+    "stones": 3,
+    "successBySolite": 85,
+    "successByLumite": 95,
+    "successByAurorite": 100,
+    "bonusSlot": false,
+    "risk": "safe"
+   },
+   {
+    "level": 4,
+    "multiplier": 1.4,
+    "stones": 4,
+    "successBySolite": 75,
+    "successByLumite": 85,
+    "successByAurorite": 95,
+    "bonusSlot": false,
+    "risk": "safe"
+   },
+   {
+    "level": 5,
+    "multiplier": 1.5,
+    "stones": 5,
+    "successBySolite": 60,
+    "successByLumite": 75,
+    "successByAurorite": 85,
+    "bonusSlot": true,
+    "risk": "safe"
+   },
+   {
+    "level": 6,
+    "multiplier": 1.6,
+    "stones": 6,
+    "successBySolite": 40,
+    "successByLumite": 55,
+    "successByAurorite": 70,
+    "bonusSlot": false,
+    "risk": "safe"
+   },
+   {
+    "level": 7,
+    "multiplier": 1.7,
+    "stones": 7,
+    "successBySolite": 30,
+    "successByLumite": 45,
+    "successByAurorite": 60,
+    "bonusSlot": false,
+    "risk": "can drop a level"
+   },
+   {
+    "level": 8,
+    "multiplier": 1.8,
+    "stones": 8,
+    "successBySolite": 20,
+    "successByLumite": 35,
+    "successByAurorite": 50,
+    "bonusSlot": false,
+    "risk": "can drop a level"
+   },
+   {
+    "level": 9,
+    "multiplier": 1.9,
+    "stones": 9,
+    "successBySolite": 12,
+    "successByLumite": 25,
+    "successByAurorite": 40,
+    "bonusSlot": false,
+    "risk": "can break"
+   },
+   {
+    "level": 10,
+    "multiplier": 2,
+    "stones": 10,
+    "successBySolite": 5,
+    "successByLumite": 15,
+    "successByAurorite": 30,
+    "bonusSlot": true,
+    "risk": "can break"
+   }
+  ],
+  "tierBaseCost": {
+   "T0": 520,
+   "T1": 1040,
+   "T2": 3915,
+   "T3": 9785,
+   "T4": 20000
+  },
+  "downChance": {
+   "Solite": 70,
+   "Lumite": 60,
+   "Aurorite": 50
+  },
+  "notMultiplied": [
+   "Atk Spd",
+   "Cast Spd",
+   "Crop Speed",
+   "EXP Bonus",
+   "Mineral Chance",
+   "Mining Speed",
+   "Move Spd",
+   "P.Block",
+   "Process Speed",
+   "Produce Speed"
+  ],
+  "stoneSlotChance": [
+   {
+    "slots": 2,
+    "pct": 1
+   },
+   {
+    "slots": 1,
+    "pct": 10
+   },
+   {
+    "slots": 0,
+    "pct": 89
+   }
+  ]
+ }
+}

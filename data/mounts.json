@@ -1,0 +1,376 @@
+{
+ "meta": {
+  "dataset": "mounts",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:39:46.122Z",
+  "count": 15
+ },
+ "items": [
+  {
+   "name": "Barkbiscuit",
+   "rarity": "Common",
+   "tier": "T1",
+   "mountType": null,
+   "moveSpeed": 32,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+32"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Premium Shop",
+     "details": "Bought for 45 Lumen in the Premium Shop, under the Creature section of the Shop tab."
+    }
+   ],
+   "source": {
+    "title": "Barkbiscuit",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Barkbiscuit",
+    "fetchedAt": "2026-12-02T13:39:37.990Z"
+   }
+  },
+  {
+   "name": "Blackbean",
+   "rarity": "Rare",
+   "tier": "T3",
+   "mountType": null,
+   "moveSpeed": 40,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+40"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Hogan, and each restock has a 1 in 8 chance to bring 1, in Autumn, Winter"
+    }
+   ],
+   "source": {
+    "title": "Blackbean",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blackbean",
+    "fetchedAt": "2026-12-02T13:39:38.545Z"
+   }
+  },
+  {
+   "name": "Blackpepper",
+   "rarity": "Rare",
+   "tier": "T3",
+   "mountType": null,
+   "moveSpeed": 40,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+40"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Premium Shop",
+     "details": "Bought for 180 Lumen in the Premium Shop, under the Creature section of the Shop tab."
+    }
+   ],
+   "source": {
+    "title": "Blackpepper",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blackpepper",
+    "fetchedAt": "2026-12-02T13:39:39.406Z"
+   }
+  },
+  {
+   "name": "Frost Sleigh",
+   "rarity": "Legendary",
+   "tier": "T4",
+   "mountType": "Vehicle",
+   "moveSpeed": 44,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+44"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Container",
+     "details": "Comes out of Twinkle Present."
+    }
+   ],
+   "source": {
+    "title": "Frost Sleigh",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Frost_Sleigh",
+    "fetchedAt": "2026-12-02T13:39:39.411Z"
+   }
+  },
+  {
+   "name": "Junkcycle",
+   "rarity": "Legendary",
+   "tier": "T3",
+   "mountType": "Vehicle",
+   "moveSpeed": 40,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+40"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Premium Shop",
+     "details": "Claimed free in the Premium Shop once you have spent 10,000 Robux in the game, once per account."
+    }
+   ],
+   "source": {
+    "title": "Junkcycle",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Junkcycle",
+    "fetchedAt": "2026-12-02T13:39:39.832Z"
+   }
+  },
+  {
+   "name": "Marshmallowpaw",
+   "rarity": "Epic",
+   "tier": "T4",
+   "mountType": null,
+   "moveSpeed": 44,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+44"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Premium Shop",
+     "details": "Bought for 360 Lumen in the Premium Shop, under the Creature section of the Shop tab."
+    }
+   ],
+   "source": {
+    "title": "Marshmallowpaw",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Marshmallowpaw",
+    "fetchedAt": "2026-12-02T13:39:40.650Z"
+   }
+  },
+  {
+   "name": "Merchant's Cart",
+   "rarity": "Uncommon",
+   "tier": "T2",
+   "mountType": "Cart",
+   "moveSpeed": null,
+   "canFly": null,
+   "stats": [],
+   "sources": [
+    {
+     "source": "Trade",
+     "details": "Traded at Leaf's cart for Moonlit Firefly Jar x100."
+    }
+   ],
+   "source": {
+    "title": "Merchant's Cart",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Merchant's_Cart",
+    "fetchedAt": "2026-12-02T13:39:41.107Z"
+   }
+  },
+  {
+   "name": "Mudbucket",
+   "rarity": "Common",
+   "tier": "T1",
+   "mountType": null,
+   "moveSpeed": 32,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+32"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Hogan, and each restock has a 1 in 2 chance to bring 1, all year"
+    }
+   ],
+   "source": {
+    "title": "Mudbucket",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mudbucket",
+    "fetchedAt": "2026-12-02T13:39:41.627Z"
+   }
+  },
+  {
+   "name": "Peddler's Barrow",
+   "rarity": "Common",
+   "tier": "T1",
+   "mountType": "Cart",
+   "moveSpeed": null,
+   "canFly": null,
+   "stats": [],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Crafting Bench"
+    }
+   ],
+   "source": {
+    "title": "Peddler's Barrow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Peddler's_Barrow",
+    "fetchedAt": "2026-12-02T13:39:42.435Z"
+   }
+  },
+  {
+   "name": "Plum Thunder",
+   "rarity": "Legendary",
+   "tier": "T4",
+   "mountType": null,
+   "moveSpeed": 44,
+   "canFly": true,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+44"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Premium Shop",
+     "details": "Claimed free in the Premium Shop once you have spent 250,000 Robux in the game, once per account."
+    }
+   ],
+   "source": {
+    "title": "Plum Thunder",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Plum_Thunder",
+    "fetchedAt": "2026-12-02T13:39:43.255Z"
+   }
+  },
+  {
+   "name": "Rattletrap",
+   "rarity": "Legendary",
+   "tier": "T2",
+   "mountType": "Vehicle",
+   "moveSpeed": 36,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+36"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Premium Shop",
+     "details": "Claimed free in the Premium Shop once you have spent 75,000 Robux in the game, once per account."
+    }
+   ],
+   "source": {
+    "title": "Rattletrap",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Rattletrap",
+    "fetchedAt": "2026-12-02T13:39:43.694Z"
+   }
+  },
+  {
+   "name": "Silverspoon",
+   "rarity": "Uncommon",
+   "tier": "T2",
+   "mountType": null,
+   "moveSpeed": 36,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+36"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Premium Shop",
+     "details": "Bought for 90 Lumen in the Premium Shop, under the Creature section of the Shop tab."
+    }
+   ],
+   "source": {
+    "title": "Silverspoon",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Silverspoon",
+    "fetchedAt": "2026-12-02T13:39:44.330Z"
+   }
+  },
+  {
+   "name": "Smokehoof",
+   "rarity": "Uncommon",
+   "tier": "T2",
+   "mountType": null,
+   "moveSpeed": 36,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+36"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Hogan, and each restock has a 1 in 4 chance to bring 1, in Summer, Autumn, Winter"
+    }
+   ],
+   "source": {
+    "title": "Smokehoof",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smokehoof",
+    "fetchedAt": "2026-12-02T13:39:44.911Z"
+   }
+  },
+  {
+   "name": "Snowloaf",
+   "rarity": "Epic",
+   "tier": "T4",
+   "mountType": null,
+   "moveSpeed": 44,
+   "canFly": null,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+44"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Hogan, and each restock has a 1 in 16 chance to bring 1, in Winter"
+    }
+   ],
+   "source": {
+    "title": "Snowloaf",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Snowloaf",
+    "fetchedAt": "2026-12-02T13:39:45.466Z"
+   }
+  },
+  {
+   "name": "Witch Broom",
+   "rarity": "Uncommon",
+   "tier": "T2",
+   "mountType": null,
+   "moveSpeed": 36,
+   "canFly": true,
+   "stats": [
+    {
+     "Stat": "Move Speed",
+     "Value": "+36"
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Mad Sage once you finish the quest The Third Stone"
+    }
+   ],
+   "source": {
+    "title": "Witch Broom",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Witch_Broom",
+    "fetchedAt": "2026-12-02T13:39:46.118Z"
+   }
+  }
+ ]
+}

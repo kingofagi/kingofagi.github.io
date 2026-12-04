@@ -1,0 +1,37 @@
+{
+  "name": "theportal-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "เครื่องมือแฟนเกม The Portal (Roblox) — ข้อมูลจาก roblox-the-portal.fandom.com (CC-BY-SA)",
+  "scripts": {
+    "scrape": "tsx scripts/scrape/run.ts",
+    "scrape:one": "tsx scripts/scrape/run.ts --only",
+    "check:rules": "tsx scripts/scrape/check-rules.ts",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "python -m http.server 3000 -d out"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "cheerio": "^1.2.0",
+    "lz-string": "^1.5.0",
+    "postcss": "^8.5.34",
+    "tailwindcss": "^4.3.5",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2",
+    "zod": "^4.6.7"
+  },
+  "dependencies": {
+    "next": "^15.5.29",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zustand": "^5.1.0"
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+.cache/
+.next/
+coverage/
+*.log
+.env*
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# รูปไอเทมที่โหลดจากวิกิ — ไม่เก็บใน repo (ใช้ลิงก์รูปจากวิกิแทน)
+portal-item-pack/

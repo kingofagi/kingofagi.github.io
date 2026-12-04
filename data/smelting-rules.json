@@ -1,0 +1,278 @@
+{
+ "meta": {
+  "dataset": "smelting-rules",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T18:30:33.260Z"
+ },
+ "data": {
+  "source": {
+   "title": "Smelting",
+   "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+   "fetchedAt": "2026-12-02T18:30:33.242Z"
+  },
+  "tables": [
+   {
+    "heading": "How It Works",
+    "headers": [
+     "Field",
+     "Value"
+    ],
+    "rows": [
+     {
+      "Field": "Crucibles per Smelter",
+      "Value": "8"
+     },
+     {
+      "Field": "What a crucible needs",
+      "Value": "A Crucible installed in it, then one recipe"
+     },
+     {
+      "Field": "Fuel tank",
+      "Value": "Holds 5 hours of burning"
+     },
+     {
+      "Field": "Without a working Blower",
+      "Value": "Every recipe takes 2x as long"
+     }
+    ]
+   },
+   {
+    "heading": "How It Works",
+    "headers": [
+     "Fuel",
+     "Burn time per item",
+     "How to get it"
+    ],
+    "rows": [
+     {
+      "Fuel": "Charcoal",
+      "Burn time per item": "1 hour",
+      "How to get it": "Dropped by monsters, see its page for which ones"
+     },
+     {
+      "Fuel": "Mossy Log",
+      "Burn time per item": "15 minutes",
+      "How to get it": "Dropped by monsters, see its page for which ones"
+     },
+     {
+      "Fuel": "Colorful Log",
+      "Burn time per item": "3 minutes",
+      "How to get it": "Chop an enchanted tree with Axe equipped. Enchanted trees are the colorful ones, one tier above the plain trees that give Wood, and each log takes 5 swings"
+     },
+     {
+      "Fuel": "Wood",
+      "Burn time per item": "1 minute",
+      "How to get it": "Chop any plain tree in the world with Axe equipped, and each log takes 3 swings"
+     }
+    ]
+   },
+   {
+    "heading": "Recipes (29)",
+    "headers": [
+     "Result",
+     "Materials",
+     "Makes",
+     "Time"
+    ],
+    "rows": [
+     {
+      "Result": "Iron Ingot",
+      "Materials": "Rusty Gear x6",
+      "Makes": "1",
+      "Time": "1 hour"
+     },
+     {
+      "Result": "Iron Ingot",
+      "Materials": "Scrap Metal x12",
+      "Makes": "1",
+      "Time": "1 hour"
+     },
+     {
+      "Result": "Quicklime",
+      "Materials": "Limestone x4",
+      "Makes": "1",
+      "Time": "1 hour"
+     },
+     {
+      "Result": "Silver Lead Bullion",
+      "Materials": "Galena x2",
+      "Makes": "1",
+      "Time": "1 hour"
+     },
+     {
+      "Result": "Gold Ingot",
+      "Materials": "Gold Veined Quartz x4",
+      "Makes": "1",
+      "Time": "2 hours"
+     },
+     {
+      "Result": "Resin Varnish",
+      "Materials": "Memory Sap x2",
+      "Makes": "1",
+      "Time": "2 hours"
+     },
+     {
+      "Result": "Silver Ingot",
+      "Materials": "Silver Lead Bullion x1 · Quicklime x1",
+      "Makes": "1",
+      "Time": "2 hours"
+     },
+     {
+      "Result": "Steel Ingot",
+      "Materials": "Iron Ingot x2",
+      "Makes": "1",
+      "Time": "2 hours"
+     },
+     {
+      "Result": "Sunrune Chip",
+      "Materials": "Sunrune Stone x8",
+      "Makes": "1",
+      "Time": "2 hours"
+     },
+     {
+      "Result": "Tidal Chip",
+      "Materials": "Tidal Stone x8",
+      "Makes": "1",
+      "Time": "2 hours"
+     },
+     {
+      "Result": "Warblood Chip",
+      "Materials": "Warblood Stone x8",
+      "Makes": "1",
+      "Time": "2 hours"
+     },
+     {
+      "Result": "Wraith Chip",
+      "Materials": "Wraith Stone x8",
+      "Makes": "1",
+      "Time": "2 hours"
+     },
+     {
+      "Result": "Amber Lacquer",
+      "Materials": "Resin Varnish x2 · Fossilized Amber x2",
+      "Makes": "2",
+      "Time": "4 hours"
+     },
+     {
+      "Result": "Electrum",
+      "Materials": "Gold Ingot x1 · Silver Ingot x1",
+      "Makes": "1",
+      "Time": "4 hours"
+     },
+     {
+      "Result": "Folded Steel",
+      "Materials": "Steel Ingot x2 · Iron Ingot x2",
+      "Makes": "1",
+      "Time": "4 hours"
+     },
+     {
+      "Result": "Lily Essence",
+      "Materials": "Hematite x4 · Mystic Essence x8 · Gold Veined Quartz x1",
+      "Makes": "1",
+      "Time": "4 hours"
+     },
+     {
+      "Result": "Sunrune Gem",
+      "Materials": "Sunrune Chip x2 · Sunrune Core x4",
+      "Makes": "1",
+      "Time": "4 hours"
+     },
+     {
+      "Result": "Tidal Gem",
+      "Materials": "Tidal Chip x2 · Tidal Core x4",
+      "Makes": "1",
+      "Time": "4 hours"
+     },
+     {
+      "Result": "Vanadinite",
+      "Materials": "Hematite x4 · Glowing Moss x8 · Gold Veined Quartz x1",
+      "Makes": "1",
+      "Time": "4 hours"
+     },
+     {
+      "Result": "Warblood Gem",
+      "Materials": "Warblood Chip x2 · Warblood Core x4",
+      "Makes": "1",
+      "Time": "4 hours"
+     },
+     {
+      "Result": "Wraith Gem",
+      "Materials": "Wraith Chip x2 · Wraith Core x4",
+      "Makes": "1",
+      "Time": "4 hours"
+     },
+     {
+      "Result": "Arcane Electrum",
+      "Materials": "Electrum x1 · Lily Essence x1",
+      "Makes": "1",
+      "Time": "8 hours"
+     },
+     {
+      "Result": "Damascus Steel",
+      "Materials": "Folded Steel x2 · Vanadinite x2",
+      "Makes": "1",
+      "Time": "8 hours"
+     },
+     {
+      "Result": "Lacquered Mail",
+      "Materials": "Amber Lacquer x2 · Lily Essence x2",
+      "Makes": "1",
+      "Time": "8 hours"
+     },
+     {
+      "Result": "Sunrune Heart",
+      "Materials": "Sunrune Gem x2 · Sunrune Crystal x2",
+      "Makes": "1",
+      "Time": "8 hours"
+     },
+     {
+      "Result": "Tempered Plate",
+      "Materials": "Folded Steel x2 · Vanadinite x2",
+      "Makes": "1",
+      "Time": "8 hours"
+     },
+     {
+      "Result": "Tidal Heart",
+      "Materials": "Tidal Gem x2 · Tidal Crystal x2",
+      "Makes": "1",
+      "Time": "8 hours"
+     },
+     {
+      "Result": "Warblood Heart",
+      "Materials": "Warblood Gem x2 · Warblood Crystal x2",
+      "Makes": "1",
+      "Time": "8 hours"
+     },
+     {
+      "Result": "Wraith Heart",
+      "Materials": "Wraith Gem x2 · Wraith Crystal x2",
+      "Makes": "1",
+      "Time": "8 hours"
+     }
+    ]
+   }
+  ],
+  "crucibles": 8,
+  "fuelTankHours": 5,
+  "noBlowerMult": 2,
+  "fuels": [
+   {
+    "name": "Charcoal",
+    "burnHours": 1
+   },
+   {
+    "name": "Mossy Log",
+    "burnHours": 0.25
+   },
+   {
+    "name": "Colorful Log",
+    "burnHours": 0.05
+   },
+   {
+    "name": "Wood",
+    "burnHours": 0.016666666666666666
+   }
+  ]
+ }
+}

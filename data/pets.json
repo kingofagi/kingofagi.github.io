@@ -1,0 +1,5161 @@
+{
+ "meta": {
+  "dataset": "pets",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:39:36.671Z",
+  "count": 20
+ },
+ "items": [
+  {
+   "name": "Bandit Chick",
+   "rarity": "Epic",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    }
+   ],
+   "bonusStat": "Crit Rate",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 1.84,
+     "text": "+1.84"
+    },
+    {
+     "level": 2,
+     "value": 2,
+     "text": "+2"
+    },
+    {
+     "level": 3,
+     "value": 2.17,
+     "text": "+2.17"
+    },
+    {
+     "level": 4,
+     "value": 2.34,
+     "text": "+2.34"
+    },
+    {
+     "level": 5,
+     "value": 2.51,
+     "text": "+2.51"
+    },
+    {
+     "level": 6,
+     "value": 2.67,
+     "text": "+2.67"
+    },
+    {
+     "level": 7,
+     "value": 2.84,
+     "text": "+2.84"
+    },
+    {
+     "level": 8,
+     "value": 3.01,
+     "text": "+3.01"
+    },
+    {
+     "level": 9,
+     "value": 3.17,
+     "text": "+3.17"
+    },
+    {
+     "level": 10,
+     "value": 3.34,
+     "text": "+3.34"
+    },
+    {
+     "level": 11,
+     "value": 3.51,
+     "text": "+3.51"
+    },
+    {
+     "level": 12,
+     "value": 3.67,
+     "text": "+3.67"
+    },
+    {
+     "level": 13,
+     "value": 3.84,
+     "text": "+3.84"
+    },
+    {
+     "level": 14,
+     "value": 4.01,
+     "text": "+4.01"
+    },
+    {
+     "level": 15,
+     "value": 4.18,
+     "text": "+4.18"
+    },
+    {
+     "level": 16,
+     "value": 4.34,
+     "text": "+4.34"
+    },
+    {
+     "level": 17,
+     "value": 4.51,
+     "text": "+4.51"
+    },
+    {
+     "level": 18,
+     "value": 4.68,
+     "text": "+4.68"
+    },
+    {
+     "level": 19,
+     "value": 4.84,
+     "text": "+4.84"
+    },
+    {
+     "level": 20,
+     "value": 5.01,
+     "text": "+5.01"
+    }
+   ],
+   "farmSkill": {
+    "name": "Fruit Heist",
+    "info": {},
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "30"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "28.95"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "27.89"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "26.84"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "25.79"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "24.74"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "23.68"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "22.63"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "21.58"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "20.53"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "19.47"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "18.42"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "17.37"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "16.32"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "15.26"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "14.21"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "13.16"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "12.11"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "11.05"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "10"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Chicken at the Magic Jar, 1.0% chance (rare outcome). Costs 1× Living Bark and 1,000 Tria, takes 1 hour."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Bandit Chick",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bandit_Chick",
+    "fetchedAt": "2026-12-02T13:39:24.989Z"
+   }
+  },
+  {
+   "name": "Biker Cow",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    }
+   ],
+   "bonusStat": "Move Speed",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 1.46,
+     "text": "+1.46"
+    },
+    {
+     "level": 2,
+     "value": 1.6,
+     "text": "+1.6"
+    },
+    {
+     "level": 3,
+     "value": 1.73,
+     "text": "+1.73"
+    },
+    {
+     "level": 4,
+     "value": 1.86,
+     "text": "+1.86"
+    },
+    {
+     "level": 5,
+     "value": 2,
+     "text": "+2"
+    },
+    {
+     "level": 6,
+     "value": 2.13,
+     "text": "+2.13"
+    },
+    {
+     "level": 7,
+     "value": 2.26,
+     "text": "+2.26"
+    },
+    {
+     "level": 8,
+     "value": 2.39,
+     "text": "+2.39"
+    },
+    {
+     "level": 9,
+     "value": 2.53,
+     "text": "+2.53"
+    },
+    {
+     "level": 10,
+     "value": 2.66,
+     "text": "+2.66"
+    },
+    {
+     "level": 11,
+     "value": 2.79,
+     "text": "+2.79"
+    },
+    {
+     "level": 12,
+     "value": 2.93,
+     "text": "+2.93"
+    },
+    {
+     "level": 13,
+     "value": 3.06,
+     "text": "+3.06"
+    },
+    {
+     "level": 14,
+     "value": 3.19,
+     "text": "+3.19"
+    },
+    {
+     "level": 15,
+     "value": 3.33,
+     "text": "+3.33"
+    },
+    {
+     "level": 16,
+     "value": 3.46,
+     "text": "+3.46"
+    },
+    {
+     "level": 17,
+     "value": 3.59,
+     "text": "+3.59"
+    },
+    {
+     "level": 18,
+     "value": 3.72,
+     "text": "+3.72"
+    },
+    {
+     "level": 19,
+     "value": 3.86,
+     "text": "+3.86"
+    },
+    {
+     "level": 20,
+     "value": 3.99,
+     "text": "+3.99"
+    }
+   ],
+   "farmSkill": {
+    "name": "Crew Rev",
+    "info": {},
+    "table": [
+     {
+      "Pet Level": "1",
+      "EXP per second to your other farm pets": "0.25"
+     },
+     {
+      "Pet Level": "2",
+      "EXP per second to your other farm pets": "0.5"
+     },
+     {
+      "Pet Level": "3",
+      "EXP per second to your other farm pets": "0.75"
+     },
+     {
+      "Pet Level": "4",
+      "EXP per second to your other farm pets": "1"
+     },
+     {
+      "Pet Level": "5",
+      "EXP per second to your other farm pets": "1.25"
+     },
+     {
+      "Pet Level": "6",
+      "EXP per second to your other farm pets": "1.5"
+     },
+     {
+      "Pet Level": "7",
+      "EXP per second to your other farm pets": "1.75"
+     },
+     {
+      "Pet Level": "8",
+      "EXP per second to your other farm pets": "2"
+     },
+     {
+      "Pet Level": "9",
+      "EXP per second to your other farm pets": "2.25"
+     },
+     {
+      "Pet Level": "10",
+      "EXP per second to your other farm pets": "2.5"
+     },
+     {
+      "Pet Level": "11",
+      "EXP per second to your other farm pets": "2.75"
+     },
+     {
+      "Pet Level": "12",
+      "EXP per second to your other farm pets": "3"
+     },
+     {
+      "Pet Level": "13",
+      "EXP per second to your other farm pets": "3.25"
+     },
+     {
+      "Pet Level": "14",
+      "EXP per second to your other farm pets": "3.5"
+     },
+     {
+      "Pet Level": "15",
+      "EXP per second to your other farm pets": "3.75"
+     },
+     {
+      "Pet Level": "16",
+      "EXP per second to your other farm pets": "4"
+     },
+     {
+      "Pet Level": "17",
+      "EXP per second to your other farm pets": "4.25"
+     },
+     {
+      "Pet Level": "18",
+      "EXP per second to your other farm pets": "4.5"
+     },
+     {
+      "Pet Level": "19",
+      "EXP per second to your other farm pets": "4.75"
+     },
+     {
+      "Pet Level": "20",
+      "EXP per second to your other farm pets": "5"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Cow at the Magic Jar, 49.5% chance. Costs 3× Living Bark and 10,000 Tria, takes 6 hours."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Biker Cow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Biker_Cow",
+    "fetchedAt": "2026-12-02T13:39:25.480Z"
+   }
+  },
+  {
+   "name": "Chef Piggy",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "11",
+     "Level 20": "30"
+    }
+   ],
+   "bonusStat": "HP Regen",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 5.5,
+     "text": "+5.5"
+    },
+    {
+     "level": 2,
+     "value": 6,
+     "text": "+6"
+    },
+    {
+     "level": 3,
+     "value": 6.5,
+     "text": "+6.5"
+    },
+    {
+     "level": 4,
+     "value": 7,
+     "text": "+7"
+    },
+    {
+     "level": 5,
+     "value": 7.5,
+     "text": "+7.5"
+    },
+    {
+     "level": 6,
+     "value": 8,
+     "text": "+8"
+    },
+    {
+     "level": 7,
+     "value": 8.5,
+     "text": "+8.5"
+    },
+    {
+     "level": 8,
+     "value": 9,
+     "text": "+9"
+    },
+    {
+     "level": 9,
+     "value": 9.5,
+     "text": "+9.5"
+    },
+    {
+     "level": 10,
+     "value": 10,
+     "text": "+10"
+    },
+    {
+     "level": 11,
+     "value": 10.5,
+     "text": "+10.5"
+    },
+    {
+     "level": 12,
+     "value": 11,
+     "text": "+11"
+    },
+    {
+     "level": 13,
+     "value": 11.5,
+     "text": "+11.5"
+    },
+    {
+     "level": 14,
+     "value": 12,
+     "text": "+12"
+    },
+    {
+     "level": 15,
+     "value": 12.5,
+     "text": "+12.5"
+    },
+    {
+     "level": 16,
+     "value": 13,
+     "text": "+13"
+    },
+    {
+     "level": 17,
+     "value": 13.5,
+     "text": "+13.5"
+    },
+    {
+     "level": 18,
+     "value": 14,
+     "text": "+14"
+    },
+    {
+     "level": 19,
+     "value": 14.5,
+     "text": "+14.5"
+    },
+    {
+     "level": 20,
+     "value": 15,
+     "text": "+15"
+    }
+   ],
+   "farmSkill": {
+    "name": "Kitchen Bustle",
+    "info": {},
+    "table": [
+     {
+      "Pet Level": "1",
+      "Machine speed bonus": "30%"
+     },
+     {
+      "Pet Level": "2",
+      "Machine speed bonus": "31.11%"
+     },
+     {
+      "Pet Level": "3",
+      "Machine speed bonus": "32.21%"
+     },
+     {
+      "Pet Level": "4",
+      "Machine speed bonus": "33.32%"
+     },
+     {
+      "Pet Level": "5",
+      "Machine speed bonus": "34.42%"
+     },
+     {
+      "Pet Level": "6",
+      "Machine speed bonus": "35.53%"
+     },
+     {
+      "Pet Level": "7",
+      "Machine speed bonus": "36.63%"
+     },
+     {
+      "Pet Level": "8",
+      "Machine speed bonus": "37.74%"
+     },
+     {
+      "Pet Level": "9",
+      "Machine speed bonus": "38.84%"
+     },
+     {
+      "Pet Level": "10",
+      "Machine speed bonus": "39.95%"
+     },
+     {
+      "Pet Level": "11",
+      "Machine speed bonus": "41.05%"
+     },
+     {
+      "Pet Level": "12",
+      "Machine speed bonus": "42.16%"
+     },
+     {
+      "Pet Level": "13",
+      "Machine speed bonus": "43.26%"
+     },
+     {
+      "Pet Level": "14",
+      "Machine speed bonus": "44.37%"
+     },
+     {
+      "Pet Level": "15",
+      "Machine speed bonus": "45.47%"
+     },
+     {
+      "Pet Level": "16",
+      "Machine speed bonus": "46.58%"
+     },
+     {
+      "Pet Level": "17",
+      "Machine speed bonus": "47.68%"
+     },
+     {
+      "Pet Level": "18",
+      "Machine speed bonus": "48.79%"
+     },
+     {
+      "Pet Level": "19",
+      "Machine speed bonus": "49.89%"
+     },
+     {
+      "Pet Level": "20",
+      "Machine speed bonus": "51%"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Pig at the Magic Jar, 49.5% chance. Costs 2× Living Bark and 6,000 Tria, takes 4 hours."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Chef Piggy",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Chef_Piggy",
+    "fetchedAt": "2026-12-02T13:39:26.205Z"
+   }
+  },
+  {
+   "name": "Clawdiator",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1.5x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "13.2",
+     "Level 20": "36"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "25.3",
+     "Level 20": "69"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    }
+   ],
+   "bonusStat": "Damage Bonus",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 3.67,
+     "text": "+3.67%"
+    },
+    {
+     "level": 2,
+     "value": 4,
+     "text": "+4%"
+    },
+    {
+     "level": 3,
+     "value": 4.33,
+     "text": "+4.33%"
+    },
+    {
+     "level": 4,
+     "value": 4.67,
+     "text": "+4.67%"
+    },
+    {
+     "level": 5,
+     "value": 5,
+     "text": "+5%"
+    },
+    {
+     "level": 6,
+     "value": 5.33,
+     "text": "+5.33%"
+    },
+    {
+     "level": 7,
+     "value": 5.67,
+     "text": "+5.67%"
+    },
+    {
+     "level": 8,
+     "value": 6,
+     "text": "+6%"
+    },
+    {
+     "level": 9,
+     "value": 6.33,
+     "text": "+6.33%"
+    },
+    {
+     "level": 10,
+     "value": 6.67,
+     "text": "+6.67%"
+    },
+    {
+     "level": 11,
+     "value": 7,
+     "text": "+7%"
+    },
+    {
+     "level": 12,
+     "value": 7.33,
+     "text": "+7.33%"
+    },
+    {
+     "level": 13,
+     "value": 7.67,
+     "text": "+7.67%"
+    },
+    {
+     "level": 14,
+     "value": 8,
+     "text": "+8%"
+    },
+    {
+     "level": 15,
+     "value": 8.33,
+     "text": "+8.33%"
+    },
+    {
+     "level": 16,
+     "value": 8.67,
+     "text": "+8.67%"
+    },
+    {
+     "level": 17,
+     "value": 9,
+     "text": "+9%"
+    },
+    {
+     "level": 18,
+     "value": 9.33,
+     "text": "+9.33%"
+    },
+    {
+     "level": 19,
+     "value": 9.67,
+     "text": "+9.67%"
+    },
+    {
+     "level": 20,
+     "value": 10,
+     "text": "+10%"
+    }
+   ],
+   "farmSkill": {
+    "name": "Standing Guard",
+    "info": {
+     "Guards plot": "Blocks crop theft"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "90",
+      "Trough refilled": "7.5%"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "88.42",
+      "Trough refilled": "7.63%"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "86.84",
+      "Trough refilled": "7.76%"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "85.26",
+      "Trough refilled": "7.89%"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "83.68",
+      "Trough refilled": "8.03%"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "82.11",
+      "Trough refilled": "8.16%"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "80.53",
+      "Trough refilled": "8.29%"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "78.95",
+      "Trough refilled": "8.42%"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "77.37",
+      "Trough refilled": "8.55%"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "75.79",
+      "Trough refilled": "8.68%"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "74.21",
+      "Trough refilled": "8.82%"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "72.63",
+      "Trough refilled": "8.95%"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "71.05",
+      "Trough refilled": "9.08%"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "69.47",
+      "Trough refilled": "9.21%"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "67.89",
+      "Trough refilled": "9.34%"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "66.32",
+      "Trough refilled": "9.47%"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "64.74",
+      "Trough refilled": "9.61%"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "63.16",
+      "Trough refilled": "9.74%"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "61.58",
+      "Trough refilled": "9.87%"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "60",
+      "Trough refilled": "10%"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Hatch",
+     "details": "Hatches from Catrex Egg at the Hatchling Nest."
+    }
+   ],
+   "source": {
+    "title": "Clawdiator",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Clawdiator",
+    "fetchedAt": "2026-12-02T13:39:27.113Z"
+   }
+  },
+  {
+   "name": "Clawsader",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1.5x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "25.3",
+     "Level 20": "69"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "11",
+     "Level 20": "30"
+    }
+   ],
+   "bonusStat": "Block Chance",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 3.67,
+     "text": "3.67%"
+    },
+    {
+     "level": 2,
+     "value": 4,
+     "text": "4%"
+    },
+    {
+     "level": 3,
+     "value": 4.33,
+     "text": "4.33%"
+    },
+    {
+     "level": 4,
+     "value": 4.67,
+     "text": "4.67%"
+    },
+    {
+     "level": 5,
+     "value": 5,
+     "text": "5%"
+    },
+    {
+     "level": 6,
+     "value": 5.33,
+     "text": "5.33%"
+    },
+    {
+     "level": 7,
+     "value": 5.67,
+     "text": "5.67%"
+    },
+    {
+     "level": 8,
+     "value": 6,
+     "text": "6%"
+    },
+    {
+     "level": 9,
+     "value": 6.33,
+     "text": "6.33%"
+    },
+    {
+     "level": 10,
+     "value": 6.67,
+     "text": "6.67%"
+    },
+    {
+     "level": 11,
+     "value": 7,
+     "text": "7%"
+    },
+    {
+     "level": 12,
+     "value": 7.33,
+     "text": "7.33%"
+    },
+    {
+     "level": 13,
+     "value": 7.67,
+     "text": "7.67%"
+    },
+    {
+     "level": 14,
+     "value": 8,
+     "text": "8%"
+    },
+    {
+     "level": 15,
+     "value": 8.33,
+     "text": "8.33%"
+    },
+    {
+     "level": 16,
+     "value": 8.67,
+     "text": "8.67%"
+    },
+    {
+     "level": 17,
+     "value": 9,
+     "text": "9%"
+    },
+    {
+     "level": 18,
+     "value": 9.33,
+     "text": "9.33%"
+    },
+    {
+     "level": 19,
+     "value": 9.67,
+     "text": "9.67%"
+    },
+    {
+     "level": 20,
+     "value": 10,
+     "text": "10%"
+    }
+   ],
+   "farmSkill": {
+    "name": "Sanctified Bloom",
+    "info": {
+     "Fruits per trigger": "1 to 4",
+     "Elements": "Holy"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "25",
+      "Chance": "6%",
+      "Dry plots watered": "2"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "24.21",
+      "Chance": "7%",
+      "Dry plots watered": "2.32"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "23.42",
+      "Chance": "8%",
+      "Dry plots watered": "2.63"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "22.63",
+      "Chance": "9%",
+      "Dry plots watered": "2.95"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "21.84",
+      "Chance": "10%",
+      "Dry plots watered": "3.26"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "21.05",
+      "Chance": "11%",
+      "Dry plots watered": "3.58"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "20.26",
+      "Chance": "12%",
+      "Dry plots watered": "3.89"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "19.47",
+      "Chance": "13%",
+      "Dry plots watered": "4.21"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "18.68",
+      "Chance": "14%",
+      "Dry plots watered": "4.53"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "17.89",
+      "Chance": "15%",
+      "Dry plots watered": "4.84"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "17.11",
+      "Chance": "16%",
+      "Dry plots watered": "5.16"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "16.32",
+      "Chance": "17%",
+      "Dry plots watered": "5.47"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "15.53",
+      "Chance": "18%",
+      "Dry plots watered": "5.79"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "14.74",
+      "Chance": "19%",
+      "Dry plots watered": "6.11"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "13.95",
+      "Chance": "20%",
+      "Dry plots watered": "6.42"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "13.16",
+      "Chance": "21%",
+      "Dry plots watered": "6.74"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "12.37",
+      "Chance": "22%",
+      "Dry plots watered": "7.05"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "11.58",
+      "Chance": "23%",
+      "Dry plots watered": "7.37"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "10.79",
+      "Chance": "24%",
+      "Dry plots watered": "7.68"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "10",
+      "Chance": "25%",
+      "Dry plots watered": "8"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Hatch",
+     "details": "Hatches from Catrex Egg at the Hatchling Nest."
+    }
+   ],
+   "source": {
+    "title": "Clawsader",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Clawsader",
+    "fetchedAt": "2026-12-02T13:39:27.534Z"
+   }
+  },
+  {
+   "name": "Drama Queen",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    }
+   ],
+   "bonusStat": "Attack Speed",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 0.11,
+     "text": "+0.11"
+    },
+    {
+     "level": 2,
+     "value": 0.12,
+     "text": "+0.12"
+    },
+    {
+     "level": 3,
+     "value": 0.13,
+     "text": "+0.13"
+    },
+    {
+     "level": 4,
+     "value": 0.14,
+     "text": "+0.14"
+    },
+    {
+     "level": 5,
+     "value": 0.15,
+     "text": "+0.15"
+    },
+    {
+     "level": 6,
+     "value": 0.16,
+     "text": "+0.16"
+    },
+    {
+     "level": 7,
+     "value": 0.17,
+     "text": "+0.17"
+    },
+    {
+     "level": 8,
+     "value": 0.18,
+     "text": "+0.18"
+    },
+    {
+     "level": 9,
+     "value": 0.19,
+     "text": "+0.19"
+    },
+    {
+     "level": 10,
+     "value": 0.2,
+     "text": "+0.2"
+    },
+    {
+     "level": 11,
+     "value": 0.21,
+     "text": "+0.21"
+    },
+    {
+     "level": 12,
+     "value": 0.22,
+     "text": "+0.22"
+    },
+    {
+     "level": 13,
+     "value": 0.23,
+     "text": "+0.23"
+    },
+    {
+     "level": 14,
+     "value": 0.24,
+     "text": "+0.24"
+    },
+    {
+     "level": 15,
+     "value": 0.25,
+     "text": "+0.25"
+    },
+    {
+     "level": 16,
+     "value": 0.26,
+     "text": "+0.26"
+    },
+    {
+     "level": 17,
+     "value": 0.27,
+     "text": "+0.27"
+    },
+    {
+     "level": 18,
+     "value": 0.28,
+     "text": "+0.28"
+    },
+    {
+     "level": 19,
+     "value": 0.29,
+     "text": "+0.29"
+    },
+    {
+     "level": 20,
+     "value": 0.3,
+     "text": "+0.3"
+    }
+   ],
+   "farmSkill": {
+    "name": "Ground Tantrum",
+    "info": {
+     "Fruits per trigger": "1 to 5",
+     "Elements": "Earth"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "15",
+      "Chance": "10%"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "14.47",
+      "Chance": "12.11%"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "13.95",
+      "Chance": "14.21%"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "13.42",
+      "Chance": "16.32%"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "12.89",
+      "Chance": "18.42%"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "12.37",
+      "Chance": "20.53%"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "11.84",
+      "Chance": "22.63%"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "11.32",
+      "Chance": "24.74%"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "10.79",
+      "Chance": "26.84%"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "10.26",
+      "Chance": "28.95%"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "9.74",
+      "Chance": "31.05%"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "9.21",
+      "Chance": "33.16%"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "8.68",
+      "Chance": "35.26%"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "8.16",
+      "Chance": "37.37%"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "7.63",
+      "Chance": "39.47%"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "7.11",
+      "Chance": "41.58%"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "6.58",
+      "Chance": "43.68%"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "6.05",
+      "Chance": "45.79%"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "5.53",
+      "Chance": "47.89%"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "5",
+      "Chance": "50%"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Sheep at the Magic Jar, 49.5% chance. Costs 2× Living Bark and 5,000 Tria, takes 3 hours."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Drama Queen",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Drama_Queen",
+    "fetchedAt": "2026-12-02T13:39:28.128Z"
+   }
+  },
+  {
+   "name": "Grandpa Ram",
+   "rarity": "Epic",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    }
+   ],
+   "bonusStat": "Damage Bonus",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 3.66,
+     "text": "+3.66%"
+    },
+    {
+     "level": 2,
+     "value": 4,
+     "text": "+4%"
+    },
+    {
+     "level": 3,
+     "value": 4.33,
+     "text": "+4.33%"
+    },
+    {
+     "level": 4,
+     "value": 4.66,
+     "text": "+4.66%"
+    },
+    {
+     "level": 5,
+     "value": 5,
+     "text": "+5%"
+    },
+    {
+     "level": 6,
+     "value": 5.33,
+     "text": "+5.33%"
+    },
+    {
+     "level": 7,
+     "value": 5.66,
+     "text": "+5.66%"
+    },
+    {
+     "level": 8,
+     "value": 5.99,
+     "text": "+5.99%"
+    },
+    {
+     "level": 9,
+     "value": 6.33,
+     "text": "+6.33%"
+    },
+    {
+     "level": 10,
+     "value": 6.66,
+     "text": "+6.66%"
+    },
+    {
+     "level": 11,
+     "value": 6.99,
+     "text": "+6.99%"
+    },
+    {
+     "level": 12,
+     "value": 7.33,
+     "text": "+7.33%"
+    },
+    {
+     "level": 13,
+     "value": 7.66,
+     "text": "+7.66%"
+    },
+    {
+     "level": 14,
+     "value": 7.99,
+     "text": "+7.99%"
+    },
+    {
+     "level": 15,
+     "value": 8.32,
+     "text": "+8.32%"
+    },
+    {
+     "level": 16,
+     "value": 8.66,
+     "text": "+8.66%"
+    },
+    {
+     "level": 17,
+     "value": 8.99,
+     "text": "+8.99%"
+    },
+    {
+     "level": 18,
+     "value": 9.32,
+     "text": "+9.32%"
+    },
+    {
+     "level": 19,
+     "value": 9.66,
+     "text": "+9.66%"
+    },
+    {
+     "level": 20,
+     "value": 9.99,
+     "text": "+9.99%"
+    }
+   ],
+   "farmSkill": {
+    "name": "War Stories",
+    "info": {},
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "10",
+      "Radius (studs)": "20",
+      "Cooldown cut (seconds)": "60"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "9.74",
+      "Radius (studs)": "21.05",
+      "Cooldown cut (seconds)": "63.16"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "9.47",
+      "Radius (studs)": "22.11",
+      "Cooldown cut (seconds)": "66.32"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "9.21",
+      "Radius (studs)": "23.16",
+      "Cooldown cut (seconds)": "69.47"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "8.95",
+      "Radius (studs)": "24.21",
+      "Cooldown cut (seconds)": "72.63"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "8.68",
+      "Radius (studs)": "25.26",
+      "Cooldown cut (seconds)": "75.79"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "8.42",
+      "Radius (studs)": "26.32",
+      "Cooldown cut (seconds)": "78.95"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "8.16",
+      "Radius (studs)": "27.37",
+      "Cooldown cut (seconds)": "82.11"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "7.89",
+      "Radius (studs)": "28.42",
+      "Cooldown cut (seconds)": "85.26"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "7.63",
+      "Radius (studs)": "29.47",
+      "Cooldown cut (seconds)": "88.42"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "7.37",
+      "Radius (studs)": "30.53",
+      "Cooldown cut (seconds)": "91.58"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "7.11",
+      "Radius (studs)": "31.58",
+      "Cooldown cut (seconds)": "94.74"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "6.84",
+      "Radius (studs)": "32.63",
+      "Cooldown cut (seconds)": "97.89"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "6.58",
+      "Radius (studs)": "33.68",
+      "Cooldown cut (seconds)": "101.05"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "6.32",
+      "Radius (studs)": "34.74",
+      "Cooldown cut (seconds)": "104.21"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "6.05",
+      "Radius (studs)": "35.79",
+      "Cooldown cut (seconds)": "107.37"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "5.79",
+      "Radius (studs)": "36.84",
+      "Cooldown cut (seconds)": "110.53"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "5.53",
+      "Radius (studs)": "37.89",
+      "Cooldown cut (seconds)": "113.68"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "5.26",
+      "Radius (studs)": "38.95",
+      "Cooldown cut (seconds)": "116.84"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "5",
+      "Radius (studs)": "40",
+      "Cooldown cut (seconds)": "120"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Sheep at the Magic Jar, 1.0% chance (rare outcome). Costs 2× Living Bark and 5,000 Tria, takes 3 hours."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Grandpa Ram",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Grandpa_Ram",
+    "fetchedAt": "2026-12-02T13:39:28.772Z"
+   }
+  },
+  {
+   "name": "Luchador Bull",
+   "rarity": "Epic",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    }
+   ],
+   "bonusStat": "Physical Defense",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 11,
+     "text": "+11"
+    },
+    {
+     "level": 2,
+     "value": 12,
+     "text": "+12"
+    },
+    {
+     "level": 3,
+     "value": 13,
+     "text": "+13"
+    },
+    {
+     "level": 4,
+     "value": 14,
+     "text": "+14"
+    },
+    {
+     "level": 5,
+     "value": 15,
+     "text": "+15"
+    },
+    {
+     "level": 6,
+     "value": 16,
+     "text": "+16"
+    },
+    {
+     "level": 7,
+     "value": 17,
+     "text": "+17"
+    },
+    {
+     "level": 8,
+     "value": 18,
+     "text": "+18"
+    },
+    {
+     "level": 9,
+     "value": 19,
+     "text": "+19"
+    },
+    {
+     "level": 10,
+     "value": 20,
+     "text": "+20"
+    },
+    {
+     "level": 11,
+     "value": 21,
+     "text": "+21"
+    },
+    {
+     "level": 12,
+     "value": 22,
+     "text": "+22"
+    },
+    {
+     "level": 13,
+     "value": 23,
+     "text": "+23"
+    },
+    {
+     "level": 14,
+     "value": 24,
+     "text": "+24"
+    },
+    {
+     "level": 15,
+     "value": 25,
+     "text": "+25"
+    },
+    {
+     "level": 16,
+     "value": 26,
+     "text": "+26"
+    },
+    {
+     "level": 17,
+     "value": 27,
+     "text": "+27"
+    },
+    {
+     "level": 18,
+     "value": 28,
+     "text": "+28"
+    },
+    {
+     "level": 19,
+     "value": 29,
+     "text": "+29"
+    },
+    {
+     "level": 20,
+     "value": 30,
+     "text": "+30"
+    }
+   ],
+   "farmSkill": {
+    "name": "Growth Slam",
+    "info": {
+     "Crops per trigger": "1"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "15",
+      "Growth jump (game minutes)": "20"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "14.47",
+      "Growth jump (game minutes)": "22.11"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "13.95",
+      "Growth jump (game minutes)": "24.21"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "13.42",
+      "Growth jump (game minutes)": "26.32"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "12.89",
+      "Growth jump (game minutes)": "28.42"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "12.37",
+      "Growth jump (game minutes)": "30.53"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "11.84",
+      "Growth jump (game minutes)": "32.63"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "11.32",
+      "Growth jump (game minutes)": "34.74"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "10.79",
+      "Growth jump (game minutes)": "36.84"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "10.26",
+      "Growth jump (game minutes)": "38.95"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "9.74",
+      "Growth jump (game minutes)": "41.05"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "9.21",
+      "Growth jump (game minutes)": "43.16"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "8.68",
+      "Growth jump (game minutes)": "45.26"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "8.16",
+      "Growth jump (game minutes)": "47.37"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "7.63",
+      "Growth jump (game minutes)": "49.47"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "7.11",
+      "Growth jump (game minutes)": "51.58"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "6.58",
+      "Growth jump (game minutes)": "53.68"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "6.05",
+      "Growth jump (game minutes)": "55.79"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "5.53",
+      "Growth jump (game minutes)": "57.89"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "5",
+      "Growth jump (game minutes)": "60"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Cow at the Magic Jar, 1.0% chance (rare outcome). Costs 3× Living Bark and 10,000 Tria, takes 6 hours."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Luchador Bull",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Luchador_Bull",
+    "fetchedAt": "2026-12-02T13:39:29.400Z"
+   }
+  },
+  {
+   "name": "Meowchemist",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1.5x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "25.3",
+     "Level 20": "69"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "11",
+     "Level 20": "30"
+    }
+   ],
+   "bonusStat": "Damage Bonus",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 3.67,
+     "text": "+3.67%"
+    },
+    {
+     "level": 2,
+     "value": 4,
+     "text": "+4%"
+    },
+    {
+     "level": 3,
+     "value": 4.33,
+     "text": "+4.33%"
+    },
+    {
+     "level": 4,
+     "value": 4.67,
+     "text": "+4.67%"
+    },
+    {
+     "level": 5,
+     "value": 5,
+     "text": "+5%"
+    },
+    {
+     "level": 6,
+     "value": 5.33,
+     "text": "+5.33%"
+    },
+    {
+     "level": 7,
+     "value": 5.67,
+     "text": "+5.67%"
+    },
+    {
+     "level": 8,
+     "value": 6,
+     "text": "+6%"
+    },
+    {
+     "level": 9,
+     "value": 6.33,
+     "text": "+6.33%"
+    },
+    {
+     "level": 10,
+     "value": 6.67,
+     "text": "+6.67%"
+    },
+    {
+     "level": 11,
+     "value": 7,
+     "text": "+7%"
+    },
+    {
+     "level": 12,
+     "value": 7.33,
+     "text": "+7.33%"
+    },
+    {
+     "level": 13,
+     "value": 7.67,
+     "text": "+7.67%"
+    },
+    {
+     "level": 14,
+     "value": 8,
+     "text": "+8%"
+    },
+    {
+     "level": 15,
+     "value": 8.33,
+     "text": "+8.33%"
+    },
+    {
+     "level": 16,
+     "value": 8.67,
+     "text": "+8.67%"
+    },
+    {
+     "level": 17,
+     "value": 9,
+     "text": "+9%"
+    },
+    {
+     "level": 18,
+     "value": 9.33,
+     "text": "+9.33%"
+    },
+    {
+     "level": 19,
+     "value": 9.67,
+     "text": "+9.67%"
+    },
+    {
+     "level": 20,
+     "value": 10,
+     "text": "+10%"
+    }
+   ],
+   "farmSkill": {
+    "name": "Rot Wallow",
+    "info": {
+     "Fruits per trigger": "1 to 5",
+     "Elements": "Poison"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "20",
+      "Chance": "8%",
+      "Dry plots watered": "2"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "19.37",
+      "Chance": "9.42%",
+      "Dry plots watered": "2.32"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "18.74",
+      "Chance": "10.84%",
+      "Dry plots watered": "2.63"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "18.11",
+      "Chance": "12.26%",
+      "Dry plots watered": "2.95"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "17.47",
+      "Chance": "13.68%",
+      "Dry plots watered": "3.26"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "16.84",
+      "Chance": "15.11%",
+      "Dry plots watered": "3.58"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "16.21",
+      "Chance": "16.53%",
+      "Dry plots watered": "3.89"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "15.58",
+      "Chance": "17.95%",
+      "Dry plots watered": "4.21"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "14.95",
+      "Chance": "19.37%",
+      "Dry plots watered": "4.53"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "14.32",
+      "Chance": "20.79%",
+      "Dry plots watered": "4.84"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "13.68",
+      "Chance": "22.21%",
+      "Dry plots watered": "5.16"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "13.05",
+      "Chance": "23.63%",
+      "Dry plots watered": "5.47"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "12.42",
+      "Chance": "25.05%",
+      "Dry plots watered": "5.79"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "11.79",
+      "Chance": "26.47%",
+      "Dry plots watered": "6.11"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "11.16",
+      "Chance": "27.89%",
+      "Dry plots watered": "6.42"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "10.53",
+      "Chance": "29.32%",
+      "Dry plots watered": "6.74"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "9.89",
+      "Chance": "30.74%",
+      "Dry plots watered": "7.05"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "9.26",
+      "Chance": "32.16%",
+      "Dry plots watered": "7.37"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "8.63",
+      "Chance": "33.58%",
+      "Dry plots watered": "7.68"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "8",
+      "Chance": "35%",
+      "Dry plots watered": "8"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Hatch",
+     "details": "Hatches from Catrex Egg at the Hatchling Nest."
+    }
+   ],
+   "source": {
+    "title": "Meowchemist",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Meowchemist",
+    "fetchedAt": "2026-12-02T13:39:29.935Z"
+   }
+  },
+  {
+   "name": "Meowgician",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1.5x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "25.3",
+     "Level 20": "69"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "13.2",
+     "Level 20": "36"
+    }
+   ],
+   "bonusStat": "Cast Speed",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 0.13,
+     "text": "+0.13"
+    },
+    {
+     "level": 2,
+     "value": 0.14,
+     "text": "+0.14"
+    },
+    {
+     "level": 3,
+     "value": 0.15,
+     "text": "+0.15"
+    },
+    {
+     "level": 4,
+     "value": 0.16,
+     "text": "+0.16"
+    },
+    {
+     "level": 5,
+     "value": 0.18,
+     "text": "+0.18"
+    },
+    {
+     "level": 6,
+     "value": 0.19,
+     "text": "+0.19"
+    },
+    {
+     "level": 7,
+     "value": 0.2,
+     "text": "+0.2"
+    },
+    {
+     "level": 8,
+     "value": 0.21,
+     "text": "+0.21"
+    },
+    {
+     "level": 9,
+     "value": 0.22,
+     "text": "+0.22"
+    },
+    {
+     "level": 10,
+     "value": 0.23,
+     "text": "+0.23"
+    },
+    {
+     "level": 11,
+     "value": 0.25,
+     "text": "+0.25"
+    },
+    {
+     "level": 12,
+     "value": 0.26,
+     "text": "+0.26"
+    },
+    {
+     "level": 13,
+     "value": 0.27,
+     "text": "+0.27"
+    },
+    {
+     "level": 14,
+     "value": 0.28,
+     "text": "+0.28"
+    },
+    {
+     "level": 15,
+     "value": 0.29,
+     "text": "+0.29"
+    },
+    {
+     "level": 16,
+     "value": 0.3,
+     "text": "+0.3"
+    },
+    {
+     "level": 17,
+     "value": 0.32,
+     "text": "+0.32"
+    },
+    {
+     "level": 18,
+     "value": 0.33,
+     "text": "+0.33"
+    },
+    {
+     "level": 19,
+     "value": 0.34,
+     "text": "+0.34"
+    },
+    {
+     "level": 20,
+     "value": 0.35,
+     "text": "+0.35"
+    }
+   ],
+   "farmSkill": {
+    "name": "Borrowed Hours",
+    "info": {},
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "15",
+      "Cooldown cut (seconds)": "60"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "14.53",
+      "Cooldown cut (seconds)": "66.32"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "14.05",
+      "Cooldown cut (seconds)": "72.63"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "13.58",
+      "Cooldown cut (seconds)": "78.95"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "13.11",
+      "Cooldown cut (seconds)": "85.26"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "12.63",
+      "Cooldown cut (seconds)": "91.58"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "12.16",
+      "Cooldown cut (seconds)": "97.89"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "11.68",
+      "Cooldown cut (seconds)": "104.21"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "11.21",
+      "Cooldown cut (seconds)": "110.53"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "10.74",
+      "Cooldown cut (seconds)": "116.84"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "10.26",
+      "Cooldown cut (seconds)": "123.16"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "9.79",
+      "Cooldown cut (seconds)": "129.47"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "9.32",
+      "Cooldown cut (seconds)": "135.79"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "8.84",
+      "Cooldown cut (seconds)": "142.11"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "8.37",
+      "Cooldown cut (seconds)": "148.42"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "7.89",
+      "Cooldown cut (seconds)": "154.74"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "7.42",
+      "Cooldown cut (seconds)": "161.05"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "6.95",
+      "Cooldown cut (seconds)": "167.37"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "6.47",
+      "Cooldown cut (seconds)": "173.68"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "6",
+      "Cooldown cut (seconds)": "180"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Hatch",
+     "details": "Hatches from Catrex Egg at the Hatchling Nest."
+    }
+   ],
+   "source": {
+    "title": "Meowgician",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Meowgician",
+    "fetchedAt": "2026-12-02T13:39:30.560Z"
+   }
+  },
+  {
+   "name": "Meownarch",
+   "rarity": "Epic",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "2x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "36.3",
+     "Level 20": "99"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    }
+   ],
+   "bonusStat": "Ignore DEF",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 7.33,
+     "text": "7.33"
+    },
+    {
+     "level": 2,
+     "value": 8,
+     "text": "8"
+    },
+    {
+     "level": 3,
+     "value": 8.67,
+     "text": "8.67"
+    },
+    {
+     "level": 4,
+     "value": 9.33,
+     "text": "9.33"
+    },
+    {
+     "level": 5,
+     "value": 10,
+     "text": "10"
+    },
+    {
+     "level": 6,
+     "value": 10.67,
+     "text": "10.67"
+    },
+    {
+     "level": 7,
+     "value": 11.33,
+     "text": "11.33"
+    },
+    {
+     "level": 8,
+     "value": 12,
+     "text": "12"
+    },
+    {
+     "level": 9,
+     "value": 12.67,
+     "text": "12.67"
+    },
+    {
+     "level": 10,
+     "value": 13.33,
+     "text": "13.33"
+    },
+    {
+     "level": 11,
+     "value": 14,
+     "text": "14"
+    },
+    {
+     "level": 12,
+     "value": 14.67,
+     "text": "14.67"
+    },
+    {
+     "level": 13,
+     "value": 15.33,
+     "text": "15.33"
+    },
+    {
+     "level": 14,
+     "value": 16,
+     "text": "16"
+    },
+    {
+     "level": 15,
+     "value": 16.67,
+     "text": "16.67"
+    },
+    {
+     "level": 16,
+     "value": 17.33,
+     "text": "17.33"
+    },
+    {
+     "level": 17,
+     "value": 18,
+     "text": "18"
+    },
+    {
+     "level": 18,
+     "value": 18.67,
+     "text": "18.67"
+    },
+    {
+     "level": 19,
+     "value": 19.33,
+     "text": "19.33"
+    },
+    {
+     "level": 20,
+     "value": 20,
+     "text": "20"
+    }
+   ],
+   "farmSkill": {
+    "name": "Hollow Court",
+    "info": {},
+    "table": [
+     {
+      "Pet Level": "1",
+      "Pets that fall in behind": "1"
+     },
+     {
+      "Pet Level": "2",
+      "Pets that fall in behind": "1.32"
+     },
+     {
+      "Pet Level": "3",
+      "Pets that fall in behind": "1.63"
+     },
+     {
+      "Pet Level": "4",
+      "Pets that fall in behind": "1.95"
+     },
+     {
+      "Pet Level": "5",
+      "Pets that fall in behind": "2.26"
+     },
+     {
+      "Pet Level": "6",
+      "Pets that fall in behind": "2.58"
+     },
+     {
+      "Pet Level": "7",
+      "Pets that fall in behind": "2.89"
+     },
+     {
+      "Pet Level": "8",
+      "Pets that fall in behind": "3.21"
+     },
+     {
+      "Pet Level": "9",
+      "Pets that fall in behind": "3.53"
+     },
+     {
+      "Pet Level": "10",
+      "Pets that fall in behind": "3.84"
+     },
+     {
+      "Pet Level": "11",
+      "Pets that fall in behind": "4.16"
+     },
+     {
+      "Pet Level": "12",
+      "Pets that fall in behind": "4.47"
+     },
+     {
+      "Pet Level": "13",
+      "Pets that fall in behind": "4.79"
+     },
+     {
+      "Pet Level": "14",
+      "Pets that fall in behind": "5.11"
+     },
+     {
+      "Pet Level": "15",
+      "Pets that fall in behind": "5.42"
+     },
+     {
+      "Pet Level": "16",
+      "Pets that fall in behind": "5.74"
+     },
+     {
+      "Pet Level": "17",
+      "Pets that fall in behind": "6.05"
+     },
+     {
+      "Pet Level": "18",
+      "Pets that fall in behind": "6.37"
+     },
+     {
+      "Pet Level": "19",
+      "Pets that fall in behind": "6.68"
+     },
+     {
+      "Pet Level": "20",
+      "Pets that fall in behind": "7"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Hatch",
+     "details": "Hatches from Catrex Egg at the Hatchling Nest."
+    }
+   ],
+   "source": {
+    "title": "Meownarch",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Meownarch",
+    "fetchedAt": "2026-12-02T13:39:31.274Z"
+   }
+  },
+  {
+   "name": "Mystic Cow",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "11",
+     "Level 20": "30"
+    }
+   ],
+   "bonusStat": "Cast Speed",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 0.15,
+     "text": "+0.15"
+    },
+    {
+     "level": 2,
+     "value": 0.16,
+     "text": "+0.16"
+    },
+    {
+     "level": 3,
+     "value": 0.17,
+     "text": "+0.17"
+    },
+    {
+     "level": 4,
+     "value": 0.19,
+     "text": "+0.19"
+    },
+    {
+     "level": 5,
+     "value": 0.2,
+     "text": "+0.2"
+    },
+    {
+     "level": 6,
+     "value": 0.21,
+     "text": "+0.21"
+    },
+    {
+     "level": 7,
+     "value": 0.23,
+     "text": "+0.23"
+    },
+    {
+     "level": 8,
+     "value": 0.24,
+     "text": "+0.24"
+    },
+    {
+     "level": 9,
+     "value": 0.25,
+     "text": "+0.25"
+    },
+    {
+     "level": 10,
+     "value": 0.27,
+     "text": "+0.27"
+    },
+    {
+     "level": 11,
+     "value": 0.28,
+     "text": "+0.28"
+    },
+    {
+     "level": 12,
+     "value": 0.29,
+     "text": "+0.29"
+    },
+    {
+     "level": 13,
+     "value": 0.31,
+     "text": "+0.31"
+    },
+    {
+     "level": 14,
+     "value": 0.32,
+     "text": "+0.32"
+    },
+    {
+     "level": 15,
+     "value": 0.33,
+     "text": "+0.33"
+    },
+    {
+     "level": 16,
+     "value": 0.35,
+     "text": "+0.35"
+    },
+    {
+     "level": 17,
+     "value": 0.36,
+     "text": "+0.36"
+    },
+    {
+     "level": 18,
+     "value": 0.37,
+     "text": "+0.37"
+    },
+    {
+     "level": 19,
+     "value": 0.39,
+     "text": "+0.39"
+    },
+    {
+     "level": 20,
+     "value": 0.4,
+     "text": "+0.4"
+    }
+   ],
+   "farmSkill": {
+    "name": "Elemental Moo",
+    "info": {
+     "Fruits per trigger": "1 to 5",
+     "Elements": "Fire, Water"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "15",
+      "Chance": "10%"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "14.47",
+      "Chance": "12.11%"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "13.95",
+      "Chance": "14.21%"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "13.42",
+      "Chance": "16.32%"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "12.89",
+      "Chance": "18.42%"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "12.37",
+      "Chance": "20.53%"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "11.84",
+      "Chance": "22.63%"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "11.32",
+      "Chance": "24.74%"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "10.79",
+      "Chance": "26.84%"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "10.26",
+      "Chance": "28.95%"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "9.74",
+      "Chance": "31.05%"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "9.21",
+      "Chance": "33.16%"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "8.68",
+      "Chance": "35.26%"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "8.16",
+      "Chance": "37.37%"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "7.63",
+      "Chance": "39.47%"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "7.11",
+      "Chance": "41.58%"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "6.58",
+      "Chance": "43.68%"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "6.05",
+      "Chance": "45.79%"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "5.53",
+      "Chance": "47.89%"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "5",
+      "Chance": "50%"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Cow at the Magic Jar, 49.5% chance. Costs 3× Living Bark and 10,000 Tria, takes 6 hours."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Mystic Cow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mystic_Cow",
+    "fetchedAt": "2026-12-02T13:39:31.843Z"
+   }
+  },
+  {
+   "name": "Punk Lamb",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    }
+   ],
+   "bonusStat": "Damage Bonus",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 5.5,
+     "text": "+5.5%"
+    },
+    {
+     "level": 2,
+     "value": 6,
+     "text": "+6%"
+    },
+    {
+     "level": 3,
+     "value": 6.5,
+     "text": "+6.5%"
+    },
+    {
+     "level": 4,
+     "value": 7,
+     "text": "+7%"
+    },
+    {
+     "level": 5,
+     "value": 7.5,
+     "text": "+7.5%"
+    },
+    {
+     "level": 6,
+     "value": 8,
+     "text": "+8%"
+    },
+    {
+     "level": 7,
+     "value": 8.5,
+     "text": "+8.5%"
+    },
+    {
+     "level": 8,
+     "value": 9,
+     "text": "+9%"
+    },
+    {
+     "level": 9,
+     "value": 9.5,
+     "text": "+9.5%"
+    },
+    {
+     "level": 10,
+     "value": 10,
+     "text": "+10%"
+    },
+    {
+     "level": 11,
+     "value": 10.5,
+     "text": "+10.5%"
+    },
+    {
+     "level": 12,
+     "value": 11,
+     "text": "+11%"
+    },
+    {
+     "level": 13,
+     "value": 11.5,
+     "text": "+11.5%"
+    },
+    {
+     "level": 14,
+     "value": 12,
+     "text": "+12%"
+    },
+    {
+     "level": 15,
+     "value": 12.5,
+     "text": "+12.5%"
+    },
+    {
+     "level": 16,
+     "value": 13,
+     "text": "+13%"
+    },
+    {
+     "level": 17,
+     "value": 13.5,
+     "text": "+13.5%"
+    },
+    {
+     "level": 18,
+     "value": 14,
+     "text": "+14%"
+    },
+    {
+     "level": 19,
+     "value": 14.5,
+     "text": "+14.5%"
+    },
+    {
+     "level": 20,
+     "value": 15,
+     "text": "+15%"
+    }
+   ],
+   "farmSkill": {
+    "name": "Anthem Bloom",
+    "info": {},
+    "table": [
+     {
+      "Pet Level": "1",
+      "Growth per real hour (game minutes)": "18"
+     },
+     {
+      "Pet Level": "2",
+      "Growth per real hour (game minutes)": "18.66"
+     },
+     {
+      "Pet Level": "3",
+      "Growth per real hour (game minutes)": "19.33"
+     },
+     {
+      "Pet Level": "4",
+      "Growth per real hour (game minutes)": "19.99"
+     },
+     {
+      "Pet Level": "5",
+      "Growth per real hour (game minutes)": "20.65"
+     },
+     {
+      "Pet Level": "6",
+      "Growth per real hour (game minutes)": "21.32"
+     },
+     {
+      "Pet Level": "7",
+      "Growth per real hour (game minutes)": "21.98"
+     },
+     {
+      "Pet Level": "8",
+      "Growth per real hour (game minutes)": "22.64"
+     },
+     {
+      "Pet Level": "9",
+      "Growth per real hour (game minutes)": "23.31"
+     },
+     {
+      "Pet Level": "10",
+      "Growth per real hour (game minutes)": "23.97"
+     },
+     {
+      "Pet Level": "11",
+      "Growth per real hour (game minutes)": "24.63"
+     },
+     {
+      "Pet Level": "12",
+      "Growth per real hour (game minutes)": "25.29"
+     },
+     {
+      "Pet Level": "13",
+      "Growth per real hour (game minutes)": "25.96"
+     },
+     {
+      "Pet Level": "14",
+      "Growth per real hour (game minutes)": "26.62"
+     },
+     {
+      "Pet Level": "15",
+      "Growth per real hour (game minutes)": "27.28"
+     },
+     {
+      "Pet Level": "16",
+      "Growth per real hour (game minutes)": "27.95"
+     },
+     {
+      "Pet Level": "17",
+      "Growth per real hour (game minutes)": "28.61"
+     },
+     {
+      "Pet Level": "18",
+      "Growth per real hour (game minutes)": "29.27"
+     },
+     {
+      "Pet Level": "19",
+      "Growth per real hour (game minutes)": "29.94"
+     },
+     {
+      "Pet Level": "20",
+      "Growth per real hour (game minutes)": "30.6"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Sheep at the Magic Jar, 49.5% chance. Costs 2× Living Bark and 5,000 Tria, takes 3 hours."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Punk Lamb",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Punk_Lamb",
+    "fetchedAt": "2026-12-02T13:39:32.435Z"
+   }
+  },
+  {
+   "name": "Punk Rooster",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    }
+   ],
+   "bonusStat": "Physical Damage",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 12.84,
+     "text": "+12.84"
+    },
+    {
+     "level": 2,
+     "value": 14,
+     "text": "+14"
+    },
+    {
+     "level": 3,
+     "value": 15.17,
+     "text": "+15.17"
+    },
+    {
+     "level": 4,
+     "value": 16.34,
+     "text": "+16.34"
+    },
+    {
+     "level": 5,
+     "value": 17.51,
+     "text": "+17.51"
+    },
+    {
+     "level": 6,
+     "value": 18.67,
+     "text": "+18.67"
+    },
+    {
+     "level": 7,
+     "value": 19.84,
+     "text": "+19.84"
+    },
+    {
+     "level": 8,
+     "value": 21.01,
+     "text": "+21.01"
+    },
+    {
+     "level": 9,
+     "value": 22.17,
+     "text": "+22.17"
+    },
+    {
+     "level": 10,
+     "value": 23.34,
+     "text": "+23.34"
+    },
+    {
+     "level": 11,
+     "value": 24.51,
+     "text": "+24.51"
+    },
+    {
+     "level": 12,
+     "value": 25.67,
+     "text": "+25.67"
+    },
+    {
+     "level": 13,
+     "value": 26.84,
+     "text": "+26.84"
+    },
+    {
+     "level": 14,
+     "value": 28.01,
+     "text": "+28.01"
+    },
+    {
+     "level": 15,
+     "value": 29.18,
+     "text": "+29.18"
+    },
+    {
+     "level": 16,
+     "value": 30.34,
+     "text": "+30.34"
+    },
+    {
+     "level": 17,
+     "value": 31.51,
+     "text": "+31.51"
+    },
+    {
+     "level": 18,
+     "value": 32.68,
+     "text": "+32.68"
+    },
+    {
+     "level": 19,
+     "value": 33.84,
+     "text": "+33.84"
+    },
+    {
+     "level": 20,
+     "value": 35.01,
+     "text": "+35.01"
+    }
+   ],
+   "farmSkill": {
+    "name": "Coop Rally",
+    "info": {},
+    "table": [
+     {
+      "Pet Level": "1",
+      "EXP per second to your livestock": "0.25"
+     },
+     {
+      "Pet Level": "2",
+      "EXP per second to your livestock": "0.5"
+     },
+     {
+      "Pet Level": "3",
+      "EXP per second to your livestock": "0.75"
+     },
+     {
+      "Pet Level": "4",
+      "EXP per second to your livestock": "1"
+     },
+     {
+      "Pet Level": "5",
+      "EXP per second to your livestock": "1.25"
+     },
+     {
+      "Pet Level": "6",
+      "EXP per second to your livestock": "1.5"
+     },
+     {
+      "Pet Level": "7",
+      "EXP per second to your livestock": "1.75"
+     },
+     {
+      "Pet Level": "8",
+      "EXP per second to your livestock": "2"
+     },
+     {
+      "Pet Level": "9",
+      "EXP per second to your livestock": "2.25"
+     },
+     {
+      "Pet Level": "10",
+      "EXP per second to your livestock": "2.5"
+     },
+     {
+      "Pet Level": "11",
+      "EXP per second to your livestock": "2.75"
+     },
+     {
+      "Pet Level": "12",
+      "EXP per second to your livestock": "3"
+     },
+     {
+      "Pet Level": "13",
+      "EXP per second to your livestock": "3.25"
+     },
+     {
+      "Pet Level": "14",
+      "EXP per second to your livestock": "3.5"
+     },
+     {
+      "Pet Level": "15",
+      "EXP per second to your livestock": "3.75"
+     },
+     {
+      "Pet Level": "16",
+      "EXP per second to your livestock": "4"
+     },
+     {
+      "Pet Level": "17",
+      "EXP per second to your livestock": "4.25"
+     },
+     {
+      "Pet Level": "18",
+      "EXP per second to your livestock": "4.5"
+     },
+     {
+      "Pet Level": "19",
+      "EXP per second to your livestock": "4.75"
+     },
+     {
+      "Pet Level": "20",
+      "EXP per second to your livestock": "5"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Chicken at the Magic Jar, 49.5% chance. Costs 1× Living Bark and 1,000 Tria, takes 1 hour."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Punk Rooster",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Punk_Rooster",
+    "fetchedAt": "2026-12-02T13:39:33.072Z"
+   }
+  },
+  {
+   "name": "Shepherd Pig",
+   "rarity": "Epic",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "18.7",
+     "Level 20": "51"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    }
+   ],
+   "bonusStat": "CC Reduction",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 7.33,
+     "text": "+7.33"
+    },
+    {
+     "level": 2,
+     "value": 8,
+     "text": "+8"
+    },
+    {
+     "level": 3,
+     "value": 8.67,
+     "text": "+8.67"
+    },
+    {
+     "level": 4,
+     "value": 9.33,
+     "text": "+9.33"
+    },
+    {
+     "level": 5,
+     "value": 10,
+     "text": "+10"
+    },
+    {
+     "level": 6,
+     "value": 10.67,
+     "text": "+10.67"
+    },
+    {
+     "level": 7,
+     "value": 11.33,
+     "text": "+11.33"
+    },
+    {
+     "level": 8,
+     "value": 12,
+     "text": "+12"
+    },
+    {
+     "level": 9,
+     "value": 12.67,
+     "text": "+12.67"
+    },
+    {
+     "level": 10,
+     "value": 13.33,
+     "text": "+13.33"
+    },
+    {
+     "level": 11,
+     "value": 14,
+     "text": "+14"
+    },
+    {
+     "level": 12,
+     "value": 14.67,
+     "text": "+14.67"
+    },
+    {
+     "level": 13,
+     "value": 15.33,
+     "text": "+15.33"
+    },
+    {
+     "level": 14,
+     "value": 16,
+     "text": "+16"
+    },
+    {
+     "level": 15,
+     "value": 16.67,
+     "text": "+16.67"
+    },
+    {
+     "level": 16,
+     "value": 17.33,
+     "text": "+17.33"
+    },
+    {
+     "level": 17,
+     "value": 18,
+     "text": "+18"
+    },
+    {
+     "level": 18,
+     "value": 18.67,
+     "text": "+18.67"
+    },
+    {
+     "level": 19,
+     "value": 19.33,
+     "text": "+19.33"
+    },
+    {
+     "level": 20,
+     "value": 20,
+     "text": "+20"
+    }
+   ],
+   "farmSkill": null,
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Pig at the Magic Jar, 1.0% chance (rare outcome). Costs 2× Living Bark and 6,000 Tria, takes 4 hours."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Shepherd Pig",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Shepherd_Pig",
+    "fetchedAt": "2026-12-02T13:39:33.614Z"
+   }
+  },
+  {
+   "name": "Sleuth Hog",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "11",
+     "Level 20": "30"
+    }
+   ],
+   "bonusStat": "WIS",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 1,
+     "text": "+1"
+    },
+    {
+     "level": 2,
+     "value": 1,
+     "text": "+1"
+    },
+    {
+     "level": 3,
+     "value": 2,
+     "text": "+2"
+    },
+    {
+     "level": 4,
+     "value": 2,
+     "text": "+2"
+    },
+    {
+     "level": 5,
+     "value": 3,
+     "text": "+3"
+    },
+    {
+     "level": 6,
+     "value": 3,
+     "text": "+3"
+    },
+    {
+     "level": 7,
+     "value": 4,
+     "text": "+4"
+    },
+    {
+     "level": 8,
+     "value": 4,
+     "text": "+4"
+    },
+    {
+     "level": 9,
+     "value": 5,
+     "text": "+5"
+    },
+    {
+     "level": 10,
+     "value": 5,
+     "text": "+5"
+    },
+    {
+     "level": 11,
+     "value": 6,
+     "text": "+6"
+    },
+    {
+     "level": 12,
+     "value": 6,
+     "text": "+6"
+    },
+    {
+     "level": 13,
+     "value": 7,
+     "text": "+7"
+    },
+    {
+     "level": 14,
+     "value": 7,
+     "text": "+7"
+    },
+    {
+     "level": 15,
+     "value": 8,
+     "text": "+8"
+    },
+    {
+     "level": 16,
+     "value": 8,
+     "text": "+8"
+    },
+    {
+     "level": 17,
+     "value": 9,
+     "text": "+9"
+    },
+    {
+     "level": 18,
+     "value": 9,
+     "text": "+9"
+    },
+    {
+     "level": 19,
+     "value": 10,
+     "text": "+10"
+    },
+    {
+     "level": 20,
+     "value": 10,
+     "text": "+10"
+    }
+   ],
+   "farmSkill": {
+    "name": "Truffle Nose",
+    "info": {},
+    "table": [
+     {
+      "Pet Level": "1",
+      "Produce speed bonus": "5%"
+     },
+     {
+      "Pet Level": "2",
+      "Produce speed bonus": "6.05%"
+     },
+     {
+      "Pet Level": "3",
+      "Produce speed bonus": "7.11%"
+     },
+     {
+      "Pet Level": "4",
+      "Produce speed bonus": "8.16%"
+     },
+     {
+      "Pet Level": "5",
+      "Produce speed bonus": "9.21%"
+     },
+     {
+      "Pet Level": "6",
+      "Produce speed bonus": "10.26%"
+     },
+     {
+      "Pet Level": "7",
+      "Produce speed bonus": "11.32%"
+     },
+     {
+      "Pet Level": "8",
+      "Produce speed bonus": "12.37%"
+     },
+     {
+      "Pet Level": "9",
+      "Produce speed bonus": "13.42%"
+     },
+     {
+      "Pet Level": "10",
+      "Produce speed bonus": "14.47%"
+     },
+     {
+      "Pet Level": "11",
+      "Produce speed bonus": "15.53%"
+     },
+     {
+      "Pet Level": "12",
+      "Produce speed bonus": "16.58%"
+     },
+     {
+      "Pet Level": "13",
+      "Produce speed bonus": "17.63%"
+     },
+     {
+      "Pet Level": "14",
+      "Produce speed bonus": "18.68%"
+     },
+     {
+      "Pet Level": "15",
+      "Produce speed bonus": "19.74%"
+     },
+     {
+      "Pet Level": "16",
+      "Produce speed bonus": "20.79%"
+     },
+     {
+      "Pet Level": "17",
+      "Produce speed bonus": "21.84%"
+     },
+     {
+      "Pet Level": "18",
+      "Produce speed bonus": "22.89%"
+     },
+     {
+      "Pet Level": "19",
+      "Produce speed bonus": "23.95%"
+     },
+     {
+      "Pet Level": "20",
+      "Produce speed bonus": "25%"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Pig at the Magic Jar, 49.5% chance. Costs 2× Living Bark and 6,000 Tria, takes 4 hours."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Sleuth Hog",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sleuth_Hog",
+    "fetchedAt": "2026-12-02T13:39:34.343Z"
+   }
+  },
+  {
+   "name": "Snowclaus",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1.5x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "13.2",
+     "Level 20": "36"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "25.3",
+     "Level 20": "69"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    }
+   ],
+   "bonusStat": "PvE Resist",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 3.67,
+     "text": "3.67%"
+    },
+    {
+     "level": 2,
+     "value": 4,
+     "text": "4%"
+    },
+    {
+     "level": 3,
+     "value": 4.33,
+     "text": "4.33%"
+    },
+    {
+     "level": 4,
+     "value": 4.67,
+     "text": "4.67%"
+    },
+    {
+     "level": 5,
+     "value": 5,
+     "text": "5%"
+    },
+    {
+     "level": 6,
+     "value": 5.33,
+     "text": "5.33%"
+    },
+    {
+     "level": 7,
+     "value": 5.67,
+     "text": "5.67%"
+    },
+    {
+     "level": 8,
+     "value": 6,
+     "text": "6%"
+    },
+    {
+     "level": 9,
+     "value": 6.33,
+     "text": "6.33%"
+    },
+    {
+     "level": 10,
+     "value": 6.67,
+     "text": "6.67%"
+    },
+    {
+     "level": 11,
+     "value": 7,
+     "text": "7%"
+    },
+    {
+     "level": 12,
+     "value": 7.33,
+     "text": "7.33%"
+    },
+    {
+     "level": 13,
+     "value": 7.67,
+     "text": "7.67%"
+    },
+    {
+     "level": 14,
+     "value": 8,
+     "text": "8%"
+    },
+    {
+     "level": 15,
+     "value": 8.33,
+     "text": "8.33%"
+    },
+    {
+     "level": 16,
+     "value": 8.67,
+     "text": "8.67%"
+    },
+    {
+     "level": 17,
+     "value": 9,
+     "text": "9%"
+    },
+    {
+     "level": 18,
+     "value": 9.33,
+     "text": "9.33%"
+    },
+    {
+     "level": 19,
+     "value": 9.67,
+     "text": "9.67%"
+    },
+    {
+     "level": 20,
+     "value": 10,
+     "text": "10%"
+    }
+   ],
+   "farmSkill": {
+    "name": "Midnight Sack",
+    "info": {
+     "Fruits per trigger": "1 to 5",
+     "Elements": "Shadow, Wind"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "15",
+      "Chance": "10%"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "14.47",
+      "Chance": "12.11%"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "13.95",
+      "Chance": "14.21%"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "13.42",
+      "Chance": "16.32%"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "12.89",
+      "Chance": "18.42%"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "12.37",
+      "Chance": "20.53%"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "11.84",
+      "Chance": "22.63%"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "11.32",
+      "Chance": "24.74%"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "10.79",
+      "Chance": "26.84%"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "10.26",
+      "Chance": "28.95%"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "9.74",
+      "Chance": "31.05%"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "9.21",
+      "Chance": "33.16%"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "8.68",
+      "Chance": "35.26%"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "8.16",
+      "Chance": "37.37%"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "7.63",
+      "Chance": "39.47%"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "7.11",
+      "Chance": "41.58%"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "6.58",
+      "Chance": "43.68%"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "6.05",
+      "Chance": "45.79%"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "5.53",
+      "Chance": "47.89%"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "5",
+      "Chance": "50%"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Container",
+     "details": "Comes out of Snowy Present."
+    }
+   ],
+   "source": {
+    "title": "Snowclaus",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Snowclaus",
+    "fetchedAt": "2026-12-02T13:39:34.892Z"
+   }
+  },
+  {
+   "name": "Snowcracker",
+   "rarity": "Epic",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "2x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "36.3",
+     "Level 20": "99"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    }
+   ],
+   "bonusStat": "Pierce",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 7.33,
+     "text": "7.33%"
+    },
+    {
+     "level": 2,
+     "value": 8,
+     "text": "8%"
+    },
+    {
+     "level": 3,
+     "value": 8.67,
+     "text": "8.67%"
+    },
+    {
+     "level": 4,
+     "value": 9.33,
+     "text": "9.33%"
+    },
+    {
+     "level": 5,
+     "value": 10,
+     "text": "10%"
+    },
+    {
+     "level": 6,
+     "value": 10.67,
+     "text": "10.67%"
+    },
+    {
+     "level": 7,
+     "value": 11.33,
+     "text": "11.33%"
+    },
+    {
+     "level": 8,
+     "value": 12,
+     "text": "12%"
+    },
+    {
+     "level": 9,
+     "value": 12.67,
+     "text": "12.67%"
+    },
+    {
+     "level": 10,
+     "value": 13.33,
+     "text": "13.33%"
+    },
+    {
+     "level": 11,
+     "value": 14,
+     "text": "14%"
+    },
+    {
+     "level": 12,
+     "value": 14.67,
+     "text": "14.67%"
+    },
+    {
+     "level": 13,
+     "value": 15.33,
+     "text": "15.33%"
+    },
+    {
+     "level": 14,
+     "value": 16,
+     "text": "16%"
+    },
+    {
+     "level": 15,
+     "value": 16.67,
+     "text": "16.67%"
+    },
+    {
+     "level": 16,
+     "value": 17.33,
+     "text": "17.33%"
+    },
+    {
+     "level": 17,
+     "value": 18,
+     "text": "18%"
+    },
+    {
+     "level": 18,
+     "value": 18.67,
+     "text": "18.67%"
+    },
+    {
+     "level": 19,
+     "value": 19.33,
+     "text": "19.33%"
+    },
+    {
+     "level": 20,
+     "value": 20,
+     "text": "20%"
+    }
+   ],
+   "farmSkill": {
+    "name": "Nutcracker March",
+    "info": {
+     "Fruits per trigger": "1 to 3"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "10"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "10"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Container",
+     "details": "Comes out of Snowy Present."
+    }
+   ],
+   "source": {
+    "title": "Snowcracker",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Snowcracker",
+    "fetchedAt": "2026-12-02T13:39:35.460Z"
+   }
+  },
+  {
+   "name": "Snowelf",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1.5x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "7.7",
+     "Level 20": "21"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "25.3",
+     "Level 20": "69"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "16.5",
+     "Level 20": "45"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "11",
+     "Level 20": "30"
+    }
+   ],
+   "bonusStat": "PvP Resist",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 3.67,
+     "text": "3.67%"
+    },
+    {
+     "level": 2,
+     "value": 4,
+     "text": "4%"
+    },
+    {
+     "level": 3,
+     "value": 4.33,
+     "text": "4.33%"
+    },
+    {
+     "level": 4,
+     "value": 4.67,
+     "text": "4.67%"
+    },
+    {
+     "level": 5,
+     "value": 5,
+     "text": "5%"
+    },
+    {
+     "level": 6,
+     "value": 5.33,
+     "text": "5.33%"
+    },
+    {
+     "level": 7,
+     "value": 5.67,
+     "text": "5.67%"
+    },
+    {
+     "level": 8,
+     "value": 6,
+     "text": "6%"
+    },
+    {
+     "level": 9,
+     "value": 6.33,
+     "text": "6.33%"
+    },
+    {
+     "level": 10,
+     "value": 6.67,
+     "text": "6.67%"
+    },
+    {
+     "level": 11,
+     "value": 7,
+     "text": "7%"
+    },
+    {
+     "level": 12,
+     "value": 7.33,
+     "text": "7.33%"
+    },
+    {
+     "level": 13,
+     "value": 7.67,
+     "text": "7.67%"
+    },
+    {
+     "level": 14,
+     "value": 8,
+     "text": "8%"
+    },
+    {
+     "level": 15,
+     "value": 8.33,
+     "text": "8.33%"
+    },
+    {
+     "level": 16,
+     "value": 8.67,
+     "text": "8.67%"
+    },
+    {
+     "level": 17,
+     "value": 9,
+     "text": "9%"
+    },
+    {
+     "level": 18,
+     "value": 9.33,
+     "text": "9.33%"
+    },
+    {
+     "level": 19,
+     "value": 9.67,
+     "text": "9.67%"
+    },
+    {
+     "level": 20,
+     "value": 10,
+     "text": "10%"
+    }
+   ],
+   "farmSkill": {
+    "name": "Jingle Blessing",
+    "info": {
+     "Fruits per trigger": "1 to 5",
+     "Elements": "Holy, Earth"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "15",
+      "Chance": "10%"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "14.47",
+      "Chance": "12.11%"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "13.95",
+      "Chance": "14.21%"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "13.42",
+      "Chance": "16.32%"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "12.89",
+      "Chance": "18.42%"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "12.37",
+      "Chance": "20.53%"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "11.84",
+      "Chance": "22.63%"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "11.32",
+      "Chance": "24.74%"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "10.79",
+      "Chance": "26.84%"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "10.26",
+      "Chance": "28.95%"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "9.74",
+      "Chance": "31.05%"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "9.21",
+      "Chance": "33.16%"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "8.68",
+      "Chance": "35.26%"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "8.16",
+      "Chance": "37.37%"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "7.63",
+      "Chance": "39.47%"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "7.11",
+      "Chance": "41.58%"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "6.58",
+      "Chance": "43.68%"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "6.05",
+      "Chance": "45.79%"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "5.53",
+      "Chance": "47.89%"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "5",
+      "Chance": "50%"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Container",
+     "details": "Comes out of Snowy Present."
+    }
+   ],
+   "source": {
+    "title": "Snowelf",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Snowelf",
+    "fetchedAt": "2026-12-02T13:39:36.033Z"
+   }
+  },
+  {
+   "name": "Witch Hen",
+   "rarity": "Uncommon",
+   "data": {
+    "Max Level": "20",
+    "Race": "Brute",
+    "Size": "Small",
+    "Attack Element": "Neutral",
+    "Defence Element": "Neutral",
+    "Loot Speed": "1x"
+   },
+   "stats": [
+    {
+     "Stat": "STR",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "VIT",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "AGI",
+     "Level 1": "14.3",
+     "Level 20": "39"
+    },
+    {
+     "Stat": "DEX",
+     "Level 1": "5.5",
+     "Level 20": "15"
+    },
+    {
+     "Stat": "INT",
+     "Level 1": "11",
+     "Level 20": "30"
+    },
+    {
+     "Stat": "WIS",
+     "Level 1": "11",
+     "Level 20": "30"
+    }
+   ],
+   "bonusStat": "Magic Damage",
+   "bonusTable": [
+    {
+     "level": 1,
+     "value": 12.84,
+     "text": "+12.84"
+    },
+    {
+     "level": 2,
+     "value": 14,
+     "text": "+14"
+    },
+    {
+     "level": 3,
+     "value": 15.17,
+     "text": "+15.17"
+    },
+    {
+     "level": 4,
+     "value": 16.34,
+     "text": "+16.34"
+    },
+    {
+     "level": 5,
+     "value": 17.51,
+     "text": "+17.51"
+    },
+    {
+     "level": 6,
+     "value": 18.67,
+     "text": "+18.67"
+    },
+    {
+     "level": 7,
+     "value": 19.84,
+     "text": "+19.84"
+    },
+    {
+     "level": 8,
+     "value": 21.01,
+     "text": "+21.01"
+    },
+    {
+     "level": 9,
+     "value": 22.17,
+     "text": "+22.17"
+    },
+    {
+     "level": 10,
+     "value": 23.34,
+     "text": "+23.34"
+    },
+    {
+     "level": 11,
+     "value": 24.51,
+     "text": "+24.51"
+    },
+    {
+     "level": 12,
+     "value": 25.67,
+     "text": "+25.67"
+    },
+    {
+     "level": 13,
+     "value": 26.84,
+     "text": "+26.84"
+    },
+    {
+     "level": 14,
+     "value": 28.01,
+     "text": "+28.01"
+    },
+    {
+     "level": 15,
+     "value": 29.18,
+     "text": "+29.18"
+    },
+    {
+     "level": 16,
+     "value": 30.34,
+     "text": "+30.34"
+    },
+    {
+     "level": 17,
+     "value": 31.51,
+     "text": "+31.51"
+    },
+    {
+     "level": 18,
+     "value": 32.68,
+     "text": "+32.68"
+    },
+    {
+     "level": 19,
+     "value": 33.84,
+     "text": "+33.84"
+    },
+    {
+     "level": 20,
+     "value": 35.01,
+     "text": "+35.01"
+    }
+   ],
+   "farmSkill": {
+    "name": "Breeze Hex",
+    "info": {
+     "Fruits per trigger": "1 to 5",
+     "Elements": "Wind"
+    },
+    "table": [
+     {
+      "Pet Level": "1",
+      "Triggers every (minutes)": "15",
+      "Chance": "10%"
+     },
+     {
+      "Pet Level": "2",
+      "Triggers every (minutes)": "14.47",
+      "Chance": "12.11%"
+     },
+     {
+      "Pet Level": "3",
+      "Triggers every (minutes)": "13.95",
+      "Chance": "14.21%"
+     },
+     {
+      "Pet Level": "4",
+      "Triggers every (minutes)": "13.42",
+      "Chance": "16.32%"
+     },
+     {
+      "Pet Level": "5",
+      "Triggers every (minutes)": "12.89",
+      "Chance": "18.42%"
+     },
+     {
+      "Pet Level": "6",
+      "Triggers every (minutes)": "12.37",
+      "Chance": "20.53%"
+     },
+     {
+      "Pet Level": "7",
+      "Triggers every (minutes)": "11.84",
+      "Chance": "22.63%"
+     },
+     {
+      "Pet Level": "8",
+      "Triggers every (minutes)": "11.32",
+      "Chance": "24.74%"
+     },
+     {
+      "Pet Level": "9",
+      "Triggers every (minutes)": "10.79",
+      "Chance": "26.84%"
+     },
+     {
+      "Pet Level": "10",
+      "Triggers every (minutes)": "10.26",
+      "Chance": "28.95%"
+     },
+     {
+      "Pet Level": "11",
+      "Triggers every (minutes)": "9.74",
+      "Chance": "31.05%"
+     },
+     {
+      "Pet Level": "12",
+      "Triggers every (minutes)": "9.21",
+      "Chance": "33.16%"
+     },
+     {
+      "Pet Level": "13",
+      "Triggers every (minutes)": "8.68",
+      "Chance": "35.26%"
+     },
+     {
+      "Pet Level": "14",
+      "Triggers every (minutes)": "8.16",
+      "Chance": "37.37%"
+     },
+     {
+      "Pet Level": "15",
+      "Triggers every (minutes)": "7.63",
+      "Chance": "39.47%"
+     },
+     {
+      "Pet Level": "16",
+      "Triggers every (minutes)": "7.11",
+      "Chance": "41.58%"
+     },
+     {
+      "Pet Level": "17",
+      "Triggers every (minutes)": "6.58",
+      "Chance": "43.68%"
+     },
+     {
+      "Pet Level": "18",
+      "Triggers every (minutes)": "6.05",
+      "Chance": "45.79%"
+     },
+     {
+      "Pet Level": "19",
+      "Triggers every (minutes)": "5.53",
+      "Chance": "47.89%"
+     },
+     {
+      "Pet Level": "20",
+      "Triggers every (minutes)": "5",
+      "Chance": "50%"
+     }
+    ]
+   },
+   "sources": [
+    {
+     "source": "Pet Evolve",
+     "details": "Evolved from a level 10 Chicken at the Magic Jar, 49.5% chance. Costs 1× Living Bark and 1,000 Tria, takes 1 hour."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Pet Ticket."
+    }
+   ],
+   "source": {
+    "title": "Witch Hen",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Witch_Hen",
+    "fetchedAt": "2026-12-02T13:39:36.659Z"
+   }
+  }
+ ]
+}

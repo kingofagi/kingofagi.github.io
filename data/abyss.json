@@ -1,0 +1,421 @@
+{
+ "meta": {
+  "dataset": "abyss",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:40:01.692Z"
+ },
+ "data": {
+  "source": {
+   "title": "Timeless Abyss",
+   "url": "https://roblox-the-portal.fandom.com/wiki/Timeless_Abyss",
+   "fetchedAt": "2026-12-02T13:40:01.676Z"
+  },
+  "tables": [
+   {
+    "heading": "Getting In",
+    "headers": [
+     "Requirement",
+     "Details"
+    ],
+    "rows": [
+     {
+      "Requirement": "Story",
+      "Details": "Finish The Third Stone (Chapter 4, The Enchanted Forest)"
+     },
+     {
+      "Requirement": "Party",
+      "Details": "A full party of 5, every member in the Enchanted Forest on the same server"
+     },
+     {
+      "Requirement": "Key",
+      "Details": "The party leader places a Crimson Rune Shard in the rune stone"
+     },
+     {
+      "Requirement": "Time to enter",
+      "Details": "The rune stays lit for 5 minutes. The leader walks into the portal and the whole party goes through together."
+     }
+    ]
+   },
+   {
+    "heading": "How A Run Works",
+    "headers": [
+     "Field",
+     "Value"
+    ],
+    "rows": [
+     {
+      "Field": "Gates",
+      "Value": "100"
+     },
+     {
+      "Field": "Time per Gate",
+      "Value": "30 minutes, or 22.5 minutes on a Gate that rolls Fractured Time"
+     },
+     {
+      "Field": "Normal Gate",
+      "Value": "5 rounds of monsters. Each round has 10 monsters at Gate 1, and every 7 Gates add one more"
+     },
+     {
+      "Field": "Elite Gate",
+      "Value": "Gates 5, 15, 25 and so on. 5 rounds of 3 to 5 elite monsters"
+     },
+     {
+      "Field": "Boss Gate",
+      "Value": "Every 10 Gates. One boss with 4 monsters at its side; the Gate is cleared when the boss dies"
+     },
+     {
+      "Field": "Between Gates",
+      "Value": "The party leader steps through the blue portal to start the next Gate, or it starts on its own after 2 minutes"
+     },
+     {
+      "Field": "Monster level",
+      "Value": "Always 50, and your own level never lowers or raises what a kill pays"
+     },
+     {
+      "Field": "EXP",
+      "Value": "Every Gate after the first adds 8% of the Gate 1 EXP to every kill, so the growth is a straight line. A kill at Gate 100 pays 8.92x what it pays at Gate 1"
+     }
+    ]
+   },
+   {
+    "heading": "Boss Gates",
+    "headers": [
+     "Gate",
+     "Boss"
+    ],
+    "rows": [
+     {
+      "Gate": "10",
+      "Boss": "Tin Tortoise"
+     },
+     {
+      "Gate": "20",
+      "Boss": "Junk King"
+     },
+     {
+      "Gate": "30",
+      "Boss": "Sir Brankal"
+     },
+     {
+      "Gate": "40",
+      "Boss": "Queen Bakung"
+     },
+     {
+      "Gate": "50",
+      "Boss": "Lycaros"
+     },
+     {
+      "Gate": "60",
+      "Boss": "Tin Tortoise"
+     },
+     {
+      "Gate": "70",
+      "Boss": "Junk King"
+     },
+     {
+      "Gate": "80",
+      "Boss": "Sir Brankal"
+     },
+     {
+      "Gate": "90",
+      "Boss": "Queen Bakung"
+     },
+     {
+      "Gate": "100",
+      "Boss": "Lycaros"
+     }
+    ]
+   },
+   {
+    "heading": "Who You Meet",
+    "headers": [
+     "Gates",
+     "Monsters"
+    ],
+    "rows": [
+     {
+      "Gates": "1 to 10",
+      "Monsters": "Cog Crab · Cup Snail · Kettle Beetle · Patch Hound · Spore Deer"
+     },
+     {
+      "Gates": "11 to 20",
+      "Monsters": "Buckethead Goblin · Critter Goblin · Cup Snail · Kettle Beetle · Patch Hound · Scarecrow Goblin"
+     },
+     {
+      "Gates": "21 to 30",
+      "Monsters": "Brittlecap · Glasscap · Inklash · Rootlash · Scarecrow Goblin · Spore Deer"
+     },
+     {
+      "Gates": "31 to 40",
+      "Monsters": "Buckethead Goblin · Ghostfrog · Patch Hound · Sagefrog"
+     },
+     {
+      "Gates": "41 to 50",
+      "Monsters": "Anemone · Buckethead Goblin · Cog Crab · Ghostfrog · Lilac · Patch Hound · Scarecrow Goblin · Spore Deer"
+     },
+     {
+      "Gates": "51 to 100",
+      "Monsters": "Anemone · Brittlecap · Buckethead Goblin · Cog Crab · Critter Goblin · Cup Snail · Ghostfrog · Glasscap · Inklash · Kettle Beetle · Lilac · Patch Hound · Rootlash · Sagefrog · Scarecrow Goblin · Spore Deer"
+     }
+    ]
+   },
+   {
+    "heading": "Element And Affixes",
+    "headers": [
+     "Gates",
+     "Affixes per Gate"
+    ],
+    "rows": [
+     {
+      "Gates": "1 to 10",
+      "Affixes per Gate": "0"
+     },
+     {
+      "Gates": "11 to 30",
+      "Affixes per Gate": "1"
+     },
+     {
+      "Gates": "31 to 60",
+      "Affixes per Gate": "2"
+     },
+     {
+      "Gates": "61 to 90",
+      "Affixes per Gate": "3"
+     },
+     {
+      "Gates": "91 to 100",
+      "Affixes per Gate": "4"
+     }
+    ]
+   },
+   {
+    "heading": "Drops",
+    "headers": [
+     "Killed",
+     "Can drop",
+     "Chance per kill"
+    ],
+    "rows": [
+     {
+      "Killed": "Normal Monsters",
+      "Can drop": "Sunrune Stone · Tidal Stone · Wraith Stone · Warblood Stone",
+      "Chance per kill": "1 in 400 each"
+     },
+     {
+      "Killed": "Elite Monsters",
+      "Can drop": "Sunrune Core · Tidal Core · Wraith Core · Warblood Core",
+      "Chance per kill": "1 in 60 each"
+     },
+     {
+      "Killed": "Mini Bosses",
+      "Can drop": "Sunrune Crystal · Tidal Crystal · Wraith Crystal · Warblood Crystal",
+      "Chance per kill": "1 in 10 each"
+     },
+     {
+      "Killed": "Bosses",
+      "Can drop": "Sunrune Crystal · Tidal Crystal · Wraith Crystal · Warblood Crystal",
+      "Chance per kill": "1 in 10 each"
+     }
+    ]
+   }
+  ],
+  "rules": {
+   "Gates": "100",
+   "Time per Gate": "30 minutes, or 22.5 minutes on a Gate that rolls Fractured Time",
+   "Normal Gate": "5 rounds of monsters. Each round has 10 monsters at Gate 1, and every 7 Gates add one more",
+   "Elite Gate": "Gates 5, 15, 25 and so on. 5 rounds of 3 to 5 elite monsters",
+   "Boss Gate": "Every 10 Gates. One boss with 4 monsters at its side; the Gate is cleared when the boss dies",
+   "Between Gates": "The party leader steps through the blue portal to start the next Gate, or it starts on its own after 2 minutes",
+   "Monster level": "Always 50, and your own level never lowers or raises what a kill pays",
+   "EXP": "Every Gate after the first adds 8% of the Gate 1 EXP to every kill, so the growth is a straight line. A kill at Gate 100 pays 8.92x what it pays at Gate 1"
+  },
+  "requirements": {
+   "Story": "Finish The Third Stone (Chapter 4, The Enchanted Forest)",
+   "Party": "A full party of 5, every member in the Enchanted Forest on the same server",
+   "Key": "The party leader places a Crimson Rune Shard in the rune stone",
+   "Time to enter": "The rune stays lit for 5 minutes. The leader walks into the portal and the whole party goes through together."
+  },
+  "bossGates": [
+   {
+    "gate": 10,
+    "boss": "Tin Tortoise"
+   },
+   {
+    "gate": 20,
+    "boss": "Junk King"
+   },
+   {
+    "gate": 30,
+    "boss": "Sir Brankal"
+   },
+   {
+    "gate": 40,
+    "boss": "Queen Bakung"
+   },
+   {
+    "gate": 50,
+    "boss": "Lycaros"
+   },
+   {
+    "gate": 60,
+    "boss": "Tin Tortoise"
+   },
+   {
+    "gate": 70,
+    "boss": "Junk King"
+   },
+   {
+    "gate": 80,
+    "boss": "Sir Brankal"
+   },
+   {
+    "gate": 90,
+    "boss": "Queen Bakung"
+   },
+   {
+    "gate": 100,
+    "boss": "Lycaros"
+   }
+  ],
+  "monsterPools": [
+   {
+    "gates": {
+     "min": 1,
+     "max": 10
+    },
+    "monsters": [
+     "Cog Crab",
+     "Cup Snail",
+     "Kettle Beetle",
+     "Patch Hound",
+     "Spore Deer"
+    ]
+   },
+   {
+    "gates": {
+     "min": 11,
+     "max": 20
+    },
+    "monsters": [
+     "Buckethead Goblin",
+     "Critter Goblin",
+     "Cup Snail",
+     "Kettle Beetle",
+     "Patch Hound",
+     "Scarecrow Goblin"
+    ]
+   },
+   {
+    "gates": {
+     "min": 21,
+     "max": 30
+    },
+    "monsters": [
+     "Brittlecap",
+     "Glasscap",
+     "Inklash",
+     "Rootlash",
+     "Scarecrow Goblin",
+     "Spore Deer"
+    ]
+   },
+   {
+    "gates": {
+     "min": 31,
+     "max": 40
+    },
+    "monsters": [
+     "Buckethead Goblin",
+     "Ghostfrog",
+     "Patch Hound",
+     "Sagefrog"
+    ]
+   },
+   {
+    "gates": {
+     "min": 41,
+     "max": 50
+    },
+    "monsters": [
+     "Anemone",
+     "Buckethead Goblin",
+     "Cog Crab",
+     "Ghostfrog",
+     "Lilac",
+     "Patch Hound",
+     "Scarecrow Goblin",
+     "Spore Deer"
+    ]
+   },
+   {
+    "gates": {
+     "min": 51,
+     "max": 100
+    },
+    "monsters": [
+     "Anemone",
+     "Brittlecap",
+     "Buckethead Goblin",
+     "Cog Crab",
+     "Critter Goblin",
+     "Cup Snail",
+     "Ghostfrog",
+     "Glasscap",
+     "Inklash",
+     "Kettle Beetle",
+     "Lilac",
+     "Patch Hound",
+     "Rootlash",
+     "Sagefrog",
+     "Scarecrow Goblin",
+     "Spore Deer"
+    ]
+   }
+  ],
+  "affixes": [
+   {
+    "Gates": "1 to 10",
+    "Affixes per Gate": "0"
+   },
+   {
+    "Gates": "11 to 30",
+    "Affixes per Gate": "1"
+   },
+   {
+    "Gates": "31 to 60",
+    "Affixes per Gate": "2"
+   },
+   {
+    "Gates": "61 to 90",
+    "Affixes per Gate": "3"
+   },
+   {
+    "Gates": "91 to 100",
+    "Affixes per Gate": "4"
+   }
+  ],
+  "drops": [
+   {
+    "Killed": "Normal Monsters",
+    "Can drop": "Sunrune Stone · Tidal Stone · Wraith Stone · Warblood Stone",
+    "Chance per kill": "1 in 400 each"
+   },
+   {
+    "Killed": "Elite Monsters",
+    "Can drop": "Sunrune Core · Tidal Core · Wraith Core · Warblood Core",
+    "Chance per kill": "1 in 60 each"
+   },
+   {
+    "Killed": "Mini Bosses",
+    "Can drop": "Sunrune Crystal · Tidal Crystal · Wraith Crystal · Warblood Crystal",
+    "Chance per kill": "1 in 10 each"
+   },
+   {
+    "Killed": "Bosses",
+    "Can drop": "Sunrune Crystal · Tidal Crystal · Wraith Crystal · Warblood Crystal",
+    "Chance per kill": "1 in 10 each"
+   }
+  ]
+ }
+}

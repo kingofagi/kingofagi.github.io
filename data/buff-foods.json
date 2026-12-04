@@ -1,0 +1,934 @@
+{
+ "meta": {
+  "dataset": "buff-foods",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:40:01.670Z",
+  "count": 23
+ },
+ "items": [
+  {
+   "name": "Berry Cheesecake",
+   "tier": "T4",
+   "rarity": "Legendary",
+   "effect": "ATK Buff",
+   "affects": [
+    "+30 M.ATK",
+    "+10% Crit Rate",
+    "+20% Crit Dmg",
+    "+5% Ign DEF"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Magic Berry",
+     "qty": 10
+    },
+    {
+     "item": "Young Cheese",
+     "qty": 2
+    },
+    {
+     "item": "Egg",
+     "qty": 4
+    },
+    {
+     "item": "Butter",
+     "qty": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Berry Cheesecake",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Berry_Cheesecake",
+    "fetchedAt": "2026-12-02T13:39:48.625Z"
+   }
+  },
+  {
+   "name": "Berry Tart",
+   "tier": "T1",
+   "rarity": "Uncommon",
+   "effect": "ATK Buff",
+   "affects": [
+    "+10% Crit Rate",
+    "+20% Crit Dmg"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Magic Berry",
+     "qty": 20
+    },
+    {
+     "item": "Spice Herb",
+     "qty": 8
+    },
+    {
+     "item": "Egg",
+     "qty": 10
+    },
+    {
+     "item": "Wheat",
+     "qty": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Berry Tart",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Berry_Tart",
+    "fetchedAt": "2026-12-02T13:39:49.294Z"
+   }
+  },
+  {
+   "name": "Buttered Popcorn",
+   "tier": "T2",
+   "rarity": "Rare",
+   "effect": "DEF Buff",
+   "affects": [
+    "+20 HP/s",
+    "+10 MP/s"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Corn",
+     "qty": 12
+    },
+    {
+     "item": "Butter",
+     "qty": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Buttered Popcorn",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Buttered_Popcorn",
+    "fetchedAt": "2026-12-02T13:39:49.828Z"
+   }
+  },
+  {
+   "name": "Catfish Broth",
+   "tier": "T1",
+   "rarity": "Uncommon",
+   "effect": "ATK Buff",
+   "affects": [
+    "+20 M.ATK",
+    "+5 MDEF"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Catfish",
+     "qty": 8
+    },
+    {
+     "item": "Spice Herb",
+     "qty": 8
+    },
+    {
+     "item": "Tomato",
+     "qty": 16
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Catfish Broth",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Catfish_Broth",
+    "fetchedAt": "2026-12-02T13:39:50.500Z"
+   }
+  },
+  {
+   "name": "Comfort Porridge",
+   "tier": "T1",
+   "rarity": "Uncommon",
+   "effect": "DEF Buff",
+   "affects": [
+    "+20 DEF",
+    "+10 MDEF"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Milk",
+     "qty": 1
+    },
+    {
+     "item": "Raw Meat",
+     "qty": 12
+    },
+    {
+     "item": "Wheat",
+     "qty": 6
+    },
+    {
+     "item": "Carp",
+     "qty": 6
+    },
+    {
+     "item": "Egg",
+     "qty": 12
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Comfort Porridge",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Comfort_Porridge",
+    "fetchedAt": "2026-12-02T13:39:51.132Z"
+   }
+  },
+  {
+   "name": "Egg Mayo Sandwich",
+   "tier": "T2",
+   "rarity": "Rare",
+   "effect": "DEF Buff",
+   "affects": [
+    "+20% CC Resist"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Simple Bread",
+     "qty": 2
+    },
+    {
+     "item": "Mayonnaise",
+     "qty": 4
+    },
+    {
+     "item": "Egg",
+     "qty": 12
+    },
+    {
+     "item": "Tomato",
+     "qty": 20
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Egg Mayo Sandwich",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Egg_Mayo_Sandwich",
+    "fetchedAt": "2026-12-02T13:39:51.613Z"
+   }
+  },
+  {
+   "name": "Energizer Juice",
+   "tier": "T2",
+   "rarity": "Rare",
+   "effect": "Speed Buff",
+   "affects": [
+    "+0.3x Atk Spd",
+    "+0.3x Cast Spd",
+    "+2 Move Spd"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Golden Fruit",
+     "qty": 3
+    },
+    {
+     "item": "Pumpkin",
+     "qty": 6
+    },
+    {
+     "item": "Rare Herb",
+     "qty": 6
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    },
+    {
+     "source": "Arcane Defense",
+     "details": "Cleared as a wave reward in Arcane Defense: wave 16, wave 46 x2, wave 76 x3."
+    }
+   ],
+   "source": {
+    "title": "Energizer Juice",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Energizer_Juice",
+    "fetchedAt": "2026-12-02T13:39:51.619Z"
+   }
+  },
+  {
+   "name": "Fisherman Chowder",
+   "tier": "T1",
+   "rarity": "Uncommon",
+   "effect": "ATK Buff",
+   "affects": [
+    "+20 P.ATK",
+    "+10 DEF"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Small Salmon",
+     "qty": 8
+    },
+    {
+     "item": "Trout",
+     "qty": 8
+    },
+    {
+     "item": "Tomato",
+     "qty": 16
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Fisherman Chowder",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Fisherman_Chowder",
+    "fetchedAt": "2026-12-02T13:39:52.198Z"
+   }
+  },
+  {
+   "name": "Frogleg Skewer",
+   "tier": "T3",
+   "rarity": "Epic",
+   "effect": "ATK Buff",
+   "affects": [
+    "+10% Crit Rate",
+    "+20% Crit Dmg",
+    "+5% Ign DEF"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Frog Leg",
+     "qty": 6
+    },
+    {
+     "item": "Spice Herb",
+     "qty": 8
+    },
+    {
+     "item": "Pumpkin",
+     "qty": 6
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    },
+    {
+     "source": "Arcane Defense",
+     "details": "Cleared as a wave reward in Arcane Defense: wave 96 x5."
+    }
+   ],
+   "source": {
+    "title": "Frogleg Skewer",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Frogleg_Skewer",
+    "fetchedAt": "2026-12-02T13:39:52.814Z"
+   }
+  },
+  {
+   "name": "Golden Truffle Feast",
+   "tier": "T4",
+   "rarity": "Legendary",
+   "effect": "DEF Buff",
+   "affects": [
+    "+20% Block",
+    "+20% CC Reduction"
+   ],
+   "durationSec": 3600,
+   "recipe": [
+    {
+     "item": "Golden Truffle",
+     "qty": 1
+    },
+    {
+     "item": "Truffle Oil",
+     "qty": 1
+    },
+    {
+     "item": "Aged Cheese",
+     "qty": 1
+    },
+    {
+     "item": "Quality Meat",
+     "qty": 4
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Golden Truffle Feast",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Golden_Truffle_Feast",
+    "fetchedAt": "2026-12-02T13:39:53.388Z"
+   }
+  },
+  {
+   "name": "Iron Stew",
+   "tier": "T2",
+   "rarity": "Rare",
+   "effect": "DEF Buff",
+   "affects": [
+    "+30 DEF",
+    "+15 MDEF"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Quality Meat",
+     "qty": 12
+    },
+    {
+     "item": "Carrot",
+     "qty": 12
+    },
+    {
+     "item": "Milk",
+     "qty": 2
+    },
+    {
+     "item": "Carp",
+     "qty": 8
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Iron Stew",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Stew",
+    "fetchedAt": "2026-12-02T13:39:54.103Z"
+   }
+  },
+  {
+   "name": "Light Salad",
+   "tier": "T1",
+   "rarity": "Uncommon",
+   "effect": "Speed Buff",
+   "affects": [
+    "+0.15x Atk Spd",
+    "+0.15x Cast Spd",
+    "+1 Move Spd"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Carrot",
+     "qty": 5
+    },
+    {
+     "item": "Tomato",
+     "qty": 12
+    },
+    {
+     "item": "Rare Herb",
+     "qty": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Light Salad",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Light_Salad",
+    "fetchedAt": "2026-12-02T13:39:54.719Z"
+   }
+  },
+  {
+   "name": "Lucky Pie",
+   "tier": "T2",
+   "rarity": "Rare",
+   "effect": "ATK Buff",
+   "affects": [
+    "+20% Crit Rate",
+    "+40% Crit Dmg"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Golden Fruit",
+     "qty": 6
+    },
+    {
+     "item": "Forest Honey",
+     "qty": 8
+    },
+    {
+     "item": "Egg",
+     "qty": 6
+    },
+    {
+     "item": "Wheat",
+     "qty": 8
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Lucky Pie",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Lucky_Pie",
+    "fetchedAt": "2026-12-02T13:39:55.283Z"
+   }
+  },
+  {
+   "name": "Mac and Cheese",
+   "tier": "T4",
+   "rarity": "Legendary",
+   "effect": "ATK Buff",
+   "affects": [
+    "+30 P.ATK",
+    "+10% Crit Rate",
+    "+20% Crit Dmg",
+    "+5% Ign DEF"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Young Cheese",
+     "qty": 2
+    },
+    {
+     "item": "Wheat",
+     "qty": 8
+    },
+    {
+     "item": "Butter",
+     "qty": 1
+    },
+    {
+     "item": "Milk",
+     "qty": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Mac and Cheese",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mac_and_Cheese",
+    "fetchedAt": "2026-12-02T13:39:56.005Z"
+   }
+  },
+  {
+   "name": "Mushroom Stew",
+   "tier": "T1",
+   "rarity": "Uncommon",
+   "effect": "DEF Buff",
+   "affects": [
+    "+20% CC Reduction",
+    "+10% CC Resist"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Forest Mushroom",
+     "qty": 6
+    },
+    {
+     "item": "Raw Meat",
+     "qty": 8
+    },
+    {
+     "item": "Carrot",
+     "qty": 6
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Mushroom Stew",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mushroom_Stew",
+    "fetchedAt": "2026-12-02T13:39:56.444Z"
+   }
+  },
+  {
+   "name": "Nectar Pie",
+   "tier": "T3",
+   "rarity": "Epic",
+   "effect": "ATK Buff",
+   "affects": [
+    "+25% Dmg Up",
+    "+10% Size DMG"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Bud Nectar",
+     "qty": 6
+    },
+    {
+     "item": "Wheat",
+     "qty": 8
+    },
+    {
+     "item": "Egg",
+     "qty": 6
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Nectar Pie",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Nectar_Pie",
+    "fetchedAt": "2026-12-02T13:39:57.096Z"
+   }
+  },
+  {
+   "name": "Power Roast",
+   "tier": "T2",
+   "rarity": "Rare",
+   "effect": "ATK Buff",
+   "affects": [
+    "+30% Dmg Up"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Quality Meat",
+     "qty": 8
+    },
+    {
+     "item": "Forest Honey",
+     "qty": 8
+    },
+    {
+     "item": "Pumpkin",
+     "qty": 10
+    },
+    {
+     "item": "Pike",
+     "qty": 3
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Power Roast",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Power_Roast",
+    "fetchedAt": "2026-12-02T13:39:57.728Z"
+   }
+  },
+  {
+   "name": "River Snack",
+   "tier": "T1",
+   "rarity": "Uncommon",
+   "effect": "DEF Buff",
+   "affects": [
+    "+10 HP/s",
+    "+5 MP/s"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Minnow",
+     "qty": 6
+    },
+    {
+     "item": "Crayfish",
+     "qty": 6
+    },
+    {
+     "item": "Magic Berry",
+     "qty": 20
+    },
+    {
+     "item": "Tomato",
+     "qty": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    },
+    {
+     "source": "Battle Pass",
+     "details": "A Battle Pass reward in Battle Pass Season 1 (August 2026): level 2 (premium x2), level 7 (premium x2), level 12 (premium x2), level 17 (premium x2), level 22 (premium x2), level 27 (premium x2). That season is over, so the Battle Pass no longer gives it."
+    },
+    {
+     "source": "Battle Pass",
+     "details": "A Battle Pass reward in Battle Pass Season 2 (September 2026): level 2 (premium x2), level 7 (premium x2), level 12 (premium x2), level 17 (premium x2), level 22 (premium x2), level 27 (premium x2). That season is over, so the Battle Pass no longer gives it."
+    },
+    {
+     "source": "Battle Pass",
+     "details": "A Battle Pass reward in Battle Pass Season 3 (October 2026): level 2 (premium x2), level 7 (premium x2), level 12 (premium x2), level 17 (premium x2), level 22 (premium x2), level 27 (premium x2). That season is over, so the Battle Pass no longer gives it."
+    },
+    {
+     "source": "Battle Pass",
+     "details": "A Battle Pass reward in Battle Pass Season 4 (November 2026): level 2 (premium x2), level 7 (premium x2), level 12 (premium x2), level 17 (premium x2), level 22 (premium x2), level 27 (premium x2). That season is over, so the Battle Pass no longer gives it."
+    },
+    {
+     "source": "Battle Pass",
+     "details": "On the Battle Pass reward track in Battle Pass Season 5 (December 2026): level 2 (premium x2), level 7 (premium x2), level 12 (premium x2), level 17 (premium x2), level 22 (premium x2)."
+    },
+    {
+     "source": "Arcane Defense",
+     "details": "Cleared as a wave reward in Arcane Defense: wave 6, wave 36 x2, wave 66 x3."
+    },
+    {
+     "source": "Playtime",
+     "details": "Paid out once you have played 60 minutes in one day."
+    }
+   ],
+   "source": {
+    "title": "River Snack",
+    "url": "https://roblox-the-portal.fandom.com/wiki/River_Snack",
+    "fetchedAt": "2026-12-02T13:39:58.510Z"
+   }
+  },
+  {
+   "name": "RiverKing Feast",
+   "tier": "T3",
+   "rarity": "Epic",
+   "effect": "ATK Buff",
+   "affects": [
+    "+20% Dmg Up",
+    "+15% Crit Rate",
+    "+30% Crit Dmg"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "RiverBass",
+     "qty": 3
+    },
+    {
+     "item": "Pike",
+     "qty": 12
+    },
+    {
+     "item": "Golden Fruit",
+     "qty": 12
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    },
+    {
+     "source": "Arcane Defense",
+     "details": "Cleared as a wave reward in Arcane Defense: wave 26, wave 56 x2, wave 86 x3."
+    }
+   ],
+   "source": {
+    "title": "RiverKing Feast",
+    "url": "https://roblox-the-portal.fandom.com/wiki/RiverKing_Feast",
+    "fetchedAt": "2026-12-02T13:39:58.926Z"
+   }
+  },
+  {
+   "name": "Spicy Steak",
+   "tier": "T1",
+   "rarity": "Uncommon",
+   "effect": "ATK Buff",
+   "affects": [
+    "+15% Dmg Up"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Raw Meat",
+     "qty": 6
+    },
+    {
+     "item": "Spice Herb",
+     "qty": 6
+    },
+    {
+     "item": "Carrot",
+     "qty": 8
+    },
+    {
+     "item": "Pike",
+     "qty": 3
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Spicy Steak",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Spicy_Steak",
+    "fetchedAt": "2026-12-02T13:39:59.494Z"
+   }
+  },
+  {
+   "name": "Sunflower Fizz",
+   "tier": "T2",
+   "rarity": "Rare",
+   "effect": "ATK Buff",
+   "affects": [
+    "+10% Ign DEF"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Sunflower",
+     "qty": 6
+    },
+    {
+     "item": "Forest Honey",
+     "qty": 6
+    },
+    {
+     "item": "Wheat",
+     "qty": 8
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Sunflower Fizz",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sunflower_Fizz",
+    "fetchedAt": "2026-12-02T13:40:00.171Z"
+   }
+  },
+  {
+   "name": "Truffle Mushroom Soup",
+   "tier": "T3",
+   "rarity": "Epic",
+   "effect": "Speed Buff",
+   "affects": [
+    "+0.45x Atk Spd",
+    "+3 Move Spd"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Truffle",
+     "qty": 2
+    },
+    {
+     "item": "Forest Mushroom",
+     "qty": 12
+    },
+    {
+     "item": "Milk",
+     "qty": 6
+    },
+    {
+     "item": "Butter",
+     "qty": 1
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Truffle Mushroom Soup",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Truffle_Mushroom_Soup",
+    "fetchedAt": "2026-12-02T13:40:00.836Z"
+   }
+  },
+  {
+   "name": "Truffle Pasta",
+   "tier": "T3",
+   "rarity": "Epic",
+   "effect": "Speed Buff",
+   "affects": [
+    "+0.45x Cast Spd"
+   ],
+   "durationSec": 1800,
+   "recipe": [
+    {
+     "item": "Truffle",
+     "qty": 2
+    },
+    {
+     "item": "Truffle Oil",
+     "qty": 1
+    },
+    {
+     "item": "Young Cheese",
+     "qty": 1
+    },
+    {
+     "item": "Wheat",
+     "qty": 10
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Cooking Station"
+    }
+   ],
+   "source": {
+    "title": "Truffle Pasta",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Truffle_Pasta",
+    "fetchedAt": "2026-12-02T13:40:01.665Z"
+   }
+  }
+ ]
+}

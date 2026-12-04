@@ -1,0 +1,137 @@
+{
+ "meta": {
+  "dataset": "electricals",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T18:31:06.007Z",
+  "count": 9
+ },
+ "items": [
+  {
+   "name": "Battery",
+   "func": "Stores electricity (1000 Wh)",
+   "watts": null,
+   "storageWh": 1000,
+   "kind": "store",
+   "maxPerPlot": 2,
+   "note": "1000 Wh",
+   "source": {
+    "title": "Battery",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Battery",
+    "fetchedAt": "2026-12-02T18:31:05.908Z"
+   }
+  },
+  {
+   "name": "Blower",
+   "func": "Air for the Smelter (60 W, two crucibles each)",
+   "watts": 60,
+   "storageWh": null,
+   "kind": "consume",
+   "maxPerPlot": 2,
+   "note": "60 W, two crucibles each",
+   "source": {
+    "title": "Blower",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blower",
+    "fetchedAt": "2026-12-02T18:31:05.937Z"
+   }
+  },
+  {
+   "name": "Button",
+   "func": "Momentary switch: one press sends one charcoal",
+   "watts": null,
+   "storageWh": null,
+   "kind": "other",
+   "maxPerPlot": null,
+   "note": "",
+   "source": {
+    "title": "Button",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Button",
+    "fetchedAt": "2026-12-02T18:31:05.951Z"
+   }
+  },
+  {
+   "name": "Conveyor",
+   "func": "Moves charcoal along the belt (20 W while moving)",
+   "watts": 20,
+   "storageWh": null,
+   "kind": "consume",
+   "maxPerPlot": null,
+   "note": "20 W while moving",
+   "source": {
+    "title": "Conveyor",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Conveyor",
+    "fetchedAt": "2026-12-02T18:31:05.963Z"
+   }
+  },
+  {
+   "name": "Conveyor Corner",
+   "func": "90 degree conveyor turn (20 W while moving)",
+   "watts": 20,
+   "storageWh": null,
+   "kind": "consume",
+   "maxPerPlot": null,
+   "note": "20 W while moving",
+   "source": {
+    "title": "Conveyor Corner",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Conveyor_Corner",
+    "fetchedAt": "2026-12-02T18:31:05.972Z"
+   }
+  },
+  {
+   "name": "Generator",
+   "func": "Shaft rotation to electricity (110 W at 96 RPM)",
+   "watts": 110,
+   "storageWh": null,
+   "kind": "generate",
+   "maxPerPlot": 2,
+   "note": "110 W at 96 RPM",
+   "source": {
+    "title": "Generator",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Generator",
+    "fetchedAt": "2026-12-02T18:31:05.979Z"
+   }
+  },
+  {
+   "name": "Hub",
+   "func": "Power splitter: 1 wire in, 4 wires out",
+   "watts": null,
+   "storageWh": null,
+   "kind": "other",
+   "maxPerPlot": null,
+   "note": "",
+   "source": {
+    "title": "Hub",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Hub",
+    "fetchedAt": "2026-12-02T18:31:05.987Z"
+   }
+  },
+  {
+   "name": "Lever",
+   "func": "Switch that stays on or off on a power line",
+   "watts": null,
+   "storageWh": null,
+   "kind": "other",
+   "maxPerPlot": null,
+   "note": "",
+   "source": {
+    "title": "Lever",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Lever",
+    "fetchedAt": "2026-12-02T18:31:05.995Z"
+   }
+  },
+  {
+   "name": "Solar Panel",
+   "func": "Daylight to electricity (420 W peak, less under cloud)",
+   "watts": 420,
+   "storageWh": null,
+   "kind": "generate",
+   "maxPerPlot": 2,
+   "note": "420 W peak, less under cloud",
+   "source": {
+    "title": "Solar Panel",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Solar_Panel",
+    "fetchedAt": "2026-12-02T18:31:06.000Z"
+   }
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "theportal-boss-bot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Discord bot สำหรับ Boss Timer ของ The Portal Toolkit (ใช้ตาราง Supabase เดียวกับหน้าเว็บ)",
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "register": "tsx src/index.ts --register-only"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "tsx": "^4.23.15"
+  }
+}

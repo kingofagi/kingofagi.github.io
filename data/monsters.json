@@ -1,0 +1,6437 @@
+{
+ "meta": {
+  "dataset": "monsters",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:41:10.810Z",
+  "count": 31
+ },
+ "items": [
+  {
+   "name": "Anemone",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 48,
+   "maxHp": 47500,
+   "exp": 864,
+   "tria": 84,
+   "race": "Angel",
+   "size": "Medium",
+   "attackElement": "Ghost",
+   "defenceElement": "Ghost",
+   "active": "Night",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 24,
+    "VIT": 120,
+    "AGI": 14,
+    "DEX": 19,
+    "INT": 90,
+    "WIS": 60
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.2",
+     "Damage multiplier": "2"
+    },
+    {
+     "Attack": "Skill 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.6",
+     "Damage multiplier": "3"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Forest Honey",
+     "rate": "1 in 2.2 per slot",
+     "ratePct": 45.45454545454545
+    },
+    {
+     "item": "Glimmer Fragment",
+     "rate": "1 in 5.4 per slot",
+     "ratePct": 18.51851851851852
+    },
+    {
+     "item": "Bud Nectar",
+     "rate": "1 in 10.8 per slot",
+     "ratePct": 9.25925925925926
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 21.6 per slot",
+     "ratePct": 4.62962962962963
+    },
+    {
+     "item": "Memory Sap",
+     "rate": "1 in 27 per slot",
+     "ratePct": 3.7037037037037037
+    },
+    {
+     "item": "Mystic Essence",
+     "rate": "1 in 27 per slot",
+     "ratePct": 3.7037037037037037
+    },
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 54.1 per slot",
+     "ratePct": 1.8484288354898335
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 54.1 per slot",
+     "ratePct": 1.8484288354898335
+    },
+    {
+     "item": "Golden Fruit Seeds",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,081.7 per slot",
+     "ratePct": 0.09244707405010631
+    },
+    {
+     "item": "SS: Anemone",
+     "rate": "1 in 2,163.4 per slot",
+     "ratePct": 0.046223537025053156
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 5,408.5 per slot",
+     "ratePct": 0.018489414810021264
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "-1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "-3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "-5%"
+    }
+   ],
+   "source": {
+    "title": "Anemone",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Anemone",
+    "fetchedAt": "2026-12-02T13:41:10.218Z"
+   }
+  },
+  {
+   "name": "Barrel Champion",
+   "category": "Elite",
+   "zone": "Goblin Junkyard",
+   "level": 28,
+   "maxHp": 8750,
+   "exp": 1176,
+   "tria": 100,
+   "race": "Demi-Human",
+   "size": "Medium",
+   "attackElement": "Earth",
+   "defenceElement": "Earth",
+   "active": "Always",
+   "respawnSec": 300,
+   "stats": {
+    "STR": 87,
+    "VIT": 52,
+    "AGI": 12,
+    "DEX": 12,
+    "INT": 1,
+    "WIS": 26
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "1.5",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1.3"
+    },
+    {
+     "Attack": "Attack 3",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1.6"
+    }
+   ],
+   "drops": [
+    {
+     "item": "RiverBass",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Bash II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Bless II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Blunt Mastery II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Critical Mastery II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Dagger Mastery II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Mana Shield II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Sacrifice II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Smite II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Staff Mastery II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Sword Mastery II",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Doombell II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Heal II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Holy Wounds II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Body Slam II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Iron Wall II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Whirlwind II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Aqua Bloom II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Enchant Weapon II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Entangle II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Tailwind II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Battle Cry II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Blade Fury II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Blade Rush II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Scrap Sledge",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Junk Totem",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Junkblade",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 2,500 per slot",
+     "ratePct": 0.04
+    },
+    {
+     "item": "SS: Barrel Champion",
+     "rate": "1 in 5,000 per slot",
+     "ratePct": 0.02
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 250 per kill",
+     "ratePct": 0.4
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 10
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 30
+    },
+    {
+     "slots": 3,
+     "chancePct": 20
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 10,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 100,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Barrel Champion",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Barrel_Champion",
+    "fetchedAt": "2026-12-02T13:41:10.276Z"
+   }
+  },
+  {
+   "name": "Bellrope",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 40,
+   "maxHp": 19800,
+   "exp": 600,
+   "tria": 68,
+   "race": "Plant",
+   "size": "Medium",
+   "attackElement": "Earth",
+   "defenceElement": "Earth",
+   "active": "Day",
+   "respawnSec": 35,
+   "stats": {
+    "STR": 100,
+    "VIT": 100,
+    "AGI": 12,
+    "DEX": 12,
+    "INT": 1,
+    "WIS": 50
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1.5"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Forest Honey",
+     "rate": "1 in 2.1 per slot",
+     "ratePct": 47.61904761904762
+    },
+    {
+     "item": "Bud Nectar",
+     "rate": "1 in 5.2 per slot",
+     "ratePct": 19.23076923076923
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 10.3 per slot",
+     "ratePct": 9.70873786407767
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 20.6 per slot",
+     "ratePct": 4.854368932038835
+    },
+    {
+     "item": "Enchanted Wood",
+     "rate": "1 in 25.8 per slot",
+     "ratePct": 3.875968992248062
+    },
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 51.6 per slot",
+     "ratePct": 1.937984496124031
+    },
+    {
+     "item": "Pumpkin Seeds",
+     "rate": "1 in 51.6 per slot",
+     "ratePct": 1.937984496124031
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,031.7 per slot",
+     "ratePct": 0.0969274013763691
+    },
+    {
+     "item": "SS: Bellrope",
+     "rate": "1 in 2,063.4 per slot",
+     "ratePct": 0.04846370068818455
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 5,158.5 per slot",
+     "ratePct": 0.01938548027527382
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Bellrope",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Bellrope",
+    "fetchedAt": "2026-12-02T13:41:10.306Z"
+   }
+  },
+  {
+   "name": "Brittlecap",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 30,
+   "maxHp": 11175,
+   "exp": 338,
+   "tria": 48,
+   "race": "Plant",
+   "size": "Small",
+   "attackElement": "Fire",
+   "defenceElement": "Fire",
+   "active": "Day",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 75,
+    "VIT": 75,
+    "AGI": 9,
+    "DEX": 9,
+    "INT": 1,
+    "WIS": 38
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 2.1 per slot",
+     "ratePct": 47.61904761904762
+    },
+    {
+     "item": "Forest Mushroom",
+     "rate": "1 in 5.3 per slot",
+     "ratePct": 18.867924528301888
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 10.5 per slot",
+     "ratePct": 9.523809523809524
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 21 per slot",
+     "ratePct": 4.761904761904762
+    },
+    {
+     "item": "Briar Vine",
+     "rate": "1 in 26.3 per slot",
+     "ratePct": 3.802281368821293
+    },
+    {
+     "item": "Wheat Seeds",
+     "rate": "1 in 26.3 per slot",
+     "ratePct": 3.802281368821293
+    },
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 52.6 per slot",
+     "ratePct": 1.9011406844106464
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,051.7 per slot",
+     "ratePct": 0.09508414947228297
+    },
+    {
+     "item": "SS: Brittlecap",
+     "rate": "1 in 2,103.4 per slot",
+     "ratePct": 0.047542074736141485
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 5,258.5 per slot",
+     "ratePct": 0.019016829894456595
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Brittlecap",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Brittlecap",
+    "fetchedAt": "2026-12-02T13:41:10.331Z"
+   }
+  },
+  {
+   "name": "Buckethead Goblin",
+   "category": "Normal",
+   "zone": "Goblin Junkyard",
+   "level": 26,
+   "maxHp": 2750,
+   "exp": 254,
+   "tria": 20,
+   "race": "Demi-Human",
+   "size": "Large",
+   "attackElement": "Fire",
+   "defenceElement": "Fire",
+   "active": "Always",
+   "respawnSec": 45,
+   "stats": {
+    "STR": 60,
+    "VIT": 40,
+    "AGI": 6,
+    "DEX": 6,
+    "INT": 1,
+    "WIS": 20
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1.3"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Scrap Metal",
+     "rate": "1 in 2 per slot",
+     "ratePct": 50
+    },
+    {
+     "item": "Rusty Gear",
+     "rate": "1 in 4 per slot",
+     "ratePct": 25
+    },
+    {
+     "item": "Small Salmon",
+     "rate": "1 in 25 per slot",
+     "ratePct": 4
+    },
+    {
+     "item": "Trout",
+     "rate": "1 in 25 per slot",
+     "ratePct": 4
+    },
+    {
+     "item": "Pike",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Bash II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Bless II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Blunt Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Critical Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Dagger Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Mana Shield II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Sacrifice II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Smite II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Staff Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Sword Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Body Slam II",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Iron Wall II",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Whirlwind II",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Tin Can Smasher",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Barrel Plate",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Can Crushers",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Soupbucket",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Pipe Greaves",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Barrel Boots",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Trashcan Lid",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 500 per slot",
+     "ratePct": 0.2
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,000 per slot",
+     "ratePct": 0.1
+    },
+    {
+     "item": "SS: Buckethead Goblin",
+     "rate": "1 in 2,000 per slot",
+     "ratePct": 0.05
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Buckethead Goblin",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Buckethead_Goblin",
+    "fetchedAt": "2026-12-02T13:41:10.350Z"
+   }
+  },
+  {
+   "name": "Clinker",
+   "category": "Elite",
+   "zone": "Enchanted Forest",
+   "level": 48,
+   "maxHp": 77775,
+   "exp": 3456,
+   "tria": 378,
+   "race": "Demon",
+   "size": "Large",
+   "attackElement": "Shadow",
+   "defenceElement": "Shadow",
+   "active": "Night",
+   "respawnSec": 300,
+   "stats": {
+    "STR": 168,
+    "VIT": 168,
+    "AGI": 20,
+    "DEX": 20,
+    "INT": 1,
+    "WIS": 84
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1.3"
+    },
+    {
+     "Attack": "Skill 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1.5"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 2.7 per slot",
+     "ratePct": 37.03703703703704
+    },
+    {
+     "item": "Rare Herb",
+     "rate": "1 in 5.4 per slot",
+     "ratePct": 18.51851851851852
+    },
+    {
+     "item": "Charcoal",
+     "rate": "1 in 6.8 per slot",
+     "ratePct": 14.705882352941178
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 13.5 per slot",
+     "ratePct": 7.407407407407407
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 13.5 per slot",
+     "ratePct": 7.407407407407407
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 27.1 per slot",
+     "ratePct": 3.6900369003690034
+    },
+    {
+     "item": "Fossilized Amber",
+     "rate": "1 in 67.6 per slot",
+     "ratePct": 1.4792899408284026
+    },
+    {
+     "item": "Doombell III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Heal III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Holy Wounds III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Body Slam III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Iron Wall III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Whirlwind III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Aqua Bloom III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Enchant Weapon III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Entangle III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Tailwind III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Battle Cry III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Blade Fury III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Blade Rush III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,352.5 per slot",
+     "ratePct": 0.07393715341959335
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 1,352.5 per slot",
+     "ratePct": 0.07393715341959335
+    },
+    {
+     "item": "SS: Clinker",
+     "rate": "1 in 2,705 per slot",
+     "ratePct": 0.036968576709796676
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 250 per kill",
+     "ratePct": 0.4
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 10
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 30
+    },
+    {
+     "slots": 3,
+     "chancePct": 20
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 10,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 100,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Clinker",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Clinker",
+    "fetchedAt": "2026-12-02T13:41:10.364Z"
+   }
+  },
+  {
+   "name": "Cog Crab",
+   "category": "Normal",
+   "zone": "Goblin Junkyard",
+   "level": 10,
+   "maxHp": 300,
+   "exp": 38,
+   "tria": 4,
+   "race": "Brute",
+   "size": "Medium",
+   "attackElement": "Fire",
+   "defenceElement": "Fire",
+   "active": "Always",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 9,
+    "VIT": 10,
+    "AGI": 5,
+    "DEX": 8,
+    "INT": 1,
+    "WIS": 3
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1.2"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Scrap Metal",
+     "rate": "1 in 2.3 per slot",
+     "ratePct": 43.47826086956522
+    },
+    {
+     "item": "Rusty Gear",
+     "rate": "1 in 4.6 per slot",
+     "ratePct": 21.73913043478261
+    },
+    {
+     "item": "Stone",
+     "rate": "1 in 4.6 per slot",
+     "ratePct": 21.73913043478261
+    },
+    {
+     "item": "Small Cog",
+     "rate": "1 in 57.9 per slot",
+     "ratePct": 1.7271157167530224
+    },
+    {
+     "item": "Bash I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Bless I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Blunt Mastery I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Critical Mastery I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Dagger Mastery I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Mana Shield I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Sacrifice I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Smite I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Staff Mastery I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Sword Mastery I",
+     "rate": "1 in 115.8 per slot",
+     "ratePct": 0.8635578583765112
+    },
+    {
+     "item": "Body Slam I",
+     "rate": "1 in 231.5 per slot",
+     "ratePct": 0.4319654427645788
+    },
+    {
+     "item": "Iron Wall I",
+     "rate": "1 in 231.5 per slot",
+     "ratePct": 0.4319654427645788
+    },
+    {
+     "item": "Whirlwind I",
+     "rate": "1 in 231.5 per slot",
+     "ratePct": 0.4319654427645788
+    },
+    {
+     "item": "Pot Armor",
+     "rate": "1 in 347.3 per slot",
+     "ratePct": 0.28793550244745175
+    },
+    {
+     "item": "Kettle Mitts",
+     "rate": "1 in 347.3 per slot",
+     "ratePct": 0.28793550244745175
+    },
+    {
+     "item": "Kettle Crown",
+     "rate": "1 in 347.3 per slot",
+     "ratePct": 0.28793550244745175
+    },
+    {
+     "item": "Kettle Greaves",
+     "rate": "1 in 347.3 per slot",
+     "ratePct": 0.28793550244745175
+    },
+    {
+     "item": "Kettle Stompers",
+     "rate": "1 in 347.3 per slot",
+     "ratePct": 0.28793550244745175
+    },
+    {
+     "item": "Iron Sword",
+     "rate": "1 in 347.3 per slot",
+     "ratePct": 0.28793550244745175
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,157.5 per slot",
+     "ratePct": 0.08639308855291576
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 1,157.5 per slot",
+     "ratePct": 0.08639308855291576
+    },
+    {
+     "item": "SS: Cog Crab",
+     "rate": "1 in 2,315 per slot",
+     "ratePct": 0.04319654427645788
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Cog Crab",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cog_Crab",
+    "fetchedAt": "2026-12-02T13:41:10.382Z"
+   }
+  },
+  {
+   "name": "Critter Goblin",
+   "category": "Normal",
+   "zone": "Goblin Junkyard",
+   "level": 24,
+   "maxHp": 1875,
+   "exp": 216,
+   "tria": 18,
+   "race": "Demi-Human",
+   "size": "Small",
+   "attackElement": "Wind",
+   "defenceElement": "Wind",
+   "active": "Always",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 33,
+    "VIT": 32,
+    "AGI": 20,
+    "DEX": 40,
+    "INT": 1,
+    "WIS": 11
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Scrap Metal",
+     "rate": "1 in 2 per slot",
+     "ratePct": 50
+    },
+    {
+     "item": "Rusty Gear",
+     "rate": "1 in 4 per slot",
+     "ratePct": 25
+    },
+    {
+     "item": "Catfish",
+     "rate": "1 in 25 per slot",
+     "ratePct": 4
+    },
+    {
+     "item": "Carp",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Bash II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Bless II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Blunt Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Critical Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Dagger Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Mana Shield II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Sacrifice II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Smite II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Staff Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Sword Mastery II",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Battle Cry II",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Blade Fury II",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Blade Rush II",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Wooden Slingshot",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Goblin Fork Stabber",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Rusty Cleaver",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Scrapmail",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Scrap Gauntlets",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Floppsy Hood",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Junker Pants",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Tin Treaders",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 500 per slot",
+     "ratePct": 0.2
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,000 per slot",
+     "ratePct": 0.1
+    },
+    {
+     "item": "SS: Critter Goblin",
+     "rate": "1 in 2,000 per slot",
+     "ratePct": 0.05
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Critter Goblin",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Critter_Goblin",
+    "fetchedAt": "2026-12-02T13:41:10.397Z"
+   }
+  },
+  {
+   "name": "Cup Snail",
+   "category": "Normal",
+   "zone": "Goblin Junkyard",
+   "level": 12,
+   "maxHp": 350,
+   "exp": 54,
+   "tria": 6,
+   "race": "Brute",
+   "size": "Large",
+   "attackElement": "Poison",
+   "defenceElement": "Poison",
+   "active": "Always",
+   "respawnSec": 35,
+   "stats": {
+    "STR": 3,
+    "VIT": 12,
+    "AGI": 4,
+    "DEX": 12,
+    "INT": 7,
+    "WIS": 8
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack",
+     "Type": "Ranged",
+     "Cooldown (sec)": "3.5",
+     "Damage multiplier": "1"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Stone",
+     "rate": "1 in 2 per slot",
+     "ratePct": 50
+    },
+    {
+     "item": "Raw Meat",
+     "rate": "1 in 4 per slot",
+     "ratePct": 25
+    },
+    {
+     "item": "Minnow",
+     "rate": "1 in 25 per slot",
+     "ratePct": 4
+    },
+    {
+     "item": "Quality Meat",
+     "rate": "1 in 25 per slot",
+     "ratePct": 4
+    },
+    {
+     "item": "Bash I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Bless I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Blunt Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Critical Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Dagger Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Mana Shield I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Sacrifice I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Smite I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Staff Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Sword Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Doombell I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Heal I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Holy Wounds I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Aqua Bloom I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Enchant Weapon I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Entangle I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Tailwind I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Trailblazer Vest",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Trailblazer Gloves",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Trailblazer Hood",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Trailblazer Pants",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Trailblazer Boots",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Iron Mace",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,000 per slot",
+     "ratePct": 0.1
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 1,000 per slot",
+     "ratePct": 0.1
+    },
+    {
+     "item": "SS: Cup Snail",
+     "rate": "1 in 2,000 per slot",
+     "ratePct": 0.05
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Cup Snail",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cup_Snail",
+    "fetchedAt": "2026-12-02T13:41:10.410Z"
+   }
+  },
+  {
+   "name": "Duskcap",
+   "category": "Normal",
+   "zone": "Farm",
+   "level": 10,
+   "maxHp": 210,
+   "exp": 22,
+   "tria": 3,
+   "race": "Plant",
+   "size": "Small",
+   "attackElement": "Neutral",
+   "defenceElement": "Neutral",
+   "active": "Always",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 8,
+    "VIT": 8,
+    "AGI": 5,
+    "DEX": 5,
+    "INT": 1,
+    "WIS": 3
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "3",
+     "Damage multiplier": "1.2"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Duskcap",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Duskcap",
+    "fetchedAt": "2026-12-02T13:41:10.423Z"
+   }
+  },
+  {
+   "name": "Ghostfrog",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 42,
+   "maxHp": 21825,
+   "exp": 662,
+   "tria": 72,
+   "race": "Brute",
+   "size": "Small",
+   "attackElement": "Ghost",
+   "defenceElement": "Ghost",
+   "active": "Night",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 105,
+    "VIT": 105,
+    "AGI": 13,
+    "DEX": 13,
+    "INT": 1,
+    "WIS": 53
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "3"
+    },
+    {
+     "Attack": "Attack 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Raw Meat",
+     "rate": "1 in 2.5 per slot",
+     "ratePct": 40
+    },
+    {
+     "item": "Quality Meat",
+     "rate": "1 in 5 per slot",
+     "ratePct": 20
+    },
+    {
+     "item": "Frog Leg",
+     "rate": "1 in 6.3 per slot",
+     "ratePct": 15.873015873015873
+    },
+    {
+     "item": "Glimmer Fragment",
+     "rate": "1 in 12.6 per slot",
+     "ratePct": 7.936507936507937
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 25.2 per slot",
+     "ratePct": 3.9682539682539684
+    },
+    {
+     "item": "Mystic Essence",
+     "rate": "1 in 31.5 per slot",
+     "ratePct": 3.1746031746031744
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 63.1 per slot",
+     "ratePct": 1.5847860538827259
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,261.7 per slot",
+     "ratePct": 0.0792581437742728
+    },
+    {
+     "item": "SS: Ghostfrog",
+     "rate": "1 in 2,523.4 per slot",
+     "ratePct": 0.0396290718871364
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 6,308.5 per slot",
+     "ratePct": 0.01585162875485456
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "-1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "-3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "-5%"
+    }
+   ],
+   "source": {
+    "title": "Ghostfrog",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Ghostfrog",
+    "fetchedAt": "2026-12-02T13:41:10.431Z"
+   }
+  },
+  {
+   "name": "Glasscap",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 34,
+   "maxHp": 14325,
+   "exp": 434,
+   "tria": 56,
+   "race": "Plant",
+   "size": "Small",
+   "attackElement": "Water",
+   "defenceElement": "Water",
+   "active": "Night",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 85,
+    "VIT": 85,
+    "AGI": 10,
+    "DEX": 10,
+    "INT": 1,
+    "WIS": 43
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 2.1 per slot",
+     "ratePct": 47.61904761904762
+    },
+    {
+     "item": "Forest Mushroom",
+     "rate": "1 in 5.3 per slot",
+     "ratePct": 18.867924528301888
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 10.5 per slot",
+     "ratePct": 9.523809523809524
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 21 per slot",
+     "ratePct": 4.761904761904762
+    },
+    {
+     "item": "Glowing Moss",
+     "rate": "1 in 26.3 per slot",
+     "ratePct": 3.802281368821293
+    },
+    {
+     "item": "Wheat Seeds",
+     "rate": "1 in 26.3 per slot",
+     "ratePct": 3.802281368821293
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 52.6 per slot",
+     "ratePct": 1.9011406844106464
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,051.7 per slot",
+     "ratePct": 0.09508414947228297
+    },
+    {
+     "item": "SS: Glasscap",
+     "rate": "1 in 2,103.4 per slot",
+     "ratePct": 0.047542074736141485
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 5,258.5 per slot",
+     "ratePct": 0.019016829894456595
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Glasscap",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Glasscap",
+    "fetchedAt": "2026-12-02T13:41:10.448Z"
+   }
+  },
+  {
+   "name": "Inklash",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 36,
+   "maxHp": 16050,
+   "exp": 486,
+   "tria": 60,
+   "race": "Plant",
+   "size": "Medium",
+   "attackElement": "Shadow",
+   "defenceElement": "Shadow",
+   "active": "Night",
+   "respawnSec": 35,
+   "stats": {
+    "STR": 90,
+    "VIT": 90,
+    "AGI": 11,
+    "DEX": 11,
+    "INT": 1,
+    "WIS": 45
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "3"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 2.1 per slot",
+     "ratePct": 47.61904761904762
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 5.3 per slot",
+     "ratePct": 18.867924528301888
+    },
+    {
+     "item": "Glimmer Fragment",
+     "rate": "1 in 10.5 per slot",
+     "ratePct": 9.523809523809524
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 21 per slot",
+     "ratePct": 4.761904761904762
+    },
+    {
+     "item": "Enchanted Bark",
+     "rate": "1 in 26.3 per slot",
+     "ratePct": 3.802281368821293
+    },
+    {
+     "item": "Carrot Seeds",
+     "rate": "1 in 26.3 per slot",
+     "ratePct": 3.802281368821293
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 52.6 per slot",
+     "ratePct": 1.9011406844106464
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,051.7 per slot",
+     "ratePct": 0.09508414947228297
+    },
+    {
+     "item": "SS: Inklash",
+     "rate": "1 in 2,103.4 per slot",
+     "ratePct": 0.047542074736141485
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 5,258.5 per slot",
+     "ratePct": 0.019016829894456595
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Inklash",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Inklash",
+    "fetchedAt": "2026-12-02T13:41:10.460Z"
+   }
+  },
+  {
+   "name": "Junk King",
+   "category": "MiniBoss",
+   "zone": "Goblin Junkyard",
+   "level": 30,
+   "maxHp": 1050000,
+   "exp": 5063,
+   "tria": 950,
+   "race": "Demi-Human",
+   "size": "Small",
+   "attackElement": "Fire",
+   "defenceElement": "Fire",
+   "active": "Always",
+   "respawnSec": 900,
+   "stats": {
+    "STR": 107,
+    "VIT": 70,
+    "AGI": 15,
+    "DEX": 15,
+    "INT": 8,
+    "WIS": 35
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "1.5",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1.4"
+    },
+    {
+     "Attack": "Attack 3",
+     "Type": "Melee",
+     "Cooldown (sec)": "3",
+     "Damage multiplier": "2"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Aurorite",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Tin Can Smasher",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Goblin Fork Stabber",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Peekaboo",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Rusty Cleaver",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Can Crushers",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Barrel Boots",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Fingerless Rags",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Ragwrap Sandals",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Scrap Gauntlets",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Tin Treaders",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Trashcan Lid",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Magnifying Glass",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Scrap Sledge",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Junk Totem",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Junkblade",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Barrel Plate",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Soupbucket",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Pipe Greaves",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Patchwork Robe",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "X-Eyes Sack",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Stitched Leggings",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Scrapmail",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Floppsy Hood",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Junker Pants",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Bone Bite",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Iron Cuff",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Gold Pendant",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 2,000 per slot",
+     "ratePct": 0.05
+    },
+    {
+     "item": "SS: Junk King",
+     "rate": "1 in 4,000 per slot",
+     "ratePct": 0.025
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 200 per kill",
+     "ratePct": 0.5
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 20
+    },
+    {
+     "slots": 4,
+     "chancePct": 40
+    },
+    {
+     "slots": 5,
+     "chancePct": 20
+    },
+    {
+     "slots": 6,
+     "chancePct": 10
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 5,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 50,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 500,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Junk King",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Junk_King",
+    "fetchedAt": "2026-12-02T13:41:10.472Z"
+   }
+  },
+  {
+   "name": "Kettle Beetle",
+   "category": "Normal",
+   "zone": "Goblin Junkyard",
+   "level": 18,
+   "maxHp": 600,
+   "exp": 122,
+   "tria": 14,
+   "race": "Insect",
+   "size": "Large",
+   "attackElement": "Earth",
+   "defenceElement": "Earth",
+   "active": "Always",
+   "respawnSec": 35,
+   "stats": {
+    "STR": 27,
+    "VIT": 18,
+    "AGI": 6,
+    "DEX": 14,
+    "INT": 1,
+    "WIS": 7
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack",
+     "Type": "Ranged",
+     "Cooldown (sec)": "10",
+     "Damage multiplier": "1.1"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Scrap Metal",
+     "rate": "1 in 2.8 per slot",
+     "ratePct": 35.714285714285715
+    },
+    {
+     "item": "Stone",
+     "rate": "1 in 2.8 per slot",
+     "ratePct": 35.714285714285715
+    },
+    {
+     "item": "Rusty Gear",
+     "rate": "1 in 6.9 per slot",
+     "ratePct": 14.492753623188404
+    },
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 34.5 per slot",
+     "ratePct": 2.898550724637681
+    },
+    {
+     "item": "Bash I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Bless I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Blunt Mastery I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Critical Mastery I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Dagger Mastery I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Mana Shield I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Sacrifice I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Smite I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Staff Mastery I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Sword Mastery I",
+     "rate": "1 in 138.1 per slot",
+     "ratePct": 0.7241129616220131
+    },
+    {
+     "item": "Body Slam I",
+     "rate": "1 in 276.2 per slot",
+     "ratePct": 0.36205648081100655
+    },
+    {
+     "item": "Iron Wall I",
+     "rate": "1 in 276.2 per slot",
+     "ratePct": 0.36205648081100655
+    },
+    {
+     "item": "Whirlwind I",
+     "rate": "1 in 276.2 per slot",
+     "ratePct": 0.36205648081100655
+    },
+    {
+     "item": "Pot Armor",
+     "rate": "1 in 414.3 per slot",
+     "ratePct": 0.24137098720733768
+    },
+    {
+     "item": "Kettle Mitts",
+     "rate": "1 in 414.3 per slot",
+     "ratePct": 0.24137098720733768
+    },
+    {
+     "item": "Kettle Crown",
+     "rate": "1 in 414.3 per slot",
+     "ratePct": 0.24137098720733768
+    },
+    {
+     "item": "Kettle Greaves",
+     "rate": "1 in 414.3 per slot",
+     "ratePct": 0.24137098720733768
+    },
+    {
+     "item": "Kettle Stompers",
+     "rate": "1 in 414.3 per slot",
+     "ratePct": 0.24137098720733768
+    },
+    {
+     "item": "Iron Hammer",
+     "rate": "1 in 414.3 per slot",
+     "ratePct": 0.24137098720733768
+    },
+    {
+     "item": "Claymore",
+     "rate": "1 in 414.3 per slot",
+     "ratePct": 0.24137098720733768
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,380.8 per slot",
+     "ratePct": 0.07242178447276941
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 1,380.8 per slot",
+     "ratePct": 0.07242178447276941
+    },
+    {
+     "item": "SS: Kettle Beetle",
+     "rate": "1 in 2,761.7 per slot",
+     "ratePct": 0.0362095810551472
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Kettle Beetle",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Beetle",
+    "fetchedAt": "2026-12-02T13:41:10.488Z"
+   }
+  },
+  {
+   "name": "Lilac",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 46,
+   "maxHp": 43625,
+   "exp": 794,
+   "tria": 80,
+   "race": "Angel",
+   "size": "Small",
+   "attackElement": "Holy",
+   "defenceElement": "Holy",
+   "active": "Night",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 23,
+    "VIT": 115,
+    "AGI": 14,
+    "DEX": 18,
+    "INT": 86,
+    "WIS": 58
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "2.5"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Forest Honey",
+     "rate": "1 in 2.2 per slot",
+     "ratePct": 45.45454545454545
+    },
+    {
+     "item": "Glimmer Fragment",
+     "rate": "1 in 5.4 per slot",
+     "ratePct": 18.51851851851852
+    },
+    {
+     "item": "Bud Nectar",
+     "rate": "1 in 10.8 per slot",
+     "ratePct": 9.25925925925926
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 21.6 per slot",
+     "ratePct": 4.62962962962963
+    },
+    {
+     "item": "Briar Vine",
+     "rate": "1 in 27 per slot",
+     "ratePct": 3.7037037037037037
+    },
+    {
+     "item": "Glowing Moss",
+     "rate": "1 in 27 per slot",
+     "ratePct": 3.7037037037037037
+    },
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 54.1 per slot",
+     "ratePct": 1.8484288354898335
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 54.1 per slot",
+     "ratePct": 1.8484288354898335
+    },
+    {
+     "item": "Golden Fruit Seeds",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 108.2 per slot",
+     "ratePct": 0.9242144177449167
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,081.7 per slot",
+     "ratePct": 0.09244707405010631
+    },
+    {
+     "item": "SS: Lilac",
+     "rate": "1 in 2,163.4 per slot",
+     "ratePct": 0.046223537025053156
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 5,408.5 per slot",
+     "ratePct": 0.018489414810021264
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Lilac",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Lilac",
+    "fetchedAt": "2026-12-02T13:41:10.499Z"
+   }
+  },
+  {
+   "name": "Lycaros",
+   "category": "Boss",
+   "zone": "Dewdrop Village",
+   "level": 50,
+   "maxHp": 12600000,
+   "exp": 0,
+   "tria": 0,
+   "race": "Brute",
+   "size": "Large",
+   "attackElement": "Shadow",
+   "defenceElement": "Shadow",
+   "active": "Always",
+   "respawnSec": null,
+   "stats": {
+    "STR": 60,
+    "VIT": 150,
+    "AGI": 40,
+    "DEX": 30,
+    "INT": 1,
+    "WIS": 75
+   },
+   "attackPattern": [],
+   "drops": [],
+   "dropSlots": [],
+   "everyKillRolls": [],
+   "codex": [
+    {
+     "kills": 1,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 5,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 15,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Lycaros",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Lycaros",
+    "fetchedAt": "2026-12-02T13:41:10.520Z"
+   }
+  },
+  {
+   "name": "Mosscap",
+   "category": "Normal",
+   "zone": "Farm",
+   "level": 10,
+   "maxHp": 140,
+   "exp": 14,
+   "tria": 2,
+   "race": "Plant",
+   "size": "Small",
+   "attackElement": "Neutral",
+   "defenceElement": "Neutral",
+   "active": "Always",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 6,
+    "VIT": 6,
+    "AGI": 4,
+    "DEX": 4,
+    "INT": 1,
+    "WIS": 2
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "3",
+     "Damage multiplier": "1.2"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Mosscap",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Mosscap",
+    "fetchedAt": "2026-12-02T13:41:10.598Z"
+   }
+  },
+  {
+   "name": "Nocturne",
+   "category": "Elite",
+   "zone": "Enchanted Forest",
+   "level": 38,
+   "maxHp": 48750,
+   "exp": 2166,
+   "tria": 288,
+   "race": "Undead",
+   "size": "Large",
+   "attackElement": "Undead",
+   "defenceElement": "Undead",
+   "active": "Night",
+   "respawnSec": 300,
+   "stats": {
+    "STR": 133,
+    "VIT": 133,
+    "AGI": 16,
+    "DEX": 16,
+    "INT": 1,
+    "WIS": 67
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.2",
+     "Damage multiplier": "2"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.6",
+     "Damage multiplier": "3"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 2.7 per slot",
+     "ratePct": 37.03703703703704
+    },
+    {
+     "item": "Rare Herb",
+     "rate": "1 in 5.5 per slot",
+     "ratePct": 18.181818181818183
+    },
+    {
+     "item": "Forest Mushroom",
+     "rate": "1 in 6.9 per slot",
+     "ratePct": 14.492753623188404
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 13.7 per slot",
+     "ratePct": 7.299270072992701
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 13.7 per slot",
+     "ratePct": 7.299270072992701
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 27.5 per slot",
+     "ratePct": 3.6363636363636362
+    },
+    {
+     "item": "Fossilized Amber",
+     "rate": "1 in 68.6 per slot",
+     "ratePct": 1.457725947521866
+    },
+    {
+     "item": "Rare Herb Seeds",
+     "rate": "1 in 68.6 per slot",
+     "ratePct": 1.457725947521866
+    },
+    {
+     "item": "Doombell III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Heal III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Holy Wounds III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Body Slam III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Iron Wall III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Whirlwind III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Aqua Bloom III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Enchant Weapon III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Entangle III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Tailwind III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Battle Cry III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Blade Fury III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Blade Rush III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,372.5 per slot",
+     "ratePct": 0.07285974499089254
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 1,372.5 per slot",
+     "ratePct": 0.07285974499089254
+    },
+    {
+     "item": "SS: Nocturne",
+     "rate": "1 in 2,745 per slot",
+     "ratePct": 0.03642987249544627
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 250 per kill",
+     "ratePct": 0.4
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 10
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 30
+    },
+    {
+     "slots": 3,
+     "chancePct": 20
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 10,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 100,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Nocturne",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Nocturne",
+    "fetchedAt": "2026-12-02T13:41:10.609Z"
+   }
+  },
+  {
+   "name": "Parasol",
+   "category": "Elite",
+   "zone": "Enchanted Forest",
+   "level": 38,
+   "maxHp": 48750,
+   "exp": 2166,
+   "tria": 288,
+   "race": "Formless",
+   "size": "Large",
+   "attackElement": "Earth",
+   "defenceElement": "Earth",
+   "active": "Day",
+   "respawnSec": 300,
+   "stats": {
+    "STR": 133,
+    "VIT": 133,
+    "AGI": 16,
+    "DEX": 16,
+    "INT": 1,
+    "WIS": 67
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2.2",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.6",
+     "Damage multiplier": "2"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 2.7 per slot",
+     "ratePct": 37.03703703703704
+    },
+    {
+     "item": "Rare Herb",
+     "rate": "1 in 5.5 per slot",
+     "ratePct": 18.181818181818183
+    },
+    {
+     "item": "Forest Mushroom",
+     "rate": "1 in 6.9 per slot",
+     "ratePct": 14.492753623188404
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 13.7 per slot",
+     "ratePct": 7.299270072992701
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 13.7 per slot",
+     "ratePct": 7.299270072992701
+    },
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 27.5 per slot",
+     "ratePct": 3.6363636363636362
+    },
+    {
+     "item": "Fossilized Amber",
+     "rate": "1 in 68.6 per slot",
+     "ratePct": 1.457725947521866
+    },
+    {
+     "item": "Rare Herb Seeds",
+     "rate": "1 in 68.6 per slot",
+     "ratePct": 1.457725947521866
+    },
+    {
+     "item": "Doombell III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Heal III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Holy Wounds III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Body Slam III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Iron Wall III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Whirlwind III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Aqua Bloom III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Enchant Weapon III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Entangle III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Tailwind III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Battle Cry III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Blade Fury III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Blade Rush III",
+     "rate": "1 in 137.2 per slot",
+     "ratePct": 0.728862973760933
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,372.5 per slot",
+     "ratePct": 0.07285974499089254
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 1,372.5 per slot",
+     "ratePct": 0.07285974499089254
+    },
+    {
+     "item": "SS: Parasol",
+     "rate": "1 in 2,745 per slot",
+     "ratePct": 0.03642987249544627
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 250 per kill",
+     "ratePct": 0.4
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 10
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 30
+    },
+    {
+     "slots": 3,
+     "chancePct": 20
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 10,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 100,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Parasol",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Parasol",
+    "fetchedAt": "2026-12-02T13:41:10.626Z"
+   }
+  },
+  {
+   "name": "Patch Hound",
+   "category": "Normal",
+   "zone": "Goblin Junkyard",
+   "level": 16,
+   "maxHp": 500,
+   "exp": 96,
+   "tria": 10,
+   "race": "Undead",
+   "size": "Medium",
+   "attackElement": "Undead",
+   "defenceElement": "Undead",
+   "active": "Always",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 15,
+    "VIT": 16,
+    "AGI": 9,
+    "DEX": 7,
+    "INT": 1,
+    "WIS": 8
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack",
+     "Type": "Melee",
+     "Cooldown (sec)": "1.8",
+     "Damage multiplier": "1"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Scrap Metal",
+     "rate": "1 in 2.7 per slot",
+     "ratePct": 37.03703703703704
+    },
+    {
+     "item": "Wood",
+     "rate": "1 in 2.7 per slot",
+     "ratePct": 37.03703703703704
+    },
+    {
+     "item": "Rusty Gear",
+     "rate": "1 in 6.9 per slot",
+     "ratePct": 14.492753623188404
+    },
+    {
+     "item": "Crayfish",
+     "rate": "1 in 34.3 per slot",
+     "ratePct": 2.915451895043732
+    },
+    {
+     "item": "Bash I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Bless I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Blunt Mastery I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Critical Mastery I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Dagger Mastery I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Mana Shield I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Sacrifice I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Smite I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Staff Mastery I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Sword Mastery I",
+     "rate": "1 in 137.3 per slot",
+     "ratePct": 0.7283321194464675
+    },
+    {
+     "item": "Battle Cry I",
+     "rate": "1 in 411.8 per slot",
+     "ratePct": 0.24283632831471588
+    },
+    {
+     "item": "Blade Fury I",
+     "rate": "1 in 411.8 per slot",
+     "ratePct": 0.24283632831471588
+    },
+    {
+     "item": "Blade Rush I",
+     "rate": "1 in 411.8 per slot",
+     "ratePct": 0.24283632831471588
+    },
+    {
+     "item": "Trailblazer Vest",
+     "rate": "1 in 411.8 per slot",
+     "ratePct": 0.24283632831471588
+    },
+    {
+     "item": "Trailblazer Gloves",
+     "rate": "1 in 411.8 per slot",
+     "ratePct": 0.24283632831471588
+    },
+    {
+     "item": "Trailblazer Hood",
+     "rate": "1 in 411.8 per slot",
+     "ratePct": 0.24283632831471588
+    },
+    {
+     "item": "Trailblazer Pants",
+     "rate": "1 in 411.8 per slot",
+     "ratePct": 0.24283632831471588
+    },
+    {
+     "item": "Trailblazer Boots",
+     "rate": "1 in 411.8 per slot",
+     "ratePct": 0.24283632831471588
+    },
+    {
+     "item": "Amethyst Dirk",
+     "rate": "1 in 411.8 per slot",
+     "ratePct": 0.24283632831471588
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,372.5 per slot",
+     "ratePct": 0.07285974499089254
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 1,372.5 per slot",
+     "ratePct": 0.07285974499089254
+    },
+    {
+     "item": "SS: Patch Hound",
+     "rate": "1 in 2,745 per slot",
+     "ratePct": 0.03642987249544627
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Patch Hound",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Patch_Hound",
+    "fetchedAt": "2026-12-02T13:41:10.649Z"
+   }
+  },
+  {
+   "name": "Queen Bakung",
+   "category": "MiniBoss",
+   "zone": "Enchanted Forest",
+   "level": 50,
+   "maxHp": 6300000,
+   "exp": 14062,
+   "tria": 3520,
+   "race": "Demon",
+   "size": "Large",
+   "attackElement": "Holy",
+   "defenceElement": "Holy",
+   "active": "Night",
+   "respawnSec": 900,
+   "stats": {
+    "STR": 45,
+    "VIT": 225,
+    "AGI": 27,
+    "DEX": 36,
+    "INT": 169,
+    "WIS": 113
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "3"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "3"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 5 per slot",
+     "ratePct": 20
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 5 per slot",
+     "ratePct": 20
+    },
+    {
+     "item": "Lily Essence",
+     "rate": "1 in 8 per slot",
+     "ratePct": 12.5
+    },
+    {
+     "item": "Fossilized Amber",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 40 per slot",
+     "ratePct": 2.5
+    },
+    {
+     "item": "Amber Mallet",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Thornprick",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Hummingbird Bloom",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Briar Blade",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Heartwood Maul",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Forest Stag",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Rootcleaver",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Oakward",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Bakung Mask",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Aurora Wave II",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Timber Charge II",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Meteor Shower II",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Blade Circuit II",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Emerald Amulet",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 2,000 per slot",
+     "ratePct": 0.05
+    },
+    {
+     "item": "SS: Queen Bakung",
+     "rate": "1 in 4,000 per slot",
+     "ratePct": 0.025
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 200 per kill",
+     "ratePct": 0.5
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 20
+    },
+    {
+     "slots": 4,
+     "chancePct": 40
+    },
+    {
+     "slots": 5,
+     "chancePct": 20
+    },
+    {
+     "slots": 6,
+     "chancePct": 10
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 5,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 50,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 500,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Queen Bakung",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Queen_Bakung",
+    "fetchedAt": "2026-12-02T13:41:10.659Z"
+   }
+  },
+  {
+   "name": "Rootlash",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 32,
+   "maxHp": 12675,
+   "exp": 384,
+   "tria": 52,
+   "race": "Plant",
+   "size": "Medium",
+   "attackElement": "Wind",
+   "defenceElement": "Wind",
+   "active": "Day",
+   "respawnSec": 35,
+   "stats": {
+    "STR": 80,
+    "VIT": 80,
+    "AGI": 10,
+    "DEX": 10,
+    "INT": 1,
+    "WIS": 40
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "3"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 2.1 per slot",
+     "ratePct": 47.61904761904762
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 5.3 per slot",
+     "ratePct": 18.867924528301888
+    },
+    {
+     "item": "Forest Mushroom",
+     "rate": "1 in 10.5 per slot",
+     "ratePct": 9.523809523809524
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 21 per slot",
+     "ratePct": 4.761904761904762
+    },
+    {
+     "item": "Enchanted Wood",
+     "rate": "1 in 26.3 per slot",
+     "ratePct": 3.802281368821293
+    },
+    {
+     "item": "Carrot Seeds",
+     "rate": "1 in 26.3 per slot",
+     "ratePct": 3.802281368821293
+    },
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 52.6 per slot",
+     "ratePct": 1.9011406844106464
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 105.2 per slot",
+     "ratePct": 0.9505703422053232
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,051.7 per slot",
+     "ratePct": 0.09508414947228297
+    },
+    {
+     "item": "SS: Rootlash",
+     "rate": "1 in 2,103.4 per slot",
+     "ratePct": 0.047542074736141485
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 5,258.5 per slot",
+     "ratePct": 0.019016829894456595
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Rootlash",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Rootlash",
+    "fetchedAt": "2026-12-02T13:41:10.671Z"
+   }
+  },
+  {
+   "name": "Sagefrog",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 38,
+   "maxHp": 17850,
+   "exp": 542,
+   "tria": 64,
+   "race": "Brute",
+   "size": "Small",
+   "attackElement": "Poison",
+   "defenceElement": "Poison",
+   "active": "Day",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 95,
+    "VIT": 95,
+    "AGI": 11,
+    "DEX": 11,
+    "INT": 1,
+    "WIS": 48
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1.5"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Raw Meat",
+     "rate": "1 in 2.5 per slot",
+     "ratePct": 40
+    },
+    {
+     "item": "Quality Meat",
+     "rate": "1 in 5 per slot",
+     "ratePct": 20
+    },
+    {
+     "item": "Frog Leg",
+     "rate": "1 in 6.3 per slot",
+     "ratePct": 15.873015873015873
+    },
+    {
+     "item": "Forest Mushroom",
+     "rate": "1 in 12.6 per slot",
+     "ratePct": 7.936507936507937
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 25.2 per slot",
+     "ratePct": 3.9682539682539684
+    },
+    {
+     "item": "Memory Sap",
+     "rate": "1 in 31.5 per slot",
+     "ratePct": 3.1746031746031744
+    },
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 63.1 per slot",
+     "ratePct": 1.5847860538827259
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 126.2 per slot",
+     "ratePct": 0.7923930269413629
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,261.7 per slot",
+     "ratePct": 0.0792581437742728
+    },
+    {
+     "item": "SS: Sagefrog",
+     "rate": "1 in 2,523.4 per slot",
+     "ratePct": 0.0396290718871364
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 6,308.5 per slot",
+     "ratePct": 0.01585162875485456
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "-1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "-3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "-5%"
+    }
+   ],
+   "source": {
+    "title": "Sagefrog",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sagefrog",
+    "fetchedAt": "2026-12-02T13:41:10.686Z"
+   }
+  },
+  {
+   "name": "Scarecrow Goblin",
+   "category": "Normal",
+   "zone": "Goblin Junkyard",
+   "level": 22,
+   "maxHp": 1875,
+   "exp": 182,
+   "tria": 16,
+   "race": "Demi-Human",
+   "size": "Medium",
+   "attackElement": "Water",
+   "defenceElement": "Water",
+   "active": "Always",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 20,
+    "VIT": 30,
+    "AGI": 5,
+    "DEX": 5,
+    "INT": 1,
+    "WIS": 20
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.2",
+     "Damage multiplier": "1.2"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Hay Bundle",
+     "rate": "1 in 2.9 per slot",
+     "ratePct": 34.48275862068966
+    },
+    {
+     "item": "Scrap Metal",
+     "rate": "1 in 2.9 per slot",
+     "ratePct": 34.48275862068966
+    },
+    {
+     "item": "Rusty Gear",
+     "rate": "1 in 5.8 per slot",
+     "ratePct": 17.24137931034483
+    },
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 36.2 per slot",
+     "ratePct": 2.762430939226519
+    },
+    {
+     "item": "Bash II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Bless II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Blunt Mastery II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Critical Mastery II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Dagger Mastery II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Mana Shield II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Sacrifice II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Smite II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Staff Mastery II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Sword Mastery II",
+     "rate": "1 in 144.8 per slot",
+     "ratePct": 0.6906077348066297
+    },
+    {
+     "item": "Doombell II",
+     "rate": "1 in 289.7 per slot",
+     "ratePct": 0.3451846738004833
+    },
+    {
+     "item": "Heal II",
+     "rate": "1 in 289.7 per slot",
+     "ratePct": 0.3451846738004833
+    },
+    {
+     "item": "Holy Wounds II",
+     "rate": "1 in 289.7 per slot",
+     "ratePct": 0.3451846738004833
+    },
+    {
+     "item": "Aqua Bloom II",
+     "rate": "1 in 289.7 per slot",
+     "ratePct": 0.3451846738004833
+    },
+    {
+     "item": "Enchant Weapon II",
+     "rate": "1 in 289.7 per slot",
+     "ratePct": 0.3451846738004833
+    },
+    {
+     "item": "Entangle II",
+     "rate": "1 in 289.7 per slot",
+     "ratePct": 0.3451846738004833
+    },
+    {
+     "item": "Tailwind II",
+     "rate": "1 in 289.7 per slot",
+     "ratePct": 0.3451846738004833
+    },
+    {
+     "item": "Peekaboo",
+     "rate": "1 in 434.5 per slot",
+     "ratePct": 0.23014959723820483
+    },
+    {
+     "item": "Patchwork Robe",
+     "rate": "1 in 434.5 per slot",
+     "ratePct": 0.23014959723820483
+    },
+    {
+     "item": "Fingerless Rags",
+     "rate": "1 in 434.5 per slot",
+     "ratePct": 0.23014959723820483
+    },
+    {
+     "item": "X-Eyes Sack",
+     "rate": "1 in 434.5 per slot",
+     "ratePct": 0.23014959723820483
+    },
+    {
+     "item": "Stitched Leggings",
+     "rate": "1 in 434.5 per slot",
+     "ratePct": 0.23014959723820483
+    },
+    {
+     "item": "Ragwrap Sandals",
+     "rate": "1 in 434.5 per slot",
+     "ratePct": 0.23014959723820483
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 724.2 per slot",
+     "ratePct": 0.13808340237503453
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,448.5 per slot",
+     "ratePct": 0.06903693476009665
+    },
+    {
+     "item": "SS: Scarecrow Goblin",
+     "rate": "1 in 2,897 per slot",
+     "ratePct": 0.03451846738004832
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Scarecrow Goblin",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Scarecrow_Goblin",
+    "fetchedAt": "2026-12-02T13:41:10.702Z"
+   }
+  },
+  {
+   "name": "Sir Brankal",
+   "category": "MiniBoss",
+   "zone": "Enchanted Forest",
+   "level": 40,
+   "maxHp": 3150000,
+   "exp": 9000,
+   "tria": 2720,
+   "race": "Formless",
+   "size": "Large",
+   "attackElement": "Neutral",
+   "defenceElement": "Neutral",
+   "active": "Day",
+   "respawnSec": 900,
+   "stats": {
+    "STR": 180,
+    "VIT": 180,
+    "AGI": 22,
+    "DEX": 22,
+    "INT": 1,
+    "WIS": 90
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "1.5",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1.5"
+    },
+    {
+     "Attack": "Skill 2",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1.5"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 5 per slot",
+     "ratePct": 20
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 5 per slot",
+     "ratePct": 20
+    },
+    {
+     "item": "Vanadinite",
+     "rate": "1 in 8 per slot",
+     "ratePct": 12.5
+    },
+    {
+     "item": "Fossilized Amber",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 40 per slot",
+     "ratePct": 2.5
+    },
+    {
+     "item": "Amber Carapace",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Amber Fists",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Elder Bark Helm",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Petrified Greaves",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Stonebark Greaves",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Spore Vest",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Vinetouch Gloves",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Moss Veil",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Vineweave Pants",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Dewstep Slippers",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Briar Hauberk",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Thorngrasp",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Thornguard Hood",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Rootweave Pants",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Rootwalkers",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Brankal Mask",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Aurora Wave II",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Timber Charge II",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Meteor Shower II",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Blade Circuit II",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Ruby Bangle",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 2,000 per slot",
+     "ratePct": 0.05
+    },
+    {
+     "item": "SS: Sir Brankal",
+     "rate": "1 in 4,000 per slot",
+     "ratePct": 0.025
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 200 per kill",
+     "ratePct": 0.5
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 20
+    },
+    {
+     "slots": 4,
+     "chancePct": 40
+    },
+    {
+     "slots": 5,
+     "chancePct": 20
+    },
+    {
+     "slots": 6,
+     "chancePct": 10
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 5,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 50,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 500,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Sir Brankal",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sir_Brankal",
+    "fetchedAt": "2026-12-02T13:41:10.721Z"
+   }
+  },
+  {
+   "name": "Spigot",
+   "category": "Normal",
+   "zone": "Enchanted Forest",
+   "level": 44,
+   "maxHp": 23925,
+   "exp": 726,
+   "tria": 76,
+   "race": "Plant",
+   "size": "Medium",
+   "attackElement": "Water",
+   "defenceElement": "Water",
+   "active": "Night",
+   "respawnSec": 35,
+   "stats": {
+    "STR": 22,
+    "VIT": 110,
+    "AGI": 13,
+    "DEX": 18,
+    "INT": 83,
+    "WIS": 55
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1.5"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Forest Honey",
+     "rate": "1 in 2.1 per slot",
+     "ratePct": 47.61904761904762
+    },
+    {
+     "item": "Bud Nectar",
+     "rate": "1 in 5.2 per slot",
+     "ratePct": 19.23076923076923
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 10.3 per slot",
+     "ratePct": 9.70873786407767
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 20.6 per slot",
+     "ratePct": 4.854368932038835
+    },
+    {
+     "item": "Enchanted Bark",
+     "rate": "1 in 25.8 per slot",
+     "ratePct": 3.875968992248062
+    },
+    {
+     "item": "Living Bark",
+     "rate": "1 in 51.6 per slot",
+     "ratePct": 1.937984496124031
+    },
+    {
+     "item": "Pumpkin Seeds",
+     "rate": "1 in 51.6 per slot",
+     "ratePct": 1.937984496124031
+    },
+    {
+     "item": "Bash III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Bless III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Blunt Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Critical Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Dagger Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Mana Shield III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Sacrifice III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Smite III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Staff Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Sword Mastery III",
+     "rate": "1 in 103.2 per slot",
+     "ratePct": 0.9689922480620154
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,031.7 per slot",
+     "ratePct": 0.0969274013763691
+    },
+    {
+     "item": "SS: Spigot",
+     "rate": "1 in 2,063.4 per slot",
+     "ratePct": 0.04846370068818455
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 5,158.5 per slot",
+     "ratePct": 0.01938548027527382
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Spigot",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Spigot",
+    "fetchedAt": "2026-12-02T13:41:10.736Z"
+   }
+  },
+  {
+   "name": "Splinter",
+   "category": "Elite",
+   "zone": "Enchanted Forest",
+   "level": 48,
+   "maxHp": 77775,
+   "exp": 3456,
+   "tria": 378,
+   "race": "Demon",
+   "size": "Large",
+   "attackElement": "Wind",
+   "defenceElement": "Wind",
+   "active": "Day",
+   "respawnSec": 300,
+   "stats": {
+    "STR": 168,
+    "VIT": 168,
+    "AGI": 20,
+    "DEX": 20,
+    "INT": 1,
+    "WIS": 84
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1.3"
+    },
+    {
+     "Attack": "Skill 1",
+     "Type": "Ranged",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "2"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Spice Herb",
+     "rate": "1 in 2.7 per slot",
+     "ratePct": 37.03703703703704
+    },
+    {
+     "item": "Rare Herb",
+     "rate": "1 in 5.4 per slot",
+     "ratePct": 18.51851851851852
+    },
+    {
+     "item": "Mossy Log",
+     "rate": "1 in 6.8 per slot",
+     "ratePct": 14.705882352941178
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 13.5 per slot",
+     "ratePct": 7.407407407407407
+    },
+    {
+     "item": "Charcoal",
+     "rate": "1 in 13.5 per slot",
+     "ratePct": 7.407407407407407
+    },
+    {
+     "item": "Ancient Heartwood",
+     "rate": "1 in 27.1 per slot",
+     "ratePct": 3.6900369003690034
+    },
+    {
+     "item": "Fossilized Amber",
+     "rate": "1 in 67.6 per slot",
+     "ratePct": 1.4792899408284026
+    },
+    {
+     "item": "Doombell III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Heal III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Holy Wounds III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Body Slam III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Iron Wall III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Whirlwind III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Aqua Bloom III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Enchant Weapon III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Entangle III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Tailwind III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Battle Cry III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Blade Fury III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Blade Rush III",
+     "rate": "1 in 135.2 per slot",
+     "ratePct": 0.7396449704142013
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,352.5 per slot",
+     "ratePct": 0.07393715341959335
+    },
+    {
+     "item": "Spirit Box",
+     "rate": "1 in 1,352.5 per slot",
+     "ratePct": 0.07393715341959335
+    },
+    {
+     "item": "SS: Splinter",
+     "rate": "1 in 2,705 per slot",
+     "ratePct": 0.036968576709796676
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 250 per kill",
+     "ratePct": 0.4
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 10
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 30
+    },
+    {
+     "slots": 3,
+     "chancePct": 20
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 10,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 100,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Splinter",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Splinter",
+    "fetchedAt": "2026-12-02T13:41:10.757Z"
+   }
+  },
+  {
+   "name": "Spore Deer",
+   "category": "Normal",
+   "zone": "Goblin Junkyard",
+   "level": 14,
+   "maxHp": 425,
+   "exp": 74,
+   "tria": 8,
+   "race": "Brute",
+   "size": "Medium",
+   "attackElement": "Neutral",
+   "defenceElement": "Neutral",
+   "active": "Always",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 12,
+    "VIT": 14,
+    "AGI": 8,
+    "DEX": 6,
+    "INT": 1,
+    "WIS": 7
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack",
+     "Type": "Melee",
+     "Cooldown (sec)": "2",
+     "Damage multiplier": "1"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Wood",
+     "rate": "1 in 2 per slot",
+     "ratePct": 50
+    },
+    {
+     "item": "Raw Meat",
+     "rate": "1 in 4 per slot",
+     "ratePct": 25
+    },
+    {
+     "item": "Forest Honey",
+     "rate": "1 in 25 per slot",
+     "ratePct": 4
+    },
+    {
+     "item": "Quality Meat",
+     "rate": "1 in 25 per slot",
+     "ratePct": 4
+    },
+    {
+     "item": "Bash I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Bless I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Blunt Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Critical Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Dagger Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Mana Shield I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Sacrifice I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Smite I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Staff Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Sword Mastery I",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Doombell I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Heal I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Holy Wounds I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Aqua Bloom I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Enchant Weapon I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Entangle I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Tailwind I",
+     "rate": "1 in 200 per slot",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Dustwalker Vest",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Dustwalker Gloves",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Dustwalker Hood",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Dustwalker Pants",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Dustwalker Boots",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Caged Prism",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Voidlantern",
+     "rate": "1 in 300 per slot",
+     "ratePct": 0.3333333333333333
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 1,000 per slot",
+     "ratePct": 0.1
+    },
+    {
+     "item": "Junk Core",
+     "rate": "1 in 1,000 per slot",
+     "ratePct": 0.1
+    },
+    {
+     "item": "SS: Spore Deer",
+     "rate": "1 in 2,000 per slot",
+     "ratePct": 0.05
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Spore Deer",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Spore_Deer",
+    "fetchedAt": "2026-12-02T13:41:10.769Z"
+   }
+  },
+  {
+   "name": "Spotcap",
+   "category": "Normal",
+   "zone": "Farm",
+   "level": 10,
+   "maxHp": 90,
+   "exp": 8,
+   "tria": 1,
+   "race": "Plant",
+   "size": "Small",
+   "attackElement": "Neutral",
+   "defenceElement": "Neutral",
+   "active": "Always",
+   "respawnSec": 30,
+   "stats": {
+    "STR": 4,
+    "VIT": 4,
+    "AGI": 3,
+    "DEX": 3,
+    "INT": 1,
+    "WIS": 1
+   },
+   "attackPattern": [
+    {
+     "Attack": "Attack 1",
+     "Type": "Melee",
+     "Cooldown (sec)": "2.5",
+     "Damage multiplier": "1"
+    },
+    {
+     "Attack": "Attack 2",
+     "Type": "Melee",
+     "Cooldown (sec)": "3",
+     "Damage multiplier": "1.2"
+    }
+   ],
+   "drops": [
+    {
+     "item": "Lumen",
+     "rate": "1 in 1000 per kill",
+     "ratePct": 0.1
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 0,
+     "chancePct": 45
+    },
+    {
+     "slots": 1,
+     "chancePct": 40
+    },
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 5
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 100,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 1000,
+     "bonus": "+3%"
+    },
+    {
+     "kills": 10000,
+     "bonus": "+5%"
+    }
+   ],
+   "source": {
+    "title": "Spotcap",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Spotcap",
+    "fetchedAt": "2026-12-02T13:41:10.784Z"
+   }
+  },
+  {
+   "name": "Tin Tortoise",
+   "category": "MiniBoss",
+   "zone": "Goblin Junkyard",
+   "level": 20,
+   "maxHp": 525000,
+   "exp": 2250,
+   "tria": 500,
+   "race": "Brute",
+   "size": "Large",
+   "attackElement": "Water",
+   "defenceElement": "Water",
+   "active": "Always",
+   "respawnSec": 450,
+   "stats": {
+    "STR": 16,
+    "VIT": 55,
+    "AGI": 8,
+    "DEX": 8,
+    "INT": 54,
+    "WIS": 27
+   },
+   "attackPattern": [],
+   "drops": [
+    {
+     "item": "Junk Core",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Solite",
+     "rate": "1 in 10 per slot",
+     "ratePct": 10
+    },
+    {
+     "item": "Kettle Mitts",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Kettle Stompers",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Dustwalker Gloves",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Dustwalker Boots",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Trailblazer Gloves",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Trailblazer Boots",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Iron Mace",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Amethyst Dirk",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Caged Prism",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Iron Sword",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Voidguard",
+     "rate": "1 in 50 per slot",
+     "ratePct": 2
+    },
+    {
+     "item": "Magnifying Glass",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Pot Armor",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Kettle Crown",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Kettle Greaves",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Dustwalker Vest",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Dustwalker Hood",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Dustwalker Pants",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Trailblazer Vest",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Trailblazer Hood",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Trailblazer Pants",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Iron Hammer",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Voidlantern",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Claymore",
+     "rate": "1 in 100 per slot",
+     "ratePct": 1
+    },
+    {
+     "item": "Fortune Clover",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Copper Band",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Silver Chain",
+     "rate": "1 in 400 per slot",
+     "ratePct": 0.25
+    },
+    {
+     "item": "Crimson Rune Shard",
+     "rate": "1 in 2,000 per slot",
+     "ratePct": 0.05
+    },
+    {
+     "item": "SS: Tin Tortoise",
+     "rate": "1 in 4,000 per slot",
+     "ratePct": 0.025
+    },
+    {
+     "item": "Lumen",
+     "rate": "1 in 200 per kill",
+     "ratePct": 0.5
+    }
+   ],
+   "dropSlots": [
+    {
+     "slots": 2,
+     "chancePct": 10
+    },
+    {
+     "slots": 3,
+     "chancePct": 20
+    },
+    {
+     "slots": 4,
+     "chancePct": 40
+    },
+    {
+     "slots": 5,
+     "chancePct": 20
+    },
+    {
+     "slots": 6,
+     "chancePct": 10
+    }
+   ],
+   "everyKillRolls": [
+    {
+     "item": "Solite",
+     "rate": "1 in 50",
+     "ratePct": 2
+    },
+    {
+     "item": "Lumite",
+     "rate": "1 in 100",
+     "ratePct": 1
+    },
+    {
+     "item": "Aurorite",
+     "rate": "1 in 200",
+     "ratePct": 0.5
+    },
+    {
+     "item": "Christmas Stocking",
+     "rate": "1 in 100, only during Battle Pass Season 5 (December 2026)",
+     "ratePct": 1
+    }
+   ],
+   "codex": [
+    {
+     "kills": 5,
+     "bonus": "+1%"
+    },
+    {
+     "kills": 50,
+     "bonus": "+2%"
+    },
+    {
+     "kills": 500,
+     "bonus": "+3%"
+    }
+   ],
+   "source": {
+    "title": "Tin Tortoise",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Tin_Tortoise",
+    "fetchedAt": "2026-12-02T13:41:10.790Z"
+   }
+  }
+ ]
+}

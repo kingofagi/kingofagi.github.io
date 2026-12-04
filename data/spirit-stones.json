@@ -1,0 +1,887 @@
+{
+ "meta": {
+  "dataset": "spirit-stones",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:48:09.838Z",
+  "count": 27
+ },
+ "items": [
+  {
+   "name": "Anemone",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Legs",
+   "passive": [
+    {
+     "stat": "MP/s",
+     "value": 10,
+     "text": "+10%"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Anemone, 1 in 2,163.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Anemone",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Anemone",
+    "fetchedAt": "2026-12-02T13:48:09.603Z"
+   }
+  },
+  {
+   "name": "Barrel Champion",
+   "tier": "T2",
+   "rarity": "Epic",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": {
+    "size": "Medium",
+    "pct": 20
+   },
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 5,000 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0069% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Barrel Champion",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Barrel_Champion",
+    "fetchedAt": "2026-12-02T13:48:09.634Z"
+   }
+  },
+  {
+   "name": "Bellrope",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": {
+    "Name": "Bleed",
+    "Chance": "10%",
+    "Cooldown": "1 sec",
+    "Trigger": "When you hit",
+    "Effect": "Damage over time"
+   },
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Bellrope, 1 in 2,063.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Bellrope",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Bellrope",
+    "fetchedAt": "2026-12-02T13:48:09.643Z"
+   }
+  },
+  {
+   "name": "Brittlecap",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": {
+    "race": "Plant",
+    "pct": 20
+   },
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Brittlecap, 1 in 2,103.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Brittlecap",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Brittlecap",
+    "fetchedAt": "2026-12-02T13:48:09.652Z"
+   }
+  },
+  {
+   "name": "Buckethead Goblin",
+   "tier": "T1",
+   "rarity": "Common",
+   "equipSlot": "Head",
+   "passive": [
+    {
+     "stat": "MDEF",
+     "value": 8,
+     "text": "+8"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Buckethead Goblin, 1 in 2,000 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Buckethead Goblin",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Buckethead_Goblin",
+    "fetchedAt": "2026-12-02T13:48:09.662Z"
+   }
+  },
+  {
+   "name": "Clinker",
+   "tier": "T3",
+   "rarity": "Epic",
+   "equipSlot": "Shield",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": {
+    "Name": "Ember Ward",
+    "Chance": "10%",
+    "Cooldown": "5 sec",
+    "Trigger": "When you are hit",
+    "Effect": "Casts a skill"
+   },
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Clinker, 1 in 2,705 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Clinker",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Clinker",
+    "fetchedAt": "2026-12-02T13:48:09.670Z"
+   }
+  },
+  {
+   "name": "Cog Crab",
+   "tier": "T1",
+   "rarity": "Common",
+   "equipSlot": "Weapon",
+   "passive": [
+    {
+     "stat": "P.ATK",
+     "value": 20,
+     "text": "+20"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Cog Crab, 1 in 2,315 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Cog Crab",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Cog_Crab",
+    "fetchedAt": "2026-12-02T13:48:09.683Z"
+   }
+  },
+  {
+   "name": "Critter Goblin",
+   "tier": "T1",
+   "rarity": "Common",
+   "equipSlot": "Legs",
+   "passive": [
+    {
+     "stat": "Move Spd",
+     "value": 0.3,
+     "text": "+0.3"
+    },
+    {
+     "stat": "Atk Spd",
+     "value": 0.1,
+     "text": "+0.1x"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Critter Goblin, 1 in 2,000 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Critter Goblin",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Critter_Goblin",
+    "fetchedAt": "2026-12-02T13:48:09.693Z"
+   }
+  },
+  {
+   "name": "Cup Snail",
+   "tier": "T1",
+   "rarity": "Common",
+   "equipSlot": "Chest",
+   "passive": [
+    {
+     "stat": "Max HP",
+     "value": 10,
+     "text": "+10%"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Cup Snail, 1 in 2,000 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Cup Snail",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Cup_Snail",
+    "fetchedAt": "2026-12-02T13:48:09.705Z"
+   }
+  },
+  {
+   "name": "Ghostfrog",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Chest",
+   "passive": [
+    {
+     "stat": "R.Dmg Taken",
+     "value": -10,
+     "text": "-10%"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Ghostfrog, 1 in 2,523.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Ghostfrog",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Ghostfrog",
+    "fetchedAt": "2026-12-02T13:48:09.717Z"
+   }
+  },
+  {
+   "name": "Glasscap",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Shield",
+   "passive": [
+    {
+     "stat": "M.Dmg Taken",
+     "value": -10,
+     "text": "-10%"
+    },
+    {
+     "stat": "P.Dmg Taken",
+     "value": 10,
+     "text": "+10%"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Glasscap, 1 in 2,103.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Glasscap",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Glasscap",
+    "fetchedAt": "2026-12-02T13:48:09.724Z"
+   }
+  },
+  {
+   "name": "Inklash",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Head",
+   "passive": [
+    {
+     "stat": "CC Resist",
+     "value": 10,
+     "text": "+10%"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Inklash, 1 in 2,103.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Inklash",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Inklash",
+    "fetchedAt": "2026-12-02T13:48:09.729Z"
+   }
+  },
+  {
+   "name": "Junk King",
+   "tier": "T2",
+   "rarity": "Legendary",
+   "equipSlot": "Chest",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": "Fire",
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Junk King, 1 in 4,000 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.00345% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Junk King",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Junk_King",
+    "fetchedAt": "2026-12-02T13:48:09.738Z"
+   }
+  },
+  {
+   "name": "Kettle Beetle",
+   "tier": "T1",
+   "rarity": "Common",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": {
+    "race": "Brute",
+    "pct": 20
+   },
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Kettle Beetle, 1 in 2,761.7 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Kettle Beetle",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Kettle_Beetle",
+    "fetchedAt": "2026-12-02T13:48:09.747Z"
+   }
+  },
+  {
+   "name": "Lilac",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Head",
+   "passive": [
+    {
+     "stat": "Cast Spd",
+     "value": 0.2,
+     "text": "+0.2x"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Lilac, 1 in 2,163.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Lilac",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Lilac",
+    "fetchedAt": "2026-12-02T13:48:09.754Z"
+   }
+  },
+  {
+   "name": "Nocturne",
+   "tier": "T3",
+   "rarity": "Epic",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": {
+    "race": "Angel",
+    "pct": 20
+   },
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Nocturne, 1 in 2,745 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Nocturne",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Nocturne",
+    "fetchedAt": "2026-12-02T13:48:09.761Z"
+   }
+  },
+  {
+   "name": "Parasol",
+   "tier": "T3",
+   "rarity": "Epic",
+   "equipSlot": "Head",
+   "passive": [
+    {
+     "stat": "Max MP",
+     "value": 10,
+     "text": "+10%"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Parasol, 1 in 2,745 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Parasol",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Parasol",
+    "fetchedAt": "2026-12-02T13:48:09.766Z"
+   }
+  },
+  {
+   "name": "Patch Hound",
+   "tier": "T1",
+   "rarity": "Common",
+   "equipSlot": "Weapon",
+   "passive": [
+    {
+     "stat": "P.ATK",
+     "value": 5,
+     "text": "+5"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": {
+    "size": "Small",
+    "pct": 15
+   },
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 2,745 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Patch Hound",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Patch_Hound",
+    "fetchedAt": "2026-12-02T13:48:09.773Z"
+   }
+  },
+  {
+   "name": "Queen Bakung",
+   "tier": "T3",
+   "rarity": "Legendary",
+   "equipSlot": "Chest",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": "Holy",
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Queen Bakung, 1 in 4,000 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Queen Bakung",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Queen_Bakung",
+    "fetchedAt": "2026-12-02T13:48:09.781Z"
+   }
+  },
+  {
+   "name": "Rootlash",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Legs",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": {
+    "Name": "Root Lash",
+    "Chance": "10%",
+    "Cooldown": "5 sec",
+    "Trigger": "When you are hit",
+    "Effect": "Casts a skill"
+   },
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Rootlash, 1 in 2,103.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Rootlash",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Rootlash",
+    "fetchedAt": "2026-12-02T13:48:09.786Z"
+   }
+  },
+  {
+   "name": "Sagefrog",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": {
+    "race": "Demon",
+    "pct": 20
+   },
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Sagefrog, 1 in 2,523.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Sagefrog",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Sagefrog",
+    "fetchedAt": "2026-12-02T13:48:09.791Z"
+   }
+  },
+  {
+   "name": "Scarecrow Goblin",
+   "tier": "T1",
+   "rarity": "Common",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": {
+    "Name": "Soul Siphon",
+    "Chance": "10%",
+    "Cooldown": "1 sec",
+    "Trigger": "When you hit",
+    "Effect": "Heal"
+   },
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Scarecrow Goblin, 1 in 2,897 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Scarecrow Goblin",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Scarecrow_Goblin",
+    "fetchedAt": "2026-12-02T13:48:09.797Z"
+   }
+  },
+  {
+   "name": "Sir Brankal",
+   "tier": "T3",
+   "rarity": "Legendary",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": "Shadow",
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Sir Brankal, 1 in 4,000 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Sir Brankal",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Sir_Brankal",
+    "fetchedAt": "2026-12-02T13:48:09.803Z"
+   }
+  },
+  {
+   "name": "Spigot",
+   "tier": "T3",
+   "rarity": "Common",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": {
+    "race": "Formless",
+    "pct": 20
+   },
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Spigot, 1 in 2,063.4 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Spigot",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Spigot",
+    "fetchedAt": "2026-12-02T13:48:09.806Z"
+   }
+  },
+  {
+   "name": "Splinter",
+   "tier": "T3",
+   "rarity": "Epic",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": {
+    "size": "Large",
+    "pct": 20
+   },
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Splinter, 1 in 2,705 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Splinter",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Splinter",
+    "fetchedAt": "2026-12-02T13:48:09.810Z"
+   }
+  },
+  {
+   "name": "Spore Deer",
+   "tier": "T1",
+   "rarity": "Common",
+   "equipSlot": "Weapon",
+   "passive": [
+    {
+     "stat": "M.ATK",
+     "value": 20,
+     "text": "+20"
+    }
+   ],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": null,
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Spore Deer, 1 in 2,000 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.0173% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Spore Deer",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Spore_Deer",
+    "fetchedAt": "2026-12-02T13:48:09.815Z"
+   }
+  },
+  {
+   "name": "Tin Tortoise",
+   "tier": "T1",
+   "rarity": "Legendary",
+   "equipSlot": "Weapon",
+   "passive": [],
+   "vsRace": null,
+   "vsSize": null,
+   "grantsElement": "Water",
+   "proc": null,
+   "sources": [
+    {
+     "source": "Drop",
+     "details": "Tin Tortoise, 1 in 4,000 per drop slot"
+    },
+    {
+     "source": "Claw Machine",
+     "details": "0.00345% of the balls in the Claw Machine hold this prize."
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Spirit Box."
+    }
+   ],
+   "source": {
+    "title": "SS: Tin Tortoise",
+    "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Tin_Tortoise",
+    "fetchedAt": "2026-12-02T13:48:09.818Z"
+   }
+  }
+ ]
+}

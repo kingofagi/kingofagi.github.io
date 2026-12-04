@@ -1,0 +1,6298 @@
+{
+ "meta": {
+  "dataset": "recipes",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:39:46.308Z",
+  "count": 233
+ },
+ "items": [
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Iron Ingot",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    }
+   ],
+   "makes": 1,
+   "time": "1 hour",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Iron Ingot",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    }
+   ],
+   "makes": 1,
+   "time": "1 hour",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Quicklime",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Limestone",
+     "qty": 4
+    }
+   ],
+   "makes": 1,
+   "time": "1 hour",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Silver Lead Bullion",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Galena",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "1 hour",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Gold Ingot",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Gold Veined Quartz",
+     "qty": 4
+    }
+   ],
+   "makes": 1,
+   "time": "2 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Resin Varnish",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Memory Sap",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "2 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Silver Ingot",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Silver Lead Bullion",
+     "qty": 1
+    },
+    {
+     "item": "Quicklime",
+     "qty": 1
+    }
+   ],
+   "makes": 1,
+   "time": "2 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Steel Ingot",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "2 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Sunrune Chip",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Sunrune Stone",
+     "qty": 8
+    }
+   ],
+   "makes": 1,
+   "time": "2 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Tidal Chip",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Tidal Stone",
+     "qty": 8
+    }
+   ],
+   "makes": 1,
+   "time": "2 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Warblood Chip",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Warblood Stone",
+     "qty": 8
+    }
+   ],
+   "makes": 1,
+   "time": "2 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Wraith Chip",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wraith Stone",
+     "qty": 8
+    }
+   ],
+   "makes": 1,
+   "time": "2 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Amber Lacquer",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Resin Varnish",
+     "qty": 2
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 2
+    }
+   ],
+   "makes": 2,
+   "time": "4 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Electrum",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Gold Ingot",
+     "qty": 1
+    },
+    {
+     "item": "Silver Ingot",
+     "qty": 1
+    }
+   ],
+   "makes": 1,
+   "time": "4 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Folded Steel",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Steel Ingot",
+     "qty": 2
+    },
+    {
+     "item": "Iron Ingot",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "4 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Lily Essence",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Hematite",
+     "qty": 4
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 8
+    },
+    {
+     "item": "Gold Veined Quartz",
+     "qty": 1
+    }
+   ],
+   "makes": 1,
+   "time": "4 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Sunrune Gem",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Sunrune Chip",
+     "qty": 2
+    },
+    {
+     "item": "Sunrune Core",
+     "qty": 4
+    }
+   ],
+   "makes": 1,
+   "time": "4 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Tidal Gem",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Tidal Chip",
+     "qty": 2
+    },
+    {
+     "item": "Tidal Core",
+     "qty": 4
+    }
+   ],
+   "makes": 1,
+   "time": "4 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Vanadinite",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Hematite",
+     "qty": 4
+    },
+    {
+     "item": "Glowing Moss",
+     "qty": 8
+    },
+    {
+     "item": "Gold Veined Quartz",
+     "qty": 1
+    }
+   ],
+   "makes": 1,
+   "time": "4 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Warblood Gem",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Warblood Chip",
+     "qty": 2
+    },
+    {
+     "item": "Warblood Core",
+     "qty": 4
+    }
+   ],
+   "makes": 1,
+   "time": "4 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Wraith Gem",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wraith Chip",
+     "qty": 2
+    },
+    {
+     "item": "Wraith Core",
+     "qty": 4
+    }
+   ],
+   "makes": 1,
+   "time": "4 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Arcane Electrum",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Electrum",
+     "qty": 1
+    },
+    {
+     "item": "Lily Essence",
+     "qty": 1
+    }
+   ],
+   "makes": 1,
+   "time": "8 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Damascus Steel",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Folded Steel",
+     "qty": 2
+    },
+    {
+     "item": "Vanadinite",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "8 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Lacquered Mail",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Amber Lacquer",
+     "qty": 2
+    },
+    {
+     "item": "Lily Essence",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "8 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Sunrune Heart",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Sunrune Gem",
+     "qty": 2
+    },
+    {
+     "item": "Sunrune Crystal",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "8 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Tempered Plate",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Folded Steel",
+     "qty": 2
+    },
+    {
+     "item": "Vanadinite",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "8 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Tidal Heart",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Tidal Gem",
+     "qty": 2
+    },
+    {
+     "item": "Tidal Crystal",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "8 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Warblood Heart",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Warblood Gem",
+     "qty": 2
+    },
+    {
+     "item": "Warblood Crystal",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "8 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Smelting",
+   "section": "Recipes",
+   "result": "Wraith Heart",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wraith Gem",
+     "qty": 2
+    },
+    {
+     "item": "Wraith Crystal",
+     "qty": 2
+    }
+   ],
+   "makes": 1,
+   "time": "8 hours",
+   "source": {
+    "title": "Smelting",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Smelting",
+    "fetchedAt": "2026-12-02T13:39:46.126Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Arbor Canopy",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 18
+    },
+    {
+     "item": "Charcoal",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Arced Window",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 4
+    },
+    {
+     "item": "Stone",
+     "qty": 4
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Beam Brace",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 4
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Branch Railing 8x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 8
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 3
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Canopy Roof",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 60
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 24
+    },
+    {
+     "item": "Charcoal",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Glass Pane",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Stone",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Greenhouse",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Stone Tile 8x4x1",
+     "qty": 8
+    },
+    {
+     "item": "Wooden Door",
+     "qty": 1
+    },
+    {
+     "item": "Pipe",
+     "qty": 20
+    },
+    {
+     "item": "Glass Pane",
+     "qty": 40
+    },
+    {
+     "item": "Wood",
+     "qty": 80
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Plank Door",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 8
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 3
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Plank Stairs",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 15
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Plank Step",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Roof 4x4",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 6
+    },
+    {
+     "item": "Stone",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Roof 8x8",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Stone",
+     "qty": 12
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Stone Pillar 4x1x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Stone Pillar 8x1x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Stone Tile 4x2x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Stone Tile 4x4x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Stone Tile 8x4x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 15
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Stone Tile 8x8x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 20
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Stonetiles Pillar 4x1x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Stonetiles Pillar 8x1x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Timber Post",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 10
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 3
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Vine Arch",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 40
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 16
+    },
+    {
+     "item": "Charcoal",
+     "qty": 3
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Vine Curl",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wood Log 4x1x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wood Log 8x1x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wood Log 8x4x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood Log 8x1x1",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wood Log 8x8x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood Log 8x1x1",
+     "qty": 8
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wood Plank 4x2x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wood Plank 4x4x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wood Plank 8x4x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 15
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wood Plank 8x8x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 20
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wood Plank Triangle 8x8x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 15
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wooden Beam 4x1x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wooden Beam 8x1x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wooden Door",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 6
+    },
+    {
+     "item": "Glass Pane",
+     "qty": 1
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 3
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wooden Fence 4x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Structure",
+   "result": "Wooden Fence 8x1",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 8
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Bunting Flags",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Cloth",
+     "qty": 1
+    },
+    {
+     "item": "Yarn",
+     "qty": 2
+    },
+    {
+     "item": "Briar Vine",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Candle Chandelier",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 6
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Charcoal",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Carpet",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Feast Table",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wooden Bench",
+     "qty": 2
+    },
+    {
+     "item": "Wood",
+     "qty": 8
+    },
+    {
+     "item": "Cloth",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Harvest Lantern",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Lantern (Decoration)",
+     "qty": 1
+    },
+    {
+     "item": "Colorful Log",
+     "qty": 5
+    },
+    {
+     "item": "Charcoal",
+     "qty": 1
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "High Back Chair",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    },
+    {
+     "item": "Wool",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Knit Rug",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Cloth",
+     "qty": 1
+    },
+    {
+     "item": "Yarn",
+     "qty": 1
+    },
+    {
+     "item": "Glimmer Fragment",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Lantern",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Wood",
+     "qty": 4
+    },
+    {
+     "item": "Wool",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Lantern Post",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 4
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Glass Pane",
+     "qty": 1
+    },
+    {
+     "item": "Charcoal",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Large Bookshelf",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 8
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Patch Quilt",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Cloth",
+     "qty": 1
+    },
+    {
+     "item": "Yarn",
+     "qty": 2
+    },
+    {
+     "item": "Colorful Log",
+     "qty": 20
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Rune Chest",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Colorful Log",
+     "qty": 48
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 12
+    },
+    {
+     "item": "Iron Ingot",
+     "qty": 8
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Signage",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 8
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Signage Post",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Small Bookshelf",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Barrel",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Bed",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 8
+    },
+    {
+     "item": "Wool",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Bench",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Chair",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Closet",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 6
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Crate",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Desk",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 6
+    },
+    {
+     "item": "Wool",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Drawer",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Round Table",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Square Table",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 4
+    },
+    {
+     "item": "Wool",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Stool",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 5
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Furniture",
+   "result": "Wooden Trunk",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 8
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 8
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Mechanical",
+   "result": "Gearbox",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    },
+    {
+     "item": "Small Cog",
+     "qty": 4
+    },
+    {
+     "item": "Wood",
+     "qty": 16
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Mechanical",
+   "result": "Handcrank",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 6
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Small Cog",
+     "qty": 1
+    },
+    {
+     "item": "Shaft",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Mechanical",
+   "result": "Large Cog",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Mechanical",
+   "result": "Sail",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 20
+    },
+    {
+     "item": "Wool",
+     "qty": 4
+    },
+    {
+     "item": "Small Cog",
+     "qty": 1
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Mechanical",
+   "result": "Shaft",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 3
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Mechanical",
+   "result": "Small Cog",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 2
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Hydraulic",
+   "result": "Pipe",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 3
+    },
+    {
+     "item": "Wood",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Hydraulic",
+   "result": "Pipe Corner",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 2
+    },
+    {
+     "item": "Wood",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Hydraulic",
+   "result": "Pipe T-Junction",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Wood",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Hydraulic",
+   "result": "Pump",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Small Cog",
+     "qty": 3
+    },
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Pipe",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Hydraulic",
+   "result": "Sprinkler",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 2
+    },
+    {
+     "item": "Small Cog",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Hydraulic",
+   "result": "Valve",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    },
+    {
+     "item": "Small Cog",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Hydraulic",
+   "result": "Water Tank",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Scrap Metal",
+     "qty": 8
+    },
+    {
+     "item": "Wood",
+     "qty": 32
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Glider",
+   "result": "Peddler's Barrow",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 40
+    },
+    {
+     "item": "Iron Ingot",
+     "qty": 3
+    },
+    {
+     "item": "Shaft",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Glider",
+   "result": "Wooden Glider",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Wool",
+     "qty": 8
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 24
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Glider",
+   "result": "Spirit Glider",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Wool",
+     "qty": 8
+    },
+    {
+     "item": "Mossy Log",
+     "qty": 16
+    },
+    {
+     "item": "Glimmer Fragment",
+     "qty": 24
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Cable",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 2
+    },
+    {
+     "item": "Briar Vine",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Battery",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Glass Pane",
+     "qty": 4
+    },
+    {
+     "item": "Lumite",
+     "qty": 4
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 4
+    },
+    {
+     "item": "Iron Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Junk Core",
+     "qty": 2
+    },
+    {
+     "item": "Cable",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Blower",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 2
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Shaft",
+     "qty": 2
+    },
+    {
+     "item": "Small Cog",
+     "qty": 2
+    },
+    {
+     "item": "Pipe",
+     "qty": 2
+    },
+    {
+     "item": "Cable",
+     "qty": 2
+    },
+    {
+     "item": "Wood Plank 8x4x1",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Button",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 2
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Conveyor",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Wood Plank 8x4x1",
+     "qty": 2
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Small Cog",
+     "qty": 2
+    },
+    {
+     "item": "Shaft",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Conveyor Corner",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Wood Plank 4x4x1",
+     "qty": 2
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 2
+    },
+    {
+     "item": "Small Cog",
+     "qty": 2
+    },
+    {
+     "item": "Shaft",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Generator",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 8
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Gold Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Junk Core",
+     "qty": 2
+    },
+    {
+     "item": "Shaft",
+     "qty": 2
+    },
+    {
+     "item": "Large Cog",
+     "qty": 2
+    },
+    {
+     "item": "Cable",
+     "qty": 4
+    },
+    {
+     "item": "Wood Plank 8x4x1",
+     "qty": 2
+    },
+    {
+     "item": "Glass Pane",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Hub",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    },
+    {
+     "item": "Wood",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Lever",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 2
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 2
+    },
+    {
+     "item": "Lumite",
+     "qty": 2
+    },
+    {
+     "item": "Small Cog",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Electrical",
+   "result": "Solar Panel",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Glass Pane",
+     "qty": 6
+    },
+    {
+     "item": "Silver Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Iron Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Shaft",
+     "qty": 2
+    },
+    {
+     "item": "Large Cog",
+     "qty": 2
+    },
+    {
+     "item": "Gearbox",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Plant",
+   "result": "Blue Starflower",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Spice Herb",
+     "qty": 2
+    },
+    {
+     "item": "Bud Nectar",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Plant",
+   "result": "Crimson Spire",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Spice Herb",
+     "qty": 2
+    },
+    {
+     "item": "Bud Nectar",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Plant",
+   "result": "Forest Orchid",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Spice Herb",
+     "qty": 2
+    },
+    {
+     "item": "Bud Nectar",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Plant",
+   "result": "Golden Lily",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Spice Herb",
+     "qty": 2
+    },
+    {
+     "item": "Bud Nectar",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Plant",
+   "result": "Moonpetal",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Spice Herb",
+     "qty": 2
+    },
+    {
+     "item": "Bud Nectar",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Plant",
+   "result": "Tiger Lily",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Spice Herb",
+     "qty": 2
+    },
+    {
+     "item": "Bud Nectar",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Plant",
+   "result": "Violet Cluster",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Spice Herb",
+     "qty": 2
+    },
+    {
+     "item": "Bud Nectar",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Processing",
+   "result": "Creamery",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 32
+    },
+    {
+     "item": "Stone",
+     "qty": 16
+    },
+    {
+     "item": "Iron Ingot",
+     "qty": 8
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Processing",
+   "result": "Loom",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Iron Ingot",
+     "qty": 8
+    },
+    {
+     "item": "Yarn",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Processing",
+   "result": "Mixing Barrel",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Iron Ingot",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Processing",
+   "result": "Spinning Wheel",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 32
+    },
+    {
+     "item": "Wool",
+     "qty": 4
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Smelting",
+   "result": "Crucible",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Quicklime",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Smelting",
+   "result": "Coal Storage",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 20
+    },
+    {
+     "item": "Wood Plank 8x8x1",
+     "qty": 6
+    },
+    {
+     "item": "Wood Plank 8x4x1",
+     "qty": 2
+    },
+    {
+     "item": "Iron Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Crafting Bench",
+   "section": "Smelting",
+   "result": "Hopper",
+   "tier": null,
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 20
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Crafting Bench",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Crafting_Bench",
+    "fetchedAt": "2026-12-02T13:39:46.147Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Goblin Fork Stabber",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 3
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Rusty Cleaver",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Junkblade",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 24
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 12
+    },
+    {
+     "item": "Junk Core",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Tin Can Smasher",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Scrap Sledge",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 24
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 12
+    },
+    {
+     "item": "Junk Core",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Peekaboo",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Junk Totem",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 24
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 12
+    },
+    {
+     "item": "Junk Core",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Thornprick",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Briar Vine",
+     "qty": 3
+    },
+    {
+     "item": "Enchanted Bark",
+     "qty": 3
+    },
+    {
+     "item": "Living Bark",
+     "qty": 3
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Briar Blade",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Briar Vine",
+     "qty": 6
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 6
+    },
+    {
+     "item": "Living Bark",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Rootcleaver",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 12
+    },
+    {
+     "item": "Memory Sap",
+     "qty": 12
+    },
+    {
+     "item": "Living Bark",
+     "qty": 12
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Amber Mallet",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Memory Sap",
+     "qty": 6
+    },
+    {
+     "item": "Glowing Moss",
+     "qty": 6
+    },
+    {
+     "item": "Living Bark",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Heartwood Maul",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 12
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 12
+    },
+    {
+     "item": "Living Bark",
+     "qty": 12
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Hummingbird Bloom",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Enchanted Bark",
+     "qty": 6
+    },
+    {
+     "item": "Glowing Moss",
+     "qty": 6
+    },
+    {
+     "item": "Living Bark",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Forest Stag",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Enchanted Bark",
+     "qty": 12
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 12
+    },
+    {
+     "item": "Living Bark",
+     "qty": 12
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Damascus Dirk",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 4
+    },
+    {
+     "item": "Damascus Steel",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Damascus Blade",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 6
+    },
+    {
+     "item": "Damascus Steel",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Damascus Greatsword",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 48
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 12
+    },
+    {
+     "item": "Damascus Steel",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Tempered Hammer",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 6
+    },
+    {
+     "item": "Tempered Plate",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Tempered Poleaxe",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 48
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 12
+    },
+    {
+     "item": "Tempered Plate",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Electrum Scepter",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Silver Ingot",
+     "qty": 2
+    },
+    {
+     "item": "Electrum",
+     "qty": 2
+    },
+    {
+     "item": "Arcane Electrum",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Weapon",
+   "result": "Electrum Orrery",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Silver Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Electrum",
+     "qty": 4
+    },
+    {
+     "item": "Arcane Electrum",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Patchwork Robe",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 4
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 24
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 12
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Stitched Leggings",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 2
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "X-Eyes Sack",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 2
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Floppsy Hood",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Junker Pants",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Scrapmail",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 24
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 12
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Barrel Plate",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 48
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 24
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 12
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Pipe Greaves",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 24
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Soupbucket",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 24
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Moss Veil",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 2
+    },
+    {
+     "item": "Briar Vine",
+     "qty": 6
+    },
+    {
+     "item": "Glowing Moss",
+     "qty": 6
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Spore Vest",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 4
+    },
+    {
+     "item": "Briar Vine",
+     "qty": 12
+    },
+    {
+     "item": "Glowing Moss",
+     "qty": 12
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 12
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Vineweave Pants",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 2
+    },
+    {
+     "item": "Briar Vine",
+     "qty": 6
+    },
+    {
+     "item": "Glowing Moss",
+     "qty": 6
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Briar Hauberk",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Enchanted Bark",
+     "qty": 12
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 12
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 12
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Rootweave Pants",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Enchanted Bark",
+     "qty": 6
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 6
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Thornguard Hood",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 24
+    },
+    {
+     "item": "Enchanted Bark",
+     "qty": 6
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 6
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Amber Carapace",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 48
+    },
+    {
+     "item": "Memory Sap",
+     "qty": 12
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 12
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 12
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Elder Bark Helm",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 24
+    },
+    {
+     "item": "Memory Sap",
+     "qty": 6
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 6
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Petrified Greaves",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 24
+    },
+    {
+     "item": "Memory Sap",
+     "qty": 6
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 6
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Duskmantle Coat",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 48
+    },
+    {
+     "item": "Silver Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Electrum",
+     "qty": 3
+    },
+    {
+     "item": "Arcane Electrum",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Duskmantle Hat",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Silver Ingot",
+     "qty": 3
+    },
+    {
+     "item": "Electrum",
+     "qty": 3
+    },
+    {
+     "item": "Arcane Electrum",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Duskmantle Skirt",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Silver Ingot",
+     "qty": 3
+    },
+    {
+     "item": "Electrum",
+     "qty": 3
+    },
+    {
+     "item": "Arcane Electrum",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Outrider Hood",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Amber Lacquer",
+     "qty": 6
+    },
+    {
+     "item": "Lacquered Mail",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Outrider Jerkin",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Amber Lacquer",
+     "qty": 6
+    },
+    {
+     "item": "Lacquered Mail",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Outrider Skirt",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Amber Lacquer",
+     "qty": 6
+    },
+    {
+     "item": "Lacquered Mail",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Raven Cuirass",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 48
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 12
+    },
+    {
+     "item": "Tempered Plate",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Raven Sallet",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 6
+    },
+    {
+     "item": "Tempered Plate",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Armor",
+   "result": "Raven Tassets",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 6
+    },
+    {
+     "item": "Tempered Plate",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Shield",
+   "result": "Trashcan Lid",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 24
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 12
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 6
+    },
+    {
+     "item": "Junk Core",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Shield",
+   "result": "Oakward",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 24
+    },
+    {
+     "item": "Memory Sap",
+     "qty": 12
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 12
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 6
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Shield",
+   "result": "Ravencrest",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 24
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 6
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 6
+    },
+    {
+     "item": "Tempered Plate",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Gloves",
+   "result": "Fingerless Rags",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 1
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 3
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Gloves",
+   "result": "Scrap Gauntlets",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 3
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Gloves",
+   "result": "Can Crushers",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 12
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 3
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Gloves",
+   "result": "Vinetouch Gloves",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 1
+    },
+    {
+     "item": "Briar Vine",
+     "qty": 3
+    },
+    {
+     "item": "Glowing Moss",
+     "qty": 3
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 3
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Gloves",
+   "result": "Thorngrasp",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Enchanted Bark",
+     "qty": 3
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 3
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 3
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Gloves",
+   "result": "Amber Fists",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 12
+    },
+    {
+     "item": "Memory Sap",
+     "qty": 3
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 3
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 3
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Gloves",
+   "result": "Duskmantle Gloves",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Silver Ingot",
+     "qty": 2
+    },
+    {
+     "item": "Electrum",
+     "qty": 2
+    },
+    {
+     "item": "Arcane Electrum",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Gloves",
+   "result": "Outrider Gloves",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Amber Lacquer",
+     "qty": 4
+    },
+    {
+     "item": "Lacquered Mail",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Gloves",
+   "result": "Raven Gauntlets",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 4
+    },
+    {
+     "item": "Tempered Plate",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Boots",
+   "result": "Ragwrap Sandals",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 1
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 3
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Boots",
+   "result": "Tin Treaders",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 3
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Boots",
+   "result": "Barrel Boots",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 12
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 6
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 3
+    },
+    {
+     "item": "Junk Core",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Boots",
+   "result": "Dewstep Slippers",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wool",
+     "qty": 1
+    },
+    {
+     "item": "Briar Vine",
+     "qty": 3
+    },
+    {
+     "item": "Glowing Moss",
+     "qty": 3
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 3
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Boots",
+   "result": "Rootwalkers",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Wood",
+     "qty": 12
+    },
+    {
+     "item": "Enchanted Bark",
+     "qty": 3
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 3
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 3
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Boots",
+   "result": "Stonebark Greaves",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Stone",
+     "qty": 12
+    },
+    {
+     "item": "Memory Sap",
+     "qty": 3
+    },
+    {
+     "item": "Mystic Essence",
+     "qty": 3
+    },
+    {
+     "item": "Ancient Heartwood",
+     "qty": 3
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Boots",
+   "result": "Duskmantle Boots",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Silver Ingot",
+     "qty": 2
+    },
+    {
+     "item": "Electrum",
+     "qty": 2
+    },
+    {
+     "item": "Arcane Electrum",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Boots",
+   "result": "Outrider Boots",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Amber Lacquer",
+     "qty": 4
+    },
+    {
+     "item": "Lacquered Mail",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Blacksmith",
+   "section": "Boots",
+   "result": "Raven Sabatons",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Iron Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 4
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 4
+    },
+    {
+     "item": "Tempered Plate",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Blacksmith",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Blacksmith",
+    "fetchedAt": "2026-12-02T13:39:46.211Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "HP Food",
+   "result": "Simple Bread",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Wheat",
+     "qty": 3
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "HP Food",
+   "result": "Hearty Stew",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Raw Meat",
+     "qty": 2
+    },
+    {
+     "item": "Carrot",
+     "qty": 1
+    },
+    {
+     "item": "Milk",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "HP Food",
+   "result": "Gourmet Roast",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Quality Meat",
+     "qty": 4
+    },
+    {
+     "item": "Egg",
+     "qty": 7
+    },
+    {
+     "item": "Pumpkin",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "HP Food",
+   "result": "Butter Toast",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Wheat",
+     "qty": 4
+    },
+    {
+     "item": "Butter",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "MP Food",
+   "result": "Fresh Milk",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Milk",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "MP Food",
+   "result": "Berry Smoothie",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Magic Berry",
+     "qty": 6
+    },
+    {
+     "item": "Milk",
+     "qty": 1
+    },
+    {
+     "item": "Spice Herb",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "MP Food",
+   "result": "Mana Cake",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Magic Berry",
+     "qty": 6
+    },
+    {
+     "item": "Wheat",
+     "qty": 2
+    },
+    {
+     "item": "Forest Honey",
+     "qty": 3
+    },
+    {
+     "item": "Egg",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "MP Food",
+   "result": "Nectar Fizz",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Bud Nectar",
+     "qty": 6
+    },
+    {
+     "item": "Magic Berry",
+     "qty": 8
+    },
+    {
+     "item": "Milk",
+     "qty": 2
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Berry Tart",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Magic Berry",
+     "qty": 20
+    },
+    {
+     "item": "Spice Herb",
+     "qty": 8
+    },
+    {
+     "item": "Egg",
+     "qty": 10
+    },
+    {
+     "item": "Wheat",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Catfish Broth",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Catfish",
+     "qty": 8
+    },
+    {
+     "item": "Spice Herb",
+     "qty": 8
+    },
+    {
+     "item": "Tomato",
+     "qty": 16
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Fisherman Chowder",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Small Salmon",
+     "qty": 8
+    },
+    {
+     "item": "Trout",
+     "qty": 8
+    },
+    {
+     "item": "Tomato",
+     "qty": 16
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Spicy Steak",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Raw Meat",
+     "qty": 6
+    },
+    {
+     "item": "Spice Herb",
+     "qty": 6
+    },
+    {
+     "item": "Carrot",
+     "qty": 8
+    },
+    {
+     "item": "Pike",
+     "qty": 3
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Lucky Pie",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Golden Fruit",
+     "qty": 6
+    },
+    {
+     "item": "Forest Honey",
+     "qty": 8
+    },
+    {
+     "item": "Egg",
+     "qty": 6
+    },
+    {
+     "item": "Wheat",
+     "qty": 8
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Power Roast",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Quality Meat",
+     "qty": 8
+    },
+    {
+     "item": "Forest Honey",
+     "qty": 8
+    },
+    {
+     "item": "Pumpkin",
+     "qty": 10
+    },
+    {
+     "item": "Pike",
+     "qty": 3
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Sunflower Fizz",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Sunflower",
+     "qty": 6
+    },
+    {
+     "item": "Forest Honey",
+     "qty": 6
+    },
+    {
+     "item": "Wheat",
+     "qty": 8
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Frogleg Skewer",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Frog Leg",
+     "qty": 6
+    },
+    {
+     "item": "Spice Herb",
+     "qty": 8
+    },
+    {
+     "item": "Pumpkin",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Nectar Pie",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Bud Nectar",
+     "qty": 6
+    },
+    {
+     "item": "Wheat",
+     "qty": 8
+    },
+    {
+     "item": "Egg",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "RiverKing Feast",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "RiverBass",
+     "qty": 3
+    },
+    {
+     "item": "Pike",
+     "qty": 12
+    },
+    {
+     "item": "Golden Fruit",
+     "qty": 12
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Berry Cheesecake",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Magic Berry",
+     "qty": 10
+    },
+    {
+     "item": "Young Cheese",
+     "qty": 2
+    },
+    {
+     "item": "Egg",
+     "qty": 4
+    },
+    {
+     "item": "Butter",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "ATK Buff",
+   "result": "Mac and Cheese",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Young Cheese",
+     "qty": 2
+    },
+    {
+     "item": "Wheat",
+     "qty": 8
+    },
+    {
+     "item": "Butter",
+     "qty": 1
+    },
+    {
+     "item": "Milk",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "DEF Buff",
+   "result": "Comfort Porridge",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Milk",
+     "qty": 1
+    },
+    {
+     "item": "Raw Meat",
+     "qty": 12
+    },
+    {
+     "item": "Wheat",
+     "qty": 6
+    },
+    {
+     "item": "Carp",
+     "qty": 6
+    },
+    {
+     "item": "Egg",
+     "qty": 12
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "DEF Buff",
+   "result": "Mushroom Stew",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Forest Mushroom",
+     "qty": 6
+    },
+    {
+     "item": "Raw Meat",
+     "qty": 8
+    },
+    {
+     "item": "Carrot",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "DEF Buff",
+   "result": "River Snack",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Minnow",
+     "qty": 6
+    },
+    {
+     "item": "Crayfish",
+     "qty": 6
+    },
+    {
+     "item": "Magic Berry",
+     "qty": 20
+    },
+    {
+     "item": "Tomato",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "DEF Buff",
+   "result": "Buttered Popcorn",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Corn",
+     "qty": 12
+    },
+    {
+     "item": "Butter",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "DEF Buff",
+   "result": "Egg Mayo Sandwich",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Simple Bread",
+     "qty": 2
+    },
+    {
+     "item": "Mayonnaise",
+     "qty": 4
+    },
+    {
+     "item": "Egg",
+     "qty": 12
+    },
+    {
+     "item": "Tomato",
+     "qty": 20
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "DEF Buff",
+   "result": "Iron Stew",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Quality Meat",
+     "qty": 12
+    },
+    {
+     "item": "Carrot",
+     "qty": 12
+    },
+    {
+     "item": "Milk",
+     "qty": 2
+    },
+    {
+     "item": "Carp",
+     "qty": 8
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "DEF Buff",
+   "result": "Golden Truffle Feast",
+   "tier": "T4",
+   "materials": [
+    {
+     "item": "Golden Truffle",
+     "qty": 1
+    },
+    {
+     "item": "Truffle Oil",
+     "qty": 1
+    },
+    {
+     "item": "Aged Cheese",
+     "qty": 1
+    },
+    {
+     "item": "Quality Meat",
+     "qty": 4
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "Speed Buff",
+   "result": "Light Salad",
+   "tier": "T1",
+   "materials": [
+    {
+     "item": "Carrot",
+     "qty": 5
+    },
+    {
+     "item": "Tomato",
+     "qty": 12
+    },
+    {
+     "item": "Rare Herb",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "Speed Buff",
+   "result": "Energizer Juice",
+   "tier": "T2",
+   "materials": [
+    {
+     "item": "Golden Fruit",
+     "qty": 3
+    },
+    {
+     "item": "Pumpkin",
+     "qty": 6
+    },
+    {
+     "item": "Rare Herb",
+     "qty": 6
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "Speed Buff",
+   "result": "Truffle Mushroom Soup",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Truffle",
+     "qty": 2
+    },
+    {
+     "item": "Forest Mushroom",
+     "qty": 12
+    },
+    {
+     "item": "Milk",
+     "qty": 6
+    },
+    {
+     "item": "Butter",
+     "qty": 1
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  },
+  {
+   "station": "Cooking Station",
+   "section": "Speed Buff",
+   "result": "Truffle Pasta",
+   "tier": "T3",
+   "materials": [
+    {
+     "item": "Truffle",
+     "qty": 2
+    },
+    {
+     "item": "Truffle Oil",
+     "qty": 1
+    },
+    {
+     "item": "Young Cheese",
+     "qty": 1
+    },
+    {
+     "item": "Wheat",
+     "qty": 10
+    }
+   ],
+   "makes": null,
+   "time": null,
+   "source": {
+    "title": "Cooking Station",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cooking_Station",
+    "fetchedAt": "2026-12-02T13:39:46.271Z"
+   }
+  }
+ ]
+}

@@ -1,0 +1,197 @@
+{
+ "meta": {
+  "dataset": "jobs",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-02T13:36:10.948Z",
+  "count": 4
+ },
+ "items": [
+  {
+   "name": "Cleric",
+   "role": "Healer",
+   "primaryStat": "WIS",
+   "innateSkills": [
+    "Resurrect"
+   ],
+   "skills": [
+    {
+     "name": "Aurora Wave",
+     "type": "Active",
+     "scales": "WIS",
+     "description": "Cast glowing bolts that chase down your enemy."
+    },
+    {
+     "name": "Doombell",
+     "type": "Active",
+     "scales": "WIS",
+     "description": "Drop a bell of doom that stuns and burns everyone inside."
+    },
+    {
+     "name": "Heal",
+     "type": "Active",
+     "scales": "WIS",
+     "description": "Heal a single target, anyone close enough to them will get healed by a small amount."
+    },
+    {
+     "name": "Holy Wounds",
+     "type": "Active",
+     "scales": "WIS",
+     "description": "Throw flying household items that chase an enemy."
+    },
+    {
+     "name": "Resurrect",
+     "type": "Active",
+     "scales": "WIS",
+     "description": "Revive a fallen ally where they lie, restoring a fraction of their health and mana."
+    }
+   ],
+   "source": {
+    "title": "Cleric",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Cleric",
+    "fetchedAt": "2026-12-02T13:36:09.813Z"
+   }
+  },
+  {
+   "name": "Defender",
+   "role": "Tank",
+   "primaryStat": "VIT",
+   "innateSkills": [
+    "Cripple"
+   ],
+   "skills": [
+    {
+     "name": "Body Slam",
+     "type": "Active",
+     "scales": "VIT",
+     "description": "Jump and crash down, dealing AoE attack. Enemies get pulled in and stunned."
+    },
+    {
+     "name": "Cripple",
+     "type": "Active",
+     "scales": "VIT",
+     "description": "Hurl a stone at an enemy's leg for 100% P.Atk, crippling them to a limp (no run, no jump) for a short time."
+    },
+    {
+     "name": "Iron Wall",
+     "type": "Active",
+     "scales": "VIT",
+     "description": "Enchant defensive buff for you and the party."
+    },
+    {
+     "name": "Timber Charge",
+     "type": "Active",
+     "scales": "VIT",
+     "description": "Charge the enemy with a log, everyone you hit gets stunned."
+    },
+    {
+     "name": "Whirlwind",
+     "type": "Active",
+     "scales": "VIT",
+     "description": "Spin and hit everyone close, they will be taunted and chase you."
+    }
+   ],
+   "source": {
+    "title": "Defender",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Defender",
+    "fetchedAt": "2026-12-02T13:36:10.251Z"
+   }
+  },
+  {
+   "name": "Enchanter",
+   "role": "CC Mage",
+   "primaryStat": "INT",
+   "innateSkills": [
+    "Recall"
+   ],
+   "skills": [
+    {
+     "name": "Aqua Bloom",
+     "type": "Active",
+     "scales": "INT",
+     "description": "Shoot water flowers that chase an enemy and splash them with damage."
+    },
+    {
+     "name": "Enchant Weapon",
+     "type": "Active",
+     "scales": "INT",
+     "description": "Power up a weapon to bring its potential even further."
+    },
+    {
+     "name": "Entangle",
+     "type": "Active",
+     "scales": "INT",
+     "description": "Grow vines under an enemy that deal damage and hold them still."
+    },
+    {
+     "name": "Meteor Shower",
+     "type": "Active",
+     "scales": "INT",
+     "description": "Call meteors down from the sky to smash your enemy."
+    },
+    {
+     "name": "Recall",
+     "type": "Active",
+     "scales": "INT",
+     "description": "Open a portal that pulls your whole party to your side."
+    },
+    {
+     "name": "Tailwind",
+     "type": "Active",
+     "scales": "INT",
+     "description": "Jump back quickly while leaving a storm that cuts everyone and pushes them back."
+    }
+   ],
+   "source": {
+    "title": "Enchanter",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Enchanter",
+    "fetchedAt": "2026-12-02T13:36:10.258Z"
+   }
+  },
+  {
+   "name": "Warrior",
+   "role": "Burst DPS",
+   "primaryStat": "STR",
+   "innateSkills": [
+    "Cripple"
+   ],
+   "skills": [
+    {
+     "name": "Battle Cry",
+     "type": "Active",
+     "scales": "STR",
+     "description": "Shouts out a battle cry to buff your party's attacks."
+    },
+    {
+     "name": "Blade Circuit",
+     "type": "Active",
+     "scales": "STR",
+     "description": "Vanish and slash multiple enemies, nothing can hit you whilst doing so."
+    },
+    {
+     "name": "Blade Fury",
+     "type": "Active",
+     "scales": "STR",
+     "description": "Slash 3 times, each slash flies forward and deals damage to everyone in the way."
+    },
+    {
+     "name": "Blade Rush",
+     "type": "Active",
+     "scales": "STR",
+     "description": "Dash through enemies and cut them down. You can stack it twice and dash in quick succession."
+    },
+    {
+     "name": "Cripple",
+     "type": "Active",
+     "scales": "STR",
+     "description": "Hurl a stone at an enemy's leg for 100% P.Atk, crippling them to a limp (no run, no jump) for a short time."
+    }
+   ],
+   "source": {
+    "title": "Warrior",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Warrior",
+    "fetchedAt": "2026-12-02T13:36:10.943Z"
+   }
+  }
+ ]
+}

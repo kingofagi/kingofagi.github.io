@@ -1,0 +1,298 @@
+'use client';
+/** M4: Boss Timer + สภาพอากาศ + Timeless Abyss (สเปก 4) — ข้อมูลสดมาจากผู้เล่นรายงานเท่านั้น */
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import type { BossPageData } from '@/lib/data.ts';
+import { buildCards, dueAlerts, formatLeft, validateReport, normServer, parseDuration, killedAtFromRemaining, type KillReport, type TimerCard } from '@/engine/timers.ts';
+import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
+import { LocalBackend, SupabaseBackend, checkSupabaseConfig, checkDiscordWebhook, sendDiscord, bossAlertPayload, newId, type TimerBackend } from '@/lib/timer-sync.ts';
+import { Card, Segmented, Unconfirmed } from '../ui.tsx';
+import { WikiCredit } from '../WikiCredit.tsx';
+
+interface Settings {
+  mode: 'local' | 'supabase';
+  sbUrl: string; sbKey: string; guild: string; reporter: string;
+  notify: boolean; minutesBefore: number; discord: string;
+}
+const SKEY = 'portal-boss-settings-v1';
+/** id การแจ้งเตือนที่ส่งไปแล้ว (เก็บในเครื่อง กันส่งซ้ำตอนรีโหลด/เปิดหลายแท็บ) */
+const NKEY = 'portal-boss-notified-v1';
+function claimAlert(id: string, now: number): boolean {
+  try {
+    const raw = JSON.parse(localStorage.getItem(NKEY) || '{}');
+    const m: Record<string, number> = raw && typeof raw === 'object' ? raw : {};
+    if (m[id]) return false;
+    for (const k of Object.keys(m)) if (!(now - m[k] < 6 * 3600_000)) delete m[k];
+    m[id] = now;
+    localStorage.setItem(NKEY, JSON.stringify(m));
+  } catch { /* storage ใช้ไม่ได้ → ใช้แค่ set ในหน่วยความจำ */ }
+  return true;
+}
+const DEF: Settings = { mode: 'local', sbUrl: '', sbKey: '', guild: '', reporter: '', notify: false, minutesBefore: 3, discord: '' };
+function loadSettings(): Settings {
+  try {
+    const v = JSON.parse(localStorage.getItem(SKEY) || '{}');
+    const o: Record<string, unknown> = v && typeof v === 'object' ? v : {};
+    return Object.fromEntries(Object.keys(DEF).map((k) => [k, k in o ? o[k] : DEF[k as keyof Settings]])) as unknown as Settings;
+  } catch { return DEF; }
+}
+const inp = 'min-h-11 w-full min-w-0 rounded-lg border border-bronze-dim bg-panel px-2.5 text-sm ';
+const btn = 'min-h-11 rounded-lg px-3 text-sm';
+/** สีประจำเซิร์ฟ/ห้อง (ชื่อเดียวกัน = สีเดียวกันทุกครั้ง) */
+const SERVER_COLORS = ['#3fd0bd', '#e9b77f', '#b49cff', '#6fb7ff', '#ff9ec7', '#9be36b', '#ffd45e', '#ff8a6b'];
+function serverColor(name: string) { let h = 0; for (const ch of name) h = (h * 31 + ch.codePointAt(0)!) >>> 0; return SERVER_COLORS[h % SERVER_COLORS.length]; }
+const toLocalInput = (t: number) => { const d = new Date(t - new Date(t).getTimezoneOffset() * 60_000); return d.toISOString().slice(0, 16); };
+const timeStr = (t: number | null) => (t == null ? '—' : new Date(t).toLocaleTimeString('th-TH', { hour: '2-digit', minute: '2-digit', second: '2-digit' }));
+
+export function BossTimer({ data }: { data: BossPageData }) {
+  setImageMap(data.images);
+  const [s, setS] = useState<Settings>(DEF);
+  const [ready, setReady] = useState(false);
+  const [reports, setReports] = useState<KillReport[]>([]);
+  const [now, setNow] = useState(() => Date.now());
+  const [err, setErr] = useState('');
+  const [syncInfo, setSyncInfo] = useState('');
+  const notified = useRef(new Set<string>());
+
+  useEffect(() => { setS(loadSettings()); setReady(true); }, []);
+  const save = (p: Partial<Settings>) => { setS((o) => { const n = { ...o, ...p }; try { localStorage.setItem(SKEY, JSON.stringify(n)); } catch { /* ignore */ } return n; }); };
+
+  const sbErr = s.mode === 'supabase' ? checkSupabaseConfig({ url: s.sbUrl, anonKey: s.sbKey, guild: s.guild }) : null;
+  const backend: TimerBackend | null = useMemo(() => {
+    if (!ready) return null;
+    if (s.mode === 'supabase') return sbErr ? null : new SupabaseBackend({ url: s.sbUrl, anonKey: s.sbKey, guild: s.guild });
+    return new LocalBackend();
+  }, [ready, s.mode, s.sbUrl, s.sbKey, s.guild, sbErr]);
+
+  const refresh = useCallback(async () => {
+    if (!backend) return;
+    try { setReports(await backend.load()); setSyncInfo(`ซิงค์ล่าสุด ${new Date().toLocaleTimeString('th-TH')}`); setErr(''); }
+    catch (e) { setErr(`โหลดรายงานไม่ได้: ${(e as Error).message} (เน็ตหลุด? จะลองใหม่อัตโนมัติ)`); }
+  }, [backend]);
+  useEffect(() => { refresh(); if (!backend) return; return backend.subscribe(refresh); }, [backend, refresh]);
+
+  // นาฬิกา: ทุก 1 วิเฉพาะตอนแท็บมองเห็น
+  useEffect(() => {
+    let id: ReturnType<typeof setInterval> | null = null;
+    const start = () => { if (!id) { setNow(Date.now()); id = setInterval(() => setNow(Date.now()), 1000); } };
+    const stop = () => { if (id) { clearInterval(id); id = null; } };
+    const vis = () => (document.visibilityState === 'visible' ? start() : stop());
+    vis(); document.addEventListener('visibilitychange', vis);
+    return () => { stop(); document.removeEventListener('visibilitychange', vis); };
+  }, []);
+
+  // ไม่ใช้เวลากลางวัน/กลางคืนในเกมแล้ว (user เอาการ์ดเวลาในเกมออก 2026-12-04) → นับตามรอบเกิดอย่างเดียว
+  const cards = useMemo(() => buildCards(reports, data.bosses, now, null), [reports, data.bosses, now]);
+  const covered = new Set(cards.map((c) => c.boss.name));
+
+  // แจ้งเตือน — เช็คทุก 5 วิ แม้แท็บอยู่เบื้องหลัง (นาฬิกาบนจอหยุดตอนซ่อนเพื่อประหยัด CPU แต่ตัวเช็คนี้ไม่หยุด)
+  // ใช้ ref เก็บค่าล่าสุด จะได้ไม่ต้องสร้าง interval ใหม่ทุกวินาที
+  const [discordInfo, setDiscordInfo] = useState('');
+  const alertState = useRef({ reports, s, bosses: data.bosses });
+  alertState.current = { reports, s, bosses: data.bosses };
+  const checkAlerts = useCallback(() => {
+    const { reports: rs, s: st, bosses } = alertState.current;
+    const useDiscord = !!st.discord && !checkDiscordWebhook(st.discord);
+    if (!st.notify && !useDiscord) return;
+    const t = Date.now();
+    const cs = buildCards(rs, bosses, t, null);
+    for (const a of dueAlerts(cs, t, st.minutesBefore, notified.current)) {
+      notified.current.add(a.id);
+      if (!claimAlert(a.id, t)) continue; // แท็บอื่น/ก่อนรีโหลดส่งไปแล้ว
+      const left = a.at - t;
+      const countdown = left > 0 ? formatLeft(left) : 'เกิดแล้ว';
+      const msg = `${a.card.boss.name} (${a.card.server}) ${left > 0 ? `จะเกิดในอีก ${countdown}` : 'ถึงเวลาเกิดแล้ว'} · ${timeStr(a.at)}`;
+      if (st.notify && typeof Notification !== 'undefined' && Notification.permission === 'granted') { try { new Notification('Boss Timer', { body: msg, tag: a.id }); } catch { /* มือถือบางรุ่นต้องใช้ service worker */ } }
+      if (useDiscord) sendDiscord(st.discord, bossAlertPayload(a.card.boss.name, a.card.server, countdown, timeStr(a.at)))
+        .then(() => setDiscordInfo(`ส่ง Discord ล่าสุด ${new Date().toLocaleTimeString('th-TH')}: ${a.card.boss.name}`))
+        .catch((e) => setErr(`ส่ง Discord ไม่ได้: ${e.message}`));
+    }
+  }, []);
+  useEffect(() => {
+    if (!ready) return;
+    checkAlerts();
+    const id = setInterval(checkAlerts, 5000);
+    return () => clearInterval(id);
+  }, [ready, checkAlerts]);
+  useEffect(() => { if (ready) checkAlerts(); }, [ready, reports, s.minutesBefore, s.discord, s.notify, checkAlerts]);
+
+  const [testing, setTesting] = useState(false);
+  const testDiscord = async () => {
+    if (testing) return;
+    setTesting(true); setDiscordInfo('');
+    try {
+      // ทดสอบด้วยรูปแบบเดียวกับแจ้งเตือนจริง (บอสตัวแรก เกิดในอีก X นาที)
+      const at = Date.now() + s.minutesBefore * 60_000;
+      await sendDiscord(s.discord, bossAlertPayload(`🧪 ทดสอบ · ${data.bosses[0]?.name ?? 'Boss'}`, s.reporter || 'test', formatLeft(s.minutesBefore * 60_000), timeStr(at))); setDiscordInfo(`ส่งทดสอบสำเร็จ ${new Date().toLocaleTimeString('th-TH')} — ไปดูในห้อง Discord`); }
+    catch (e) { setDiscordInfo(''); setErr(`ทดสอบ Discord ไม่ผ่าน: ${(e as Error).message}`); }
+    finally { setTesting(false); }
+  };
+  const discordErr = checkDiscordWebhook(s.discord);
+
+  // ฟอร์มรายงาน
+  const [boss, setBoss] = useState('');
+  const [server, setServer] = useState('');
+  const [killedAt, setKilledAt] = useState('');
+  const [remain, setRemain] = useState('');
+  // แก้เวลาบนการ์ด = กรอก "เวลาที่เหลือตอนนี้" (user ขอ 2026-12-03)
+  const [editKey, setEditKey] = useState<string | null>(null);
+  const [editVal, setEditVal] = useState('');
+  const [busy, setBusy] = useState(false);
+  const lock = useRef(false);
+  const submit = async () => {
+    if (!backend || lock.current) return;
+    const bossName = boss || data.bosses[0]?.name;
+    let t = killedAt ? new Date(killedAt).getTime() : Date.now();
+    if (remain.trim()) {
+      const sec = parseDuration(remain);
+      if (sec == null) { setErr('รูปแบบเวลาที่เหลือไม่ถูกต้อง เช่น 12:30 หรือ 1:05:00'); return; }
+      const r = killedAtFromRemaining(Date.now(), sec, data.bosses.find((b) => b.name === bossName)?.respawnSec ?? null);
+      if ('error' in r) { setErr(r.error); return; }
+      t = r.killedAt;
+    }
+    const v = validateReport({ boss: boss || data.bosses[0]?.name, server, killedAt: t }, data.bosses, Date.now());
+    if (v) { setErr(v); return; }
+    lock.current = true; setBusy(true);
+    try {
+      await backend.add({ id: newId(), boss: boss || data.bosses[0].name, server: normServer(server), killedAt: t, reporter: s.reporter.slice(0, 40), createdAt: Date.now() });
+      setKilledAt(''); setRemain(''); await refresh();
+    } catch (e) { setErr(`บันทึกไม่ได้: ${(e as Error).message}`); }
+    finally { lock.current = false; setBusy(false); }
+  };
+  const quickKill = async (c: TimerCard) => {
+    if (!backend || lock.current) return;
+    lock.current = true; setBusy(true);
+    try { await backend.add({ id: newId(), boss: c.boss.name, server: c.server, killedAt: Date.now(), reporter: s.reporter, createdAt: Date.now() }); await refresh(); }
+    catch (e) { setErr((e as Error).message); } finally { lock.current = false; setBusy(false); }
+  };
+  const remove = async (r: KillReport) => {
+    if (!backend || !confirm(`ยกเลิกรายงาน ${r.boss} (${r.server}) เวลา ${timeStr(r.killedAt)}?`)) return;
+    try { await backend.update(r.id, { deleted: true }); await refresh(); } catch (e) { setErr((e as Error).message); }
+  };
+  const startEdit = (c: TimerCard) => { setEditKey(c.key); setEditVal(c.msLeft != null && c.msLeft > 0 ? formatLeft(c.msLeft) : '0:00'); };
+  const saveEdit = async (c: TimerCard) => {
+    if (!backend) return;
+    const sec = parseDuration(editVal);
+    if (sec == null) { setErr('รูปแบบเวลาที่เหลือไม่ถูกต้อง เช่น 12:30 หรือ 1:05:00'); return; }
+    const r = killedAtFromRemaining(Date.now(), sec, c.boss.respawnSec);
+    if ('error' in r) { setErr(r.error); return; }
+    try { await backend.update(c.last.id, { killedAt: r.killedAt }); setEditKey(null); await refresh(); } catch (e) { setErr((e as Error).message); }
+  };
+
+  const askNotify = async () => {
+    if (typeof Notification === 'undefined') { setErr('เบราว์เซอร์นี้ไม่รองรับการแจ้งเตือน'); return; }
+    const p = await Notification.requestPermission();
+    save({ notify: p === 'granted' });
+    if (p !== 'granted') setErr('ไม่ได้รับอนุญาตให้แจ้งเตือน — เปิดได้ในการตั้งค่าเบราว์เซอร์');
+  };
+
+  return (
+    <div className={`grid gap-4 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] ${ready ? '' : 'opacity-60'}`}>
+      <div className="min-w-0 space-y-4">
+        {cards.length === 0 && <p className="clip-oct-sm bg-panel-2 px-4 py-3 text-sm text-muted">ยังไม่มีบอสที่จับเวลา — รายงานการฆ่าด้านล่าง แล้วเวลานับถอยหลังจะขึ้นตรงนี้</p>}
+        <div className="grid gap-3 sm:grid-cols-2">
+          {cards.map((c) => {
+            const col = serverColor(c.server);
+            const ready = c.status !== 'waiting';
+            return (
+            <article key={c.key} className="clip-oct min-w-0 p-[2px]" style={{ background: `linear-gradient(160deg, ${col}, var(--color-leather) 55%, ${ready ? 'var(--color-ember)' : 'var(--color-gem-deep)'})` }}>
+              <div className="clip-oct flex h-full flex-col gap-3 bg-panel p-4">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="clip-oct-sm inline-flex min-w-0 items-center gap-2 px-3 py-1.5 font-display text-[18px] font-bold break-all sm:text-[20px]" style={{ background: `color-mix(in srgb, ${col} 22%, transparent)`, color: col }} title="เซิร์ฟ/ห้อง">
+                    <span className="size-2.5 shrink-0 rotate-45" style={{ background: col }} aria-hidden />{c.server}
+                  </span>
+                  <span className={`clip-oct-sm shrink-0 px-2.5 py-1 text-xs font-semibold ${ready ? 'bg-ember text-[#1a1208]' : 'bg-gem-deep/60 text-gem-hi'}`}>{ready ? 'น่าจะเกิดแล้ว' : 'รอเกิด'}</span>
+                </div>
+                <div className="flex min-w-0 items-center gap-3">
+                  <span className="clip-oct size-[84px] flex-none p-[2px]" style={{ background: col }}>
+                    <span className="clip-oct flex h-full w-full items-center justify-center bg-card"><ItemIcon name={c.boss.name} size={72} fallback="☠" /></span>
+                  </span>
+                  <div className="min-w-0">
+                    <h3 className="font-display text-[20px] leading-tight font-bold break-words text-parchment-hi">{c.boss.name}</h3>
+                    <p className="text-xs break-words text-muted">{c.boss.zone ?? ''}{c.boss.respawnSec != null ? ` · รอบเกิด ${Math.round(c.boss.respawnSec / 60)} นาที` : ''}</p>
+                  </div>
+                </div>
+                <div>
+                  <p className="text-xs text-muted">{ready ? 'เกิดมาแล้ว' : 'จะเกิดในอีก'}</p>
+                  <p className={`font-display text-[44px] leading-none font-bold tabular-nums sm:text-[52px] ${ready ? 'animate-pulse text-ember' : (c.msLeft ?? 0) < 3 * 60_000 ? 'text-gem-hi' : 'text-gem'}`} aria-live="off">
+                    {ready ? `+${formatLeft(-(c.msLeft ?? 0))}` : formatLeft(c.msLeft)}
+                  </p>
+                  <p className="mt-1 text-xs text-faint">เกิด {timeStr(c.nextSpawn)} · ฆ่าเมื่อ {timeStr(c.last.killedAt)}{c.last.reporter ? ` โดย ${c.last.reporter}` : ''}</p>
+                  {c.windowWarning && <p className="mt-1 text-xs text-ember">ตกช่วง{c.boss.active === 'Day' ? 'กลางคืน' : 'กลางวัน'} — น่าจะออก {timeStr(c.windowWarning.nextWindowStart)} <Unconfirmed /></p>}
+                </div>
+                <div className="grid grid-cols-2 gap-2">
+                  <button type="button" className={`${btn} col-span-2 bg-gem font-semibold text-[#071311] disabled:opacity-50`} onClick={() => quickKill(c)} disabled={busy}>ฆ่าแล้ว (เริ่มนับใหม่)</button>
+                  <button type="button" className={`${btn} border border-bronze-dim text-parchment`} onClick={() => startEdit(c)}>แก้เวลาที่เหลือ</button>
+                  <button type="button" className={`${btn} border border-bronze-dim text-danger`} onClick={() => remove(c.last)}>ลบ</button>
+                </div>
+                {editKey === c.key && (
+                  <form className="flex flex-wrap items-end gap-2" onSubmit={(e) => { e.preventDefault(); saveEdit(c); }}>
+                    <label className="text-sm"><span className="block text-xs text-faint">เหลือเวลาเกิดตอนนี้ (นาที:วินาที)</span>
+                      <input autoFocus inputMode="numeric" className={`${inp} w-32`} value={editVal} onChange={(e) => setEditVal(e.target.value)} placeholder="12:30" /></label>
+                    <button type="submit" className={`${btn} bg-gem text-[#071311]`}>บันทึก</button>
+                    <button type="button" className={`${btn} text-faint`} onClick={() => setEditKey(null)}>ยกเลิก</button>
+                  </form>
+                )}
+                {c.history.length > 1 && (
+                  <details className="text-xs text-faint"><summary className="min-h-11 cursor-pointer py-2">ประวัติ ({c.history.length})</summary>
+                    <ul>{c.history.map((h) => <li key={h.id}>{new Date(h.killedAt).toLocaleString('th-TH', { dateStyle: 'short', timeStyle: 'short' })} {h.reporter && `· ${h.reporter}`}</li>)}</ul>
+                  </details>
+                )}
+              </div>
+            </article>
+            );
+          })}
+        </div>
+        <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">{s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <label className="col-span-2 text-sm"><span className="text-xs text-faint">บอส</span>
+              <select className={inp} value={boss || data.bosses[0]?.name} onChange={(e) => setBoss(e.target.value)}>
+                {data.bosses.map((b) => <option key={b.name} value={b.name}>{b.name} · {b.category} · {b.active === 'Always' ? 'ตลอด' : b.active === 'Day' ? 'กลางวัน' : 'กลางคืน'} · {b.respawnSec != null ? `${b.respawnSec / 60} นาที` : 'ไม่ทราบรอบเกิด'}</option>)}
+              </select></label>
+            <label className="text-sm"><span className="text-xs text-faint">เซิร์ฟ/ห้อง</span>
+              <input className={inp} maxLength={40} value={server} onChange={(e) => setServer(e.target.value)} placeholder="เช่น ห้อง 3" /></label>
+            <label className="text-sm"><span className="text-xs text-faint">หรือ เหลือเวลาเกิดอีก</span>
+              <input className={inp} inputMode="numeric" value={remain} onChange={(e) => setRemain(e.target.value)} placeholder="เช่น 12:30" /></label>
+            <label className="col-span-2 text-sm sm:col-span-4"><span className="text-xs text-faint">เวลาฆ่า (ว่าง = ตอนนี้ · ไม่ใช้ถ้ากรอกเวลาที่เหลือ)</span>
+              <input type="datetime-local" className={inp} value={killedAt} disabled={!!remain.trim()} max={toLocalInput(now + 5 * 60_000)} onChange={(e) => setKilledAt(e.target.value)} /></label>
+          </div>
+          <button type="button" disabled={busy || !backend} onClick={submit} className={`${btn} mt-3 w-full bg-gem font-semibold text-[#071311] disabled:opacity-50 sm:w-auto`}>{busy ? 'กำลังบันทึก…' : 'รายงานว่าฆ่าแล้ว'}</button>
+          {err && <p className="mt-2 rounded-lg bg-danger-bg px-3 py-2 text-sm text-danger " role="alert">{err} <button type="button" className="underline" onClick={() => setErr('')}>ปิด</button></p>}
+        </Card>
+
+        <Card title="ยังไม่มีข้อมูล">
+          <p className="text-sm text-muted ">{data.bosses.filter((b) => !covered.has(b.name)).map((b) => b.name).join(' · ') || 'มีข้อมูลครบทุกบอส'}</p>
+        </Card>
+      </div>
+
+      <div className="min-w-0 space-y-4">
+        <Card title="ตั้งค่า">
+          <Segmented value={s.mode} onChange={(v) => save({ mode: v })} options={[{ value: 'local', label: 'เฉพาะเครื่องนี้' }, { value: 'supabase', label: 'กิลด์ (Supabase)' }]} />
+          {s.mode === 'supabase' && (
+            <div className="mt-3 grid gap-2">
+              <input className={inp} placeholder="Supabase URL (https://xxxx.supabase.co)" value={s.sbUrl} onChange={(e) => save({ sbUrl: e.target.value.trim() })} />
+              <input className={inp} placeholder="anon public key" value={s.sbKey} onChange={(e) => save({ sbKey: e.target.value.trim() })} />
+              <input className={inp} placeholder="รหัสกิลด์ (แชร์เฉพาะในกิลด์)" value={s.guild} onChange={(e) => save({ guild: e.target.value.trim() })} />
+              {sbErr ? <p className="text-xs text-danger">{sbErr}</p> : <p className="text-xs text-gem">ตั้งค่าครบ — ซิงค์ทุก 15 วิ ขณะเปิดหน้านี้</p>}
+              <p className="text-xs text-faint">สร้างตารางด้วยไฟล์ <code>supabase/schema.sql</code> · ข้อมูลเก็บในเบราว์เซอร์นี้เท่านั้น</p>
+            </div>
+          )}
+          <label className="mt-3 block text-sm"><span className="text-xs text-faint">ชื่อผู้รายงาน</span><input className={inp} maxLength={40} value={s.reporter} onChange={(e) => save({ reporter: e.target.value })} /></label>
+          <div className="mt-3 grid grid-cols-2 gap-2">
+            <label className="text-sm"><span className="text-xs text-faint">เตือนก่อนเกิด (นาที)</span><input type="number" min={0} max={120} className={inp} value={s.minutesBefore} onChange={(e) => { const v = Number(e.target.value); if (Number.isFinite(v)) save({ minutesBefore: Math.min(120, Math.max(0, v)) }); }} /></label>
+            <div className="flex items-end"><button type="button" className={`${btn} w-full border border-bronze-dim `} onClick={s.notify ? () => save({ notify: false }) : askNotify}>{s.notify ? 'ปิดแจ้งเตือน' : 'เปิดแจ้งเตือน'}</button></div>
+          </div>
+          <label className="mt-2 block text-sm"><span className="text-xs text-faint">Discord webhook (ไม่บังคับ)</span>
+            <span className="mt-1 flex gap-2">
+              <input className={inp} type="password" autoComplete="off" spellCheck={false} placeholder="https://discord.com/api/webhooks/…" value={s.discord} onChange={(e) => save({ discord: e.target.value.trim() })} />
+              <button type="button" className={`${btn} shrink-0 border border-bronze-dim disabled:opacity-50`} disabled={!s.discord || !!discordErr || testing} onClick={testDiscord}>{testing ? 'กำลังส่ง…' : 'ทดสอบส่ง'}</button>
+            </span>
+          </label>
+          {discordErr && <p className="mt-1 text-xs break-words text-danger">{discordErr}</p>}
+          {!discordErr && s.discord && <p className="mt-1 text-xs text-gem">เปิดใช้แล้ว — จะส่งเข้า Discord ก่อนบอสเกิด {s.minutesBefore} นาที{discordInfo ? ` · ${discordInfo}` : ''}</p>}
+          <p className="mt-1 text-xs text-faint">แจ้งเตือนทำงานตอนหน้านี้เปิดอยู่ (สลับไปแท็บ/เกมอื่นได้ แต่ห้ามปิดแท็บ) · ถ้าใช้โหมดกิลด์ ให้ใส่ webhook แค่เครื่องเดียว ไม่งั้นจะเด้งซ้ำ · ห้ามแชร์ URL webhook ให้คนนอก</p>
+        </Card>
+        <WikiCredit sources={data.bosses.map((b) => b.source)} />
+      </div>
+    </div>
+  );
+}

@@ -1,0 +1,40 @@
+# ดึงข้อมูลวิกิวันละครั้ง → ถ้า /data เปลี่ยน เปิด PR พร้อมสรุป diff (สเปก 2.2)
+name: update-wiki-data
+on:
+  schedule:
+    - cron: '17 20 * * *' # 03:17 เวลาไทย
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: update-wiki-data
+  cancel-in-progress: false
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      # ดึงใหม่ทั้งหมด (ไม่ใช้แคช) — ถ้า validate ไม่ผ่าน job จะล้มและไม่เปิด PR ที่มีข้อมูลเสีย
+      - run: npm run scrape -- --fresh
+        env:
+          SCRAPE_USER_AGENT: PortalToolkit/1.0 (+https://github.com/${{ github.repository }})
+      - name: ตรวจกฎกับวิกิ (ไม่ตรง = เตือนใน PR ไม่ล้ม job)
+        id: rules
+        run: npm run check:rules || echo "mismatch=true" >> "$GITHUB_OUTPUT"
+        env:
+          SCRAPE_USER_AGENT: PortalToolkit/1.0 (+https://github.com/${{ github.repository }})
+      - run: npm test
+      - run: npx tsx scripts/scrape/diff-summary.ts
+      - uses: peter-evans/create-pull-request@v7
+        with:
+          branch: bot/wiki-data
+          commit-message: 'data: อัปเดตข้อมูลจากวิกิ'
+          title: "data: อัปเดตข้อมูลจากวิกิ${{ steps.rules.outputs.mismatch == 'true' && ' ⚠️ กฎไม่ตรงวิกิ' || '' }}"
+          body-path: .cache/diff-summary.md
+          add-paths: data/*.json
+          delete-branch: true
