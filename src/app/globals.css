@@ -25,8 +25,8 @@
   --color-danger-bg: #2a1416;
   --color-warn-bg: #2a2113;
   --color-ok-bg: #10302c;
-  --font-display: var(--font-cinzel), var(--font-noto-serif-thai), serif;
-  --font-sans: var(--font-inter), var(--font-noto-sans-thai), system-ui, sans-serif;
+  --font-display: 'Cinzel', 'Noto Serif Thai', serif;
+  --font-sans: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
 }
 
 /* dark: ทำงานตลอด (เว็บมืดอย่างเดียว) — คลาส dark: ที่เหลือในหน้าเก่ายังใช้ได้ */

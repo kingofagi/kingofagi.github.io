@@ -107,25 +107,17 @@ export function checkDiscordWebhook(url: string): string | null {
   return DISCORD_WEBHOOK_RE.test(url.trim()) ? null : 'URL webhook ไม่ถูกต้อง — ต้องขึ้นต้นด้วย https://discord.com/api/webhooks/ ตามด้วยเลข/โทเคน (คัดลอกจาก Discord → ตั้งค่าห้อง → Integrations → Webhooks → Copy Webhook URL)';
 }
 export interface DiscordPayload { content?: string; username?: string; embeds?: unknown[] }
-/** กันชื่อเซิร์ฟที่ผู้เล่นพิมพ์เองไปทำ markdown ใน Discord เพี้ยน */
-const mdSafe = (t: string) => t.replace(/[\\`*_~|>#[\]()]/g, (c) => '\\' + c).replace(/\s+/g, ' ').trim();
-/** ข้อความแจ้งเตือนบอสแบบ embed (รูปแบบที่ user กำหนด 2026-12-04) */
-export function bossAlertPayload(bossName: string, server: string, countdown: string, spawnTime: string): DiscordPayload {
-  const code = (t: string) => `**\`${t.replace(/`/g, "'")}\`**`;
-  return {
-    username: 'BossTimmer',
-    embeds: [{
-      color: 0xd4af37,
-      title: '⚔ ━━━ BOSS ALERT ━━━ ⚔',
-      description: [`## ${mdSafe(bossName).slice(0, 100)}`, `🌐 **SERVER : ${mdSafe(server).toUpperCase().slice(0, 60) || '-'}**`, '', '━━━━━━━━━━━━━━━━━━━━'].join('\n'),
-      fields: [
-        { name: '⏳ เกิดในอีก', value: code(countdown), inline: true },
-        { name: '🕒 เวลาเกิดบอส', value: code(spawnTime), inline: true },
-        { name: '​', value: '━━━━━━━━━━━━━━━━━━━━', inline: false },
-      ],
-      footer: { text: '♛ THE PORTAL • KING OF AGI' },
-    }],
-  };
+/**
+ * ข้อความแจ้งเตือนบอส (รูปแบบที่ user กำหนด 2026-12-07 — ข้อความธรรมดา 3 บรรทัด)
+ * msLeft = เวลาที่เหลือก่อนเกิด (ms) · ปัดขึ้นเป็นนาที (เหลือ 2:10 = "3 นาที") · ≤ 0 = เกิดแล้ว
+ */
+export function bossAlertPayload(bossName: string, server: string, msLeft: number): DiscordPayload {
+  const minutes = Math.max(0, Math.ceil(msLeft / 60_000));
+  const last = msLeft > 0 ? `⏳ เหลือเวลา ${minutes} นาที` : '⏳ ถึงเวลาเกิดแล้ว';
+  // อยู่กลางบรรทัด → กันแค่ตัวทำตัวหนา/เอียง/ขีด/โค้ด/สปอยล์ (ไม่แตะ # ให้ชื่อห้อง #7de26fa0 ขึ้นตรงๆ)
+  const safe = (t: string) => t.replace(/[\\`*_~|]/g, (c) => '\\' + c).replace(/\s+/g, ' ').trim();
+  const content = `🚨 บอสใกล้เกิดแล้ว!\n⚔️ ${safe(bossName).slice(0, 100)} | เซิร์ฟ ${safe(server).slice(0, 60) || '-'}\n${last}`;
+  return { username: 'BossTimmer', content };
 }
 export async function sendDiscord(webhook: string, msg: string | DiscordPayload) {
   const bad = checkDiscordWebhook(webhook);

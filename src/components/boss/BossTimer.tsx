@@ -106,7 +106,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
       const countdown = left > 0 ? formatLeft(left) : 'เกิดแล้ว';
       const msg = `${a.card.boss.name} (${a.card.server}) ${left > 0 ? `จะเกิดในอีก ${countdown}` : 'ถึงเวลาเกิดแล้ว'} · ${timeStr(a.at)}`;
       if (st.notify && typeof Notification !== 'undefined' && Notification.permission === 'granted') { try { new Notification('Boss Timer', { body: msg, tag: a.id }); } catch { /* มือถือบางรุ่นต้องใช้ service worker */ } }
-      if (useDiscord) sendDiscord(st.discord, bossAlertPayload(a.card.boss.name, a.card.server, countdown, timeStr(a.at)))
+      if (useDiscord) sendDiscord(st.discord, bossAlertPayload(a.card.boss.name, a.card.server, left))
         .then(() => setDiscordInfo(`ส่ง Discord ล่าสุด ${new Date().toLocaleTimeString('th-TH')}: ${a.card.boss.name}`))
         .catch((e) => setErr(`ส่ง Discord ไม่ได้: ${e.message}`));
     }
@@ -124,9 +124,8 @@ export function BossTimer({ data }: { data: BossPageData }) {
     if (testing) return;
     setTesting(true); setDiscordInfo('');
     try {
-      // ทดสอบด้วยรูปแบบเดียวกับแจ้งเตือนจริง (บอสตัวแรก เกิดในอีก X นาที)
-      const at = Date.now() + s.minutesBefore * 60_000;
-      await sendDiscord(s.discord, bossAlertPayload(`🧪 ทดสอบ · ${data.bosses[0]?.name ?? 'Boss'}`, s.reporter || 'test', formatLeft(s.minutesBefore * 60_000), timeStr(at))); setDiscordInfo(`ส่งทดสอบสำเร็จ ${new Date().toLocaleTimeString('th-TH')} — ไปดูในห้อง Discord`); }
+      // ทดสอบด้วยรูปแบบเดียวกับแจ้งเตือนจริง (บอสตัวแรก เหลือเวลา X นาที)
+      await sendDiscord(s.discord, bossAlertPayload(`🧪 ทดสอบ · ${data.bosses[0]?.name ?? 'Boss'}`, s.reporter || 'test', s.minutesBefore * 60_000)); setDiscordInfo(`ส่งทดสอบสำเร็จ ${new Date().toLocaleTimeString('th-TH')} — ไปดูในห้อง Discord`); }
     catch (e) { setDiscordInfo(''); setErr(`ทดสอบ Discord ไม่ผ่าน: ${(e as Error).message}`); }
     finally { setTesting(false); }
   };

@@ -30,30 +30,25 @@ describe('sendDiscord', () => {
   });
 });
 
-describe('bossAlertPayload (รูปแบบ BOSS ALERT)', () => {
+describe('bossAlertPayload (ข้อความ 3 บรรทัด)', () => {
   it('ตรงตามแบบที่ user กำหนด', () => {
-    const p: any = bossAlertPayload('Queen Bakung', 'Templar', '2:59', '16:21:59');
-    expect(p.username).toBe('BossTimmer');
-    const e = p.embeds[0];
-    expect(e.color).toBe(0xd4af37);
-    expect(e.title).toBe('⚔ ━━━ BOSS ALERT ━━━ ⚔');
-    expect(e.description).toBe('## Queen Bakung\n🌐 **SERVER : TEMPLAR**\n\n━━━━━━━━━━━━━━━━━━━━');
-    expect(e.fields[0]).toEqual({ name: '⏳ เกิดในอีก', value: '**`2:59`**', inline: true });
-    expect(e.fields[1]).toEqual({ name: '🕒 เวลาเกิดบอส', value: '**`16:21:59`**', inline: true });
-    expect(e.fields[2].name).toBe('​');
-    expect(e.footer.text).toBe('♛ THE PORTAL • KING OF AGI');
+    const p = bossAlertPayload('Queen Bakung', '#7de26fa0', 3 * 60_000);
+    expect(p.content).toBe('🚨 บอสใกล้เกิดแล้ว!' + String.fromCharCode(10) + '⚔️ Queen Bakung | เซิร์ฟ \#7de26fa0' + String.fromCharCode(10) + '⏳ เหลือเวลา 3 นาที');
+    expect(p.embeds).toBeUndefined();
   });
-  it('ชื่อเซิร์ฟแปลกๆ ไม่ทำ markdown พัง · ห้อง ไทย ได้', () => {
-    const e: any = (bossAlertPayload('X', '**a_b`c**', '1:00', '1') as any).embeds[0];
-    expect(e.description).toContain(String.raw`SERVER : \*\*A\_B` + '\\`' + String.raw`C\*\***`);
-    expect((bossAlertPayload('X', 'ห้อง 3', '1', '1') as any).embeds[0].description).toContain('SERVER : ห้อง 3**');
-    expect((bossAlertPayload('X', '', '1', '1') as any).embeds[0].description).toContain('SERVER : -**');
+  it('ปัดนาทีขึ้น · เกิดแล้ว · เซิร์ฟว่าง/ภาษาไทย', () => {
+    expect(bossAlertPayload('A', 'ห้อง 3', 130_000).content).toContain('เหลือเวลา 3 นาที');
+    expect(bossAlertPayload('A', 'ห้อง 3', 30_000).content).toContain('เหลือเวลา 1 นาที');
+    expect(bossAlertPayload('A', 'ห้อง 3', 0).content).toContain('ถึงเวลาเกิดแล้ว');
+    expect(bossAlertPayload('A', 'ห้อง 3', 1).content).toContain('| เซิร์ฟ ห้อง 3');
+    expect(bossAlertPayload('A', '', 1).content).toContain('| เซิร์ฟ -');
+    expect(bossAlertPayload('A', '**x**', 1).content).toContain(String.raw`เซิร์ฟ \*\*x\*\*`);
   });
-  it('sendDiscord ส่ง embed + ห้าม mention', async () => {
+  it('sendDiscord ส่ง content + ห้าม mention', async () => {
     const f = vi.fn().mockResolvedValue(new Response(null, { status: 204 }));
     vi.stubGlobal('fetch', f);
-    await sendDiscord(ok, bossAlertPayload('A', 'b', '1:00', '2'));
-    const body = JSON.parse(f.mock.calls[0][1].body);
-    expect(body.embeds).toHaveLength(1); expect(body.username).toBe('BossTimmer'); expect(body.allowed_mentions).toEqual({ parse: [] }); expect(body.content).toBeUndefined();
+    await sendDiscord(ok, bossAlertPayload('A', '@everyone', 60_000));
+    const body = JSON.parse((f.mock.calls[0] as any)[1].body);
+    expect(body.content).toContain('🚨'); expect(body.allowed_mentions).toEqual({ parse: [] });
   });
 });

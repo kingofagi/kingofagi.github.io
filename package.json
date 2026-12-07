@@ -29,6 +29,10 @@
     "zod": "^4.6.7"
   },
   "dependencies": {
+    "@fontsource/cinzel": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/noto-sans-thai": "^5.3.1",
+    "@fontsource/noto-serif-thai": "^5.3.1",
     "next": "^15.5.29",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

@@ -1,16 +1,19 @@
 import type { Metadata, Viewport } from 'next';
 import Link from 'next/link';
-import { Cinzel, Inter, Noto_Sans_Thai, Noto_Serif_Thai } from 'next/font/google';
+// ฟอนต์ฝังในเว็บเอง (@fontsource) — ไม่ต้องโหลดจาก Google ตอน build (GitHub Actions เคย build ล้มเพราะ next/font/google)
+import '@fontsource/cinzel/500.css';
+import '@fontsource/cinzel/700.css';
+import '@fontsource/noto-serif-thai/500.css';
+import '@fontsource/noto-serif-thai/700.css';
+import '@fontsource/noto-sans-thai/400.css';
+import '@fontsource/noto-sans-thai/500.css';
+import '@fontsource/inter/400.css';
+import '@fontsource/inter/500.css';
 import './globals.css';
 import { t } from '@/i18n/th.ts';
 import { Nav } from '@/components/Nav.tsx';
 import { LogoGem } from '@/components/fantasy.tsx';
 import { getDataDate } from '@/lib/data.ts';
-
-const cinzel = Cinzel({ subsets: ['latin'], weight: ['500', '700'], variable: '--font-cinzel', display: 'swap' });
-const serifThai = Noto_Serif_Thai({ subsets: ['thai', 'latin'], weight: ['500', '700'], variable: '--font-noto-serif-thai', display: 'swap' });
-const sansThai = Noto_Sans_Thai({ subsets: ['thai', 'latin'], weight: ['400', '500'], variable: '--font-noto-sans-thai', display: 'swap' });
-const inter = Inter({ subsets: ['latin'], weight: ['400', '500'], variable: '--font-inter', display: 'swap' });
 
 export const metadata: Metadata = {
   title: { default: t.site.title, template: `%s · ${t.site.title}` },
@@ -26,7 +29,7 @@ const FOOT_TOOLS = [
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const fetched = getDataDate();
   return (
-    <html lang="th" className={`dark ${cinzel.variable} ${serifThai.variable} ${sansThai.variable} ${inter.variable}`}>
+    <html lang="th" className="dark">
       <body className="min-h-dvh bg-obsidian text-[16px] leading-[1.55] text-parchment antialiased">
         <header className="sticky top-0 z-20 border-b border-bronze-dim bg-night/95 backdrop-blur">
           <div className="mx-auto flex min-h-[72px] max-w-[1440px] flex-wrap items-center gap-x-8 gap-y-1 px-4 md:px-[72px]">
