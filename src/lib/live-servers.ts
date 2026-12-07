@@ -73,7 +73,7 @@ export async function fetchSnapshot(base: string, place: number, signal?: AbortS
     res = await fetch(`${base.trim().replace(/\/$/, '')}/api/servers?place=${place}`, { signal, cache: 'no-store' });
   } catch (e) {
     if ((e as Error).name === 'AbortError') throw e;
-    throw new Error('ต่อตัวช่วยไม่ได้ — ยังเปิด portal_live.py อยู่ไหม? (หรือเบราว์เซอร์ถามสิทธิ์เข้าถึงเครือข่ายในเครื่อง ให้กดอนุญาต)');
+    throw new Error('ต่อตัวช่วยไม่ได้ — ยังเปิด portal_live.py อยู่ไหม? ถ้าเปิดอยู่: Chrome ต้องอนุญาต "เครือข่ายในเครื่อง" (กดไอคอนหน้าที่อยู่เว็บ → การตั้งค่าเว็บไซต์ → อนุญาต) และปิดตัวบล็อกโฆษณาสำหรับเว็บนี้');
   }
   if (!res.ok) throw new Error(`ตัวช่วยตอบ ${res.status}`);
   return parseSnapshot(await res.json(), place);
