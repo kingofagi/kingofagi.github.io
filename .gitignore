@@ -10,3 +10,5 @@ next-env.d.ts
 
 # รูปไอเทมที่โหลดจากวิกิ — ไม่เก็บใน repo (ใช้ลิงก์รูปจากวิกิแทน)
 portal-item-pack/
+__pycache__/
+*.pyc
