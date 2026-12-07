@@ -1,5 +1,5 @@
 'use client';
-/** M4: Boss Timer + สภาพอากาศ + Timeless Abyss (สเปก 4) — ข้อมูลสดมาจากผู้เล่นรายงานเท่านั้น */
+/** M4: Boss Timer — เวลามาจากผู้เล่นรายงาน · รายชื่อห้องสดจากตัวช่วยในเครื่อง (LiveServers) */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { BossPageData } from '@/lib/data.ts';
 import { buildCards, dueAlerts, formatLeft, validateReport, normServer, parseDuration, killedAtFromRemaining, type KillReport, type TimerCard } from '@/engine/timers.ts';
@@ -7,6 +7,8 @@ import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
 import { LocalBackend, SupabaseBackend, checkSupabaseConfig, checkDiscordWebhook, sendDiscord, bossAlertPayload, newId, type TimerBackend } from '@/lib/timer-sync.ts';
 import { Card, Segmented, Unconfirmed } from '../ui.tsx';
 import { WikiCredit } from '../WikiCredit.tsx';
+import { LiveServers } from './LiveServers.tsx';
+import { isLiveLabel, joinUrl, loadJobIndex, rememberJobs, type JobIndex, type LiveSnapshot } from '@/lib/live-servers.ts';
 
 interface Settings {
   mode: 'local' | 'supabase';
@@ -53,7 +55,9 @@ export function BossTimer({ data }: { data: BossPageData }) {
   const [syncInfo, setSyncInfo] = useState('');
   const notified = useRef(new Set<string>());
 
-  useEffect(() => { setS(loadSettings()); setReady(true); }, []);
+  const [jobIdx, setJobIdx] = useState<JobIndex>({});
+  useEffect(() => { setS(loadSettings()); setJobIdx(loadJobIndex()); setReady(true); }, []);
+  const onSnapshot = useCallback((snap: LiveSnapshot) => setJobIdx((idx) => rememberJobs(idx, snap)), []);
   const save = (p: Partial<Settings>) => { setS((o) => { const n = { ...o, ...p }; try { localStorage.setItem(SKEY, JSON.stringify(n)); } catch { /* ignore */ } return n; }); };
 
   const sbErr = s.mode === 'supabase' ? checkSupabaseConfig({ url: s.sbUrl, anonKey: s.sbKey, guild: s.guild }) : null;
@@ -164,6 +168,16 @@ export function BossTimer({ data }: { data: BossPageData }) {
     try { await backend.add({ id: newId(), boss: c.boss.name, server: c.server, killedAt: Date.now(), reporter: s.reporter, createdAt: Date.now() }); await refresh(); }
     catch (e) { setErr((e as Error).message); } finally { lock.current = false; setBusy(false); }
   };
+  // กด "บอสตาย" จากรายชื่อห้องสด
+  const killOn = async (bossName: string, label: string) => {
+    if (!backend || lock.current || !bossName) return;
+    // กันนิ้วลั่น: ห้องเดียวกัน บอสเดียวกัน ภายใน 20 วิ = ไม่บันทึกซ้ำ
+    const t0 = Date.now();
+    if (reports.some((r) => !r.deleted && r.boss === bossName && r.server.toLowerCase() === label.toLowerCase() && Math.abs(t0 - r.killedAt) < 20_000)) { setErr(`${bossName} ${label} เพิ่งบันทึกไป — ถ้าตายอีกรอบจริง รอสักครู่แล้วกดใหม่`); return; }
+    lock.current = true; setBusy(true);
+    try { await backend.add({ id: newId(), boss: bossName, server: label, killedAt: Date.now(), reporter: s.reporter.slice(0, 40), createdAt: Date.now() }); await refresh(); }
+    catch (e) { setErr(`บันทึกไม่ได้: ${(e as Error).message}`); } finally { lock.current = false; setBusy(false); }
+  };
   const remove = async (r: KillReport) => {
     if (!backend || !confirm(`ยกเลิกรายงาน ${r.boss} (${r.server}) เวลา ${timeStr(r.killedAt)}?`)) return;
     try { await backend.update(r.id, { deleted: true }); await refresh(); } catch (e) { setErr((e as Error).message); }
@@ -221,6 +235,9 @@ export function BossTimer({ data }: { data: BossPageData }) {
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <button type="button" className={`${btn} col-span-2 bg-gem font-semibold text-[#071311] disabled:opacity-50`} onClick={() => quickKill(c)} disabled={busy}>ฆ่าแล้ว (เริ่มนับใหม่)</button>
+                  {isLiveLabel(c.server) && jobIdx[c.server.toLowerCase()] && (
+                    <a className={`${btn} col-span-2 flex items-center justify-center border border-gem text-gem`} href={joinUrl(jobIdx[c.server.toLowerCase()].place, jobIdx[c.server.toLowerCase()].jobId)}>เข้าห้องนี้ในเกม</a>
+                  )}
                   <button type="button" className={`${btn} border border-bronze-dim text-parchment`} onClick={() => startEdit(c)}>แก้เวลาที่เหลือ</button>
                   <button type="button" className={`${btn} border border-bronze-dim text-danger`} onClick={() => remove(c.last)}>ลบ</button>
                 </div>
@@ -242,6 +259,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
             );
           })}
         </div>
+        <LiveServers bosses={data.bosses} cards={cards} busy={busy || !backend} onKill={killOn} onSnapshot={onSnapshot} colorOf={serverColor} />
         <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">{s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             <label className="col-span-2 text-sm"><span className="text-xs text-faint">บอส</span>
