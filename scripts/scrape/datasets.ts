@@ -69,6 +69,20 @@ const CATEGORY_MAP: Record<string, 'Normal' | 'Elite' | 'MiniBoss' | 'Boss'> = {
 const sizeOf = (v: string | undefined) => (v && /^(Small|Medium|Large)$/i.test(v.trim()) ? (v.trim()[0].toUpperCase() + v.trim().slice(1).toLowerCase()) as 'Small' | 'Medium' | 'Large' : null);
 const rateRows = (t: WikiTable | undefined) => (t?.rows ?? []).map((r) => ({ item: col(r, 'Item') ?? '', rate: col(r, 'Rate') ?? '', ratePct: pct(col(r, 'Rate')) }));
 
+/**
+ * ผลของ Codex มอนตัวนี้: "all" (ดาเมจใส่ทุกอย่าง) / "race:<เผ่า>" / "size:<ขนาด>" / "stat:<ชื่อสเตตัส>" (หัวคอลัมน์ เช่น Block, P.Dmg Taken)
+ * อ่านจากหัวคอลัมน์ที่ 2 ของตาราง + ประโยค "raises your damage against X monsters" เหนือตาราง
+ */
+function codexEffect(t: WikiTable | undefined, text: string): string | null {
+  const h = t?.headers[1]?.trim();
+  if (!h) return null;
+  if (!/damage bonus/i.test(h)) return `stat:${h}`;
+  const m = /against (every|all) monster|against ([A-Za-z-]+) monsters/i.exec(text);
+  if (!m) return null;
+  if (m[1]) return 'all';
+  return /^(small|medium|large)$/i.test(m[2]) ? `size:${m[2][0].toUpperCase()}${m[2].slice(1).toLowerCase()}` : `race:${m[2]}`;
+}
+
 export const monsters: Dataset = {
   name: 'monsters', kind: 'list', schema: S.Monster,
   async build(c, log) {
@@ -90,6 +104,7 @@ export const monsters: Dataset = {
         dropSlots: (findTable(d, ['Chance'], /slots/i)?.rows ?? []).map((r) => ({ slots: num(Object.values(r)[0]), chancePct: pct(col(r, 'Chance')) })),
         everyKillRolls: rateRows(findTable(d, ['Item', 'Rate'], /every kill/i)),
         codex: (codexT?.rows ?? []).map((r) => ({ kills: num(col(r, 'Kills')), bonus: r[codexT!.headers[1]] ?? '' })),
+        codexEffect: codexEffect(codexT, d.sectionText[codexT?.heading ?? ''] ?? ''),
         source: src(p),
       };
     });

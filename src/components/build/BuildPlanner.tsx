@@ -402,10 +402,12 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         {/* บัฟ + Codex มีผลกับสเตตัสทั้งหน้า → แสดงตลอด แม้ยังไม่เปิดเครื่องคำนวณ */}
         <div className="mb-6 grid items-start gap-6 lg:grid-cols-2">
           <BuffPanel foods={data.buffFoods} skills={data.buffSkills} buffs={b.buffs} stats={stats} onChange={(v) => b.setField('buffs', v)} />
-          <Card title="โคเด็กซ์ (Codex)" right={<span className="text-xs text-faint">ดูในเกม: Combat Stats → Codex vs …</span>}>
-            <CodexEditor value={b.codex} onChange={(c) => b.setField('codex', c)} />
-            <p className="mt-3 text-[12px] text-faint">ใช้กับเป้าที่ตรงเผ่า/ขนาด + all รวมกันเป็นตัวคูณเดียว <Unconfirmed /> · ค่านี้ผูกกับบัญชี ไม่หายตอนล้างบิลด์</p>
-          </Card>
+          <div id="codex" className="scroll-mt-24">
+            <Card title="โคเด็กซ์ (Codex)" right={<span className="text-xs text-faint">ดาเมจ + สเตตัสจากสมุดมอน</span>}>
+              <CodexEditor value={b.codex} onChange={(c) => b.setField('codex', c)} />
+              <p className="mt-3 text-[12px] text-faint">โบนัสดาเมจ (all/เผ่า/ขนาด) รวมเป็นตัวคูณเดียวกับเป้าที่ตรง <Unconfirmed /> · โบนัสสเตตัสบวกเข้าสเตตัสด้านบนแล้ว · ค่านี้ผูกกับบัญชี ไม่หายตอนล้างบิลด์</p>
+            </Card>
+          </div>
         </div>
         {calcOpen ? <DamageCalc data={combat} build={data} rules={rules} embedded />
           : <div className="flex justify-center"><GemButton onClick={() => setCalcOpen(true)}>เปิดเครื่องคำนวณดาเมจ</GemButton></div>}

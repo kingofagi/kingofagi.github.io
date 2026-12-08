@@ -7,7 +7,7 @@ import { memo } from 'react';
 import type { BuildStats } from '@/engine/build-stats.ts';
 import type { DerivedKey } from '@/engine/stats.ts';
 import { CAPS } from '@/engine/constants.ts';
-import { CODEX_RACES, CODEX_SIZES, type Codex } from '@/engine/codex.ts';
+import { CODEX_SIZES, codexTotals, type Codex } from '@/engine/codex.ts';
 import { Card, fmt } from '../ui.tsx';
 import { OrnamentHeading, WarnRow } from '../fantasy.tsx';
 import { ItemIcon, LeadIcon } from '../ItemIcon.tsx';
@@ -32,10 +32,11 @@ export const StatsSheet = memo(function StatsSheet({ stats, base, race, codex }:
   const D = stats.derived;
   const element = stats.stones.find((s) => s.grantsElement)?.grantsElement ?? 'Neutral';
   const sizePct = (size: string) => 100 + stats.stones.filter((s) => s.vsSize && s.vsSize.size.toLowerCase() === size.toLowerCase()).reduce((a, s) => a + (s.vsSize?.pct ?? 0), 0) + Math.min(stats.foodSizePct, CAPS.foodSizeDmg);
+  const ct = codexTotals(codex);
   const codexRows = [
-    ...CODEX_RACES.filter((r) => codex.race[r]).map((r) => [r.replace('-', ''), codex.race[r]] as const),
-    ...CODEX_SIZES.filter((s) => codex.size[s]).map((s) => [s, codex.size[s]] as const),
-    ...(codex.all ? [['all', codex.all] as const] : []),
+    ...Object.entries(ct.race).filter(([, v]) => v).map(([r, v]) => [r.replace('-', ''), v] as const),
+    ...Object.entries(ct.size).filter(([, v]) => v).map(([z, v]) => [z, v] as const),
+    ...(ct.all ? [['all', ct.all] as const] : []),
   ];
   const mining = otherSum(stats, 'Mining Speed'), mineral = otherSum(stats, 'Mineral Chance');
   const shownOther = new Set(['cc resist', 'cc reduction', 'mining speed', 'mineral chance']);

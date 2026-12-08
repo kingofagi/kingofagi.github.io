@@ -34,6 +34,9 @@ export function BuildLinkCard({ build, stones, target, compact }: { build: Build
     patch('attacker', calcPatch);
   }, [ready, calcReady, fromBuild, hasBuild, sig, calcPatch, b.job, set, patch]);
 
+  // Codex ผูกกับบัญชี (ไม่ขึ้นกับว่ามีของใส่ไหม) → ซิงค์แยก ให้ตรงกับการ์ด Codex ด้านบนเสมอเมื่อเปิดโหมดอัตโนมัติ
+  useEffect(() => { if (ready && calcReady && fromBuild) patch('attacker', { codex: b.codex }); }, [ready, calcReady, fromBuild, b.codex, patch]);
+
   const turnOn = (v: boolean) => { set('fromBuild', v); if (v) last.current = ''; };
   const activeSkills = Object.entries(b.buffs.skills).filter(([, v]) => v.level > 0);
   const codexNow = codexPctFor(b.codex, target.race, target.size);

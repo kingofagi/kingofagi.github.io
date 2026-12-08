@@ -89,10 +89,15 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
               <SelectField label={t.attacker.offHand} value={A.offHandWeaponType ?? A.weaponType ?? ''} onChange={(v) => s.patch('attacker', { offHandWeaponType: v as WeaponType })} options={DUAL_WIELD_TYPES.map((w) => ({ value: w as string, label: w }))} />
             </div>
           )}
-          <details className="mt-3 border-t border-rune pt-2" open={!codexIsEmpty(A.codex)}>
-            <summary className="flex min-h-11 cursor-pointer items-center gap-2 text-sm text-parchment">โคเด็กซ์ <span className="text-xs text-faint">(ใช้ค่าที่ตรงกับเผ่า/ขนาดของเป้า + all) — ตอนนี้ได้ {codexPctFor(A.codex, target.race, target.size)}%</span></summary>
-            <div className="pt-2"><CodexEditor value={A.codex} onChange={(c) => s.patch('attacker', { codex: c })} /></div>
-          </details>
+          {s.fromBuild ? (
+            <p className="mt-3 border-t border-rune pt-2 text-sm text-parchment">โคเด็กซ์ <span className="text-xs text-faint">ใช้ค่าจากการ์ด <a href="#codex" className="text-gem underline">โคเด็กซ์ (Codex)</a> ด้านบนอัตโนมัติ — กับเป้านี้ได้ {codexPctFor(A.codex, target.race, target.size)}%</span></p>
+          ) : (
+            <details className="mt-3 border-t border-rune pt-2" open={!codexIsEmpty(A.codex)}>
+              <summary className="flex min-h-11 cursor-pointer items-center gap-2 text-sm text-parchment">โคเด็กซ์ <span className="text-xs text-faint">(ดาเมจตามเผ่า/ขนาดของเป้า) — ตอนนี้ได้ {codexPctFor(A.codex, target.race, target.size)}%</span></summary>
+              <p className="pt-1 text-xs text-faint">โบนัสสเตตัสจาก Codex (Crit, Ign DEF ฯลฯ) ในโหมดกรอกเองไม่บวกให้ — ใส่รวมในช่องผู้โจมตีเอง หรือเปิด “ใช้สเตตัสจากบิลด์ด้านบนอัตโนมัติ” (รวมให้แล้ว)</p>
+              <div className="pt-2"><CodexEditor value={A.codex} onChange={(c) => s.patch('attacker', { codex: c })} /></div>
+            </details>
+          )}
           <div className="mt-3 flex items-center justify-between gap-2 text-xs text-muted">
             <span>{t.attacker.stones} ทั้งหมด {A.stoneNames.filter(Boolean).length} ก้อน (อาวุธ + ของสวมใส่)</span>
             {A.stoneNames.some(Boolean) && <button type="button" className="min-h-11 px-3 hover:text-gem" onClick={() => s.patch('attacker', { stoneNames: [] })}>ล้างหิน</button>}

@@ -36,6 +36,8 @@ export const Monster = z.object({
   dropSlots: z.array(z.object({ slots: nn, chancePct: nn })),
   everyKillRolls: z.array(z.object({ item: s, rate: s, ratePct: nn })),
   codex: z.array(z.object({ kills: nn, bonus: s })),
+  /** all / race:X / size:X / stat:X — ข้อมูลเก่าไม่มีฟิลด์นี้ */
+  codexEffect: s.nullable().optional(),
   source: Source,
 });
 

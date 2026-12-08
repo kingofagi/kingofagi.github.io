@@ -3,7 +3,7 @@
   "dataset": "monsters",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-02T13:41:10.810Z",
+  "generatedAt": "2026-12-08T10:42:12.343Z",
   "count": 31
  },
  "items": [
@@ -214,10 +214,11 @@
      "bonus": "-5%"
     }
    ],
+   "codexEffect": "stat:R.Dmg Taken",
    "source": {
     "title": "Anemone",
     "url": "https://roblox-the-portal.fandom.com/wiki/Anemone",
-    "fetchedAt": "2026-12-02T13:41:10.218Z"
+    "fetchedAt": "2026-12-08T10:42:08.384Z"
    }
   },
   {
@@ -478,10 +479,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "race:Demi-Human",
    "source": {
     "title": "Barrel Champion",
     "url": "https://roblox-the-portal.fandom.com/wiki/Barrel_Champion",
-    "fetchedAt": "2026-12-02T13:41:10.276Z"
+    "fetchedAt": "2026-12-08T10:42:08.491Z"
    }
   },
   {
@@ -675,10 +677,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "stat:MP/s",
    "source": {
     "title": "Bellrope",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bellrope",
-    "fetchedAt": "2026-12-02T13:41:10.306Z"
+    "fetchedAt": "2026-12-08T10:42:08.542Z"
    }
   },
   {
@@ -872,10 +875,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "stat:Max HP",
    "source": {
     "title": "Brittlecap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Brittlecap",
-    "fetchedAt": "2026-12-02T13:41:10.331Z"
+    "fetchedAt": "2026-12-08T10:42:08.574Z"
    }
   },
   {
@@ -1115,10 +1119,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "size:Large",
    "source": {
     "title": "Buckethead Goblin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Buckethead_Goblin",
-    "fetchedAt": "2026-12-02T13:41:10.350Z"
+    "fetchedAt": "2026-12-08T10:42:08.600Z"
    }
   },
   {
@@ -1339,10 +1344,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "stat:Crit Rate",
    "source": {
     "title": "Clinker",
     "url": "https://roblox-the-portal.fandom.com/wiki/Clinker",
-    "fetchedAt": "2026-12-02T13:41:10.364Z"
+    "fetchedAt": "2026-12-08T10:42:08.631Z"
    }
   },
   {
@@ -1566,10 +1572,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "race:Brute",
    "source": {
     "title": "Cog Crab",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cog_Crab",
-    "fetchedAt": "2026-12-02T13:41:10.382Z"
+    "fetchedAt": "2026-12-08T10:42:08.657Z"
    }
   },
   {
@@ -1803,10 +1810,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "size:Small",
    "source": {
     "title": "Critter Goblin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Critter_Goblin",
-    "fetchedAt": "2026-12-02T13:41:10.397Z"
+    "fetchedAt": "2026-12-08T10:42:08.674Z"
    }
   },
   {
@@ -2050,10 +2058,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "race:Formless",
    "source": {
     "title": "Cup Snail",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cup_Snail",
-    "fetchedAt": "2026-12-02T13:41:10.410Z"
+    "fetchedAt": "2026-12-08T10:42:08.696Z"
    }
   },
   {
@@ -2153,10 +2162,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "race:Plant",
    "source": {
     "title": "Duskcap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskcap",
-    "fetchedAt": "2026-12-02T13:41:10.423Z"
+    "fetchedAt": "2026-12-08T10:42:09.063Z"
    }
   },
   {
@@ -2356,10 +2366,11 @@
      "bonus": "-5%"
     }
    ],
+   "codexEffect": "stat:P.Dmg Taken",
    "source": {
     "title": "Ghostfrog",
     "url": "https://roblox-the-portal.fandom.com/wiki/Ghostfrog",
-    "fetchedAt": "2026-12-02T13:41:10.431Z"
+    "fetchedAt": "2026-12-08T10:42:09.069Z"
    }
   },
   {
@@ -2553,10 +2564,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "stat:Max MP",
    "source": {
     "title": "Glasscap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Glasscap",
-    "fetchedAt": "2026-12-02T13:41:10.448Z"
+    "fetchedAt": "2026-12-08T10:42:09.088Z"
    }
   },
   {
@@ -2750,10 +2762,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "stat:MDEF",
    "source": {
     "title": "Inklash",
     "url": "https://roblox-the-portal.fandom.com/wiki/Inklash",
-    "fetchedAt": "2026-12-02T13:41:10.460Z"
+    "fetchedAt": "2026-12-08T10:42:09.102Z"
    }
   },
   {
@@ -3018,10 +3031,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "all",
    "source": {
     "title": "Junk King",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junk_King",
-    "fetchedAt": "2026-12-02T13:41:10.472Z"
+    "fetchedAt": "2026-12-08T10:42:09.118Z"
    }
   },
   {
@@ -3250,10 +3264,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "race:Insect",
    "source": {
     "title": "Kettle Beetle",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Beetle",
-    "fetchedAt": "2026-12-02T13:41:10.488Z"
+    "fetchedAt": "2026-12-08T10:42:09.133Z"
    }
   },
   {
@@ -3457,10 +3472,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "stat:Dmg Up",
    "source": {
     "title": "Lilac",
     "url": "https://roblox-the-portal.fandom.com/wiki/Lilac",
-    "fetchedAt": "2026-12-02T13:41:10.499Z"
+    "fetchedAt": "2026-12-08T10:42:09.145Z"
    }
   },
   {
@@ -3503,10 +3519,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "all",
    "source": {
     "title": "Lycaros",
     "url": "https://roblox-the-portal.fandom.com/wiki/Lycaros",
-    "fetchedAt": "2026-12-02T13:41:10.520Z"
+    "fetchedAt": "2026-12-08T10:42:09.733Z"
    }
   },
   {
@@ -3606,10 +3623,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "race:Plant",
    "source": {
     "title": "Mosscap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Mosscap",
-    "fetchedAt": "2026-12-02T13:41:10.598Z"
+    "fetchedAt": "2026-12-08T10:42:11.583Z"
    }
   },
   {
@@ -3829,10 +3847,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "stat:Ign DEF",
    "source": {
     "title": "Nocturne",
     "url": "https://roblox-the-portal.fandom.com/wiki/Nocturne",
-    "fetchedAt": "2026-12-02T13:41:10.609Z"
+    "fetchedAt": "2026-12-08T10:42:11.597Z"
    }
   },
   {
@@ -4052,10 +4071,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "stat:Block",
    "source": {
     "title": "Parasol",
     "url": "https://roblox-the-portal.fandom.com/wiki/Parasol",
-    "fetchedAt": "2026-12-02T13:41:10.626Z"
+    "fetchedAt": "2026-12-08T10:42:11.614Z"
    }
   },
   {
@@ -4279,10 +4299,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "race:Undead",
    "source": {
     "title": "Patch Hound",
     "url": "https://roblox-the-portal.fandom.com/wiki/Patch_Hound",
-    "fetchedAt": "2026-12-02T13:41:10.649Z"
+    "fetchedAt": "2026-12-08T10:42:11.636Z"
    }
   },
   {
@@ -4491,10 +4512,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "stat:CC Resist",
    "source": {
     "title": "Queen Bakung",
     "url": "https://roblox-the-portal.fandom.com/wiki/Queen_Bakung",
-    "fetchedAt": "2026-12-02T13:41:10.659Z"
+    "fetchedAt": "2026-12-08T10:42:11.663Z"
    }
   },
   {
@@ -4688,10 +4710,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "stat:DEF",
    "source": {
     "title": "Rootlash",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rootlash",
-    "fetchedAt": "2026-12-02T13:41:10.671Z"
+    "fetchedAt": "2026-12-08T10:42:11.678Z"
    }
   },
   {
@@ -4891,10 +4914,11 @@
      "bonus": "-5%"
     }
    ],
+   "codexEffect": "stat:M.Dmg Taken",
    "source": {
     "title": "Sagefrog",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sagefrog",
-    "fetchedAt": "2026-12-02T13:41:10.686Z"
+    "fetchedAt": "2026-12-08T10:42:11.700Z"
    }
   },
   {
@@ -5144,10 +5168,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "size:Medium",
    "source": {
     "title": "Scarecrow Goblin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scarecrow_Goblin",
-    "fetchedAt": "2026-12-02T13:41:10.702Z"
+    "fetchedAt": "2026-12-08T10:42:11.735Z"
    }
   },
   {
@@ -5397,10 +5422,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "stat:CC Reduction",
    "source": {
     "title": "Sir Brankal",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sir_Brankal",
-    "fetchedAt": "2026-12-02T13:41:10.721Z"
+    "fetchedAt": "2026-12-08T10:42:11.763Z"
    }
   },
   {
@@ -5594,10 +5620,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "stat:HP/s",
    "source": {
     "title": "Spigot",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spigot",
-    "fetchedAt": "2026-12-02T13:41:10.736Z"
+    "fetchedAt": "2026-12-08T10:42:11.786Z"
    }
   },
   {
@@ -5818,10 +5845,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "stat:Crit Dmg",
    "source": {
     "title": "Splinter",
     "url": "https://roblox-the-portal.fandom.com/wiki/Splinter",
-    "fetchedAt": "2026-12-02T13:41:10.757Z"
+    "fetchedAt": "2026-12-08T10:42:11.806Z"
    }
   },
   {
@@ -6070,10 +6098,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "race:Plant",
    "source": {
     "title": "Spore Deer",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spore_Deer",
-    "fetchedAt": "2026-12-02T13:41:10.769Z"
+    "fetchedAt": "2026-12-08T10:42:11.819Z"
    }
   },
   {
@@ -6173,10 +6202,11 @@
      "bonus": "+5%"
     }
    ],
+   "codexEffect": "race:Plant",
    "source": {
     "title": "Spotcap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spotcap",
-    "fetchedAt": "2026-12-02T13:41:10.784Z"
+    "fetchedAt": "2026-12-08T10:42:12.311Z"
    }
   },
   {
@@ -6427,10 +6457,11 @@
      "bonus": "+3%"
     }
    ],
+   "codexEffect": "race:Demon",
    "source": {
     "title": "Tin Tortoise",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tin_Tortoise",
-    "fetchedAt": "2026-12-02T13:41:10.790Z"
+    "fetchedAt": "2026-12-08T10:42:12.321Z"
    }
   }
  ]

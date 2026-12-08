@@ -7,6 +7,7 @@ import { mkdirSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { WikiClient, WIKI_BASE } from './lib/api.ts';
 import { ALL } from './datasets.ts';
+import { writeCodexTable } from './codex-table.ts';
 import { Envelope, SingleEnvelope } from '../../src/data/schemas.ts';
 
 const args = process.argv.slice(2);

@@ -20,6 +20,8 @@ export interface PageData {
   sectionLinks: Record<string, string[]>;
   /** ข้อความตัวหนาในย่อหน้าของแต่ละหัวข้อ (วิกิใช้แทนรายการในบางหน้า) */
   sectionBold: Record<string, string[]>;
+  /** ย่อหน้าแรกของแต่ละหัวข้อ */
+  sectionText: Record<string, string>;
 }
 
 export const clean = (s: string) => s.replace(/ /g, ' ').replace(/\[\d+\]/g, '').replace(/\s+/g, ' ').trim();
@@ -34,6 +36,7 @@ export function parsePage(html: string): PageData {
   const tables: WikiTable[] = [];
   const sectionLinks: Record<string, string[]> = {};
   const sectionBold: Record<string, string[]> = {};
+  const sectionText: Record<string, string> = {};
   let heading = '';
   let intro = '';
   let infoboxDone = false;
@@ -51,6 +54,7 @@ export function parsePage(html: string): PageData {
       if (!tag) return;
       if (tag === 'h2' || tag === 'h3' || tag === 'h4') { heading = headingText($(el).text()); return; }
       if (tag === 'p' && !intro && !heading) { const t = clean($(el).text()); if (t) intro = t; }
+      if (tag === 'p' && heading && !sectionText[heading]) { const t = clean($(el).text()); if (t) sectionText[heading] = t; }
       if (tag === 'p' || tag === 'ul' || tag === 'ol') {
         $(el).find('b').each((_, b) => { const t = clean($(b).text()); if (t) (sectionBold[heading] ??= []).push(t); });
       }
@@ -99,7 +103,7 @@ export function parsePage(html: string): PageData {
   };
 
   walk(root.children());
-  return { infobox, tables, intro, sectionLinks, sectionBold };
+  return { infobox, tables, intro, sectionLinks, sectionBold, sectionText };
 }
 
 /** หาตารางที่มีหัวคอลัมน์ครบตามที่ระบุ (ไม่สนลำดับ, ไม่สนตัวพิมพ์) */

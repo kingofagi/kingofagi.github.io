@@ -2,7 +2,7 @@
  * รวมสเตตัสของ build จากเผ่า + แต้ม + ของใส่ (ตีบวก/หิน/Identify/ร่าง Transmute) + สัตว์เลี้ยง + พาหนะ + ฉายา → Stat sheet
  * pure function: ข้อมูลไอเท็ม/หิน/สัตว์มาจาก /data
  */
-import type { Codex } from './codex.ts';
+import { codexTotals, type Codex } from './codex.ts';
 import { CAPS, DUAL_WIELD_TYPES, STAT_KEYS, TRANSMUTE_FORMS, UPGRADE, type StatKey, type TransmuteForm } from './constants.ts';
 import { baseFromUpgraded, rarityOf, rollPct, stoneSlots, upgradedValue } from './gear.ts';
 import { deriveStats, emptyStats, checkPoints, type DerivedKey, type DerivedStats, type StatBlock } from './stats.ts';
@@ -231,6 +231,8 @@ export function computeBuild(b: BuildInput, d: BuildData): BuildStats {
     for (const bn of tt?.bonus ?? []) add(toBonus(bn.stat, bn.value), `ฉายา ${tt!.name}`);
   }
   const mount = b.mount ? d.mounts.find((m) => m.name === b.mount) : null;
+  // Codex: โบนัสสเตตัส (Block, DEF %, Max HP % ฯลฯ) บวกเหมือนของใส่ — โบนัสดาเมจ (all/เผ่า/ขนาด) ไปคิดใน damage calc
+  for (const [stat, v] of Object.entries(codexTotals(b.codex).stats)) add(toBonus(stat, v, '%'), 'Codex');
 
   // สกิล passive (Mastery): ทำงานเมื่อถืออาวุธที่ตรง (นับทั้ง 2 มือ) · คอลัมน์ Damage = Dmg Up % (ตามที่ผู้เล่นเห็นในเกม; วิกิไม่ระบุหน่วย)
   const passives: BuildStats['passives'] = [];
