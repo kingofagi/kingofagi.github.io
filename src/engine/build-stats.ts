@@ -37,7 +37,15 @@ export interface ItemStat { stat: string; min: number; max: number; isPercent: b
 export interface ItemData { name: string; slot: string | null; type: string | null; tier: string | null; weaponType: string | null; handType: string | null; statRequirement: { stat: StatKey; value: number } | null; stats: ItemStat[] }
 export interface StonePassive { stat: string; value: number | null; text: string }
 export interface StoneData { name: string; equipSlot: string | null; passive: StonePassive[]; vsRace: { race: string; pct: number } | null; vsSize: { size: string; pct: number } | null; grantsElement: string | null }
-export interface PetData { name: string; bonusStat: string | null; bonusTable: { level: number; value: number | null; text: string }[] }
+export interface PetBonusRow { level: number; value: number | null; text: string }
+export interface PetData { name: string; bonusStat: string | null; bonusTable: PetBonusRow[]; bonuses?: { stat: string; table: PetBonusRow[] }[] }
+/** โบนัสทุกค่าของสัตว์เลี้ยงที่เลเวลนี้ (ข้อมูลเก่าไม่มี bonuses → ใช้ bonusStat ตัวเดียว) */
+export function petBonusesAt(pet: PetData | undefined, level: number): { stat: string; row: PetBonusRow | undefined }[] {
+  if (!pet) return [];
+  const lv = Math.min(Math.max(Math.floor(level || 1), 1), 20);
+  const list = pet.bonuses?.length ? pet.bonuses : pet.bonusStat ? [{ stat: pet.bonusStat, table: pet.bonusTable }] : [];
+  return list.map((b) => ({ stat: b.stat, row: b.table.find((r) => r.level === lv) }));
+}
 export interface MountData { name: string; moveSpeed: number | null }
 export interface TitleData { name: string; bonus: { stat: string; value: number }[] }
 
@@ -223,8 +231,9 @@ export function computeBuild(b: BuildInput, d: BuildData): BuildStats {
 
   if (b.pet?.name) {
     const pet = d.pets.find((x) => x.name === b.pet!.name);
-    const row = pet?.bonusTable.find((r) => r.level === Math.min(Math.max(Math.floor(b.pet!.level), 1), 20));
-    if (pet?.bonusStat && row?.value != null) add(toBonus(pet.bonusStat, row.value, /%/.test(row.text) ? '%' : ''), `สัตว์เลี้ยง ${pet.name} Lv.${row.level}`);
+    for (const { stat, row } of petBonusesAt(pet, b.pet.level)) {
+      if (row?.value != null) add(toBonus(stat, row.value, /%/.test(row.text) ? '%' : ''), `สัตว์เลี้ยง ${pet!.name} Lv.${row.level}`);
+    }
   }
   if (b.title) {
     const tt = d.titles.find((x) => x.name === b.title);

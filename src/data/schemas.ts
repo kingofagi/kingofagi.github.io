@@ -127,6 +127,8 @@ export const Pet = z.object({
   stats: z.array(z.record(s, s)),
   bonusStat: s.nullable(),
   bonusTable: z.array(z.object({ level: n, value: nn, text: s })),
+  /** โบนัสทุกค่า (bonusStat/bonusTable = ค่าแรก เก็บไว้เพื่อความเข้ากันได้) */
+  bonuses: z.array(z.object({ stat: s, table: z.array(z.object({ level: n, value: nn, text: s })) })).optional(),
   farmSkill: z.object({ name: s, info: z.record(s, s), table: z.array(z.record(s, s)) }).nullable(),
   sources: z.array(Obtain),
   source: Source,

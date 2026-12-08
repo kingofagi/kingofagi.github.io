@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { BuildPageData, CombatData } from '@/lib/data.ts';
 import type { PieceInput } from '@/engine/build-stats.ts';
-import { stoneCategoryFor, weaponTypeOf } from '@/engine/build-stats.ts';
+import { petBonusesAt, stoneCategoryFor, weaponTypeOf } from '@/engine/build-stats.ts';
 import { DUAL_WIELD_TYPES } from '@/engine/constants.ts';
 import { ItemIcon } from '../ItemIcon.tsx';
 import { IconSelect } from '../IconSelect.tsx';
@@ -65,12 +65,12 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
               <div className="grid grid-cols-2 gap-3">
                 <label className="col-span-2 text-sm sm:col-span-1"><span className="text-xs text-faint">สัตว์เลี้ยง</span>
                   <IconSelect aria-label="สัตว์เลี้ยง" size={28} value={pet?.name ?? ''} onChange={(v) => onPet(v ? { name: v, level: pet?.level ?? 20 } : null)}
-                    options={[{ value: '', label: '— ไม่มี —', icon: null }, ...data.pets.map((p) => ({ value: p.name, label: p.name, sub: `(${p.bonusStat ?? '-'})` }))]} /></label>
+                    options={[{ value: '', label: '— ไม่มี —', icon: null }, ...data.pets.map((p) => ({ value: p.name, label: p.name, sub: `(${(p.bonuses?.length ? p.bonuses.map((x) => x.stat) : [p.bonusStat ?? '-']).join(' + ')})` }))]} /></label>
                 {pet && <label className="text-sm"><span className="text-xs text-faint">เลเวล (1–20)</span>
                   <select className={inp} value={pet.level} onChange={(e) => onPet({ ...pet, level: Number(e.target.value) })}>
                     {Array.from({ length: 20 }, (_, i) => i + 1).map((l) => <option key={l} value={l}>Lv.{l}</option>)}
                   </select></label>}
-                {pet && (() => { const p = data.pets.find((x) => x.name === pet.name); const r = p?.bonusTable.find((x) => x.level === pet.level); return <p className="col-span-2 flex items-center gap-2 text-sm"><ItemIcon name={pet.name} size={40} />โบนัส: <b>{p?.bonusStat} {r?.text ?? '—'}</b></p>; })()}
+                {pet && (() => { const p = data.pets.find((x) => x.name === pet.name); const bs = petBonusesAt(p, pet.level); return <p className="col-span-2 flex items-center gap-2 text-sm"><ItemIcon name={pet.name} size={40} /><span className="flex min-w-0 flex-wrap gap-x-3">โบนัส: {bs.length ? bs.map(({ stat, row }) => <b key={stat} className="whitespace-nowrap">{stat} {row?.text ?? '—'}</b>) : '—'}</span></p>; })()}
               </div>
             ) : slot.id === 'Mount' ? (
               <label className="block text-sm"><span className="text-xs text-faint">พาหนะ</span>

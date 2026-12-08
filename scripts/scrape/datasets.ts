@@ -249,6 +249,10 @@ export const pets: Dataset = {
         stats: findTable(d, ['Stat'], /pet stats/i)?.rows ?? [],
         bonusStat,
         bonusTable: (bonusT?.rows ?? []).map((r) => ({ level: num(col(r, 'Pet Level'))!, value: bonusStat ? pct(r[bonusStat]) : null, text: bonusStat ? r[bonusStat] : '' })),
+        // โบนัสทุกคอลัมน์ (บางตัวให้ 2 ค่า เช่น Bandit Chick = Crit Rate + Crit Damage)
+        bonuses: (bonusT?.headers ?? []).filter((h) => h !== 'Pet Level').map((h) => ({
+          stat: h, table: bonusT!.rows.map((r) => ({ level: num(col(r, 'Pet Level'))!, value: pct(r[h]), text: r[h] ?? '' })),
+        })),
         farmSkill: farm.length ? {
           name: farm[0].heading.replace(/^farm skill:\s*/i, ''),
           info: kvTable(farm.find((t) => t.headers[0] === 'Field')),

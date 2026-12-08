@@ -14,7 +14,7 @@ import { IconSelect } from '../IconSelect.tsx';
 import { useBuild } from '@/lib/build-store.ts';
 import { useCalc } from '@/lib/store.ts';
 import type { BuildPageData, CombatData } from '@/lib/data.ts';
-import { computeBuild, type BuildData } from '@/engine/build-stats.ts';
+import { computeBuild, petBonusesAt, type BuildData } from '@/engine/build-stats.ts';
 import { BuffPanel } from './BuffPanel.tsx';
 import { calcPatchFromBuild } from '@/lib/build-to-calc.ts';
 import { StatsSheet } from './StatsSheet.tsx';
@@ -145,8 +145,8 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const selRows: { stat: string; value: string; range: string }[] = useMemo(() => {
     if (!selView) return [];
     if (selDef.id === 'Pet') {
-      const p = data.pets.find((x) => x.name === b.pet?.name); const r = p?.bonusTable.find((x) => x.level === b.pet?.level);
-      return p?.bonusStat ? [{ stat: p.bonusStat, value: r?.text ?? '—', range: `Lv.${b.pet?.level}` }] : [];
+      const p = data.pets.find((x) => x.name === b.pet?.name);
+      return petBonusesAt(p, b.pet?.level ?? 1).map(({ stat, row }) => ({ stat, value: row?.text ?? '—', range: `Lv.${b.pet?.level}` }));
     }
     if (selDef.id === 'Mount') { const m = data.mounts.find((x) => x.name === b.mount); return [{ stat: 'Move Speed', value: m?.moveSpeed != null ? `+${m.moveSpeed}` : '—', range: '' }]; }
     if (!selPiece) return [];

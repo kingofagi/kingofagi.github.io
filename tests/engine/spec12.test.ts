@@ -188,4 +188,25 @@ describe('14. สัตว์เลี้ยง Lv20', () => {
     expect(p.bonusStat).toMatch(/Move Speed/i);
     expect(p.bonusTable.find((r) => r.level === 20)!.value).toBe(3.99);
   });
+  it('สัตว์เลี้ยงทุกตัว: bonuses ครบ 20 เลเวลทุกค่า, ค่าแรกตรงกับ bonusStat', () => {
+    for (const p of pets as any[]) {
+      expect(p.bonuses?.length, p.name).toBeGreaterThan(0);
+      expect(p.bonuses[0].stat, p.name).toBe(p.bonusStat);
+      for (const b of p.bonuses) expect(b.table.filter((r: any) => r.value != null).length, `${p.name} ${b.stat}`).toBe(20);
+    }
+  });
+  it('Bandit Chick Lv20 → Crit Rate +5.01 และ Crit Dmg +20.01 (เดิมขาด Crit Dmg)', async () => {
+    const { computeBuild } = await import('../../src/engine/build-stats.ts');
+    const z = { STR: 0, AGI: 0, VIT: 0, INT: 0, DEX: 0, WIS: 0 } as never;
+    const race = { STR: 10, AGI: 10, VIT: 10, INT: 10, DEX: 10, WIS: 10 } as never;
+    const d = { items: [], stones: [], pets: pets as never, mounts: [], titles: [] };
+    const base = computeBuild({ race, level: 10, alloc: z, gear: {} }, d);
+    const withPet = computeBuild({ race, level: 10, alloc: z, gear: {}, pet: { name: 'Bandit Chick', level: 20 } }, d);
+    expect(withPet.derived['Crit Rate'].value - base.derived['Crit Rate'].value).toBeCloseTo(5.01, 2);
+    expect(withPet.derived['Crit Dmg'].value - base.derived['Crit Dmg'].value).toBeCloseTo(20.01, 2);
+    // ตัวที่ให้สเตตัสหลัก: Clawsader = Block 10% + VIT +10
+    const cs = computeBuild({ race, level: 10, alloc: z, gear: {}, pet: { name: 'Clawsader', level: 20 } }, d);
+    expect(cs.bonusPoints.VIT).toBe(10);
+    expect(cs.derived.Block.value - base.derived.Block.value).toBeCloseTo(10, 2);
+  });
 });

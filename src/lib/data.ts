@@ -48,7 +48,7 @@ export function getBuildData() {
   const items = list('equipment', S.Equipment).filter((i) => i.slot && slots.has(i.slot) && i.type !== 'Tool').map((i) => ({
     name: i.name, slot: i.slot, type: i.type, tier: i.tier, weaponType: i.weaponType, handType: i.handType, statRequirement: i.statRequirement, stats: i.stats, source: i.source as SourceRef,
   }));
-  const pets = list('pets', S.Pet).map((p) => ({ name: p.name, rarity: p.rarity, bonusStat: p.bonusStat, bonusTable: p.bonusTable, source: p.source as SourceRef }));
+  const pets = list('pets', S.Pet).map((p) => ({ name: p.name, rarity: p.rarity, bonusStat: p.bonusStat, bonusTable: p.bonusTable, bonuses: p.bonuses, source: p.source as SourceRef }));
   const mounts = list('mounts', S.Mount).map((m) => ({ name: m.name, rarity: m.rarity, moveSpeed: m.moveSpeed, source: m.source as SourceRef }));
   const titles = list('titles', S.Title).filter((x) => x.bonus.length).map((x) => ({ name: x.name, rarity: x.rarity, bonus: x.bonus }));
   const races = list('races', S.Race).map((r) => ({ name: r.name, stats: r.stats, source: r.source as SourceRef }));

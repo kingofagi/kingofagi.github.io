@@ -3,7 +3,7 @@
   "dataset": "pets",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-02T13:39:36.671Z",
+  "generatedAt": "2026-12-08T11:45:53.595Z",
   "count": 20
  },
  "items": [
@@ -153,6 +153,218 @@
      "text": "+5.01"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Crit Rate",
+     "table": [
+      {
+       "level": 1,
+       "value": 1.84,
+       "text": "+1.84"
+      },
+      {
+       "level": 2,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 3,
+       "value": 2.17,
+       "text": "+2.17"
+      },
+      {
+       "level": 4,
+       "value": 2.34,
+       "text": "+2.34"
+      },
+      {
+       "level": 5,
+       "value": 2.51,
+       "text": "+2.51"
+      },
+      {
+       "level": 6,
+       "value": 2.67,
+       "text": "+2.67"
+      },
+      {
+       "level": 7,
+       "value": 2.84,
+       "text": "+2.84"
+      },
+      {
+       "level": 8,
+       "value": 3.01,
+       "text": "+3.01"
+      },
+      {
+       "level": 9,
+       "value": 3.17,
+       "text": "+3.17"
+      },
+      {
+       "level": 10,
+       "value": 3.34,
+       "text": "+3.34"
+      },
+      {
+       "level": 11,
+       "value": 3.51,
+       "text": "+3.51"
+      },
+      {
+       "level": 12,
+       "value": 3.67,
+       "text": "+3.67"
+      },
+      {
+       "level": 13,
+       "value": 3.84,
+       "text": "+3.84"
+      },
+      {
+       "level": 14,
+       "value": 4.01,
+       "text": "+4.01"
+      },
+      {
+       "level": 15,
+       "value": 4.18,
+       "text": "+4.18"
+      },
+      {
+       "level": 16,
+       "value": 4.34,
+       "text": "+4.34"
+      },
+      {
+       "level": 17,
+       "value": 4.51,
+       "text": "+4.51"
+      },
+      {
+       "level": 18,
+       "value": 4.68,
+       "text": "+4.68"
+      },
+      {
+       "level": 19,
+       "value": 4.84,
+       "text": "+4.84"
+      },
+      {
+       "level": 20,
+       "value": 5.01,
+       "text": "+5.01"
+      }
+     ]
+    },
+    {
+     "stat": "Crit Damage",
+     "table": [
+      {
+       "level": 1,
+       "value": 7.34,
+       "text": "+7.34"
+      },
+      {
+       "level": 2,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 3,
+       "value": 8.67,
+       "text": "+8.67"
+      },
+      {
+       "level": 4,
+       "value": 9.34,
+       "text": "+9.34"
+      },
+      {
+       "level": 5,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 6,
+       "value": 10.67,
+       "text": "+10.67"
+      },
+      {
+       "level": 7,
+       "value": 11.34,
+       "text": "+11.34"
+      },
+      {
+       "level": 8,
+       "value": 12.01,
+       "text": "+12.01"
+      },
+      {
+       "level": 9,
+       "value": 12.67,
+       "text": "+12.67"
+      },
+      {
+       "level": 10,
+       "value": 13.34,
+       "text": "+13.34"
+      },
+      {
+       "level": 11,
+       "value": 14.01,
+       "text": "+14.01"
+      },
+      {
+       "level": 12,
+       "value": 14.67,
+       "text": "+14.67"
+      },
+      {
+       "level": 13,
+       "value": 15.34,
+       "text": "+15.34"
+      },
+      {
+       "level": 14,
+       "value": 16.01,
+       "text": "+16.01"
+      },
+      {
+       "level": 15,
+       "value": 16.68,
+       "text": "+16.68"
+      },
+      {
+       "level": 16,
+       "value": 17.34,
+       "text": "+17.34"
+      },
+      {
+       "level": 17,
+       "value": 18.01,
+       "text": "+18.01"
+      },
+      {
+       "level": 18,
+       "value": 18.68,
+       "text": "+18.68"
+      },
+      {
+       "level": 19,
+       "value": 19.34,
+       "text": "+19.34"
+      },
+      {
+       "level": 20,
+       "value": 20.01,
+       "text": "+20.01"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Fruit Heist",
     "info": {},
@@ -252,7 +464,7 @@
    "source": {
     "title": "Bandit Chick",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bandit_Chick",
-    "fetchedAt": "2026-12-02T13:39:24.989Z"
+    "fetchedAt": "2026-12-08T11:45:41.819Z"
    }
   },
   {
@@ -401,6 +613,113 @@
      "text": "+3.99"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Move Speed",
+     "table": [
+      {
+       "level": 1,
+       "value": 1.46,
+       "text": "+1.46"
+      },
+      {
+       "level": 2,
+       "value": 1.6,
+       "text": "+1.6"
+      },
+      {
+       "level": 3,
+       "value": 1.73,
+       "text": "+1.73"
+      },
+      {
+       "level": 4,
+       "value": 1.86,
+       "text": "+1.86"
+      },
+      {
+       "level": 5,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 6,
+       "value": 2.13,
+       "text": "+2.13"
+      },
+      {
+       "level": 7,
+       "value": 2.26,
+       "text": "+2.26"
+      },
+      {
+       "level": 8,
+       "value": 2.39,
+       "text": "+2.39"
+      },
+      {
+       "level": 9,
+       "value": 2.53,
+       "text": "+2.53"
+      },
+      {
+       "level": 10,
+       "value": 2.66,
+       "text": "+2.66"
+      },
+      {
+       "level": 11,
+       "value": 2.79,
+       "text": "+2.79"
+      },
+      {
+       "level": 12,
+       "value": 2.93,
+       "text": "+2.93"
+      },
+      {
+       "level": 13,
+       "value": 3.06,
+       "text": "+3.06"
+      },
+      {
+       "level": 14,
+       "value": 3.19,
+       "text": "+3.19"
+      },
+      {
+       "level": 15,
+       "value": 3.33,
+       "text": "+3.33"
+      },
+      {
+       "level": 16,
+       "value": 3.46,
+       "text": "+3.46"
+      },
+      {
+       "level": 17,
+       "value": 3.59,
+       "text": "+3.59"
+      },
+      {
+       "level": 18,
+       "value": 3.72,
+       "text": "+3.72"
+      },
+      {
+       "level": 19,
+       "value": 3.86,
+       "text": "+3.86"
+      },
+      {
+       "level": 20,
+       "value": 3.99,
+       "text": "+3.99"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Crew Rev",
     "info": {},
@@ -500,7 +819,7 @@
    "source": {
     "title": "Biker Cow",
     "url": "https://roblox-the-portal.fandom.com/wiki/Biker_Cow",
-    "fetchedAt": "2026-12-02T13:39:25.480Z"
+    "fetchedAt": "2026-12-08T11:45:42.589Z"
    }
   },
   {
@@ -649,6 +968,218 @@
      "text": "+15"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "HP Regen",
+     "table": [
+      {
+       "level": 1,
+       "value": 5.5,
+       "text": "+5.5"
+      },
+      {
+       "level": 2,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 3,
+       "value": 6.5,
+       "text": "+6.5"
+      },
+      {
+       "level": 4,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 5,
+       "value": 7.5,
+       "text": "+7.5"
+      },
+      {
+       "level": 6,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 7,
+       "value": 8.5,
+       "text": "+8.5"
+      },
+      {
+       "level": 8,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 9,
+       "value": 9.5,
+       "text": "+9.5"
+      },
+      {
+       "level": 10,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 11,
+       "value": 10.5,
+       "text": "+10.5"
+      },
+      {
+       "level": 12,
+       "value": 11,
+       "text": "+11"
+      },
+      {
+       "level": 13,
+       "value": 11.5,
+       "text": "+11.5"
+      },
+      {
+       "level": 14,
+       "value": 12,
+       "text": "+12"
+      },
+      {
+       "level": 15,
+       "value": 12.5,
+       "text": "+12.5"
+      },
+      {
+       "level": 16,
+       "value": 13,
+       "text": "+13"
+      },
+      {
+       "level": 17,
+       "value": 13.5,
+       "text": "+13.5"
+      },
+      {
+       "level": 18,
+       "value": 14,
+       "text": "+14"
+      },
+      {
+       "level": 19,
+       "value": 14.5,
+       "text": "+14.5"
+      },
+      {
+       "level": 20,
+       "value": 15,
+       "text": "+15"
+      }
+     ]
+    },
+    {
+     "stat": "MP Regen",
+     "table": [
+      {
+       "level": 1,
+       "value": 2.75,
+       "text": "+2.75"
+      },
+      {
+       "level": 2,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 3,
+       "value": 3.25,
+       "text": "+3.25"
+      },
+      {
+       "level": 4,
+       "value": 3.5,
+       "text": "+3.5"
+      },
+      {
+       "level": 5,
+       "value": 3.75,
+       "text": "+3.75"
+      },
+      {
+       "level": 6,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 7,
+       "value": 4.25,
+       "text": "+4.25"
+      },
+      {
+       "level": 8,
+       "value": 4.5,
+       "text": "+4.5"
+      },
+      {
+       "level": 9,
+       "value": 4.75,
+       "text": "+4.75"
+      },
+      {
+       "level": 10,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 11,
+       "value": 5.25,
+       "text": "+5.25"
+      },
+      {
+       "level": 12,
+       "value": 5.5,
+       "text": "+5.5"
+      },
+      {
+       "level": 13,
+       "value": 5.75,
+       "text": "+5.75"
+      },
+      {
+       "level": 14,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 15,
+       "value": 6.25,
+       "text": "+6.25"
+      },
+      {
+       "level": 16,
+       "value": 6.5,
+       "text": "+6.5"
+      },
+      {
+       "level": 17,
+       "value": 6.75,
+       "text": "+6.75"
+      },
+      {
+       "level": 18,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 19,
+       "value": 7.25,
+       "text": "+7.25"
+      },
+      {
+       "level": 20,
+       "value": 7.5,
+       "text": "+7.5"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Kitchen Bustle",
     "info": {},
@@ -748,7 +1279,7 @@
    "source": {
     "title": "Chef Piggy",
     "url": "https://roblox-the-portal.fandom.com/wiki/Chef_Piggy",
-    "fetchedAt": "2026-12-02T13:39:26.205Z"
+    "fetchedAt": "2026-12-08T11:45:43.257Z"
    }
   },
   {
@@ -897,6 +1428,218 @@
      "text": "+10%"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Damage Bonus",
+     "table": [
+      {
+       "level": 1,
+       "value": 3.67,
+       "text": "+3.67%"
+      },
+      {
+       "level": 2,
+       "value": 4,
+       "text": "+4%"
+      },
+      {
+       "level": 3,
+       "value": 4.33,
+       "text": "+4.33%"
+      },
+      {
+       "level": 4,
+       "value": 4.67,
+       "text": "+4.67%"
+      },
+      {
+       "level": 5,
+       "value": 5,
+       "text": "+5%"
+      },
+      {
+       "level": 6,
+       "value": 5.33,
+       "text": "+5.33%"
+      },
+      {
+       "level": 7,
+       "value": 5.67,
+       "text": "+5.67%"
+      },
+      {
+       "level": 8,
+       "value": 6,
+       "text": "+6%"
+      },
+      {
+       "level": 9,
+       "value": 6.33,
+       "text": "+6.33%"
+      },
+      {
+       "level": 10,
+       "value": 6.67,
+       "text": "+6.67%"
+      },
+      {
+       "level": 11,
+       "value": 7,
+       "text": "+7%"
+      },
+      {
+       "level": 12,
+       "value": 7.33,
+       "text": "+7.33%"
+      },
+      {
+       "level": 13,
+       "value": 7.67,
+       "text": "+7.67%"
+      },
+      {
+       "level": 14,
+       "value": 8,
+       "text": "+8%"
+      },
+      {
+       "level": 15,
+       "value": 8.33,
+       "text": "+8.33%"
+      },
+      {
+       "level": 16,
+       "value": 8.67,
+       "text": "+8.67%"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "+9%"
+      },
+      {
+       "level": 18,
+       "value": 9.33,
+       "text": "+9.33%"
+      },
+      {
+       "level": 19,
+       "value": 9.67,
+       "text": "+9.67%"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "+10%"
+      }
+     ]
+    },
+    {
+     "stat": "STR",
+     "table": [
+      {
+       "level": 1,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 2,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 3,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 4,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 5,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 6,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 7,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 8,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 9,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 10,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 11,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 12,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 13,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 14,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 15,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 16,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 18,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 19,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "+10"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Standing Guard",
     "info": {
@@ -1014,7 +1757,7 @@
    "source": {
     "title": "Clawdiator",
     "url": "https://roblox-the-portal.fandom.com/wiki/Clawdiator",
-    "fetchedAt": "2026-12-02T13:39:27.113Z"
+    "fetchedAt": "2026-12-08T11:45:43.730Z"
    }
   },
   {
@@ -1163,6 +1906,218 @@
      "text": "10%"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Block Chance",
+     "table": [
+      {
+       "level": 1,
+       "value": 3.67,
+       "text": "3.67%"
+      },
+      {
+       "level": 2,
+       "value": 4,
+       "text": "4%"
+      },
+      {
+       "level": 3,
+       "value": 4.33,
+       "text": "4.33%"
+      },
+      {
+       "level": 4,
+       "value": 4.67,
+       "text": "4.67%"
+      },
+      {
+       "level": 5,
+       "value": 5,
+       "text": "5%"
+      },
+      {
+       "level": 6,
+       "value": 5.33,
+       "text": "5.33%"
+      },
+      {
+       "level": 7,
+       "value": 5.67,
+       "text": "5.67%"
+      },
+      {
+       "level": 8,
+       "value": 6,
+       "text": "6%"
+      },
+      {
+       "level": 9,
+       "value": 6.33,
+       "text": "6.33%"
+      },
+      {
+       "level": 10,
+       "value": 6.67,
+       "text": "6.67%"
+      },
+      {
+       "level": 11,
+       "value": 7,
+       "text": "7%"
+      },
+      {
+       "level": 12,
+       "value": 7.33,
+       "text": "7.33%"
+      },
+      {
+       "level": 13,
+       "value": 7.67,
+       "text": "7.67%"
+      },
+      {
+       "level": 14,
+       "value": 8,
+       "text": "8%"
+      },
+      {
+       "level": 15,
+       "value": 8.33,
+       "text": "8.33%"
+      },
+      {
+       "level": 16,
+       "value": 8.67,
+       "text": "8.67%"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "9%"
+      },
+      {
+       "level": 18,
+       "value": 9.33,
+       "text": "9.33%"
+      },
+      {
+       "level": 19,
+       "value": 9.67,
+       "text": "9.67%"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "10%"
+      }
+     ]
+    },
+    {
+     "stat": "VIT",
+     "table": [
+      {
+       "level": 1,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 2,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 3,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 4,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 5,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 6,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 7,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 8,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 9,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 10,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 11,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 12,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 13,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 14,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 15,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 16,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 18,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 19,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "+10"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Sanctified Bloom",
     "info": {
@@ -1301,7 +2256,7 @@
    "source": {
     "title": "Clawsader",
     "url": "https://roblox-the-portal.fandom.com/wiki/Clawsader",
-    "fetchedAt": "2026-12-02T13:39:27.534Z"
+    "fetchedAt": "2026-12-08T11:45:44.328Z"
    }
   },
   {
@@ -1450,6 +2405,113 @@
      "text": "+0.3"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Attack Speed",
+     "table": [
+      {
+       "level": 1,
+       "value": 0.11,
+       "text": "+0.11"
+      },
+      {
+       "level": 2,
+       "value": 0.12,
+       "text": "+0.12"
+      },
+      {
+       "level": 3,
+       "value": 0.13,
+       "text": "+0.13"
+      },
+      {
+       "level": 4,
+       "value": 0.14,
+       "text": "+0.14"
+      },
+      {
+       "level": 5,
+       "value": 0.15,
+       "text": "+0.15"
+      },
+      {
+       "level": 6,
+       "value": 0.16,
+       "text": "+0.16"
+      },
+      {
+       "level": 7,
+       "value": 0.17,
+       "text": "+0.17"
+      },
+      {
+       "level": 8,
+       "value": 0.18,
+       "text": "+0.18"
+      },
+      {
+       "level": 9,
+       "value": 0.19,
+       "text": "+0.19"
+      },
+      {
+       "level": 10,
+       "value": 0.2,
+       "text": "+0.2"
+      },
+      {
+       "level": 11,
+       "value": 0.21,
+       "text": "+0.21"
+      },
+      {
+       "level": 12,
+       "value": 0.22,
+       "text": "+0.22"
+      },
+      {
+       "level": 13,
+       "value": 0.23,
+       "text": "+0.23"
+      },
+      {
+       "level": 14,
+       "value": 0.24,
+       "text": "+0.24"
+      },
+      {
+       "level": 15,
+       "value": 0.25,
+       "text": "+0.25"
+      },
+      {
+       "level": 16,
+       "value": 0.26,
+       "text": "+0.26"
+      },
+      {
+       "level": 17,
+       "value": 0.27,
+       "text": "+0.27"
+      },
+      {
+       "level": 18,
+       "value": 0.28,
+       "text": "+0.28"
+      },
+      {
+       "level": 19,
+       "value": 0.29,
+       "text": "+0.29"
+      },
+      {
+       "level": 20,
+       "value": 0.3,
+       "text": "+0.3"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Ground Tantrum",
     "info": {
@@ -1572,7 +2634,7 @@
    "source": {
     "title": "Drama Queen",
     "url": "https://roblox-the-portal.fandom.com/wiki/Drama_Queen",
-    "fetchedAt": "2026-12-02T13:39:28.128Z"
+    "fetchedAt": "2026-12-08T11:45:45.016Z"
    }
   },
   {
@@ -1721,6 +2783,218 @@
      "text": "+9.99%"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Damage Bonus",
+     "table": [
+      {
+       "level": 1,
+       "value": 3.66,
+       "text": "+3.66%"
+      },
+      {
+       "level": 2,
+       "value": 4,
+       "text": "+4%"
+      },
+      {
+       "level": 3,
+       "value": 4.33,
+       "text": "+4.33%"
+      },
+      {
+       "level": 4,
+       "value": 4.66,
+       "text": "+4.66%"
+      },
+      {
+       "level": 5,
+       "value": 5,
+       "text": "+5%"
+      },
+      {
+       "level": 6,
+       "value": 5.33,
+       "text": "+5.33%"
+      },
+      {
+       "level": 7,
+       "value": 5.66,
+       "text": "+5.66%"
+      },
+      {
+       "level": 8,
+       "value": 5.99,
+       "text": "+5.99%"
+      },
+      {
+       "level": 9,
+       "value": 6.33,
+       "text": "+6.33%"
+      },
+      {
+       "level": 10,
+       "value": 6.66,
+       "text": "+6.66%"
+      },
+      {
+       "level": 11,
+       "value": 6.99,
+       "text": "+6.99%"
+      },
+      {
+       "level": 12,
+       "value": 7.33,
+       "text": "+7.33%"
+      },
+      {
+       "level": 13,
+       "value": 7.66,
+       "text": "+7.66%"
+      },
+      {
+       "level": 14,
+       "value": 7.99,
+       "text": "+7.99%"
+      },
+      {
+       "level": 15,
+       "value": 8.32,
+       "text": "+8.32%"
+      },
+      {
+       "level": 16,
+       "value": 8.66,
+       "text": "+8.66%"
+      },
+      {
+       "level": 17,
+       "value": 8.99,
+       "text": "+8.99%"
+      },
+      {
+       "level": 18,
+       "value": 9.32,
+       "text": "+9.32%"
+      },
+      {
+       "level": 19,
+       "value": 9.66,
+       "text": "+9.66%"
+      },
+      {
+       "level": 20,
+       "value": 9.99,
+       "text": "+9.99%"
+      }
+     ]
+    },
+    {
+     "stat": "Cast Speed",
+     "table": [
+      {
+       "level": 1,
+       "value": 0.11,
+       "text": "+0.11"
+      },
+      {
+       "level": 2,
+       "value": 0.12,
+       "text": "+0.12"
+      },
+      {
+       "level": 3,
+       "value": 0.13,
+       "text": "+0.13"
+      },
+      {
+       "level": 4,
+       "value": 0.14,
+       "text": "+0.14"
+      },
+      {
+       "level": 5,
+       "value": 0.15,
+       "text": "+0.15"
+      },
+      {
+       "level": 6,
+       "value": 0.16,
+       "text": "+0.16"
+      },
+      {
+       "level": 7,
+       "value": 0.17,
+       "text": "+0.17"
+      },
+      {
+       "level": 8,
+       "value": 0.18,
+       "text": "+0.18"
+      },
+      {
+       "level": 9,
+       "value": 0.19,
+       "text": "+0.19"
+      },
+      {
+       "level": 10,
+       "value": 0.2,
+       "text": "+0.2"
+      },
+      {
+       "level": 11,
+       "value": 0.21,
+       "text": "+0.21"
+      },
+      {
+       "level": 12,
+       "value": 0.22,
+       "text": "+0.22"
+      },
+      {
+       "level": 13,
+       "value": 0.23,
+       "text": "+0.23"
+      },
+      {
+       "level": 14,
+       "value": 0.24,
+       "text": "+0.24"
+      },
+      {
+       "level": 15,
+       "value": 0.25,
+       "text": "+0.25"
+      },
+      {
+       "level": 16,
+       "value": 0.26,
+       "text": "+0.26"
+      },
+      {
+       "level": 17,
+       "value": 0.27,
+       "text": "+0.27"
+      },
+      {
+       "level": 18,
+       "value": 0.28,
+       "text": "+0.28"
+      },
+      {
+       "level": 19,
+       "value": 0.29,
+       "text": "+0.29"
+      },
+      {
+       "level": 20,
+       "value": 0.3,
+       "text": "+0.3"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "War Stories",
     "info": {},
@@ -1860,7 +3134,7 @@
    "source": {
     "title": "Grandpa Ram",
     "url": "https://roblox-the-portal.fandom.com/wiki/Grandpa_Ram",
-    "fetchedAt": "2026-12-02T13:39:28.772Z"
+    "fetchedAt": "2026-12-08T11:45:45.508Z"
    }
   },
   {
@@ -2009,6 +3283,218 @@
      "text": "+30"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Physical Defense",
+     "table": [
+      {
+       "level": 1,
+       "value": 11,
+       "text": "+11"
+      },
+      {
+       "level": 2,
+       "value": 12,
+       "text": "+12"
+      },
+      {
+       "level": 3,
+       "value": 13,
+       "text": "+13"
+      },
+      {
+       "level": 4,
+       "value": 14,
+       "text": "+14"
+      },
+      {
+       "level": 5,
+       "value": 15,
+       "text": "+15"
+      },
+      {
+       "level": 6,
+       "value": 16,
+       "text": "+16"
+      },
+      {
+       "level": 7,
+       "value": 17,
+       "text": "+17"
+      },
+      {
+       "level": 8,
+       "value": 18,
+       "text": "+18"
+      },
+      {
+       "level": 9,
+       "value": 19,
+       "text": "+19"
+      },
+      {
+       "level": 10,
+       "value": 20,
+       "text": "+20"
+      },
+      {
+       "level": 11,
+       "value": 21,
+       "text": "+21"
+      },
+      {
+       "level": 12,
+       "value": 22,
+       "text": "+22"
+      },
+      {
+       "level": 13,
+       "value": 23,
+       "text": "+23"
+      },
+      {
+       "level": 14,
+       "value": 24,
+       "text": "+24"
+      },
+      {
+       "level": 15,
+       "value": 25,
+       "text": "+25"
+      },
+      {
+       "level": 16,
+       "value": 26,
+       "text": "+26"
+      },
+      {
+       "level": 17,
+       "value": 27,
+       "text": "+27"
+      },
+      {
+       "level": 18,
+       "value": 28,
+       "text": "+28"
+      },
+      {
+       "level": 19,
+       "value": 29,
+       "text": "+29"
+      },
+      {
+       "level": 20,
+       "value": 30,
+       "text": "+30"
+      }
+     ]
+    },
+    {
+     "stat": "Magic Defense",
+     "table": [
+      {
+       "level": 1,
+       "value": 5.5,
+       "text": "+5.5"
+      },
+      {
+       "level": 2,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 3,
+       "value": 6.5,
+       "text": "+6.5"
+      },
+      {
+       "level": 4,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 5,
+       "value": 7.5,
+       "text": "+7.5"
+      },
+      {
+       "level": 6,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 7,
+       "value": 8.5,
+       "text": "+8.5"
+      },
+      {
+       "level": 8,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 9,
+       "value": 9.5,
+       "text": "+9.5"
+      },
+      {
+       "level": 10,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 11,
+       "value": 10.5,
+       "text": "+10.5"
+      },
+      {
+       "level": 12,
+       "value": 11,
+       "text": "+11"
+      },
+      {
+       "level": 13,
+       "value": 11.5,
+       "text": "+11.5"
+      },
+      {
+       "level": 14,
+       "value": 12,
+       "text": "+12"
+      },
+      {
+       "level": 15,
+       "value": 12.5,
+       "text": "+12.5"
+      },
+      {
+       "level": 16,
+       "value": 13,
+       "text": "+13"
+      },
+      {
+       "level": 17,
+       "value": 13.5,
+       "text": "+13.5"
+      },
+      {
+       "level": 18,
+       "value": 14,
+       "text": "+14"
+      },
+      {
+       "level": 19,
+       "value": 14.5,
+       "text": "+14.5"
+      },
+      {
+       "level": 20,
+       "value": 15,
+       "text": "+15"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Growth Slam",
     "info": {
@@ -2130,7 +3616,7 @@
    "source": {
     "title": "Luchador Bull",
     "url": "https://roblox-the-portal.fandom.com/wiki/Luchador_Bull",
-    "fetchedAt": "2026-12-02T13:39:29.400Z"
+    "fetchedAt": "2026-12-08T11:45:46.242Z"
    }
   },
   {
@@ -2279,6 +3765,218 @@
      "text": "+10%"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Damage Bonus",
+     "table": [
+      {
+       "level": 1,
+       "value": 3.67,
+       "text": "+3.67%"
+      },
+      {
+       "level": 2,
+       "value": 4,
+       "text": "+4%"
+      },
+      {
+       "level": 3,
+       "value": 4.33,
+       "text": "+4.33%"
+      },
+      {
+       "level": 4,
+       "value": 4.67,
+       "text": "+4.67%"
+      },
+      {
+       "level": 5,
+       "value": 5,
+       "text": "+5%"
+      },
+      {
+       "level": 6,
+       "value": 5.33,
+       "text": "+5.33%"
+      },
+      {
+       "level": 7,
+       "value": 5.67,
+       "text": "+5.67%"
+      },
+      {
+       "level": 8,
+       "value": 6,
+       "text": "+6%"
+      },
+      {
+       "level": 9,
+       "value": 6.33,
+       "text": "+6.33%"
+      },
+      {
+       "level": 10,
+       "value": 6.67,
+       "text": "+6.67%"
+      },
+      {
+       "level": 11,
+       "value": 7,
+       "text": "+7%"
+      },
+      {
+       "level": 12,
+       "value": 7.33,
+       "text": "+7.33%"
+      },
+      {
+       "level": 13,
+       "value": 7.67,
+       "text": "+7.67%"
+      },
+      {
+       "level": 14,
+       "value": 8,
+       "text": "+8%"
+      },
+      {
+       "level": 15,
+       "value": 8.33,
+       "text": "+8.33%"
+      },
+      {
+       "level": 16,
+       "value": 8.67,
+       "text": "+8.67%"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "+9%"
+      },
+      {
+       "level": 18,
+       "value": 9.33,
+       "text": "+9.33%"
+      },
+      {
+       "level": 19,
+       "value": 9.67,
+       "text": "+9.67%"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "+10%"
+      }
+     ]
+    },
+    {
+     "stat": "INT",
+     "table": [
+      {
+       "level": 1,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 2,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 3,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 4,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 5,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 6,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 7,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 8,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 9,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 10,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 11,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 12,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 13,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 14,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 15,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 16,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 18,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 19,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "+10"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Rot Wallow",
     "info": {
@@ -2417,7 +4115,7 @@
    "source": {
     "title": "Meowchemist",
     "url": "https://roblox-the-portal.fandom.com/wiki/Meowchemist",
-    "fetchedAt": "2026-12-02T13:39:29.935Z"
+    "fetchedAt": "2026-12-08T11:45:46.835Z"
    }
   },
   {
@@ -2566,6 +4264,218 @@
      "text": "+0.35"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Cast Speed",
+     "table": [
+      {
+       "level": 1,
+       "value": 0.13,
+       "text": "+0.13"
+      },
+      {
+       "level": 2,
+       "value": 0.14,
+       "text": "+0.14"
+      },
+      {
+       "level": 3,
+       "value": 0.15,
+       "text": "+0.15"
+      },
+      {
+       "level": 4,
+       "value": 0.16,
+       "text": "+0.16"
+      },
+      {
+       "level": 5,
+       "value": 0.18,
+       "text": "+0.18"
+      },
+      {
+       "level": 6,
+       "value": 0.19,
+       "text": "+0.19"
+      },
+      {
+       "level": 7,
+       "value": 0.2,
+       "text": "+0.2"
+      },
+      {
+       "level": 8,
+       "value": 0.21,
+       "text": "+0.21"
+      },
+      {
+       "level": 9,
+       "value": 0.22,
+       "text": "+0.22"
+      },
+      {
+       "level": 10,
+       "value": 0.23,
+       "text": "+0.23"
+      },
+      {
+       "level": 11,
+       "value": 0.25,
+       "text": "+0.25"
+      },
+      {
+       "level": 12,
+       "value": 0.26,
+       "text": "+0.26"
+      },
+      {
+       "level": 13,
+       "value": 0.27,
+       "text": "+0.27"
+      },
+      {
+       "level": 14,
+       "value": 0.28,
+       "text": "+0.28"
+      },
+      {
+       "level": 15,
+       "value": 0.29,
+       "text": "+0.29"
+      },
+      {
+       "level": 16,
+       "value": 0.3,
+       "text": "+0.3"
+      },
+      {
+       "level": 17,
+       "value": 0.32,
+       "text": "+0.32"
+      },
+      {
+       "level": 18,
+       "value": 0.33,
+       "text": "+0.33"
+      },
+      {
+       "level": 19,
+       "value": 0.34,
+       "text": "+0.34"
+      },
+      {
+       "level": 20,
+       "value": 0.35,
+       "text": "+0.35"
+      }
+     ]
+    },
+    {
+     "stat": "INT",
+     "table": [
+      {
+       "level": 1,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 2,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 3,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 4,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 5,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 6,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 7,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 8,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 9,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 10,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 11,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 12,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 13,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 14,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 15,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 16,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 18,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 19,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "+10"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Borrowed Hours",
     "info": {},
@@ -2681,7 +4591,7 @@
    "source": {
     "title": "Meowgician",
     "url": "https://roblox-the-portal.fandom.com/wiki/Meowgician",
-    "fetchedAt": "2026-12-02T13:39:30.560Z"
+    "fetchedAt": "2026-12-08T11:45:47.427Z"
    }
   },
   {
@@ -2830,6 +4740,218 @@
      "text": "20"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Ignore DEF",
+     "table": [
+      {
+       "level": 1,
+       "value": 7.33,
+       "text": "7.33"
+      },
+      {
+       "level": 2,
+       "value": 8,
+       "text": "8"
+      },
+      {
+       "level": 3,
+       "value": 8.67,
+       "text": "8.67"
+      },
+      {
+       "level": 4,
+       "value": 9.33,
+       "text": "9.33"
+      },
+      {
+       "level": 5,
+       "value": 10,
+       "text": "10"
+      },
+      {
+       "level": 6,
+       "value": 10.67,
+       "text": "10.67"
+      },
+      {
+       "level": 7,
+       "value": 11.33,
+       "text": "11.33"
+      },
+      {
+       "level": 8,
+       "value": 12,
+       "text": "12"
+      },
+      {
+       "level": 9,
+       "value": 12.67,
+       "text": "12.67"
+      },
+      {
+       "level": 10,
+       "value": 13.33,
+       "text": "13.33"
+      },
+      {
+       "level": 11,
+       "value": 14,
+       "text": "14"
+      },
+      {
+       "level": 12,
+       "value": 14.67,
+       "text": "14.67"
+      },
+      {
+       "level": 13,
+       "value": 15.33,
+       "text": "15.33"
+      },
+      {
+       "level": 14,
+       "value": 16,
+       "text": "16"
+      },
+      {
+       "level": 15,
+       "value": 16.67,
+       "text": "16.67"
+      },
+      {
+       "level": 16,
+       "value": 17.33,
+       "text": "17.33"
+      },
+      {
+       "level": 17,
+       "value": 18,
+       "text": "18"
+      },
+      {
+       "level": 18,
+       "value": 18.67,
+       "text": "18.67"
+      },
+      {
+       "level": 19,
+       "value": 19.33,
+       "text": "19.33"
+      },
+      {
+       "level": 20,
+       "value": 20,
+       "text": "20"
+      }
+     ]
+    },
+    {
+     "stat": "DEX",
+     "table": [
+      {
+       "level": 1,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 2,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 3,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 4,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 5,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 6,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 7,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 8,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 9,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 10,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 11,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 12,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 13,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 14,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 15,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 16,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 18,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 19,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "+10"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Hollow Court",
     "info": {},
@@ -2925,7 +5047,7 @@
    "source": {
     "title": "Meownarch",
     "url": "https://roblox-the-portal.fandom.com/wiki/Meownarch",
-    "fetchedAt": "2026-12-02T13:39:31.274Z"
+    "fetchedAt": "2026-12-08T11:45:48.015Z"
    }
   },
   {
@@ -3074,6 +5196,113 @@
      "text": "+0.4"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Cast Speed",
+     "table": [
+      {
+       "level": 1,
+       "value": 0.15,
+       "text": "+0.15"
+      },
+      {
+       "level": 2,
+       "value": 0.16,
+       "text": "+0.16"
+      },
+      {
+       "level": 3,
+       "value": 0.17,
+       "text": "+0.17"
+      },
+      {
+       "level": 4,
+       "value": 0.19,
+       "text": "+0.19"
+      },
+      {
+       "level": 5,
+       "value": 0.2,
+       "text": "+0.2"
+      },
+      {
+       "level": 6,
+       "value": 0.21,
+       "text": "+0.21"
+      },
+      {
+       "level": 7,
+       "value": 0.23,
+       "text": "+0.23"
+      },
+      {
+       "level": 8,
+       "value": 0.24,
+       "text": "+0.24"
+      },
+      {
+       "level": 9,
+       "value": 0.25,
+       "text": "+0.25"
+      },
+      {
+       "level": 10,
+       "value": 0.27,
+       "text": "+0.27"
+      },
+      {
+       "level": 11,
+       "value": 0.28,
+       "text": "+0.28"
+      },
+      {
+       "level": 12,
+       "value": 0.29,
+       "text": "+0.29"
+      },
+      {
+       "level": 13,
+       "value": 0.31,
+       "text": "+0.31"
+      },
+      {
+       "level": 14,
+       "value": 0.32,
+       "text": "+0.32"
+      },
+      {
+       "level": 15,
+       "value": 0.33,
+       "text": "+0.33"
+      },
+      {
+       "level": 16,
+       "value": 0.35,
+       "text": "+0.35"
+      },
+      {
+       "level": 17,
+       "value": 0.36,
+       "text": "+0.36"
+      },
+      {
+       "level": 18,
+       "value": 0.37,
+       "text": "+0.37"
+      },
+      {
+       "level": 19,
+       "value": 0.39,
+       "text": "+0.39"
+      },
+      {
+       "level": 20,
+       "value": 0.4,
+       "text": "+0.4"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Elemental Moo",
     "info": {
@@ -3196,7 +5425,7 @@
    "source": {
     "title": "Mystic Cow",
     "url": "https://roblox-the-portal.fandom.com/wiki/Mystic_Cow",
-    "fetchedAt": "2026-12-02T13:39:31.843Z"
+    "fetchedAt": "2026-12-08T11:45:48.704Z"
    }
   },
   {
@@ -3345,6 +5574,113 @@
      "text": "+15%"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Damage Bonus",
+     "table": [
+      {
+       "level": 1,
+       "value": 5.5,
+       "text": "+5.5%"
+      },
+      {
+       "level": 2,
+       "value": 6,
+       "text": "+6%"
+      },
+      {
+       "level": 3,
+       "value": 6.5,
+       "text": "+6.5%"
+      },
+      {
+       "level": 4,
+       "value": 7,
+       "text": "+7%"
+      },
+      {
+       "level": 5,
+       "value": 7.5,
+       "text": "+7.5%"
+      },
+      {
+       "level": 6,
+       "value": 8,
+       "text": "+8%"
+      },
+      {
+       "level": 7,
+       "value": 8.5,
+       "text": "+8.5%"
+      },
+      {
+       "level": 8,
+       "value": 9,
+       "text": "+9%"
+      },
+      {
+       "level": 9,
+       "value": 9.5,
+       "text": "+9.5%"
+      },
+      {
+       "level": 10,
+       "value": 10,
+       "text": "+10%"
+      },
+      {
+       "level": 11,
+       "value": 10.5,
+       "text": "+10.5%"
+      },
+      {
+       "level": 12,
+       "value": 11,
+       "text": "+11%"
+      },
+      {
+       "level": 13,
+       "value": 11.5,
+       "text": "+11.5%"
+      },
+      {
+       "level": 14,
+       "value": 12,
+       "text": "+12%"
+      },
+      {
+       "level": 15,
+       "value": 12.5,
+       "text": "+12.5%"
+      },
+      {
+       "level": 16,
+       "value": 13,
+       "text": "+13%"
+      },
+      {
+       "level": 17,
+       "value": 13.5,
+       "text": "+13.5%"
+      },
+      {
+       "level": 18,
+       "value": 14,
+       "text": "+14%"
+      },
+      {
+       "level": 19,
+       "value": 14.5,
+       "text": "+14.5%"
+      },
+      {
+       "level": 20,
+       "value": 15,
+       "text": "+15%"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Anthem Bloom",
     "info": {},
@@ -3444,7 +5780,7 @@
    "source": {
     "title": "Punk Lamb",
     "url": "https://roblox-the-portal.fandom.com/wiki/Punk_Lamb",
-    "fetchedAt": "2026-12-02T13:39:32.435Z"
+    "fetchedAt": "2026-12-08T11:45:49.388Z"
    }
   },
   {
@@ -3593,6 +5929,113 @@
      "text": "+35.01"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Physical Damage",
+     "table": [
+      {
+       "level": 1,
+       "value": 12.84,
+       "text": "+12.84"
+      },
+      {
+       "level": 2,
+       "value": 14,
+       "text": "+14"
+      },
+      {
+       "level": 3,
+       "value": 15.17,
+       "text": "+15.17"
+      },
+      {
+       "level": 4,
+       "value": 16.34,
+       "text": "+16.34"
+      },
+      {
+       "level": 5,
+       "value": 17.51,
+       "text": "+17.51"
+      },
+      {
+       "level": 6,
+       "value": 18.67,
+       "text": "+18.67"
+      },
+      {
+       "level": 7,
+       "value": 19.84,
+       "text": "+19.84"
+      },
+      {
+       "level": 8,
+       "value": 21.01,
+       "text": "+21.01"
+      },
+      {
+       "level": 9,
+       "value": 22.17,
+       "text": "+22.17"
+      },
+      {
+       "level": 10,
+       "value": 23.34,
+       "text": "+23.34"
+      },
+      {
+       "level": 11,
+       "value": 24.51,
+       "text": "+24.51"
+      },
+      {
+       "level": 12,
+       "value": 25.67,
+       "text": "+25.67"
+      },
+      {
+       "level": 13,
+       "value": 26.84,
+       "text": "+26.84"
+      },
+      {
+       "level": 14,
+       "value": 28.01,
+       "text": "+28.01"
+      },
+      {
+       "level": 15,
+       "value": 29.18,
+       "text": "+29.18"
+      },
+      {
+       "level": 16,
+       "value": 30.34,
+       "text": "+30.34"
+      },
+      {
+       "level": 17,
+       "value": 31.51,
+       "text": "+31.51"
+      },
+      {
+       "level": 18,
+       "value": 32.68,
+       "text": "+32.68"
+      },
+      {
+       "level": 19,
+       "value": 33.84,
+       "text": "+33.84"
+      },
+      {
+       "level": 20,
+       "value": 35.01,
+       "text": "+35.01"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Coop Rally",
     "info": {},
@@ -3692,7 +6135,7 @@
    "source": {
     "title": "Punk Rooster",
     "url": "https://roblox-the-portal.fandom.com/wiki/Punk_Rooster",
-    "fetchedAt": "2026-12-02T13:39:33.072Z"
+    "fetchedAt": "2026-12-08T11:45:49.859Z"
    }
   },
   {
@@ -3841,6 +6284,218 @@
      "text": "+20"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "CC Reduction",
+     "table": [
+      {
+       "level": 1,
+       "value": 7.33,
+       "text": "+7.33"
+      },
+      {
+       "level": 2,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 3,
+       "value": 8.67,
+       "text": "+8.67"
+      },
+      {
+       "level": 4,
+       "value": 9.33,
+       "text": "+9.33"
+      },
+      {
+       "level": 5,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 6,
+       "value": 10.67,
+       "text": "+10.67"
+      },
+      {
+       "level": 7,
+       "value": 11.33,
+       "text": "+11.33"
+      },
+      {
+       "level": 8,
+       "value": 12,
+       "text": "+12"
+      },
+      {
+       "level": 9,
+       "value": 12.67,
+       "text": "+12.67"
+      },
+      {
+       "level": 10,
+       "value": 13.33,
+       "text": "+13.33"
+      },
+      {
+       "level": 11,
+       "value": 14,
+       "text": "+14"
+      },
+      {
+       "level": 12,
+       "value": 14.67,
+       "text": "+14.67"
+      },
+      {
+       "level": 13,
+       "value": 15.33,
+       "text": "+15.33"
+      },
+      {
+       "level": 14,
+       "value": 16,
+       "text": "+16"
+      },
+      {
+       "level": 15,
+       "value": 16.67,
+       "text": "+16.67"
+      },
+      {
+       "level": 16,
+       "value": 17.33,
+       "text": "+17.33"
+      },
+      {
+       "level": 17,
+       "value": 18,
+       "text": "+18"
+      },
+      {
+       "level": 18,
+       "value": 18.67,
+       "text": "+18.67"
+      },
+      {
+       "level": 19,
+       "value": 19.33,
+       "text": "+19.33"
+      },
+      {
+       "level": 20,
+       "value": 20,
+       "text": "+20"
+      }
+     ]
+    },
+    {
+     "stat": "CC Resist",
+     "table": [
+      {
+       "level": 1,
+       "value": 3.67,
+       "text": "+3.67"
+      },
+      {
+       "level": 2,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 3,
+       "value": 4.33,
+       "text": "+4.33"
+      },
+      {
+       "level": 4,
+       "value": 4.67,
+       "text": "+4.67"
+      },
+      {
+       "level": 5,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 6,
+       "value": 5.33,
+       "text": "+5.33"
+      },
+      {
+       "level": 7,
+       "value": 5.67,
+       "text": "+5.67"
+      },
+      {
+       "level": 8,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 9,
+       "value": 6.33,
+       "text": "+6.33"
+      },
+      {
+       "level": 10,
+       "value": 6.67,
+       "text": "+6.67"
+      },
+      {
+       "level": 11,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 12,
+       "value": 7.33,
+       "text": "+7.33"
+      },
+      {
+       "level": 13,
+       "value": 7.67,
+       "text": "+7.67"
+      },
+      {
+       "level": 14,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 15,
+       "value": 8.33,
+       "text": "+8.33"
+      },
+      {
+       "level": 16,
+       "value": 8.67,
+       "text": "+8.67"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 18,
+       "value": 9.33,
+       "text": "+9.33"
+      },
+      {
+       "level": 19,
+       "value": 9.67,
+       "text": "+9.67"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "+10"
+      }
+     ]
+    }
+   ],
    "farmSkill": null,
    "sources": [
     {
@@ -3855,7 +6510,7 @@
    "source": {
     "title": "Shepherd Pig",
     "url": "https://roblox-the-portal.fandom.com/wiki/Shepherd_Pig",
-    "fetchedAt": "2026-12-02T13:39:33.614Z"
+    "fetchedAt": "2026-12-08T11:45:50.507Z"
    }
   },
   {
@@ -4004,6 +6659,113 @@
      "text": "+10"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "WIS",
+     "table": [
+      {
+       "level": 1,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 2,
+       "value": 1,
+       "text": "+1"
+      },
+      {
+       "level": 3,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 4,
+       "value": 2,
+       "text": "+2"
+      },
+      {
+       "level": 5,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 6,
+       "value": 3,
+       "text": "+3"
+      },
+      {
+       "level": 7,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 8,
+       "value": 4,
+       "text": "+4"
+      },
+      {
+       "level": 9,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 10,
+       "value": 5,
+       "text": "+5"
+      },
+      {
+       "level": 11,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 12,
+       "value": 6,
+       "text": "+6"
+      },
+      {
+       "level": 13,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 14,
+       "value": 7,
+       "text": "+7"
+      },
+      {
+       "level": 15,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 16,
+       "value": 8,
+       "text": "+8"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 18,
+       "value": 9,
+       "text": "+9"
+      },
+      {
+       "level": 19,
+       "value": 10,
+       "text": "+10"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "+10"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Truffle Nose",
     "info": {},
@@ -4103,7 +6865,7 @@
    "source": {
     "title": "Sleuth Hog",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sleuth_Hog",
-    "fetchedAt": "2026-12-02T13:39:34.343Z"
+    "fetchedAt": "2026-12-08T11:45:51.075Z"
    }
   },
   {
@@ -4252,6 +7014,113 @@
      "text": "10%"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "PvE Resist",
+     "table": [
+      {
+       "level": 1,
+       "value": 3.67,
+       "text": "3.67%"
+      },
+      {
+       "level": 2,
+       "value": 4,
+       "text": "4%"
+      },
+      {
+       "level": 3,
+       "value": 4.33,
+       "text": "4.33%"
+      },
+      {
+       "level": 4,
+       "value": 4.67,
+       "text": "4.67%"
+      },
+      {
+       "level": 5,
+       "value": 5,
+       "text": "5%"
+      },
+      {
+       "level": 6,
+       "value": 5.33,
+       "text": "5.33%"
+      },
+      {
+       "level": 7,
+       "value": 5.67,
+       "text": "5.67%"
+      },
+      {
+       "level": 8,
+       "value": 6,
+       "text": "6%"
+      },
+      {
+       "level": 9,
+       "value": 6.33,
+       "text": "6.33%"
+      },
+      {
+       "level": 10,
+       "value": 6.67,
+       "text": "6.67%"
+      },
+      {
+       "level": 11,
+       "value": 7,
+       "text": "7%"
+      },
+      {
+       "level": 12,
+       "value": 7.33,
+       "text": "7.33%"
+      },
+      {
+       "level": 13,
+       "value": 7.67,
+       "text": "7.67%"
+      },
+      {
+       "level": 14,
+       "value": 8,
+       "text": "8%"
+      },
+      {
+       "level": 15,
+       "value": 8.33,
+       "text": "8.33%"
+      },
+      {
+       "level": 16,
+       "value": 8.67,
+       "text": "8.67%"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "9%"
+      },
+      {
+       "level": 18,
+       "value": 9.33,
+       "text": "9.33%"
+      },
+      {
+       "level": 19,
+       "value": 9.67,
+       "text": "9.67%"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "10%"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Midnight Sack",
     "info": {
@@ -4370,7 +7239,7 @@
    "source": {
     "title": "Snowclaus",
     "url": "https://roblox-the-portal.fandom.com/wiki/Snowclaus",
-    "fetchedAt": "2026-12-02T13:39:34.892Z"
+    "fetchedAt": "2026-12-08T11:45:51.754Z"
    }
   },
   {
@@ -4519,6 +7388,113 @@
      "text": "20%"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Pierce",
+     "table": [
+      {
+       "level": 1,
+       "value": 7.33,
+       "text": "7.33%"
+      },
+      {
+       "level": 2,
+       "value": 8,
+       "text": "8%"
+      },
+      {
+       "level": 3,
+       "value": 8.67,
+       "text": "8.67%"
+      },
+      {
+       "level": 4,
+       "value": 9.33,
+       "text": "9.33%"
+      },
+      {
+       "level": 5,
+       "value": 10,
+       "text": "10%"
+      },
+      {
+       "level": 6,
+       "value": 10.67,
+       "text": "10.67%"
+      },
+      {
+       "level": 7,
+       "value": 11.33,
+       "text": "11.33%"
+      },
+      {
+       "level": 8,
+       "value": 12,
+       "text": "12%"
+      },
+      {
+       "level": 9,
+       "value": 12.67,
+       "text": "12.67%"
+      },
+      {
+       "level": 10,
+       "value": 13.33,
+       "text": "13.33%"
+      },
+      {
+       "level": 11,
+       "value": 14,
+       "text": "14%"
+      },
+      {
+       "level": 12,
+       "value": 14.67,
+       "text": "14.67%"
+      },
+      {
+       "level": 13,
+       "value": 15.33,
+       "text": "15.33%"
+      },
+      {
+       "level": 14,
+       "value": 16,
+       "text": "16%"
+      },
+      {
+       "level": 15,
+       "value": 16.67,
+       "text": "16.67%"
+      },
+      {
+       "level": 16,
+       "value": 17.33,
+       "text": "17.33%"
+      },
+      {
+       "level": 17,
+       "value": 18,
+       "text": "18%"
+      },
+      {
+       "level": 18,
+       "value": 18.67,
+       "text": "18.67%"
+      },
+      {
+       "level": 19,
+       "value": 19.33,
+       "text": "19.33%"
+      },
+      {
+       "level": 20,
+       "value": 20,
+       "text": "20%"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Nutcracker March",
     "info": {
@@ -4616,7 +7592,7 @@
    "source": {
     "title": "Snowcracker",
     "url": "https://roblox-the-portal.fandom.com/wiki/Snowcracker",
-    "fetchedAt": "2026-12-02T13:39:35.460Z"
+    "fetchedAt": "2026-12-08T11:45:52.385Z"
    }
   },
   {
@@ -4765,6 +7741,113 @@
      "text": "10%"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "PvP Resist",
+     "table": [
+      {
+       "level": 1,
+       "value": 3.67,
+       "text": "3.67%"
+      },
+      {
+       "level": 2,
+       "value": 4,
+       "text": "4%"
+      },
+      {
+       "level": 3,
+       "value": 4.33,
+       "text": "4.33%"
+      },
+      {
+       "level": 4,
+       "value": 4.67,
+       "text": "4.67%"
+      },
+      {
+       "level": 5,
+       "value": 5,
+       "text": "5%"
+      },
+      {
+       "level": 6,
+       "value": 5.33,
+       "text": "5.33%"
+      },
+      {
+       "level": 7,
+       "value": 5.67,
+       "text": "5.67%"
+      },
+      {
+       "level": 8,
+       "value": 6,
+       "text": "6%"
+      },
+      {
+       "level": 9,
+       "value": 6.33,
+       "text": "6.33%"
+      },
+      {
+       "level": 10,
+       "value": 6.67,
+       "text": "6.67%"
+      },
+      {
+       "level": 11,
+       "value": 7,
+       "text": "7%"
+      },
+      {
+       "level": 12,
+       "value": 7.33,
+       "text": "7.33%"
+      },
+      {
+       "level": 13,
+       "value": 7.67,
+       "text": "7.67%"
+      },
+      {
+       "level": 14,
+       "value": 8,
+       "text": "8%"
+      },
+      {
+       "level": 15,
+       "value": 8.33,
+       "text": "8.33%"
+      },
+      {
+       "level": 16,
+       "value": 8.67,
+       "text": "8.67%"
+      },
+      {
+       "level": 17,
+       "value": 9,
+       "text": "9%"
+      },
+      {
+       "level": 18,
+       "value": 9.33,
+       "text": "9.33%"
+      },
+      {
+       "level": 19,
+       "value": 9.67,
+       "text": "9.67%"
+      },
+      {
+       "level": 20,
+       "value": 10,
+       "text": "10%"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Jingle Blessing",
     "info": {
@@ -4883,7 +7966,7 @@
    "source": {
     "title": "Snowelf",
     "url": "https://roblox-the-portal.fandom.com/wiki/Snowelf",
-    "fetchedAt": "2026-12-02T13:39:36.033Z"
+    "fetchedAt": "2026-12-08T11:45:52.967Z"
    }
   },
   {
@@ -5032,6 +8115,113 @@
      "text": "+35.01"
     }
    ],
+   "bonuses": [
+    {
+     "stat": "Magic Damage",
+     "table": [
+      {
+       "level": 1,
+       "value": 12.84,
+       "text": "+12.84"
+      },
+      {
+       "level": 2,
+       "value": 14,
+       "text": "+14"
+      },
+      {
+       "level": 3,
+       "value": 15.17,
+       "text": "+15.17"
+      },
+      {
+       "level": 4,
+       "value": 16.34,
+       "text": "+16.34"
+      },
+      {
+       "level": 5,
+       "value": 17.51,
+       "text": "+17.51"
+      },
+      {
+       "level": 6,
+       "value": 18.67,
+       "text": "+18.67"
+      },
+      {
+       "level": 7,
+       "value": 19.84,
+       "text": "+19.84"
+      },
+      {
+       "level": 8,
+       "value": 21.01,
+       "text": "+21.01"
+      },
+      {
+       "level": 9,
+       "value": 22.17,
+       "text": "+22.17"
+      },
+      {
+       "level": 10,
+       "value": 23.34,
+       "text": "+23.34"
+      },
+      {
+       "level": 11,
+       "value": 24.51,
+       "text": "+24.51"
+      },
+      {
+       "level": 12,
+       "value": 25.67,
+       "text": "+25.67"
+      },
+      {
+       "level": 13,
+       "value": 26.84,
+       "text": "+26.84"
+      },
+      {
+       "level": 14,
+       "value": 28.01,
+       "text": "+28.01"
+      },
+      {
+       "level": 15,
+       "value": 29.18,
+       "text": "+29.18"
+      },
+      {
+       "level": 16,
+       "value": 30.34,
+       "text": "+30.34"
+      },
+      {
+       "level": 17,
+       "value": 31.51,
+       "text": "+31.51"
+      },
+      {
+       "level": 18,
+       "value": 32.68,
+       "text": "+32.68"
+      },
+      {
+       "level": 19,
+       "value": 33.84,
+       "text": "+33.84"
+      },
+      {
+       "level": 20,
+       "value": 35.01,
+       "text": "+35.01"
+      }
+     ]
+    }
+   ],
    "farmSkill": {
     "name": "Breeze Hex",
     "info": {
@@ -5154,7 +8344,7 @@
    "source": {
     "title": "Witch Hen",
     "url": "https://roblox-the-portal.fandom.com/wiki/Witch_Hen",
-    "fetchedAt": "2026-12-02T13:39:36.659Z"
+    "fetchedAt": "2026-12-08T11:45:53.546Z"
    }
   }
  ]
