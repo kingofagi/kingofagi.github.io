@@ -19,11 +19,14 @@ export function LogoGem({ size = 28 }: { size?: number }) {
   );
 }
 
+/** ยืดช่องไฟเฉพาะข้อความอังกฤษ — ภาษาไทยยืดแล้วสระ/วรรณยุกต์ลอยแยกจากพยัญชนะ */
+export const orn = (text: ReactNode) => (typeof text === 'string' && /[\u0E00-\u0E7F]/.test(text) ? 'font-bold tracking-normal' : 'tracking-orn');
+
 /** เส้น — ข้อความ Cinzel — เส้น · full = เส้นยาวเต็มแถว (หัวกลุ่ม) */
 export function OrnamentHeading({ children, full = false, align = 'center', className = '' }: { children: ReactNode; full?: boolean; align?: 'center' | 'left'; className?: string }) {
   const line = full ? 'h-px flex-1 bg-bronze-dim' : 'h-px w-14 bg-bronze sm:w-[72px]';
   return (
-    <div className={`flex items-center gap-3 font-display text-[12px] tracking-[0.25em] text-bronze sm:text-[13px] ${align === 'center' ? 'justify-center' : ''} ${className}`}>
+    <div className={`flex items-center gap-3 font-display text-[12px] text-bronze sm:text-[13px] ${orn(children)} ${align === 'center' ? 'justify-center' : ''} ${className}`}>
       {(align === 'center' || !full) && <span className={line} aria-hidden />}
       <span className="whitespace-nowrap">{children}</span>
       <span className={line} aria-hidden />

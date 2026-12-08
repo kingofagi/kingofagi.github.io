@@ -57,7 +57,7 @@ export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, 
       </div>
 
       <div className="mt-5 flex flex-col gap-2">
-        <span className="font-display text-[12px] tracking-[0.2em] text-bronze">สกิลบัฟ <Unconfirmed /></span>
+        <span className="font-display text-[12px] font-bold text-bronze">สกิลบัฟ <Unconfirmed /></span>
         {ruleSkills.map((s) => {
           const rule = BUFF_SKILL_RULES[s.name];
           const cfg = buffs.skills[s.name];

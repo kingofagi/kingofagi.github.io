@@ -1,0 +1,23 @@
+import type { IconName } from './icons.tsx';
+
+export interface NavLink { href: string; label: string; short: string; icon: IconName; desc: string }
+
+/** เมนูหลัก (ลำดับเดียวกันทั้งแถบซ้ายและแถบล่างมือถือ) */
+export const NAV: NavLink[] = [
+  { href: '/', label: 'หน้าแรก', short: 'หน้าแรก', icon: 'home', desc: '' },
+  { href: '/build/', label: 'จัดชุดตัวละคร', short: 'บิลด์', icon: 'build', desc: 'ใส่ของ แจกแต้ม สกิล ดาเมจ แชร์ลิงก์' },
+  { href: '/compare/', label: 'เทียบบิลด์', short: 'เทียบ', icon: 'compare', desc: 'วาง 2–3 บิลด์ข้างกัน เทียบ DPS/TTK' },
+  { href: '/gear/', label: 'ตีบวก & หิน', short: 'ตีบวก', icon: 'gear', desc: 'จำลองตีบวก, Transmute, Identify, หิน' },
+  { href: '/farm/', label: 'หามอนฟาร์ม', short: 'ฟาร์ม', icon: 'farm', desc: 'มอนไหนคุ้ม EXP ที่สุดกับบิลด์นี้' },
+  { href: '/boss/', label: 'จับเวลาบอส', short: 'บอส', icon: 'boss', desc: 'จับเวลามินิบอส แจ้งเตือนในเครื่อง/Discord' },
+  { href: '/tools/', label: 'เครื่องมืออื่นๆ', short: 'อื่นๆ', icon: 'tools', desc: 'ดรอป/กาชา, ความเร็ว, พืช, หลอมแร่, ไฟฟ้า' },
+];
+
+/** หน้าปัจจุบัน (ไม่สนเครื่องหมาย / ท้าย และ basePath ถูกตัดโดย Next แล้ว) */
+export function isActive(path: string | null, href: string): boolean {
+  const p = (path ?? '/').replace(/\/?$/, '/');
+  if (href === '/') return p === '/';
+  // /b/ (บิลด์ที่แชร์) อยู่ใต้หมวดจัดชุดตัวละคร
+  if (href === '/build/' && p === '/b/') return true;
+  return p.startsWith(href);
+}

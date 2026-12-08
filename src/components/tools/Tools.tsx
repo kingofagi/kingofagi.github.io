@@ -6,6 +6,7 @@ import { perKillChance, dropPlan, moveSpeed, parseSpeedEffect, cropValue, cropIn
 import { BASE, CAPS, PER_POINT } from '@/engine/constants.ts';
 import { Card, NumberField, Segmented, Toggle, Unconfirmed, fmt, fmtDuration } from '../ui.tsx';
 import { WikiCredit } from '../WikiCredit.tsx';
+import { Tabs, useHashTab } from '../Tabs.tsx';
 import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
 import { IconSelect } from '../IconSelect.tsx';
 
@@ -23,18 +24,20 @@ function useSaved<T extends object>(name: string, init: T): [T, (p: Partial<T>) 
 
 export function Tools({ data }: { data: ToolsData }) {
   setImageMap(data.images);
-  const [tab, setTab] = useState<Tab>('drop');
+  const [tab, setTab] = useHashTab<Tab>(['drop', 'speed', 'crop', 'smelt', 'power', 'mining'], 'drop');
   return (
-    <div className="space-y-4">
-      <div className="overflow-x-auto"><Segmented value={tab} onChange={setTab} options={[
-        { value: 'drop', label: 'ดรอป/กาชา' }, { value: 'speed', label: 'ความเร็ว' }, { value: 'crop', label: 'ฟาร์มพืช' },
-        { value: 'smelt', label: 'หลอมแร่' }, { value: 'power', label: 'ไฟฟ้า' }, { value: 'mining', label: 'ขุดแร่' }]} /></div>
+    <div className="flex flex-col gap-4">
+      <Tabs label="เครื่องมือ" value={tab} onChange={setTab} tabs={[
+        { id: 'drop', label: 'ดรอป/กาชา' }, { id: 'speed', label: 'ความเร็วเดิน' }, { id: 'crop', label: 'ฟาร์มพืช' },
+        { id: 'smelt', label: 'หลอมแร่' }, { id: 'power', label: 'ไฟฟ้า' }, { id: 'mining', label: 'ขุดแร่' }]} />
+      <div key={tab} className="motion-safe:animate-[page-in_.25s_ease-out]">
       {tab === 'drop' && <DropTab data={data} />}
       {tab === 'speed' && <SpeedTab data={data} />}
       {tab === 'crop' && <CropTab data={data} />}
       {tab === 'smelt' && <SmeltTab data={data} />}
       {tab === 'power' && <PowerTab data={data} />}
       {tab === 'mining' && <MiningTab data={data} />}
+      </div>
       <WikiCredit sources={[data.smelting.source, data.cropRules.source, data.weatherSource, ...data.electricals.map((e) => e.source)]} />
     </div>
   );

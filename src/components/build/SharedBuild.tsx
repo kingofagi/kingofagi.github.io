@@ -266,7 +266,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
           )}
           {gearNext.length > 0 && (
             <>
-              <h3 className="mt-4 mb-2 font-display text-[12px] tracking-[0.2em] text-bronze">ของชิ้นถัดไป</h3>
+              <h3 className="mt-4 mb-2 font-display text-[12px] font-bold text-bronze">ของชิ้นถัดไป</h3>
               <ul className="space-y-1.5 text-sm">
                 {gearNext.map((g) => (
                   <li key={g.slot} className="min-w-0 border-b border-rune pb-1.5 break-words">

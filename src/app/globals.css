@@ -51,3 +51,21 @@ select option, select optgroup { background: var(--color-panel-2); color: var(--
 /* ซ่อนปุ่มลูกศรของ input number ให้ช่องแคบบนมือถือไม่ล้น */
 input[type='number']::-webkit-inner-spin-button { -webkit-appearance: none; }
 input[type='number'] { -moz-appearance: textfield; }
+
+/* ---------- ลูกเล่น: เปลี่ยนหน้า / ค่าที่เปลี่ยน / แท็บ ---------- */
+@keyframes page-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes value-flash { 0% { color: var(--color-gem-hi); text-shadow: 0 0 12px rgba(63, 208, 189, .9); } 100% { text-shadow: none; } }
+@keyframes pop-in { 0% { transform: scale(.85); opacity: 0; } 60% { transform: scale(1.05); opacity: 1; } 100% { transform: scale(1); } }
+@keyframes shimmer { from { background-position: -200% 0; } to { background-position: 200% 0; } }
+@utility animate-flash { animation: value-flash .9s ease-out; }
+@media (prefers-reduced-motion: reduce) { .animate-flash { animation: none; } }
+
+/* ป้ายหัวข้อแบบยืดช่องไฟ — ใช้กับข้อความอังกฤษเท่านั้น (ภาษาไทยยืดแล้วสระ/วรรณยุกต์ลอย) */
+@utility tracking-orn { letter-spacing: .25em; }
+
+/* แถบเลื่อนธีมมืด */
+* { scrollbar-color: #4a3826 transparent; scrollbar-width: thin; }
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #4a3826; border: 3px solid transparent; background-clip: padding-box; border-radius: 10px; }
+::-webkit-scrollbar-thumb:hover { background-color: #5a4330; }
+::-webkit-scrollbar-track { background: transparent; }

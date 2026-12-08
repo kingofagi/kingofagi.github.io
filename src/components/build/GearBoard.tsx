@@ -47,12 +47,12 @@ function EmptyGlyph() {
   );
 }
 
-function Tile({ s, v, selected, onPick, onOpen }: { s: SlotDef; v: SlotView | null; selected: boolean; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void }) {
+function Tile({ s, v, selected, onPick, onOpen, compact }: { s: SlotDef; v: SlotView | null; selected: boolean; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void; compact?: boolean }) {
   const wiki = v ? imageUrl(v.name, 96) : null;
   const frame = selected ? SELECTED_FRAME : v ? RARITY_FRAME[v.rarity ?? 'Common'] ?? RARITY_FRAME.Common : '#2a333d';
   return (
-    <button type="button" onClick={() => onPick(s)} onDoubleClick={onOpen ? () => onOpen(s) : undefined} aria-pressed={selected} aria-label={`${s.label}: ${v?.name ?? 'ว่าง'}`} title={onOpen ? 'ดับเบิลคลิกเพื่อเปลี่ยนของ' : undefined}
-      className={`group flex min-w-0 cursor-pointer touch-manipulation flex-col items-stretch gap-1.5 text-left transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem motion-safe:hover:-translate-y-[3px] ${selected ? '[filter:drop-shadow(0_0_12px_rgba(63,208,189,.55))]' : 'hover:[filter:drop-shadow(0_0_10px_rgba(63,208,189,.35))]'}`}>
+    <button type="button" onClick={() => onPick(s)} onDoubleClick={onOpen ? () => onOpen(s) : undefined} aria-pressed={selected} aria-label={`${s.label}: ${v?.name ?? 'ว่าง'}`} title={`${s.label}: ${v?.name ?? 'ว่าง'}${onOpen ? ' · ดับเบิลคลิกเพื่อเปลี่ยนของ' : ''}`}
+      className={`group flex min-w-0 cursor-pointer touch-manipulation flex-col items-stretch ${compact ? 'gap-1' : 'gap-1.5'} text-left transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem motion-safe:hover:-translate-y-[3px] ${selected ? '[filter:drop-shadow(0_0_12px_rgba(63,208,189,.55))]' : 'hover:[filter:drop-shadow(0_0_10px_rgba(63,208,189,.35))]'}`}>
       <span className={`clip-oct relative block aspect-square p-[3px] ${v?.warn ? 'outline-2 outline-[#ff8a80]' : ''}`} style={{ background: frame }}>
         <span className={`clip-oct flex h-full w-full items-center justify-center overflow-hidden ${v || s.art ? 'bg-card' : 'bg-[#141a21]'}`}>
           {v && wiki ? (
@@ -65,40 +65,52 @@ function Tile({ s, v, selected, onPick, onOpen }: { s: SlotDef; v: SlotView | nu
         </span>
         {v?.upgrade ? <span className="absolute top-1.5 left-2 font-display text-[13px] font-bold text-obsidian sm:text-[14px]">+{v.upgrade}</span> : null}
         {v?.level ? <span className="absolute top-1.5 left-2 font-display text-[12px] font-bold text-obsidian">Lv.{v.level}</span> : null}
-        {v?.tier && <span className="clip-oct-sm absolute right-1.5 bottom-1.5 bg-obsidian px-1.5 text-[11px] leading-[18px] font-medium text-gem">{v.tier}</span>}
+        {v?.tier && <span className={`clip-oct-sm absolute right-1 bottom-1 bg-obsidian px-1.5 font-medium text-gem ${compact ? 'text-[10px] leading-[15px]' : 'text-[11px] leading-[18px]'}`}>{v.tier}</span>}
         {v?.rarity === 'Legendary' && <span className="absolute top-1.5 right-1.5" title="ระดับตำนาน"><Diamond size={12} color="#ffd36a" /></span>}
       </span>
-      <span className="truncate text-center font-display text-[12px] tracking-[0.06em] text-bronze">{s.label}</span>
-      <span className="-mt-1.5 truncate text-center text-[12px] text-[#e9e0cf]">{v?.name ?? 'ว่าง'}</span>
+      <span className={`truncate text-center font-display font-bold ${compact ? 'text-[11px]' : 'text-[12px]'} ${v ? 'text-bronze-hi' : 'text-bronze'}`}>{s.label}</span>
+      {!compact && <span className="-mt-1.5 truncate text-center text-[12px] text-[#e9e0cf]">{v?.name ?? 'ว่าง'}</span>}
     </button>
   );
 }
 
-export function GearBoard({ view, onPick, onOpen, selected, heroAlt }: { view: (id: string) => SlotView | null; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void; selected: string; heroAlt?: string }) {
+export function GearBoard({ view, onPick, onOpen, selected, heroAlt, compact }: { view: (id: string) => SlotView | null; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void; selected: string; heroAlt?: string; compact?: boolean }) {
   const filled = ALL_SLOTS.filter((s) => view(s.id)).length;
-  const tile = (s: SlotDef) => <Tile key={s.id} s={s} v={view(s.id)} selected={selected === s.id} onPick={onPick} onOpen={onOpen} />;
+  const tile = (s: SlotDef) => <Tile key={s.id} s={s} v={view(s.id)} selected={selected === s.id} onPick={onPick} onOpen={onOpen} compact={compact} />;
+  if (compact) {
+    return (
+      <section aria-label="ช่องใส่ของ" className="flex min-w-0 flex-col gap-3">
+        <div className="grid grid-cols-[minmax(0,70px)_minmax(0,1fr)_minmax(0,70px)] gap-2.5">
+          <div className="flex flex-col gap-2">{LEFT.map(tile)}</div>
+          <Character filled={filled} total={ALL_SLOTS.length} alt={heroAlt} compact />
+          <div className="flex flex-col gap-2">{RIGHT.map(tile)}</div>
+        </div>
+        <div className="grid grid-cols-6 gap-2">{BOTTOM.map(tile)}</div>
+      </section>
+    );
+  }
   return (
-    <section aria-label="ช่องใส่ของ" className="flex min-w-0 flex-col gap-6">
+    <section aria-label="ช่องใส่ของ" className="flex min-w-0 flex-col gap-4">
       <div className="grid grid-cols-[minmax(0,72px)_minmax(0,1fr)_minmax(0,72px)] gap-2.5 sm:grid-cols-[minmax(0,108px)_minmax(0,1fr)_minmax(0,108px)] sm:gap-4">
         <div className="flex flex-col gap-2.5 sm:gap-3.5">{LEFT.map(tile)}</div>
         <Character filled={filled} total={ALL_SLOTS.length} alt={heroAlt} />
         <div className="flex flex-col gap-2.5 sm:gap-3.5">{RIGHT.map(tile)}</div>
       </div>
       <OrnamentHeading full>สัตว์เลี้ยง · พาหนะ · แฟชั่น</OrnamentHeading>
-      <div className="grid grid-cols-3 gap-3 sm:grid-cols-[repeat(auto-fill,minmax(92px,1fr))] sm:gap-4">{BOTTOM.map(tile)}</div>
+      <div className="grid grid-cols-6 gap-2 sm:gap-3">{BOTTOM.map((s) => <Tile key={s.id} s={s} v={view(s.id)} selected={selected === s.id} onPick={onPick} onOpen={onOpen} compact />)}</div>
     </section>
   );
 }
 
 /** ตัวละครกลาง + วงแหวนพอร์ทัล · ลากหมุนได้ ±25° */
-function Character({ filled, total, alt }: { filled: number; total: number; alt?: string }) {
+function Character({ filled, total, alt, compact }: { filled: number; total: number; alt?: string; compact?: boolean }) {
   const [deg, setDeg] = useState(0);
   const drag = useRef<{ x: number; d: number } | null>(null);
   const down = (e: PointerEvent) => { drag.current = { x: e.clientX, d: deg }; (e.currentTarget as Element).setPointerCapture?.(e.pointerId); };
   const move = (e: PointerEvent) => { if (drag.current) setDeg(Math.max(-25, Math.min(25, drag.current.d + (e.clientX - drag.current.x) * 0.4))); };
   const up = () => { drag.current = null; };
   return (
-    <figure className="relative m-0 flex min-h-[360px] touch-pan-y items-end justify-center overflow-hidden border-y border-bronze-dim select-none [perspective:900px] sm:min-h-[600px]"
+    <figure className={`relative m-0 flex touch-pan-y items-end justify-center overflow-hidden border-y border-bronze-dim select-none [perspective:900px] ${compact ? 'min-h-[300px]' : 'min-h-[400px] sm:min-h-[600px]'}`}
       style={{ background: 'radial-gradient(circle at 50% 44%, #11302d 0%, #0d1a1d 32%, #0b0e13 64%)' }}
       onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
       <div aria-hidden className="absolute top-[44%] left-1/2 aspect-square w-[74%] -translate-x-1/2 -translate-y-1/2 rounded-full motion-safe:animate-[portal-pulse_5s_ease-in-out_infinite]"
@@ -114,7 +126,7 @@ function Character({ filled, total, alt }: { filled: number; total: number; alt?
       <div aria-hidden className="absolute bottom-6 left-1/2 h-[34px] w-[56%] -translate-x-1/2 rounded-[50%] sm:bottom-[34px]" style={{ background: 'radial-gradient(ellipse, rgba(63,208,189,.35), rgba(63,208,189,0) 70%)' }} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={art('hero-adventurer.webp')} alt={alt ?? 'ตัวละครนักผจญภัย ยืนเต็มตัว'} draggable={false}
-        className="relative mb-8 block h-[88%] max-h-[300px] max-w-[92%] object-contain sm:mb-11 sm:max-h-[560px]"
+        className={`relative block h-[88%] max-w-[94%] object-contain ${compact ? 'mb-7 max-h-[470px]' : 'mb-8 max-h-[440px] sm:mb-11 sm:max-h-[560px]'}`}
         style={{ transform: `rotateY(${deg}deg)`, filter: 'drop-shadow(0 0 24px rgba(63,208,189,.25))' }} />
       <figcaption className="absolute top-2 right-2 left-2 flex flex-wrap justify-between gap-2 text-[11px] sm:top-3 sm:right-3 sm:left-3 sm:text-[12px]">
         <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-[#e9d6b4] sm:px-3">ลากเพื่อหมุนตัวละคร</span>

@@ -45,7 +45,7 @@ export const StatsSheet = memo(function StatsSheet({ stats, base, race, codex }:
   return (
     <Card title="สเตตัสการต่อสู้">
       {stats.warnings.length > 0 && <ul className="mb-4 space-y-1.5">{stats.warnings.slice(0, 12).map((w) => <WarnRow key={w} level={/เกิน/.test(w) ? 'warn' : 'error'}><LeadIcon text={w} /></WarnRow>)}</ul>}
-      <dl className="grid grid-cols-2 gap-2">
+      <dl className="grid grid-cols-2 gap-2 sm:grid-cols-3 xl:grid-cols-4">
         {ROWS.map((r) => {
           if ('other' in r) {
             const v = otherSum(stats, r.other), b = v - otherSum(base, r.other);
@@ -65,7 +65,7 @@ export const StatsSheet = memo(function StatsSheet({ stats, base, race, codex }:
       </dl>
 
       <OrnamentHeading full align="left" className="mt-5 mb-2">เผ่า · ธาตุ · ขนาด · โคเด็กซ์</OrnamentHeading>
-      <dl className="grid grid-cols-1 gap-x-4 text-sm sm:grid-cols-2">
+      <dl className="grid grid-cols-1 gap-x-6 text-sm sm:grid-cols-2 xl:grid-cols-3">
         <Line k="Race" v={race} icon={race} />
         <Line k="Element ATK" v={element} />
         <Line k="Element DEF" v="Neutral" note="ยังไม่มีข้อมูลเกราะธาตุ" />

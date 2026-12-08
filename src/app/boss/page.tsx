@@ -1,14 +1,14 @@
 import type { Metadata } from 'next';
 import { getBossData } from '@/lib/data.ts';
+import { PageHeader } from '@/components/PageHeader.tsx';
 import { BossTimer } from '@/components/boss/BossTimer.tsx';
 
 export const metadata: Metadata = { title: 'จับเวลาบอส' };
 
 export default function BossPage() {
   return (
-    <div className="space-y-3">
-      <h1 className="text-xl font-bold">จับเวลาบอส</h1>
-      <p className="text-sm text-muted ">บอสเกิดแยกตามเซิร์ฟ — เวลาบอสมาจากผู้เล่นรายงานเอง (เกมไม่บอกเวลาบอส)</p>
+    <div>
+      <PageHeader icon="boss" title="จับเวลาบอส" desc="บอสเกิดแยกตามเซิร์ฟ — เวลาบอสมาจากผู้เล่นรายงานเอง (เกมไม่บอกเวลาบอส)" />
       <BossTimer data={getBossData()} />
     </div>
   );

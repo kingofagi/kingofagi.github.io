@@ -230,8 +230,9 @@ export function BossTimer({ data }: { data: BossPageData }) {
             </span>
           </div>
           <div className="flex min-w-0 items-center gap-3">
-            <span className="clip-oct size-[84px] flex-none p-[2px]" style={{ background: col }}>
-              <span className="clip-oct flex h-full w-full items-center justify-center bg-card"><ItemIcon name={c.boss.name} size={72} fallback="☠" /></span>
+            <span className="relative flex size-[92px] flex-none items-center justify-center rounded-full p-[4px]" title={ready ? 'ถึงเวลาเกิดแล้ว' : 'ความคืบหน้ารอบเกิด'}
+              style={{ background: `conic-gradient(${ready ? 'var(--color-ember)' : col} ${progress(c)}%, rgba(255,255,255,.07) 0)` }}>
+              <span className="flex h-full w-full items-center justify-center overflow-hidden rounded-full bg-card"><ItemIcon name={c.boss.name} size={64} fallback="☠" /></span>
             </span>
             <div className="min-w-0">
               <h3 className="font-display text-[20px] leading-tight font-bold break-words text-parchment-hi">{c.boss.name}</h3>
@@ -275,10 +276,16 @@ export function BossTimer({ data }: { data: BossPageData }) {
   const settingsSummary = [s.mode === 'local' ? 'เฉพาะเครื่องนี้' : 'กิลด์', s.notify ? 'แจ้งเตือนเปิด' : 'แจ้งเตือนปิด', s.discord && !discordErr ? 'Discord: ส่งอยู่' : 'Discord: ไม่ส่ง'];
 
   return (
-    <div className={`space-y-4 ${ready ? '' : 'opacity-60'}`}>
-      <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
-      <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">ล่าแล้วรวม {totalKills} ตัว · {s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+    <div className={ready ? '' : 'opacity-60'}>
+      <div className="grid items-start gap-5 lg:grid-cols-[minmax(320px,380px)_minmax(0,1fr)]">
+      <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-6 lg:max-h-[calc(100dvh-48px)] lg:overflow-y-auto lg:pr-1">
+      <div className="grid grid-cols-3 gap-2">
+        <Stat label="รอเกิด" v={waiting.length} tone="text-gem" />
+        <Stat label="เกิดแล้ว" v={spawned.length} tone="text-ember" />
+        <Stat label="ล่าแล้วรวม" v={totalKills} tone="text-parchment-hi" />
+      </div>
+      <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">{s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-2">
           <label className="col-span-2 text-sm"><span className="text-xs text-faint">บอส</span>
             <IconSelect aria-label="บอส" value={boss || data.bosses[0]?.name || ''} onChange={setBoss}
               options={data.bosses.map((b) => ({ value: b.name, label: b.name, sub: `· ${b.category} · ${b.active === 'Always' ? 'ตลอด' : b.active === 'Day' ? 'กลางวัน' : 'กลางคืน'} · ${b.respawnSec != null ? `${b.respawnSec / 60} นาที` : 'ไม่ทราบรอบเกิด'}` }))} /></label>
@@ -287,7 +294,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
             <datalist id="boss-servers">{knownServers.map((x) => <option key={x} value={x} />)}</datalist></label>
           <label className="text-sm"><span className="text-xs text-faint">เหลือเวลาเกิด (นาที:วินาที)</span>
             <input className={inp} inputMode="numeric" value={remain} onChange={(e) => setRemain(e.target.value)} placeholder="เช่น 12:30" /></label>
-          <label className="col-span-2 text-sm sm:col-span-4"><span className="text-xs text-faint">เวลาฆ่า (ว่าง = ตอนนี้ · ไม่ใช้ถ้ากรอกเวลาที่เหลือ)</span>
+          <label className="col-span-2 text-sm sm:col-span-4 lg:col-span-2"><span className="text-xs text-faint">เวลาฆ่า (ว่าง = ตอนนี้ · ไม่ใช้ถ้ากรอกเวลาที่เหลือ)</span>
             <input type="datetime-local" className={inp} value={killedAt} disabled={!!remain.trim()} max={toLocalInput(now + 5 * 60_000)} onChange={(e) => setKilledAt(e.target.value)} /></label>
         </div>
         <button type="button" disabled={busy || !backend} onClick={submit} className={`${btn} mt-3 w-full bg-gem font-semibold text-[#071311] disabled:opacity-50 sm:w-auto`}>{busy ? 'กำลังบันทึก…' : 'รายงานว่าฆ่าแล้ว'}</button>
@@ -296,7 +303,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
         <section className="clip-oct min-w-0 bg-panel p-5 text-parchment sm:p-6">
           <button type="button" aria-expanded={s.showSettings} aria-controls="boss-settings" onClick={() => save({ showSettings: !s.showSettings })}
             className="flex min-h-11 w-full flex-wrap items-center justify-between gap-x-3 gap-y-1 text-left">
-            <span className="font-display text-[20px] leading-tight font-bold tracking-[0.03em] text-parchment-hi sm:text-[22px]">ตั้งค่า</span>
+            <span className="font-display text-[20px] leading-tight font-bold text-parchment-hi sm:text-[22px]">ตั้งค่า</span>
             <span className="ml-auto inline-flex items-center gap-2 text-sm text-gem">{s.showSettings ? 'ซ่อน' : 'กางออก'}<span aria-hidden className={`inline-block transition-transform ${s.showSettings ? 'rotate-180' : ''}`}>▾</span></span>
           </button>
           {!s.showSettings && (
@@ -334,8 +341,14 @@ export function BossTimer({ data }: { data: BossPageData }) {
           </div>
           )}
         </section>
+      <Card title="ยังไม่มีข้อมูล">
+        {data.bosses.some((b) => !covered.has(b.name))
+          ? <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted">{data.bosses.filter((b) => !covered.has(b.name)).map((b) => <li key={b.name} className="flex items-center gap-2"><ItemIcon name={b.name} size={28} />{b.name}</li>)}</ul>
+          : <p className="text-sm text-muted">มีข้อมูลครบทุกบอส</p>}
+      </Card>
       </div>
 
+      <div className="flex min-w-0 flex-col gap-4">
       {cards.length === 0 ? <p className="clip-oct-sm bg-panel-2 px-4 py-3 text-sm text-muted">ยังไม่มีบอสที่จับเวลา — รายงานการฆ่าด้านบน แล้วเวลานับถอยหลังจะขึ้นตรงนี้</p> : (
         <>
           {/* มือถือ: สลับฝั่งด้วยแท็บ (จอแคบวางสองคอลัมน์ไม่พอ) · แท็บเล็ตขึ้นไป: ซ้าย/ขวาพร้อมกัน */}
@@ -349,13 +362,9 @@ export function BossTimer({ data }: { data: BossPageData }) {
           </div>
         </>
       )}
-
-      <Card title="ยังไม่มีข้อมูล">
-        {data.bosses.some((b) => !covered.has(b.name))
-          ? <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted">{data.bosses.filter((b) => !covered.has(b.name)).map((b) => <li key={b.name} className="flex items-center gap-2"><ItemIcon name={b.name} size={28} />{b.name}</li>)}</ul>
-          : <p className="text-sm text-muted">มีข้อมูลครบทุกบอส</p>}
-      </Card>
       <WikiCredit sources={data.bosses.map((b) => b.source)} />
+      </div>
+      </div>
     </div>
   );
 }
@@ -365,6 +374,20 @@ const TONE = {
   gem: { on: 'bg-gem text-[#071311]', bar: 'bg-gem', text: 'text-gem' },
   ember: { on: 'bg-ember text-[#1a1208]', bar: 'bg-ember', text: 'text-ember' },
 } as const;
+function Stat({ label, v, tone }: { label: string; v: number; tone: string }) {
+  return (
+    <div className="clip-oct-sm flex flex-col items-center bg-panel px-2 py-2.5">
+      <span className={`font-display text-[26px] leading-none font-bold tabular-nums ${tone}`}>{v}</span>
+      <span className="mt-1 text-[11px] text-muted">{label}</span>
+    </div>
+  );
+}
+/** % ที่ผ่านไปของรอบเกิด (ไว้วาดวงแหวนรอบรูปบอส) */
+function progress(c: TimerCard): number {
+  const total = (c.boss.respawnSec ?? 0) * 1000;
+  if (!total || c.msLeft == null) return 0;
+  return Math.max(0, Math.min(100, (1 - c.msLeft / total) * 100));
+}
 function SideTab({ active, onClick, label, n, tone }: { active: boolean; onClick: () => void; label: string; n: number; tone: Tone }) {
   return (
     <button type="button" role="tab" aria-selected={active} onClick={onClick}

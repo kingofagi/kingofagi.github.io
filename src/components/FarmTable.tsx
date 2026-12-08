@@ -1,6 +1,6 @@
 'use client';
 /** ตารางมอนฟาร์ม (สเปก 6): EXP ต่อ HP ที่ต้องตีจริง เรียงคุ้มสุด · มือถือแสดงเป็นการ์ด (ไม่มี scroll แนวนอน) */
-import { useMemo } from 'react';
+import { useMemo, useState } from 'react';
 import { t } from '@/i18n/th.ts';
 import { useCalc } from '@/lib/store.ts';
 import { useAttacker, useHydrated } from '@/lib/use-calc-inputs.ts';
@@ -11,6 +11,9 @@ import { jobSkills, resolveAction } from '@/lib/resolve-action.ts';
 import { Card, NumberField, SelectField, Segmented, Toggle, Unconfirmed, fmt } from './ui.tsx';
 import { WikiCredit, type Src } from './WikiCredit.tsx';
 import { ItemIcon, setImageMap } from './ItemIcon.tsx';
+import { PageHeader } from './PageHeader.tsx';
+import { inputCls } from './ui.tsx';
+import { Diamond } from './fantasy.tsx';
 
 const timeLabel = (a: string) => (a === 'Day' ? t.farm.day : a === 'Night' ? t.farm.night : t.farm.always);
 
@@ -41,18 +44,20 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
   const filtered = useMemo(() => data.monsters.filter((m) =>
     (m.level == null || (m.level >= lo && m.level <= hi)) && (!f.zone || m.zone === f.zone) && (f.time === 'all' || m.active === f.time || m.active === 'Always'),
   ), [data.monsters, lo, hi, f.zone, f.time]);
-  const rows = useMemo(() => farmTable(filtered as MonsterData[], profile), [filtered, profile]);
-  const best = rows[0]?.expPerEffHp ?? 0;
+  const ranked = useMemo(() => farmTable(filtered as MonsterData[], profile), [filtered, profile]);
+  const best = ranked[0]?.expPerEffHp ?? 0;
+  const [q, setQ] = useState('');
+  const rows = useMemo(() => { const k = q.trim().toLowerCase(); return ranked.map((r, i) => ({ ...r, rank: i + 1 })).filter((r) => !k || r.monster.name.toLowerCase().includes(k) || (r.monster.zone ?? '').toLowerCase().includes(k)); }, [ranked, q]);
+  const MEDAL = ['#ffd36a', '#d9dde3', '#d08b52'];
 
   return (
-    <div className={`space-y-4 ${hydrated ? '' : 'opacity-60'}`} aria-busy={!hydrated}>
-      <div>
-        <h1 className="text-xl font-bold">{t.farm.title}</h1>
-        <p className="text-sm text-muted ">{t.farm.intro}</p>
-      </div>
+    <div className={hydrated ? '' : 'opacity-60'} aria-busy={!hydrated}>
+      <PageHeader icon="farm" title={t.farm.title} desc={t.farm.intro} />
+      <div className="grid items-start gap-5 lg:grid-cols-[minmax(300px,340px)_minmax(0,1fr)]">
+      <div className="flex flex-col gap-4 lg:sticky lg:top-6">
       <Card title={t.farm.profile}>
         <Toggle label={`${t.farm.useCalc} (${actionName})`} checked={f.useCalc} onChange={(v) => s.patch('farm', { useCalc: v })} />
-        <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+        <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-2">
           {f.useCalc ? (
             <>
               <Info label={t.farm.damageType} value={profile.damageType === 'magic' ? t.farm.magic : t.farm.physical} />
@@ -67,23 +72,56 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
           <NumberField label={t.farm.levelMin} value={f.levelMin} onChange={(v) => s.patch('farm', { levelMin: v })} min={1} max={999} step={1} />
           <NumberField label={t.farm.levelMax} value={f.levelMax} onChange={(v) => s.patch('farm', { levelMax: v })} min={1} max={999} step={1} />
           <SelectField label={t.farm.zone} value={f.zone} onChange={(v) => s.patch('farm', { zone: v })} options={[{ value: '', label: t.farm.allZones }, ...zones.map((z) => ({ value: z, label: z }))]} />
-          <div className="col-span-2 sm:col-span-1 lg:col-span-1">
+          <div className="col-span-2 sm:col-span-1 lg:col-span-2">
             <span className="mb-1 block text-xs text-faint">{t.farm.time}</span>
             <Segmented value={f.time} onChange={(v) => s.patch('farm', { time: v })} options={[{ value: 'all', label: t.farm.all }, { value: 'Day', label: t.farm.day }, { value: 'Night', label: t.farm.night }]} />
           </div>
         </div>
         <p className="mt-2 text-xs text-faint">ใช้ Ign DEF / อาวุธ / หิน / Codex / PvE Dmg จากหน้าคำนวณดาเมจ · DEF/MDEF มอนจาก VIT×2 / WIS <Unconfirmed /></p>
       </Card>
+      </div>
 
-      <p className="text-sm text-faint">{rows.length} {t.farm.count}</p>
+      <div className="flex min-w-0 flex-col gap-4">
+      {/* 3 อันดับแรก */}
+      {ranked.length > 0 && (
+        <ol className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+          {ranked.slice(0, 3).map((r, i) => (
+            <li key={r.monster.name} className="clip-oct p-[2px] motion-safe:animate-[page-in_.4s_ease-out_both]" style={{ background: `linear-gradient(150deg, ${MEDAL[i]}, #4a3826 55%)`, animationDelay: `${i * 70}ms` }}>
+              <div className="clip-oct flex h-full items-center gap-3 bg-panel p-4">
+                <span className="relative flex size-12 shrink-0 items-center justify-center">
+                  <ItemIcon name={r.monster.name} size={44} />
+                  <span className="clip-oct-sm absolute -top-1 -left-1 px-1.5 font-display text-[12px] font-bold text-obsidian" style={{ background: MEDAL[i] }}>{i + 1}</span>
+                </span>
+                <div className="min-w-0 flex-1">
+                  <p className="font-display text-[16px] leading-tight font-bold break-words text-parchment-hi">{r.monster.name}</p>
+                  <p className="truncate text-xs text-muted">Lv.{r.monster.level ?? '?'} · {r.monster.zone ?? '—'} · {timeLabel(r.monster.active)}</p>
+                </div>
+                <div className="text-right">
+                  <p className="font-display text-[20px] leading-none font-bold text-gem tabular-nums">{r.expPerEffHp == null ? t.farm.immune : fmt(r.expPerEffHp * 1000, 2)}</p>
+                  <p className="mt-1 text-[10px] text-faint">EXP / 1k HP</p>
+                </div>
+              </div>
+            </li>
+          ))}
+        </ol>
+      )}
+
+      <div className="flex flex-wrap items-center gap-3">
+        <label className="relative min-w-0 flex-1 sm:max-w-xs">
+          <span className="sr-only">ค้นหามอนหรือโซน</span>
+          <input className={`${inputCls} pl-9`} placeholder="ค้นหามอน / โซน" value={q} onChange={(e) => setQ(e.target.value)} />
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden className="absolute top-1/2 left-3 -translate-y-1/2 text-faint"><circle cx="11" cy="11" r="7" /><path d="m20 20-4-4" /></svg>
+        </label>
+        <p className="text-sm text-faint">{rows.length} {t.farm.count}</p>
+      </div>
       {rows.length === 0 && <Card><p className="text-sm">{t.farm.empty}</p></Card>}
 
       {/* มือถือ: การ์ด */}
       <ol className="space-y-2 md:hidden">
-        {rows.map((r, i) => (
-          <li key={r.monster.name} className="rounded-xl border border-bronze-dim bg-panel p-3 ">
+        {rows.map((r) => (
+          <li key={r.monster.name} className="clip-oct-sm bg-panel p-3">
             <div className="flex items-baseline justify-between gap-2">
-              <span className="flex min-w-0 items-center gap-2 font-semibold"><ItemIcon name={r.monster.name} size={32} /><span className="break-words">{i + 1}. {r.monster.name}</span></span>
+              <span className="flex min-w-0 items-center gap-2 font-semibold"><ItemIcon name={r.monster.name} size={32} /><span className="break-words">{r.rank}. {r.monster.name}</span></span>
               <span className="shrink-0 text-sm tabular-nums">{r.expPerEffHp == null ? t.farm.immune : fmt(r.expPerEffHp * 1000, 2)}</span>
             </div>
             <div className="mt-1 text-xs text-faint">Lv.{r.monster.level ?? '?'} · {t.categories[r.monster.category]} · {r.monster.zone ?? '—'} · {timeLabel(r.monster.active)}</div>
@@ -96,9 +134,9 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
       </ol>
 
       {/* แท็บเล็ต/คอม: ตาราง */}
-      <div className="hidden overflow-hidden rounded-xl border border-bronze-dim bg-panel md:block ">
+      <div className="clip-oct hidden overflow-auto bg-panel md:block lg:max-h-[calc(100dvh-330px)] lg:min-h-[360px]">
         <table className="w-full table-fixed text-sm">
-          <thead className="bg-panel-2 text-left text-xs text-faint ">
+          <thead className="sticky top-0 z-10 bg-panel-2 text-left text-xs text-muted">
             <tr>
               <th className="w-[24%] px-2 py-2">{t.farm.cols.name}</th><th className="w-[6%] px-2">{t.farm.cols.lv}</th>
               <th className="w-[15%] px-2">{t.farm.cols.zone}</th><th className="w-[8%] px-2">{t.farm.cols.time}</th>
@@ -107,9 +145,9 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
             </tr>
           </thead>
           <tbody className="divide-y divide-rune ">
-            {rows.map((r, i) => (
-              <tr key={r.monster.name}>
-                <td className="px-2 py-1.5 break-words"><span className="flex items-center gap-2"><ItemIcon name={r.monster.name} size={28} /><span>{i + 1}. {r.monster.name}<span className="block text-[11px] text-faint">{t.categories[r.monster.category]}</span></span></span></td>
+            {rows.map((r) => (
+              <tr key={r.monster.name} className={`transition-colors hover:bg-gem/6 ${r.rank <= 3 ? 'bg-gem/[0.04]' : ''}`}>
+                <td className="px-2 py-1.5 break-words"><span className="flex items-center gap-2"><ItemIcon name={r.monster.name} size={28} /><span>{r.rank <= 3 && <Diamond size={8} color={MEDAL[r.rank - 1]} className="mr-1 inline" />}{r.rank}. {r.monster.name}<span className="block text-[11px] text-faint">{t.categories[r.monster.category]}</span></span></span></td>
                 <td className="px-2 tabular-nums">{r.monster.level ?? '?'}</td>
                 <td className="px-2 break-words text-xs">{r.monster.zone ?? '—'}</td>
                 <td className="px-2 text-xs">{timeLabel(r.monster.active)}</td>
@@ -123,6 +161,8 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
         </table>
       </div>
       <WikiCredit sources={[...rows.map((r) => (r.monster as unknown as { source: Src }).source), ...rules]} />
+      </div>
+      </div>
     </div>
   );
 }

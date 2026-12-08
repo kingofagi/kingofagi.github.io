@@ -54,7 +54,7 @@ export function ShareCard({ races, checks, flash }: { races: Races; checks: Chec
 
   return (
     <Card title="ตรวจบิลด์ · คลัง">
-      <h3 className="mb-2 font-display text-[12px] tracking-[0.25em] text-bronze">ตรวจอัตโนมัติ</h3>
+      <h3 className="mb-2 font-display text-[12px] font-bold text-bronze">ตรวจอัตโนมัติ</h3>
       {checks.length === 0 ? <p className="flex items-center gap-2 text-sm text-gem"><Diamond size={9} />ไม่พบปัญหา</p> : (
         <ul className="space-y-1.5">{checks.map((c) => <WarnRow key={c.text} level={c.level}><LeadIcon text={c.text} /></WarnRow>)}</ul>
       )}

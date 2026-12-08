@@ -12,6 +12,7 @@ import { baseFromUpgraded, transmute, upgradedValue, stoneSlots } from '@/engine
 import { simulateUpgrade, breakdown, identifyOdds, identifyExpected, rarityOfIdentify, type UpStone } from '@/engine/gear-advisor.ts';
 import type { StatBlock } from '@/engine/stats.ts';
 import { Card, Segmented, Toggle, Unconfirmed, fmt } from '../ui.tsx';
+import { Tabs, useHashTab } from '../Tabs.tsx';
 import { WikiCredit, type Src } from '../WikiCredit.tsx';
 import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
 import { IconSelect } from '../IconSelect.tsx';
@@ -26,7 +27,7 @@ export function GearPlanner({ build: bd, combat, plan, gear: gd }: { build: Buil
   const [ready, setReady] = useState(false);
   useEffect(() => { Promise.resolve(useBuild.persist.rehydrate()).finally(() => setReady(true)); }, []);
   const b = useBuild();
-  const [tab, setTab] = useState<'sets' | 'upgrade' | 'transmute' | 'identify' | 'stones'>('sets');
+  const [tab, setTab] = useHashTab(['sets', 'upgrade', 'transmute', 'identify', 'stones'] as const, 'sets');
 
   const race = bd.races.find((r) => r.name === b.race) ?? bd.races[0];
   const raceStats = useMemo(() => Object.fromEntries(STAT_KEYS.map((k) => [k, race?.stats[k] ?? 0])) as StatBlock, [race]);
@@ -47,25 +48,36 @@ export function GearPlanner({ build: bd, combat, plan, gear: gd }: { build: Buil
   const focusTxt = focus.map((f) => `${f.skill.name} Lv.${f.level}`).join(', ');
 
   return (
-    <div className={`space-y-4 ${ready ? '' : 'opacity-60'}`}>
-      <Card title="จุดตั้งต้น" right={<Link href="/build/" className="text-sm text-gem underline">แก้บิลด์</Link>}>
-        <p className="text-sm">ของใส่ {Object.keys(b.gear).length} ชิ้น · คิด DPS จาก {focusTxt || 'โจมตีปกติ'} · เป้า:</p>
-        <IconSelect aria-label="เป้า" className="mt-1" value={b.target} onChange={(v) => b.setField('target', v)}
-          options={[{ value: '__dummy', label: 'หุ่นฝึก (ไม่มีป้องกัน)', icon: null }, ...combat.monsters.map((m) => ({ value: m.name, label: m.name, sub: `(Lv.${m.level ?? '?'})` }))]} />
-        <p className="mt-2 text-sm">DPS ตอนนี้: <b className="tabular-nums">{fmt(baseScore)}</b></p>
-      </Card>
+    <div className={`grid items-start gap-5 lg:grid-cols-[minmax(280px,320px)_minmax(0,1fr)] ${ready ? '' : 'opacity-60'}`}>
+      <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-6">
+      <section className="clip-oct p-[2px]" style={{ background: 'linear-gradient(160deg, var(--color-bronze), var(--color-leather) 45%, var(--color-gem-deep))' }}>
+        <div className="clip-oct bg-panel p-5">
+          <p className="text-xs text-muted">DPS ตอนนี้</p>
+          <p className="font-display text-[40px] leading-tight font-bold text-gem tabular-nums drop-shadow-[0_0_14px_rgba(63,208,189,.35)]">{fmt(baseScore)}</p>
+          <p className="mt-1 text-sm text-muted">ของใส่ {Object.keys(b.gear).length} ชิ้น · คิดจาก {focusTxt || 'โจมตีปกติ'}</p>
+          <label className="mt-3 block text-sm"><span className="text-xs text-muted">เป้า</span>
+            <IconSelect aria-label="เป้า" className="mt-1" value={b.target} onChange={(v) => b.setField('target', v)}
+              options={[{ value: '__dummy', label: 'หุ่นฝึก (ไม่มีป้องกัน)', icon: null }, ...combat.monsters.map((m) => ({ value: m.name, label: m.name, sub: `(Lv.${m.level ?? '?'})` }))]} /></label>
+          <Link href="/build/" className="mt-3 inline-flex min-h-11 items-center gap-2 text-sm text-gem hover:underline">แก้บิลด์ในหน้าจัดชุดตัวละคร →</Link>
+        </div>
+      </section>
+      </div>
 
-      <div className="overflow-x-auto"><Segmented value={tab} onChange={setTab} options={[
-        { value: 'sets', label: 'ชุดของ' }, { value: 'upgrade', label: 'ตีบวก' }, { value: 'transmute', label: 'Transmute' },
-        { value: 'identify', label: 'Identify' }, { value: 'stones', label: 'หิน' }]} /></div>
+      <div className="flex min-w-0 flex-col gap-4">
+      <Tabs label="เครื่องมือตีบวก" value={tab} onChange={setTab} tabs={[
+        { id: 'sets', label: 'ชุดของ' }, { id: 'upgrade', label: 'ตีบวก' }, { id: 'transmute', label: 'Transmute' },
+        { id: 'identify', label: 'Identify' }, { id: 'stones', label: 'หิน' }]} />
+      <div key={tab} className="flex flex-col gap-4 motion-safe:animate-[page-in_.25s_ease-out]">
 
       {tab === 'sets' && <SetsTab bd={bd} data={data} scoreGear={scoreGear} raceStats={raceStats} />}
       {tab === 'upgrade' && <UpgradeTab gd={gd} bd={bd} scoreGear={scoreGear} baseScore={baseScore} />}
       {tab === 'transmute' && <TransmuteTab gd={gd} bd={bd} scoreGear={scoreGear} baseScore={baseScore} data={data} raceStats={raceStats} />}
       {tab === 'identify' && <IdentifyTab gd={gd} bd={bd} scoreGear={scoreGear} baseScore={baseScore} />}
       {tab === 'stones' && <StonesTab gd={gd} combat={combat} scoreGear={scoreGear} />}
+      </div>
 
       <WikiCredit sources={[gd.upgrade.source, gd.transmute.source, gd.identify.source, gd.abyss.source, ...Object.values(b.gear).map((p) => (bd.items.find((i) => i.name === p.item)?.source)).filter(Boolean) as Src[]]} />
+      </div>
     </div>
   );
 }
