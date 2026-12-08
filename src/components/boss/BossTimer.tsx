@@ -8,6 +8,7 @@ import { IconSelect } from '../IconSelect.tsx';
 import { LocalBackend, SupabaseBackend, checkSupabaseConfig, checkDiscordWebhook, sendDiscord, bossAlertPayload, newId, type TimerBackend } from '@/lib/timer-sync.ts';
 import { Card, Segmented, Unconfirmed } from '../ui.tsx';
 import { WikiCredit } from '../WikiCredit.tsx';
+import { BossMini, pipSupported, useMiniWindow } from './BossMini.tsx';
 
 interface Settings {
   mode: 'local' | 'supabase';
@@ -170,6 +171,9 @@ export function BossTimer({ data }: { data: BossPageData }) {
     catch (e) { setErr((e as Error).message); } finally { lock.current = false; setBusy(false); }
   };
   // ลบทั้งการ์ด (ทุกครั้งที่ล่าในบอส+เซิร์ฟนี้) ในครั้งเดียว — เดิมลบทีละรายการ ต้องกดหลายรอบ (user 2026-12-08)
+  const mini = useMiniWindow(setErr);
+  const [canPip, setCanPip] = useState(false);
+  useEffect(() => setCanPip(pipSupported()), []);
   const removeCard = async (c: TimerCard) => {
     if (!backend || lock.current) return;
     if (!confirm(`ลบการ์ด ${c.boss.name} (${c.server}) ทั้งหมด ${c.total} รายการ?`)) return;
@@ -279,6 +283,14 @@ export function BossTimer({ data }: { data: BossPageData }) {
     <div className={ready ? '' : 'opacity-60'}>
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(320px,380px)_minmax(0,1fr)]">
       <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-6 lg:max-h-[calc(100dvh/var(--z,1)-48px)] lg:overflow-y-auto lg:pr-1">
+      <button type="button" onClick={mini.win ? mini.close : mini.open} disabled={!mini.win && cards.length === 0}
+        title={canPip ? 'หน้าต่างเล็กลอยอยู่บนสุด วางไว้มุมจอระหว่างเล่นเกมได้' : 'เบราว์เซอร์นี้เปิดเป็นป๊อปอัปเล็ก (ไม่ลอยบนสุด) — ใช้ Chrome/Edge เพื่อให้ลอยบนสุด'}
+        className={`clip-hex flex min-h-12 items-center justify-center gap-2 px-6 font-semibold transition hover:brightness-115 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gem disabled:cursor-not-allowed disabled:opacity-40 ${mini.win ? 'bg-panel-2 text-gem ring-1 ring-gem' : 'bg-gem text-[#071311]'}`}>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden><rect x="3" y="4" width="18" height="15" /><rect x="12" y="11" width="7" height="6" fill="currentColor" stroke="none" /></svg>
+        {mini.win ? 'ปิดจอเล็ก' : 'เปิดจอเล็ก (ลอยบนสุด)'}
+      </button>
+      {cards.length === 0 && !mini.win && <p className="-mt-2 text-center text-xs text-faint">รายงานการฆ่าบอสก่อน แล้วค่อยเปิดจอเล็ก</p>}
+      {mini.win && <BossMini win={mini.win} reports={reports} bosses={data.bosses} minutesBefore={s.minutesBefore} busy={busy} onKill={quickKill} serverColor={serverColor} />}
       <div className="grid grid-cols-3 gap-2">
         <Stat label="รอเกิด" v={waiting.length} tone="text-gem" />
         <Stat label="เกิดแล้ว" v={spawned.length} tone="text-ember" />
