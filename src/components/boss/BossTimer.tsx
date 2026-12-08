@@ -368,7 +368,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
             <SideTab active={side === 'waiting'} onClick={() => setSide('waiting')} label="รอเกิด" n={waiting.length} tone="gem" />
             <SideTab active={side === 'spawned'} onClick={() => setSide('spawned')} label="เกิดแล้ว" n={spawned.length} tone="ember" />
           </div>
-          <div className="grid items-start gap-4 md:grid-cols-2">
+          <div className="grid items-start gap-4 min-[1360px]:grid-cols-2">
             <SideColumn hidden={side !== 'waiting'} title="รอเกิด" n={waiting.length} tone="gem" empty="ไม่มีบอสที่กำลังรอเกิด">{waiting.map(renderCard)}</SideColumn>
             <SideColumn hidden={side !== 'spawned'} title="เกิดแล้ว" n={spawned.length} tone="ember" empty="ยังไม่มีบอสที่เกิดแล้ว">{spawned.map(renderCard)}</SideColumn>
           </div>
