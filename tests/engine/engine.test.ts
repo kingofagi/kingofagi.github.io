@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest';
 import { computeDamage, damageSummary } from '../../src/engine/damage.ts';
 import { deriveStats, checkPoints, compareWithGame } from '../../src/engine/stats.ts';
-import { encodeBuild, decodeBuild } from '../../src/engine/build-codec.ts';
+import { encodeBuild, encodeBuildV1, decodeBuild } from '../../src/engine/build-codec.ts';
 import { nextSpawn, spawnStatus, isDay, activeWindowCheck, nextWeatherChange, abyssBossAtGate, seasonAt } from '../../src/engine/boss.ts';
 import { booksNeeded, tierOf, maxSkillLevelForStat, masteryActive } from '../../src/engine/skills.ts';
 import { stoneSlots, upgradeSuccessPct, baseFromUpgraded, upgradeMultiplier } from '../../src/engine/gear.ts';
@@ -101,9 +101,36 @@ describe('build codec', () => {
   };
   it('roundtrip เหมือนเดิม', () => {
     const code = encodeBuild(b);
-    expect(code).toMatch(/^[A-Za-z0-9+\-$]+$/);
+    expect(code).toMatch(/^2\.[A-Za-z0-9+\-$]+$/);
     expect(decodeBuild(code)).toEqual({ ok: true, build: b });
     expect(decodeBuild('https://x.app/b/' + code)).toEqual({ ok: true, build: b });
+  });
+  it('v2: ครบทุกฟิลด์ + สั้นกว่า v1 + ลิงก์เก่า v1 ยังเปิดได้', () => {
+    const full: Build = {
+      ...b, mount: 'Barkbiscuit', weather: 'Rain', titles: ['Slayer'], buffs: ['food:Forest Honey'], skillRunes: 12, skillPtsPerLevel: 3,
+      overrides: { 'Max HP': 5, 'Weird Stat': 1.5 }, pet: { name: 'Meowchemist', level: 20 },
+      target: { kind: 'custom', def: 10, mdef: 0, hp: 5000, element: 'Fire', race: 'Beast', size: 'Large' },
+      gear: {
+        MainHand: { item: 'Junk Totem', upgrade: 10, rolls: { 'Magic Damage': 45, 'Damage Bonus': 12, 'สเตตใหม่': 1 }, stones: ['Spore Deer', 'Spore Deer'], slots: 2, transmuteForm: 'Seraph', identify: { stat: 'Crit Rate', value: 2.5 }, starred: false },
+        Chest: { item: 'Patchwork Robe', upgrade: 0, rolls: {}, stones: [], identify: { stat: 'Unknown', value: 1 }, starred: true },
+        Pet: { item: 'x', upgrade: 0, rolls: { 'Physical Defense': 22.5 }, stones: [] },
+      },
+    };
+    const code = encodeBuild(full);
+    expect(decodeBuild(code)).toEqual({ ok: true, build: full });
+    expect(decodeBuild('https://x.app/b/#' + code)).toEqual({ ok: true, build: full });
+    expect(code.length).toBeLessThan(encodeBuildV1(full).length);
+    const v1 = encodeBuildV1(b);
+    expect(decodeBuild(v1)).toEqual({ ok: true, build: b });
+    expect(decodeBuild('https://x.app/b/#' + v1)).toEqual({ ok: true, build: b });
+  });
+  it('v2 เสีย/ปลอม → error ไม่ throw', () => {
+    const LZ = LZString;
+    for (const bad of ['2.', '2.!!!', '2.' + LZ.compressToEncodedURIComponent('{"a":1}'), '2.' + LZ.compressToEncodedURIComponent('[1,"n","Elf",9,5]'),
+      '2.' + LZ.compressToEncodedURIComponent('[1,"n","Elf",0,5,[1,1,1,1,1,1],["x",999],[]]'), '2.' + LZ.compressToEncodedURIComponent('[1,"n","Elf",0,5,[1,1,1,1,1,1],[],[0,"bad",99,{}]]'),
+      '2.' + LZ.compressToEncodedURIComponent('null'), encodeBuild(b).slice(0, 40)]) {
+      expect(decodeBuild(bad).ok).toBe(false);
+    }
   });
   it('โค้ดเสีย/ข้อมูลผิด → error ไม่ throw', () => {
     expect(decodeBuild('').ok).toBe(false);

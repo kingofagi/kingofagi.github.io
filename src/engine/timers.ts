@@ -18,6 +18,10 @@ export interface TimerCard {
   server: string;
   last: KillReport;
   history: KillReport[];
+  /** จำนวนครั้งที่ล่าทั้งหมดในการ์ดนี้ (history โชว์แค่ 10 ล่าสุด) */
+  total: number;
+  /** id รายงานทั้งหมดในการ์ด — ใช้ลบทั้งการ์ดในครั้งเดียว */
+  ids: string[];
   nextSpawn: number | null;
   status: SpawnStatus;
   msLeft: number | null;
@@ -48,7 +52,7 @@ export function buildCards(reports: KillReport[], bosses: BossInfo[], now: numbe
       const w = activeWindowCheck(ns, boss.active, cycle);
       if (!w.inWindow) windowWarning = { nextWindowStart: w.nextWindowStart };
     }
-    cards.push({ key, boss, server: normServer(last.server), last, history: list.slice(0, 10), nextSpawn: ns, status: st.status, msLeft: st.msLeft, windowWarning });
+    cards.push({ key, boss, server: normServer(last.server), last, history: list.slice(0, 10), total: list.length, ids: list.map((r) => r.id), nextSpawn: ns, status: st.status, msLeft: st.msLeft, windowWarning });
   }
   // รอเกิดที่ใกล้สุดก่อน แล้วค่อยที่น่าจะเกิดแล้ว
   return cards.sort((a, b) => rank(a) - rank(b) || (a.msLeft ?? 0) - (b.msLeft ?? 0));

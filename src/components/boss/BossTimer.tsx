@@ -1,5 +1,5 @@
 'use client';
-/** M4: Boss Timer — เวลามาจากผู้เล่นรายงาน · รายชื่อห้องสดจากตัวช่วยในเครื่อง (LiveServers) */
+/** M4: Boss Timer — เวลามาจากผู้เล่นรายงาน (เอาเซิร์ฟเวอร์สดออกแล้ว 2026-12-08 ตาม user) */
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { BossPageData } from '@/lib/data.ts';
 import { buildCards, dueAlerts, formatLeft, validateReport, normServer, parseDuration, killedAtFromRemaining, type KillReport, type TimerCard } from '@/engine/timers.ts';
@@ -8,8 +8,6 @@ import { IconSelect } from '../IconSelect.tsx';
 import { LocalBackend, SupabaseBackend, checkSupabaseConfig, checkDiscordWebhook, sendDiscord, bossAlertPayload, newId, type TimerBackend } from '@/lib/timer-sync.ts';
 import { Card, Segmented, Unconfirmed } from '../ui.tsx';
 import { WikiCredit } from '../WikiCredit.tsx';
-import { LiveServers } from './LiveServers.tsx';
-import { isLiveLabel, joinUrl, loadJobIndex, rememberJobs, type JobIndex, type LiveSnapshot } from '@/lib/live-servers.ts';
 
 interface Settings {
   mode: 'local' | 'supabase';
@@ -56,9 +54,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
   const [syncInfo, setSyncInfo] = useState('');
   const notified = useRef(new Set<string>());
 
-  const [jobIdx, setJobIdx] = useState<JobIndex>({});
-  useEffect(() => { setS(loadSettings()); setJobIdx(loadJobIndex()); setReady(true); }, []);
-  const onSnapshot = useCallback((snap: LiveSnapshot) => setJobIdx((idx) => rememberJobs(idx, snap)), []);
+  useEffect(() => { setS(loadSettings()); setReady(true); }, []);
   const save = (p: Partial<Settings>) => { setS((o) => { const n = { ...o, ...p }; try { localStorage.setItem(SKEY, JSON.stringify(n)); } catch { /* ignore */ } return n; }); };
 
   const sbErr = s.mode === 'supabase' ? checkSupabaseConfig({ url: s.sbUrl, anonKey: s.sbKey, guild: s.guild }) : null;
@@ -88,6 +84,9 @@ export function BossTimer({ data }: { data: BossPageData }) {
   // ไม่ใช้เวลากลางวัน/กลางคืนในเกมแล้ว (user เอาการ์ดเวลาในเกมออก 2026-12-04) → นับตามรอบเกิดอย่างเดียว
   const cards = useMemo(() => buildCards(reports, data.bosses, now, null), [reports, data.bosses, now]);
   const covered = new Set(cards.map((c) => c.boss.name));
+  // ชื่อเซิร์ฟที่เคยกรอก (ล่าสุดก่อน) — ให้เลือกซ้ำได้ไม่ต้องพิมพ์ใหม่
+  const knownServers = useMemo(() => [...new Set(cards.map((c) => c.server).filter((x) => x !== 'ไม่ระบุ'))].slice(0, 30), [cards]);
+  const totalKills = cards.reduce((n, c) => n + c.total, 0);
 
   // แจ้งเตือน — เช็คทุก 5 วิ แม้แท็บอยู่เบื้องหลัง (นาฬิกาบนจอหยุดตอนซ่อนเพื่อประหยัด CPU แต่ตัวเช็คนี้ไม่หยุด)
   // ใช้ ref เก็บค่าล่าสุด จะได้ไม่ต้องสร้าง interval ใหม่ทุกวินาที
@@ -168,19 +167,19 @@ export function BossTimer({ data }: { data: BossPageData }) {
     try { await backend.add({ id: newId(), boss: c.boss.name, server: c.server, killedAt: Date.now(), reporter: s.reporter, createdAt: Date.now() }); await refresh(); }
     catch (e) { setErr((e as Error).message); } finally { lock.current = false; setBusy(false); }
   };
-  // กด "บอสตาย" จากรายชื่อห้องสด
-  const killOn = async (bossName: string, label: string) => {
-    if (!backend || lock.current || !bossName) return;
-    // กันนิ้วลั่น: ห้องเดียวกัน บอสเดียวกัน ภายใน 20 วิ = ไม่บันทึกซ้ำ
-    const t0 = Date.now();
-    if (reports.some((r) => !r.deleted && r.boss === bossName && r.server.toLowerCase() === label.toLowerCase() && Math.abs(t0 - r.killedAt) < 20_000)) { setErr(`${bossName} ${label} เพิ่งบันทึกไป — ถ้าตายอีกรอบจริง รอสักครู่แล้วกดใหม่`); return; }
+  // ลบทั้งการ์ด (ทุกครั้งที่ล่าในบอส+เซิร์ฟนี้) ในครั้งเดียว — เดิมลบทีละรายการ ต้องกดหลายรอบ (user 2026-12-08)
+  const removeCard = async (c: TimerCard) => {
+    if (!backend || lock.current) return;
+    if (!confirm(`ลบการ์ด ${c.boss.name} (${c.server}) ทั้งหมด ${c.total} รายการ?`)) return;
     lock.current = true; setBusy(true);
-    try { await backend.add({ id: newId(), boss: bossName, server: label, killedAt: Date.now(), reporter: s.reporter.slice(0, 40), createdAt: Date.now() }); await refresh(); }
-    catch (e) { setErr(`บันทึกไม่ได้: ${(e as Error).message}`); } finally { lock.current = false; setBusy(false); }
+    try { await backend.removeMany(c.ids); if (editKey === c.key) setEditKey(null); await refresh(); }
+    catch (e) { setErr(`ลบไม่ได้: ${(e as Error).message}`); } finally { lock.current = false; setBusy(false); }
   };
-  const remove = async (r: KillReport) => {
-    if (!backend || !confirm(`ยกเลิกรายงาน ${r.boss} (${r.server}) เวลา ${timeStr(r.killedAt)}?`)) return;
-    try { await backend.update(r.id, { deleted: true }); await refresh(); } catch (e) { setErr((e as Error).message); }
+  // ลบทีละครั้ง (กดฆ่าแล้วพลาด) — อยู่ในประวัติ
+  const removeOne = async (r: KillReport) => {
+    if (!backend || lock.current || !confirm(`ลบรายการ ${r.boss} (${r.server}) เวลา ${timeStr(r.killedAt)}?`)) return;
+    lock.current = true; setBusy(true);
+    try { await backend.update(r.id, { deleted: true }); await refresh(); } catch (e) { setErr((e as Error).message); } finally { lock.current = false; setBusy(false); }
   };
   const startEdit = (c: TimerCard) => { setEditKey(c.key); setEditVal(c.msLeft != null && c.msLeft > 0 ? formatLeft(c.msLeft) : '0:00'); };
   const saveEdit = async (c: TimerCard) => {
@@ -202,7 +201,23 @@ export function BossTimer({ data }: { data: BossPageData }) {
   return (
     <div className={`grid gap-4 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] ${ready ? '' : 'opacity-60'}`}>
       <div className="min-w-0 space-y-4">
-        {cards.length === 0 && <p className="clip-oct-sm bg-panel-2 px-4 py-3 text-sm text-muted">ยังไม่มีบอสที่จับเวลา — รายงานการฆ่าด้านล่าง แล้วเวลานับถอยหลังจะขึ้นตรงนี้</p>}
+        <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">ล่าแล้วรวม {totalKills} ตัว · {s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+            <label className="col-span-2 text-sm"><span className="text-xs text-faint">บอส</span>
+              <IconSelect aria-label="บอส" value={boss || data.bosses[0]?.name || ''} onChange={setBoss}
+                options={data.bosses.map((b) => ({ value: b.name, label: b.name, sub: `· ${b.category} · ${b.active === 'Always' ? 'ตลอด' : b.active === 'Day' ? 'กลางวัน' : 'กลางคืน'} · ${b.respawnSec != null ? `${b.respawnSec / 60} นาที` : 'ไม่ทราบรอบเกิด'}` }))} /></label>
+            <label className="text-sm"><span className="text-xs text-faint">เซิร์ฟ/ห้อง (ชื่อผู้เล่นคนแรก)</span>
+              <input className={inp} maxLength={40} value={server} onChange={(e) => setServer(e.target.value)} placeholder="ชื่อผู้เล่น" list="boss-servers" autoComplete="off" />
+              <datalist id="boss-servers">{knownServers.map((x) => <option key={x} value={x} />)}</datalist></label>
+            <label className="text-sm"><span className="text-xs text-faint">เหลือเวลาเกิด (นาที:วินาที)</span>
+              <input className={inp} inputMode="numeric" value={remain} onChange={(e) => setRemain(e.target.value)} placeholder="เช่น 12:30" /></label>
+            <label className="col-span-2 text-sm sm:col-span-4"><span className="text-xs text-faint">เวลาฆ่า (ว่าง = ตอนนี้ · ไม่ใช้ถ้ากรอกเวลาที่เหลือ)</span>
+              <input type="datetime-local" className={inp} value={killedAt} disabled={!!remain.trim()} max={toLocalInput(now + 5 * 60_000)} onChange={(e) => setKilledAt(e.target.value)} /></label>
+          </div>
+          <button type="button" disabled={busy || !backend} onClick={submit} className={`${btn} mt-3 w-full bg-gem font-semibold text-[#071311] disabled:opacity-50 sm:w-auto`}>{busy ? 'กำลังบันทึก…' : 'รายงานว่าฆ่าแล้ว'}</button>
+          {err && <p className="mt-2 rounded-lg bg-danger-bg px-3 py-2 text-sm text-danger " role="alert">{err} <button type="button" className="underline" onClick={() => setErr('')}>ปิด</button></p>}
+        </Card>
+        {cards.length === 0 && <p className="clip-oct-sm bg-panel-2 px-4 py-3 text-sm text-muted">ยังไม่มีบอสที่จับเวลา — รายงานการฆ่าด้านบน แล้วเวลานับถอยหลังจะขึ้นตรงนี้</p>}
         <div className="grid gap-3 sm:grid-cols-2">
           {cards.map((c) => {
             const col = serverColor(c.server);
@@ -210,11 +225,15 @@ export function BossTimer({ data }: { data: BossPageData }) {
             return (
             <article key={c.key} className="clip-oct min-w-0 p-[2px]" style={{ background: `linear-gradient(160deg, ${col}, var(--color-leather) 55%, ${ready ? 'var(--color-ember)' : 'var(--color-gem-deep)'})` }}>
               <div className="clip-oct flex h-full flex-col gap-3 bg-panel p-4">
-                <div className="flex items-center justify-between gap-2">
+                <div className="flex flex-wrap items-center justify-between gap-2">
                   <span className="clip-oct-sm inline-flex min-w-0 items-center gap-2 px-3 py-1.5 font-display text-[18px] font-bold break-all sm:text-[20px]" style={{ background: `color-mix(in srgb, ${col} 22%, transparent)`, color: col }} title="เซิร์ฟ/ห้อง">
                     <span className="size-2.5 shrink-0 rotate-45" style={{ background: col }} aria-hidden />{c.server}
                   </span>
-                  <span className={`clip-oct-sm shrink-0 px-2.5 py-1 text-xs font-semibold ${ready ? 'bg-ember text-[#1a1208]' : 'bg-gem-deep/60 text-gem-hi'}`}>{ready ? 'น่าจะเกิดแล้ว' : 'รอเกิด'}</span>
+                  <span className="ml-auto flex shrink-0 items-center gap-2">
+                    <span className={`clip-oct-sm px-2.5 py-1 text-xs font-semibold ${ready ? 'bg-ember text-[#1a1208]' : 'bg-gem-deep/60 text-gem-hi'}`}>{ready ? 'น่าจะเกิดแล้ว' : 'รอเกิด'}</span>
+                    <button type="button" className="min-h-11 rounded-lg border border-danger/70 px-3 text-sm font-semibold text-danger hover:bg-danger-bg disabled:opacity-50" onClick={() => removeCard(c)} disabled={busy}
+                      aria-label={`ลบการ์ด ${c.boss.name} ${c.server}`}>ลบการ์ด</button>
+                  </span>
                 </div>
                 <div className="flex min-w-0 items-center gap-3">
                   <span className="clip-oct size-[84px] flex-none p-[2px]" style={{ background: col }}>
@@ -223,6 +242,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
                   <div className="min-w-0">
                     <h3 className="font-display text-[20px] leading-tight font-bold break-words text-parchment-hi">{c.boss.name}</h3>
                     <p className="text-xs break-words text-muted">{c.boss.zone ?? ''}{c.boss.respawnSec != null ? ` · รอบเกิด ${Math.round(c.boss.respawnSec / 60)} นาที` : ''}</p>
+                    <p className="mt-1 text-sm text-parchment">ล่าแล้ว <b className="font-display text-[20px] text-gem tabular-nums">{c.total}</b> ตัว</p>
                   </div>
                 </div>
                 <div>
@@ -235,11 +255,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
                 </div>
                 <div className="grid grid-cols-2 gap-2">
                   <button type="button" className={`${btn} col-span-2 bg-gem font-semibold text-[#071311] disabled:opacity-50`} onClick={() => quickKill(c)} disabled={busy}>ฆ่าแล้ว (เริ่มนับใหม่)</button>
-                  {isLiveLabel(c.server) && jobIdx[c.server.toLowerCase()] && (
-                    <a className={`${btn} col-span-2 flex items-center justify-center border border-gem text-gem`} href={joinUrl(jobIdx[c.server.toLowerCase()].place, jobIdx[c.server.toLowerCase()].jobId)}>เข้าห้องนี้ในเกม</a>
-                  )}
-                  <button type="button" className={`${btn} border border-bronze-dim text-parchment`} onClick={() => startEdit(c)}>แก้เวลาที่เหลือ</button>
-                  <button type="button" className={`${btn} border border-bronze-dim text-danger`} onClick={() => remove(c.last)}>ลบ</button>
+                  <button type="button" className={`${btn} col-span-2 border border-bronze-dim text-parchment`} onClick={() => startEdit(c)}>แก้เวลาที่เหลือ</button>
                 </div>
                 {editKey === c.key && (
                   <form className="flex flex-wrap items-end gap-2" onSubmit={(e) => { e.preventDefault(); saveEdit(c); }}>
@@ -249,9 +265,13 @@ export function BossTimer({ data }: { data: BossPageData }) {
                     <button type="button" className={`${btn} text-faint`} onClick={() => setEditKey(null)}>ยกเลิก</button>
                   </form>
                 )}
-                {c.history.length > 1 && (
-                  <details className="text-xs text-faint"><summary className="min-h-11 cursor-pointer py-2">ประวัติ ({c.history.length})</summary>
-                    <ul>{c.history.map((h) => <li key={h.id}>{new Date(h.killedAt).toLocaleString('th-TH', { dateStyle: 'short', timeStyle: 'short' })} {h.reporter && `· ${h.reporter}`}</li>)}</ul>
+                {c.total > 1 && (
+                  <details className="text-xs text-faint"><summary className="min-h-11 cursor-pointer py-2">ประวัติ ({c.total}{c.total > c.history.length ? ` · แสดง ${c.history.length} ล่าสุด` : ''})</summary>
+                    <ul className="divide-y divide-rune">{c.history.map((h, i) => (
+                      <li key={h.id} className="flex items-center justify-between gap-2">
+                        <span className="min-w-0 break-words">#{c.total - i} · {new Date(h.killedAt).toLocaleString('th-TH', { dateStyle: 'short', timeStyle: 'short' })} {h.reporter && `· ${h.reporter}`}</span>
+                        <button type="button" className="min-h-11 shrink-0 px-2 text-danger disabled:opacity-50" disabled={busy} onClick={() => removeOne(h)} aria-label={`ลบรายการ ${new Date(h.killedAt).toLocaleTimeString('th-TH')}`}>ลบ</button>
+                      </li>))}</ul>
                   </details>
                 )}
               </div>
@@ -259,22 +279,6 @@ export function BossTimer({ data }: { data: BossPageData }) {
             );
           })}
         </div>
-        <LiveServers bosses={data.bosses} cards={cards} busy={busy || !backend} onKill={killOn} onSnapshot={onSnapshot} colorOf={serverColor} />
-        <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">{s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-            <label className="col-span-2 text-sm"><span className="text-xs text-faint">บอส</span>
-              <IconSelect aria-label="บอส" value={boss || data.bosses[0]?.name || ''} onChange={setBoss}
-                options={data.bosses.map((b) => ({ value: b.name, label: b.name, sub: `· ${b.category} · ${b.active === 'Always' ? 'ตลอด' : b.active === 'Day' ? 'กลางวัน' : 'กลางคืน'} · ${b.respawnSec != null ? `${b.respawnSec / 60} นาที` : 'ไม่ทราบรอบเกิด'}` }))} /></label>
-            <label className="text-sm"><span className="text-xs text-faint">เซิร์ฟ/ห้อง</span>
-              <input className={inp} maxLength={40} value={server} onChange={(e) => setServer(e.target.value)} placeholder="เช่น ห้อง 3" /></label>
-            <label className="text-sm"><span className="text-xs text-faint">หรือ เหลือเวลาเกิดอีก</span>
-              <input className={inp} inputMode="numeric" value={remain} onChange={(e) => setRemain(e.target.value)} placeholder="เช่น 12:30" /></label>
-            <label className="col-span-2 text-sm sm:col-span-4"><span className="text-xs text-faint">เวลาฆ่า (ว่าง = ตอนนี้ · ไม่ใช้ถ้ากรอกเวลาที่เหลือ)</span>
-              <input type="datetime-local" className={inp} value={killedAt} disabled={!!remain.trim()} max={toLocalInput(now + 5 * 60_000)} onChange={(e) => setKilledAt(e.target.value)} /></label>
-          </div>
-          <button type="button" disabled={busy || !backend} onClick={submit} className={`${btn} mt-3 w-full bg-gem font-semibold text-[#071311] disabled:opacity-50 sm:w-auto`}>{busy ? 'กำลังบันทึก…' : 'รายงานว่าฆ่าแล้ว'}</button>
-          {err && <p className="mt-2 rounded-lg bg-danger-bg px-3 py-2 text-sm text-danger " role="alert">{err} <button type="button" className="underline" onClick={() => setErr('')}>ปิด</button></p>}
-        </Card>
 
         <Card title="ยังไม่มีข้อมูล">
           {data.bosses.some((b) => !covered.has(b.name))

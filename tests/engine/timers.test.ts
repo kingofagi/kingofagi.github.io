@@ -27,6 +27,13 @@ describe('buildCards', () => {
     expect(a.nextSpawn).toBe(t0 + 60_000 + 900_000);
     expect(a.status).toBe('waiting');
   });
+  it('นับจำนวนที่ล่าทั้งหมด (เกิน 10 ก็นับครบ) + ids ครบสำหรับลบทั้งการ์ด', () => {
+    const list = Array.from({ length: 15 }, (_, i) => rep({ id: `k${i}`, killedAt: t0 - i * 60_000 }));
+    const c = buildCards([...list, rep({ id: 'gone', deleted: true }), rep({ id: 'other', server: 'B' })], bosses, t0, null).find((x) => x.server === 'A')!;
+    expect(c.total).toBe(15);
+    expect(c.history).toHaveLength(10);
+    expect(new Set(c.ids)).toEqual(new Set(list.map((r) => r.id)));
+  });
   it('สถานะน่าจะเกิดแล้ว + เรียงลำดับ', () => {
     const cards = buildCards([rep({ server: 'old', killedAt: t0 - 3600_000 }), rep({ server: 'new', killedAt: t0 })], bosses, t0 + 1000, null);
     expect(cards.map((c) => [c.server, c.status])).toEqual([['new', 'waiting'], ['old', 'probablySpawned']]);

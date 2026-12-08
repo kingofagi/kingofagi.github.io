@@ -11,6 +11,8 @@ export interface TimerBackend {
   load(): Promise<KillReport[]>;
   add(r: KillReport): Promise<void>;
   update(id: string, patch: Partial<Pick<KillReport, 'killedAt' | 'deleted' | 'server'>>): Promise<void>;
+  /** ลบหลายรายการในครั้งเดียว (ลบทั้งการ์ด) */
+  removeMany(ids: string[]): Promise<void>;
   subscribe(cb: () => void): () => void;
 }
 
@@ -35,6 +37,7 @@ export class LocalBackend implements TimerBackend {
   async load() { return this.read(); }
   async add(r: KillReport) { this.write([r, ...this.read().filter((x) => x.id !== r.id)]); }
   async update(id: string, patch: Partial<KillReport>) { this.write(this.read().map((x) => (x.id === id ? { ...x, ...patch } : x))); }
+  async removeMany(ids: string[]) { const del = new Set(ids); this.write(this.read().filter((x) => !del.has(x.id))); }
   subscribe(cb: () => void) {
     const onStorage = (e: StorageEvent) => { if (e.key === KEY) cb(); };
     const onMsg = () => cb();
@@ -89,6 +92,13 @@ export class SupabaseBackend implements TimerBackend {
     if (patch.deleted != null) body.deleted = patch.deleted;
     if (patch.server != null) body.server = patch.server;
     await this.req(`${this.base()}?id=eq.${encodeURIComponent(id)}&guild=eq.${encodeURIComponent(this.c.guild)}`, { method: 'PATCH', headers: this.headers({ Prefer: 'return=minimal' }), body: JSON.stringify(body) });
+  }
+  async removeMany(ids: string[]) {
+    // ทีละ 50 id ต่อคำขอ (URL ไม่ยาวเกิน) · ใช้ soft delete เหมือน update
+    for (let i = 0; i < ids.length; i += 50) {
+      const list = ids.slice(i, i + 50).map((x) => `"${x.replace(/"/g, '')}"`).join(',');
+      await this.req(`${this.base()}?id=in.(${encodeURIComponent(list)})&guild=eq.${encodeURIComponent(this.c.guild)}`, { method: 'PATCH', headers: this.headers({ Prefer: 'return=minimal' }), body: JSON.stringify({ deleted: true }) });
+    }
   }
   subscribe(cb: () => void) {
     // poll เฉพาะตอนแท็บมองเห็นอยู่ — ประหยัดเน็ต/แบต
