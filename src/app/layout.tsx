@@ -28,7 +28,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   const fetched = getDataDate();
   return (
     <html lang="th" className="dark">
-      <body className="min-h-dvh bg-obsidian text-[16px] leading-[1.55] text-parchment antialiased">
+      <body className="min-h-[calc(100dvh/var(--z,1))] bg-obsidian text-[17px] leading-[1.55] text-parchment antialiased">
         <AppShell footer={
           <footer className="border-t border-bronze-dim px-4 py-5 text-[14px] text-faint sm:px-5 lg:px-7">
             <p className="mx-auto max-w-[1920px]">

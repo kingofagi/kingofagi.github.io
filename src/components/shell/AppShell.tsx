@@ -65,7 +65,7 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
       </header>
 
       <div className={`transition-[padding] duration-200 ${collapsed ? 'lg:pl-[76px]' : 'lg:pl-60'}`}>
-        <main id="main" key={path} className="mx-auto min-h-[calc(100dvh-56px)] w-full max-w-[1920px] px-3 pt-4 pb-6 motion-safe:animate-[page-in_.35s_ease-out] sm:px-5 lg:min-h-dvh lg:px-7 lg:pt-6">
+        <main id="main" key={path} className="mx-auto min-h-[calc(100dvh/var(--z,1)-56px)] w-full max-w-[1920px] px-3 pt-4 pb-6 motion-safe:animate-[page-in_.35s_ease-out] sm:px-5 lg:min-h-[calc(100dvh/var(--z,1))] lg:px-7 lg:pt-6">
           {children}
         </main>
         <div className="pb-[calc(76px+env(safe-area-inset-bottom))] lg:pb-0">{footer}</div>

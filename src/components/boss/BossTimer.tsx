@@ -278,7 +278,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
   return (
     <div className={ready ? '' : 'opacity-60'}>
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(320px,380px)_minmax(0,1fr)]">
-      <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-6 lg:max-h-[calc(100dvh-48px)] lg:overflow-y-auto lg:pr-1">
+      <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-6 lg:max-h-[calc(100dvh/var(--z,1)-48px)] lg:overflow-y-auto lg:pr-1">
       <div className="grid grid-cols-3 gap-2">
         <Stat label="รอเกิด" v={waiting.length} tone="text-gem" />
         <Stat label="เกิดแล้ว" v={spawned.length} tone="text-ember" />

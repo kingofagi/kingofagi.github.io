@@ -134,7 +134,7 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
       </ol>
 
       {/* แท็บเล็ต/คอม: ตาราง */}
-      <div className="clip-oct hidden overflow-auto bg-panel md:block lg:max-h-[calc(100dvh-330px)] lg:min-h-[360px]">
+      <div className="clip-oct hidden overflow-auto bg-panel md:block lg:max-h-[calc(100dvh/var(--z,1)-330px)] lg:min-h-[360px]">
         <table className="w-full table-fixed text-sm">
           <thead className="sticky top-0 z-10 bg-panel-2 text-left text-xs text-muted">
             <tr>

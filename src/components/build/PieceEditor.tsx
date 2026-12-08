@@ -53,9 +53,9 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
 
   return (
     <dialog ref={ref} onClose={onClose} onClick={(e) => e.target === ref.current && ref.current?.close()}
-      className="m-auto max-h-[92dvh] w-[min(640px,calc(100vw-16px))] overflow-hidden rounded-2xl bg-panel p-0 text-parchment shadow-2xl backdrop:bg-black/50 ">
+      className="m-auto max-h-[calc(92dvh/var(--z,1))] w-[min(640px,calc(100vw/var(--z,1)-16px))] overflow-hidden rounded-2xl bg-panel p-0 text-parchment shadow-2xl backdrop:bg-black/50 ">
       {slot && (
-        <div className="flex max-h-[92dvh] flex-col">
+        <div className="flex max-h-[calc(92dvh/var(--z,1))] flex-col">
           <div className="flex items-center justify-between gap-2 border-b border-bronze-dim px-4 py-3 ">
             <h2 className="flex min-w-0 items-center gap-2 font-semibold break-words">{item && <ItemIcon name={item.name} size={32} />} {slot.label}{item ? `: ${item.name}` : ''}</h2>
             <button type="button" className="size-10 shrink-0 rounded-lg hover:bg-panel-2 " onClick={() => ref.current?.close()} aria-label="ปิด">✕</button>

@@ -204,9 +204,9 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const D = stats.derived;
   const quick: { k: string; v: string; gem?: boolean }[] = [
     { k: 'P.ATK', v: fmt(D['P.ATK'].value), gem: true }, { k: 'M.ATK', v: fmt(D['M.ATK'].value), gem: true },
-    { k: 'Crit', v: `${fmt(D['Crit Rate'].value, 1)}%`, gem: true }, { k: 'Atk Spd', v: `${fmt(D['Atk Spd'].value, 2)}x`, gem: true },
-    { k: 'Max HP', v: fmt(D['Max HP'].value) }, { k: 'DEF', v: fmt(D.DEF.value) }, { k: 'MDEF', v: fmt(D.MDEF.value) },
-    { k: 'DPS รวม', v: totalDps > 0 ? fmt(totalDps) : '—', gem: true },
+    { k: 'Crit', v: `${fmt(D['Crit Rate'].value, 1)}%`, gem: true }, { k: 'ASPD', v: `${fmt(D['Atk Spd'].value, 2)}x`, gem: true },
+    { k: 'HP', v: fmt(D['Max HP'].value) }, { k: 'DEF', v: fmt(D.DEF.value) }, { k: 'MDEF', v: fmt(D.MDEF.value) },
+    { k: 'DPS', v: totalDps > 0 ? fmt(totalDps) : '—', gem: true },
   ];
 
   const gearTab = (
@@ -457,22 +457,22 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <GemButton size="sm" onClick={sendToCalc}><Icon name="calc" size={18} className="mr-2" />คำนวณดาเมจ</GemButton>
-          <GemButton size="sm" variant="secondary" onClick={share.copyLink} title="คัดลอกลิงก์"><Icon name="link" size={18} className="2xl:mr-2" /><span className="sr-only 2xl:not-sr-only">คัดลอกลิงก์</span></GemButton>
-          <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" title="เทียบบิลด์" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} className="2xl:mr-2" /><span className="sr-only 2xl:not-sr-only">เทียบ</span></Link></span>
-          <GemButton size="sm" variant="secondary" onClick={share.saveLib} title="บันทึก"><Icon name="save" size={18} className="2xl:mr-2" /><span className="sr-only 2xl:not-sr-only">บันทึก</span></GemButton>
-          <GemButton size="sm" variant="danger" aria-label="ล้างบิลด์ทั้งหมด" title="ล้างบิลด์ทั้งหมด" onClick={() => confirm('ล้างบิลด์ทั้งหมด? (ของใส่ แต้ม สกิล บัฟ จะกลับเป็นค่าเริ่มต้น — บิลด์ในคลังไม่หาย)') && b.reset()}><Icon name="reset" size={18} /><span className="ml-2 hidden 2xl:inline">ล้างบิลด์</span></GemButton>
+          <GemButton size="sm" variant="secondary" onClick={share.copyLink} title="คัดลอกลิงก์"><Icon name="link" size={18} /><span className="sr-only">คัดลอกลิงก์</span></GemButton>
+          <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" title="เทียบบิลด์" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} /><span className="sr-only">เทียบ</span></Link></span>
+          <GemButton size="sm" variant="secondary" onClick={share.saveLib} title="บันทึก"><Icon name="save" size={18} /><span className="sr-only">บันทึก</span></GemButton>
+          <GemButton size="sm" variant="danger" aria-label="ล้างบิลด์ทั้งหมด" title="ล้างบิลด์ทั้งหมด" onClick={() => confirm('ล้างบิลด์ทั้งหมด? (ของใส่ แต้ม สกิล บัฟ จะกลับเป็นค่าเริ่มต้น — บิลด์ในคลังไม่หาย)') && b.reset()}><Icon name="reset" size={18} /><span className="sr-only">ล้างบิลด์</span></GemButton>
         </div>
       </header>
 
       {/* ---------- พื้นที่ทำงาน: กระดาน (ซ้าย) | แท็บ (ขวา) ---------- */}
-      <div className={`flex flex-col gap-5 lg:grid lg:h-[calc(100dvh-124px)] lg:min-h-[640px] lg:gap-6 ${wide ? 'lg:grid-cols-1' : 'lg:grid-cols-[minmax(380px,460px)_minmax(0,1fr)]'}`}>
+      <div className={`flex flex-col gap-5 lg:grid lg:h-[calc(100dvh/var(--z,1)-124px)] lg:min-h-[640px] lg:gap-6 ${wide ? 'lg:grid-cols-1' : 'lg:grid-cols-[minmax(380px,460px)_minmax(0,1fr)]'}`}>
         <div className={`flex min-w-0 flex-col gap-3 lg:overflow-y-auto lg:pr-1 ${wide ? 'lg:hidden' : ''}`}>
           <div className="lg:hidden"><GearBoard view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
           <div className="hidden lg:block"><GearBoard compact view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
-          <p className="text-center text-[12px] text-faint">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก = เปลี่ยนของ</p>
-          <dl className="grid grid-cols-4 gap-1.5">
+          <p className="text-center text-[12px] text-faint lg:hidden">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก = เปลี่ยนของ</p>
+          <dl className="grid grid-cols-4 gap-1.5 min-[1880px]:grid-cols-8">
             {quick.map((q) => (
-              <div key={q.k} className="clip-oct-sm flex min-w-0 flex-col bg-panel px-2 py-1.5">
+              <div key={q.k} className="clip-oct-sm flex min-w-0 flex-col bg-panel px-2 py-1.5 min-[1880px]:px-1.5" title={q.k}>
                 <dt className="truncate text-[11.5px] text-muted">{q.k}</dt>
                 <dd className={`truncate font-display text-[15px] leading-tight font-bold tabular-nums ${q.gem ? 'text-gem' : 'text-parchment-hi'}`}><Flash v={q.v} /></dd>
               </div>

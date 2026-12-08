@@ -70,3 +70,11 @@ input[type='number'] { -moz-appearance: textfield; }
 ::-webkit-scrollbar-thumb { background: #4a3826; border: 3px solid transparent; background-clip: padding-box; border-radius: 10px; }
 ::-webkit-scrollbar-thumb:hover { background-color: #5a4330; }
 ::-webkit-scrollbar-track { background: transparent; }
+
+/* จอคอมกว้าง (1920px ขึ้นไปที่ซูม 100%) — ขยายทั้งหน้าตามสัดส่วน ไม่ให้ตัวอักษร/ปุ่มดูเล็ก
+   ใช้ zoom เพราะมีขนาดแบบ px หลายจุด (ช่องใส่ของ, ไอคอน) — rem อย่างเดียวขยายไม่ครบ
+   --z = ค่าซูมเดียวกัน: ความสูงแบบ dvh/vw ต้องหารด้วย --z ไม่งั้นจะโดนขยายจนล้นจอ */
+@media (min-width: 1680px) { html { zoom: 1.08; --z: 1.08; } }
+@media (min-width: 1880px) { html { zoom: 1.15; --z: 1.15; } }
+@media (min-width: 2300px) { html { zoom: 1.35; --z: 1.35; } }
+@media (min-width: 2800px) { html { zoom: 1.6; --z: 1.6; } }
