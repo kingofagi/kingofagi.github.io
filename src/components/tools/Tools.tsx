@@ -7,6 +7,7 @@ import { BASE, CAPS, PER_POINT } from '@/engine/constants.ts';
 import { Card, NumberField, Segmented, Toggle, Unconfirmed, fmt, fmtDuration } from '../ui.tsx';
 import { WikiCredit } from '../WikiCredit.tsx';
 import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
+import { IconSelect } from '../IconSelect.tsx';
 
 const inp = 'min-h-10 w-full min-w-0 rounded-lg border border-bronze-dim bg-panel px-2.5 text-sm ';
 type Tab = 'drop' | 'speed' | 'crop' | 'smelt' | 'power' | 'mining';
@@ -55,15 +56,15 @@ function DropTab({ data }: { data: ToolsData }) {
       <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
         {s.mode === 'monster' ? (
           <>
-            <label className="text-sm"><span className="text-xs text-faint">มอน</span><select className={inp} value={mon?.name} onChange={(e) => set({ monster: e.target.value, item: '' })}>{data.monsters.map((m) => <option key={m.name}>{m.name}</option>)}</select></label>
-            <label className="text-sm"><span className="text-xs text-faint">ของที่อยากได้</span><select className={inp} value={pick?.item ?? ''} onChange={(e) => set({ item: e.target.value })}>{options.map((o) => <option key={o.kind + o.item} value={o.item}>{o.item} ({o.rate}{o.kind === 'slot' ? '' : ' ต่อการฆ่า'})</option>)}</select></label>
+            <label className="text-sm"><span className="text-xs text-faint">มอน</span><IconSelect aria-label="มอน" value={mon?.name ?? ''} onChange={(v) => set({ monster: v, item: '' })} options={data.monsters.map((m) => ({ value: m.name, label: m.name, sub: m.level != null ? `(Lv.${m.level})` : undefined }))} /></label>
+            <label className="text-sm"><span className="text-xs text-faint">ของที่อยากได้</span><IconSelect aria-label="ของที่อยากได้" value={pick?.item ?? ''} onChange={(v) => set({ item: v })} options={options.filter((o, i) => options.findIndex((x) => x.item === o.item) === i).map((o) => ({ value: o.item, label: o.item, sub: `(${o.rate}${o.kind === 'slot' ? '' : ' ต่อการฆ่า'})` }))} /></label>
             <NumberField label={<>โบนัสดรอป % (อากาศ ฯลฯ) <Unconfirmed /></>} value={s.bonus} onChange={(v) => set({ bonus: v })} min={0} max={500} />
           </>
         ) : <NumberField label="โอกาสต่อครั้ง (%)" value={s.manualPct} onChange={(v) => set({ manualPct: v })} min={0} max={100} />}
         <NumberField label="ต้องการกี่ชิ้น" value={s.need} onChange={(v) => set({ need: Math.max(1, Math.floor(v)) })} min={1} max={10000} step={1} />
         <NumberField label="ครั้ง/ชั่วโมง (ฆ่า/สุ่ม)" value={s.perHour} onChange={(v) => set({ perHour: v })} min={0} />
         <NumberField label="ค่าใช้จ่ายต่อครั้ง (0 = ไม่มี)" value={s.cost} onChange={(v) => set({ cost: v })} min={0} />
-        <label className="text-sm"><span className="text-xs text-faint">สกุลเงินที่จ่าย</span><select className={inp} value={s.currency} onChange={(e) => set({ currency: e.target.value })}>{Object.keys(s.rates).map((c) => <option key={c}>{c}</option>)}</select></label>
+        <label className="text-sm"><span className="text-xs text-faint">สกุลเงินที่จ่าย</span><IconSelect aria-label="สกุลเงินที่จ่าย" value={s.currency} onChange={(v) => set({ currency: v })} options={Object.keys(s.rates).map((c) => ({ value: c, label: c }))} /></label>
       </div>
       <details className="mt-2 text-sm"><summary className="min-h-10 cursor-pointer py-2">เรทแลกเป็นบาท (กรอกเอง)</summary>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">{Object.entries(s.rates).map(([k, v]) => <NumberField key={k} label={`1 ${k} = ? บาท`} value={v} onChange={(x) => set({ rates: { ...s.rates, [k]: x } })} min={0} />)}</div>
@@ -100,7 +101,7 @@ function SpeedTab({ data }: { data: ToolsData }) {
         <NumberField label="AGI (แต้มถาวร)" value={s.agi} onChange={(v) => set({ agi: v })} min={0} max={99} step={1} />
         <NumberField label="Move Spd จากของใส่/สัตว์/หิน" value={s.gear} onChange={(v) => set({ gear: v })} />
         <NumberField label="พาหนะ (Move Speed)" value={s.mount} onChange={(v) => set({ mount: v })} min={0} />
-        <label className="text-sm"><span className="text-xs text-faint">อาหารบัฟ</span><select className={inp} value={s.food} onChange={(e) => set({ food: e.target.value })}><option value="">— ไม่มี —</option>{foods.map((f) => <option key={f.name} value={f.name}>{f.name} ({f.src?.flat != null ? `+${f.src.flat}` : `${f.src?.pct}%`})</option>)}</select></label>
+        <label className="text-sm"><span className="text-xs text-faint">อาหารบัฟ</span><IconSelect aria-label="อาหารบัฟ" value={s.food} onChange={(v) => set({ food: v })} options={[{ value: '', label: '— ไม่มี —', icon: null }, ...foods.map((f) => ({ value: f.name, label: f.name, sub: `(${f.src?.flat != null ? `+${f.src.flat}` : `${f.src?.pct}%`})` }))]} /></label>
         <label className="text-sm"><span className="text-xs text-faint">สภาพอากาศ</span><select className={inp} value={s.weather} onChange={(e) => set({ weather: e.target.value })}><option value="">— ปกติ —</option>{weathers.map((w) => <option key={w.name} value={w.name}>{w.name} ({w.src?.pct}%)</option>)}</select></label>
       </div>
       <Toggle badge label="พาหนะไม่โดน cap 32" checked={s.mountIgnoresCap} onChange={(v) => set({ mountIgnoresCap: v })} />
@@ -124,7 +125,7 @@ function CropTab({ data }: { data: ToolsData }) {
   return (
     <Card title="ฟาร์มพืช">
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-        <label className="text-sm"><span className="text-xs text-faint">พืช</span><select className={inp} value={c?.name} onChange={(e) => set({ crop: e.target.value, price: 0 })}>{data.crops.map((x) => <option key={x.name}>{x.name}</option>)}</select></label>
+        <label className="text-sm"><span className="text-xs text-faint">พืช</span><IconSelect aria-label="พืช" value={c?.name ?? ''} onChange={(v) => set({ crop: v, price: 0 })} options={data.crops.map((x) => ({ value: x.name, label: x.name }))} /></label>
         <NumberField label="จำนวนแปลง" value={s.plots} onChange={(v) => set({ plots: Math.max(1, Math.floor(v)) })} min={1} step={1} />
         <NumberField label={`ราคาฐาน (วิกิ: ${c?.sellPrice ?? '—'})`} value={s.price || c?.sellPrice || 0} onChange={(v) => set({ price: v })} min={0} />
       </div>
@@ -148,14 +149,14 @@ function SmeltTab({ data }: { data: ToolsData }) {
   return (
     <Card title="หลอมแร่ (Smelter)">
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-        <label className="col-span-2 text-sm sm:col-span-1"><span className="text-xs text-faint">ทำอะไร</span><select className={inp} value={s.item} onChange={(e) => set({ item: e.target.value })}>{results.map((r) => <option key={r}>{r}</option>)}</select></label>
+        <label className="col-span-2 text-sm sm:col-span-1"><span className="text-xs text-faint">ทำอะไร</span><IconSelect aria-label="ทำอะไร" value={s.item} onChange={(v) => set({ item: v })} options={results.map((r) => ({ value: r, label: r }))} /></label>
         <NumberField label="จำนวน" value={s.qty} onChange={(v) => set({ qty: Math.max(1, Math.floor(v)) })} min={1} max={10000} step={1} />
         <NumberField label="Blower (ตัว)" value={s.blowers} onChange={(v) => set({ blowers: Math.max(0, Math.floor(v)) })} min={0} max={10} step={1} />
-        <label className="text-sm"><span className="text-xs text-faint">เชื้อเพลิง</span><select className={inp} value={s.fuel} onChange={(e) => set({ fuel: e.target.value })}>{data.smelting.fuels.map((f) => <option key={f.name} value={f.name}>{f.name} ({fmt(f.burnHours * 60)} นาที/ชิ้น)</option>)}</select></label>
+        <label className="text-sm"><span className="text-xs text-faint">เชื้อเพลิง</span><IconSelect aria-label="เชื้อเพลิง" value={s.fuel} onChange={(v) => set({ fuel: v })} options={data.smelting.fuels.map((f) => ({ value: f.name, label: f.name, sub: `(${fmt(f.burnHours * 60)} นาที/ชิ้น)` }))} /></label>
       </div>
       <div className="mt-3 grid gap-3 text-sm sm:grid-cols-2">
         <div><p className="text-xs text-faint">ของดิบที่ต้องหา</p><ul>{plan.raw.map(([k, v]) => <li key={k} className="flex items-center gap-2"><ItemIcon name={k} size={20} />{k} × <b>{fmt(v)}</b></li>)}</ul></div>
-        <div><p className="text-xs text-faint">ขั้นหลอม (ทำตามลำดับ)</p><ul>{plan.steps.map((st) => <li key={st.name}>{st.name} × {st.crafts} ครั้ง · {fmt(st.wallHours, 2)} ชม.</li>)}</ul></div>
+        <div><p className="text-xs text-faint">ขั้นหลอม (ทำตามลำดับ)</p><ul className="space-y-1">{plan.steps.map((st) => <li key={st.name} className="flex items-center gap-2"><ItemIcon name={st.name} size={20} /><span>{st.name} × {st.crafts} ครั้ง · {fmt(st.wallHours, 2)} ชม.</span></li>)}</ul></div>
       </div>
       <p className="mt-2 text-sm">เวลารวม ≈ <b>{fmtDuration(plan.wallHours * 3600)}</b> (เตา {data.smelting.crucibles} crucible) · เชื้อเพลิง {plan.fuel} ≈ <b>{fmt(plan.fuelItems)}</b> ชิ้น · เติมถัง ~{plan.tankRefills} ครั้ง (ถังจุ {data.smelting.fuelTankHours} ชม.)</p>
       <p className="text-xs text-faint">Blower 1 ตัวช่วย 2 crucible · crucible ที่ไม่มี Blower ใช้เวลา ×{data.smelting.noBlowerMult} · เชื้อเพลิงคิดแยกทุก crucible <Unconfirmed /></p>

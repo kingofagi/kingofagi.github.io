@@ -75,7 +75,7 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
               </select>
               {picks[i] === 'paste' && <input className={`${inp} mt-1`} placeholder="วางโค้ด/ลิงก์" value={pasted[i]} onChange={(e) => setPasted(pasted.map((p, j) => (j === i ? e.target.value.trim() : p)))} />}
               {builds[i].err && <p className="mt-1 text-xs text-danger">{builds[i].err}</p>}
-              {builds[i].w && <p className="mt-1 text-xs text-faint break-words">{builds[i].w!.race} · {builds[i].w!.job} · Lv.{builds[i].w!.level}</p>}
+              {builds[i].w && <p className="mt-1 text-xs text-faint break-words"><ItemIcon name={builds[i].w!.race} size={16} className="mr-0.5 align-[-0.2em]" />{builds[i].w!.race} · <ItemIcon name={builds[i].w!.job} size={16} className="mr-0.5 align-[-0.2em]" />{builds[i].w!.job} · Lv.{builds[i].w!.level}</p>}
             </div>
           ))}
         </div>

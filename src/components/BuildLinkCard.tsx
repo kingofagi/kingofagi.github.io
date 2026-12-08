@@ -13,7 +13,7 @@ import { useHydrated } from '@/lib/use-calc-inputs.ts';
 import { codexPctFor } from '@/engine/codex.ts';
 import type { Target } from '@/engine/combat.ts';
 import { BuffPanel } from './build/BuffPanel.tsx';
-import { ItemIcon } from './ItemIcon.tsx';
+import { IconNames, ItemIcon } from './ItemIcon.tsx';
 import { Card, Toggle, fmt } from './ui.tsx';
 
 export function BuildLinkCard({ build, stones, target, compact }: { build: BuildPageData; stones: CombatData['stones']; target: Target; compact?: boolean }) {
@@ -76,7 +76,7 @@ export function BuildLinkCard({ build, stones, target, compact }: { build: Build
             return <span key={name} className="inline-flex items-center gap-1.5"><ItemIcon name={name} size={22} /><span className="text-parchment-hi">{name} Lv.{v.level}</span>{info ? <span className="text-xs text-gem">{info.effects.join(' · ')}</span> : null}</span>;
           }) : <span className="text-faint">ไม่ได้เปิด</span>}
         </Row>
-        <Row label="หินวิญญาณ">{stats.stones.length ? <span className="text-parchment">{stats.stones.length} ก้อน <span className="text-xs text-faint">({stats.stones.map((s) => s.name).join(', ')})</span></span> : <span className="text-faint">ไม่มี</span>}</Row>
+        <Row label="หินวิญญาณ">{stats.stones.length ? <span className="text-parchment">{stats.stones.length} ก้อน <IconNames className="text-xs text-faint" names={stats.stones.map((s) => s.name)} iconPrefix="SS: " /></span> : <span className="text-faint">ไม่มี</span>}</Row>
         <Row label="โคเด็กซ์">{codexNow > 0 ? <span className="text-gem">+{fmt(codexNow, 1)}% กับเป้านี้</span> : <span className="text-faint">0% กับเป้านี้</span>}</Row>
         {stats.dualWield && <Row label="อาวุธ"><span className="text-parchment">ถือคู่ {stats.weaponType} + {stats.offWeaponType}</span></Row>}
       </ul>

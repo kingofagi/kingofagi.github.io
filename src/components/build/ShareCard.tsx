@@ -6,6 +6,7 @@ import { applyWeb, copyText, decodeCode, encodeState, newId, shareUrl } from '@/
 import type { CheckItem } from '@/engine/build-share.ts';
 import { Card, inputCls } from '../ui.tsx';
 import { GemButton, WarnRow, Diamond } from '../fantasy.tsx';
+import { LeadIcon } from '../ItemIcon.tsx';
 
 type Races = { name: string; stats: Record<string, number | null> }[];
 
@@ -55,7 +56,7 @@ export function ShareCard({ races, checks, flash }: { races: Races; checks: Chec
     <Card title="ตรวจบิลด์ · คลัง">
       <h3 className="mb-2 font-display text-[12px] tracking-[0.25em] text-bronze">ตรวจอัตโนมัติ</h3>
       {checks.length === 0 ? <p className="flex items-center gap-2 text-sm text-gem"><Diamond size={9} />ไม่พบปัญหา</p> : (
-        <ul className="space-y-1.5">{checks.map((c) => <WarnRow key={c.text} level={c.level}>{c.text}</WarnRow>)}</ul>
+        <ul className="space-y-1.5">{checks.map((c) => <WarnRow key={c.text} level={c.level}><LeadIcon text={c.text} /></WarnRow>)}</ul>
       )}
       <label className="mt-5 block text-sm"><span className="text-xs text-muted">ชื่อบิลด์ (ใช้ตอนบันทึก/แชร์)</span>
         <input className={inputCls} maxLength={80} value={b.name} onChange={(e) => b.setField('name', e.target.value)} /></label>

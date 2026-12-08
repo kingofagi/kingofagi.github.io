@@ -4,6 +4,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { BossPageData } from '@/lib/data.ts';
 import { buildCards, dueAlerts, formatLeft, validateReport, normServer, parseDuration, killedAtFromRemaining, type KillReport, type TimerCard } from '@/engine/timers.ts';
 import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
+import { IconSelect } from '../IconSelect.tsx';
 import { LocalBackend, SupabaseBackend, checkSupabaseConfig, checkDiscordWebhook, sendDiscord, bossAlertPayload, newId, type TimerBackend } from '@/lib/timer-sync.ts';
 import { Card, Segmented, Unconfirmed } from '../ui.tsx';
 import { WikiCredit } from '../WikiCredit.tsx';
@@ -262,9 +263,8 @@ export function BossTimer({ data }: { data: BossPageData }) {
         <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">{s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
             <label className="col-span-2 text-sm"><span className="text-xs text-faint">บอส</span>
-              <select className={inp} value={boss || data.bosses[0]?.name} onChange={(e) => setBoss(e.target.value)}>
-                {data.bosses.map((b) => <option key={b.name} value={b.name}>{b.name} · {b.category} · {b.active === 'Always' ? 'ตลอด' : b.active === 'Day' ? 'กลางวัน' : 'กลางคืน'} · {b.respawnSec != null ? `${b.respawnSec / 60} นาที` : 'ไม่ทราบรอบเกิด'}</option>)}
-              </select></label>
+              <IconSelect aria-label="บอส" value={boss || data.bosses[0]?.name || ''} onChange={setBoss}
+                options={data.bosses.map((b) => ({ value: b.name, label: b.name, sub: `· ${b.category} · ${b.active === 'Always' ? 'ตลอด' : b.active === 'Day' ? 'กลางวัน' : 'กลางคืน'} · ${b.respawnSec != null ? `${b.respawnSec / 60} นาที` : 'ไม่ทราบรอบเกิด'}` }))} /></label>
             <label className="text-sm"><span className="text-xs text-faint">เซิร์ฟ/ห้อง</span>
               <input className={inp} maxLength={40} value={server} onChange={(e) => setServer(e.target.value)} placeholder="เช่น ห้อง 3" /></label>
             <label className="text-sm"><span className="text-xs text-faint">หรือ เหลือเวลาเกิดอีก</span>
@@ -277,7 +277,9 @@ export function BossTimer({ data }: { data: BossPageData }) {
         </Card>
 
         <Card title="ยังไม่มีข้อมูล">
-          <p className="text-sm text-muted ">{data.bosses.filter((b) => !covered.has(b.name)).map((b) => b.name).join(' · ') || 'มีข้อมูลครบทุกบอส'}</p>
+          {data.bosses.some((b) => !covered.has(b.name))
+            ? <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted">{data.bosses.filter((b) => !covered.has(b.name)).map((b) => <li key={b.name} className="flex items-center gap-2"><ItemIcon name={b.name} size={28} />{b.name}</li>)}</ul>
+            : <p className="text-sm text-muted">มีข้อมูลครบทุกบอส</p>}
         </Card>
       </div>
 

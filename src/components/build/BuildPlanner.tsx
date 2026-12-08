@@ -10,6 +10,7 @@ import type { BuildStats } from '@/engine/build-stats.ts';
 import { ShareCard, useShareActions } from './ShareCard.tsx';
 import { attackerFromStats } from '@/engine/planner.ts';
 import { ItemIcon, imageUrl, setImageMap } from '../ItemIcon.tsx';
+import { IconSelect } from '../IconSelect.tsx';
 import { useBuild } from '@/lib/build-store.ts';
 import { useCalc } from '@/lib/store.ts';
 import type { BuildPageData, CombatData } from '@/lib/data.ts';
@@ -181,15 +182,15 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         <div className="clip-hex max-w-full bg-bronze p-[2px]">
           <div className="clip-hex bg-panel px-8 py-2.5 sm:px-14">
             <h1 className="font-display text-[26px] leading-[1.3] font-bold tracking-[0.04em] text-parchment-hi sm:text-[40px]">
-              {buildTitle(b.job, stats, offIsShield).split(' · ').map((part, i) => <span key={i}>{i > 0 && <span className="text-gem"> · </span>}{part}</span>)}
+              {buildTitle(b.job, stats, offIsShield).split(' · ').map((part, i) => <span key={i}>{i > 0 && <span className="text-gem"> · </span>}{i === 0 && <ItemIcon name={b.job} size={32} className="mr-2 align-[-0.2em]" />}{part}</span>)}
             </h1>
           </div>
         </div>
         <p className="mt-2 max-w-[620px] text-[16px] text-muted sm:text-[17px]">ใส่ของทีละช่อง ดูค่าสเตตรวมได้ทันที แล้วแชร์เป็นลิงก์ให้เพื่อนในกิลด์เปิดดูบิลด์เดียวกัน</p>
         <div className="mt-1 flex flex-wrap justify-center gap-2">
-          <Chip>{b.job}{job?.role ? ` · ${job.role}` : ''}</Chip>
+          <Chip><ItemIcon name={b.job} size={20} />{b.job}{job?.role ? ` · ${job.role}` : ''}</Chip>
           {job?.primaryStat && <Chip>สเตตหลัก {job.primaryStat}</Chip>}
-          <Chip>เผ่า {b.race}</Chip>
+          <Chip>เผ่า <ItemIcon name={b.race} size={20} />{b.race}</Chip>
           <Chip>Lv.{b.level}</Chip>
           <Chip>แต้มสเตต {pointsLeft}/{stats.points.total}</Chip>
           <Chip>แต้มสกิล {sp.left}/{sp.total}</Chip>
@@ -213,8 +214,8 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
 
           <Card title="ตัวละคร · แจกแต้มสเตต" right={<button type="button" className="min-h-11 px-3 text-xs text-muted hover:text-gem" onClick={() => confirm('ล้างบิลด์ทั้งหมด?') && b.reset()}>ล้างทั้งหมด</button>}>
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-              <L label="เผ่า"><select className={inputCls} value={race?.name} onChange={(e) => b.setField('race', e.target.value)}>{data.races.map((r) => <option key={r.name}>{r.name}</option>)}</select></L>
-              <L label="สาย"><select className={inputCls} value={b.job} onChange={(e) => b.setField('job', e.target.value)}>{combat.jobs.map((j) => <option key={j.name}>{j.name}</option>)}</select></L>
+              <L label="เผ่า"><IconSelect aria-label="เผ่า" value={race?.name ?? ''} onChange={(v) => b.setField('race', v)} options={data.races.map((r) => ({ value: r.name, label: r.name }))} /></L>
+              <L label="สาย"><IconSelect aria-label="สาย" value={b.job} onChange={(v) => b.setField('job', v)} options={combat.jobs.map((j) => ({ value: j.name, label: j.name }))} /></L>
               <L label="เลเวล"><IntInput min={1} max={100} value={b.level} onChange={(v) => b.setField('level', v)} aria-label="เลเวลตัวละคร" /></L>
               <L label="ฉายา"><select className={inputCls} value={b.title} onChange={(e) => b.setField('title', e.target.value)}><option value="">— ไม่มี —</option>{data.titles.map((t) => <option key={t.name} value={t.name}>{t.name} ({t.bonus.map((x) => `${x.stat}+${x.value}`).join(' ')})</option>)}</select></L>
             </div>
@@ -305,10 +306,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
                 {sp.left < 0 && <p className="mt-1 text-xs text-danger">ใช้แต้มสกิลเกิน {-sp.left} แต้ม — ลดสกิลลงหรือเพิ่มเลเวล/Runestone</p>}
               </Card>
             <label className="flex w-full flex-col gap-1 text-left text-sm"><span className="text-xs text-muted">เป้าหมาย (ใช้คำนวณดาเมจสกิล)</span>
-              <select className={inputCls} value={b.target} onChange={(e) => b.setField('target', e.target.value)}>
-                <option value="__dummy">หุ่นฝึก (ไม่มีป้องกัน, ธาตุ Neutral)</option>
-                {combat.monsters.map((m) => <option key={m.name} value={m.name}>{m.name} (Lv.{m.level ?? '?'})</option>)}
-              </select>
+              <IconSelect aria-label="เป้าหมาย" value={b.target} onChange={(v) => b.setField('target', v)} options={[{ value: '__dummy', label: 'หุ่นฝึก (ไม่มีป้องกัน, ธาตุ Neutral)', icon: null }, ...combat.monsters.map((m) => ({ value: m.name, label: m.name, sub: `(Lv.${m.level ?? '?'})` }))]} />
             </label>
           </div>
             <h3 className="font-display text-[13px] tracking-[0.25em] text-bronze">สกิลโจมตี</h3>

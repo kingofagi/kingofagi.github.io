@@ -10,6 +10,7 @@ import { CAPS } from '@/engine/constants.ts';
 import { CODEX_RACES, CODEX_SIZES, type Codex } from '@/engine/codex.ts';
 import { Card, fmt } from '../ui.tsx';
 import { OrnamentHeading, WarnRow } from '../fantasy.tsx';
+import { ItemIcon, LeadIcon } from '../ItemIcon.tsx';
 
 type Row = { k: DerivedKey } | { other: string; label: string; pct?: boolean };
 /** ลำดับเดียวกับในเกม */
@@ -42,7 +43,7 @@ export const StatsSheet = memo(function StatsSheet({ stats, base, race, codex }:
 
   return (
     <Card title="สเตตัสการต่อสู้">
-      {stats.warnings.length > 0 && <ul className="mb-4 space-y-1.5">{stats.warnings.slice(0, 12).map((w) => <WarnRow key={w} level={/เกิน/.test(w) ? 'warn' : 'error'}>{w}</WarnRow>)}</ul>}
+      {stats.warnings.length > 0 && <ul className="mb-4 space-y-1.5">{stats.warnings.slice(0, 12).map((w) => <WarnRow key={w} level={/เกิน/.test(w) ? 'warn' : 'error'}><LeadIcon text={w} /></WarnRow>)}</ul>}
       <dl className="grid grid-cols-2 gap-2">
         {ROWS.map((r) => {
           if ('other' in r) {
@@ -64,7 +65,7 @@ export const StatsSheet = memo(function StatsSheet({ stats, base, race, codex }:
 
       <OrnamentHeading full align="left" className="mt-5 mb-2">เผ่า · ธาตุ · ขนาด · โคเด็กซ์</OrnamentHeading>
       <dl className="grid grid-cols-1 gap-x-4 text-sm sm:grid-cols-2">
-        <Line k="Race" v={race} />
+        <Line k="Race" v={race} icon={race} />
         <Line k="Element ATK" v={element} />
         <Line k="Element DEF" v="Neutral" note="ยังไม่มีข้อมูลเกราะธาตุ" />
         {CODEX_SIZES.map((s) => <Line key={s} k={`${s} (%)`} v={`${fmt(sizePct(s), 1)}%`} />)}
@@ -94,11 +95,11 @@ function Tile({ label, value, bonus = '', buff = '', lost = '', extra = '', atta
     </div>
   );
 }
-function Line({ k, v, note, gem }: { k: string; v: string; note?: string; gem?: boolean }) {
+function Line({ k, v, note, gem, icon }: { k: string; v: string; note?: string; gem?: boolean; icon?: string }) {
   return (
     <div className="flex min-w-0 items-baseline justify-between gap-3 border-b border-rune py-1.5">
       <dt className="min-w-0 break-words text-muted">{k}</dt>
-      <dd className={`text-right tabular-nums ${gem ? 'text-gem' : 'text-parchment'}`}>{v}{note && <span className="block text-[10px] text-faint">{note}</span>}</dd>
+      <dd className={`text-right tabular-nums ${gem ? 'text-gem' : 'text-parchment'}`}>{icon && <ItemIcon name={icon} size={18} className="mr-1 align-[-0.25em]" />}{v}{note && <span className="block text-[10px] text-faint">{note}</span>}</dd>
     </div>
   );
 }

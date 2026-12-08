@@ -6,6 +6,7 @@ import type { PieceInput } from '@/engine/build-stats.ts';
 import { stoneCategoryFor, weaponTypeOf } from '@/engine/build-stats.ts';
 import { DUAL_WIELD_TYPES } from '@/engine/constants.ts';
 import { ItemIcon } from '../ItemIcon.tsx';
+import { IconSelect } from '../IconSelect.tsx';
 import { baseFromUpgraded, rarityOf, rollPct, stoneSlots, upgradedValue } from '@/engine/gear.ts';
 import type { SlotDef } from './GearBoard.tsx';
 import { fmt } from '../ui.tsx';
@@ -63,10 +64,8 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
             {slot.id === 'Pet' ? (
               <div className="grid grid-cols-2 gap-3">
                 <label className="col-span-2 text-sm sm:col-span-1"><span className="text-xs text-faint">สัตว์เลี้ยง</span>
-                  <select className={inp} value={pet?.name ?? ''} onChange={(e) => onPet(e.target.value ? { name: e.target.value, level: pet?.level ?? 20 } : null)}>
-                    <option value="">— ไม่มี —</option>
-                    {data.pets.map((p) => <option key={p.name} value={p.name}>{p.name} ({p.bonusStat ?? '-'})</option>)}
-                  </select></label>
+                  <IconSelect aria-label="สัตว์เลี้ยง" size={28} value={pet?.name ?? ''} onChange={(v) => onPet(v ? { name: v, level: pet?.level ?? 20 } : null)}
+                    options={[{ value: '', label: '— ไม่มี —', icon: null }, ...data.pets.map((p) => ({ value: p.name, label: p.name, sub: `(${p.bonusStat ?? '-'})` }))]} /></label>
                 {pet && <label className="text-sm"><span className="text-xs text-faint">เลเวล (1–20)</span>
                   <select className={inp} value={pet.level} onChange={(e) => onPet({ ...pet, level: Number(e.target.value) })}>
                     {Array.from({ length: 20 }, (_, i) => i + 1).map((l) => <option key={l} value={l}>Lv.{l}</option>)}
@@ -75,10 +74,8 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
               </div>
             ) : slot.id === 'Mount' ? (
               <label className="block text-sm"><span className="text-xs text-faint">พาหนะ</span>
-                <select className={inp} value={mount} onChange={(e) => onMount(e.target.value)}>
-                  <option value="">— ไม่มี —</option>
-                  {data.mounts.map((m) => <option key={m.name} value={m.name}>{m.name} (Move Speed +{m.moveSpeed ?? '?'})</option>)}
-                </select>{mount && <span className="mt-2 flex items-center gap-2"><ItemIcon name={mount} size={48} />{mount}</span>}</label>
+                <IconSelect aria-label="พาหนะ" size={28} value={mount} onChange={onMount}
+                  options={[{ value: '', label: '— ไม่มี —', icon: null }, ...data.mounts.map((m) => ({ value: m.name, label: m.name, sub: `(Move Speed +${m.moveSpeed ?? '?'})` }))]} />{mount && <span className="mt-2 flex items-center gap-2"><ItemIcon name={mount} size={48} />{mount}</span>}</label>
             ) : (
               <>
                 <div>
@@ -156,10 +153,9 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
                           {shown > 0 && (
                             <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                               {Array.from({ length: shown }, (_, i) => (
-                                <select key={i} className={`${inp} ${i >= maxSlots ? 'border-ember' : ''}`} value={piece.stones[i] ?? ''} onChange={(e) => { const st = [...Array(shown)].map((_, j) => piece.stones[j] ?? ''); st[i] = e.target.value; patch({ stones: st }); }}>
-                                  <option value="">— ช่อง {i + 1} ว่าง —</option>
-                                  {stoneOpts.map((s) => <option key={s.name} value={s.name}>{s.name}</option>)}
-                                </select>
+                                <IconSelect key={i} aria-label={`หินช่อง ${i + 1}`} className={i >= maxSlots ? 'border-ember' : ''} value={piece.stones[i] ?? ''}
+                                  onChange={(v) => { const st = [...Array(shown)].map((_, j) => piece.stones[j] ?? ''); st[i] = v; patch({ stones: st }); }}
+                                  options={[{ value: '', label: `— ช่อง ${i + 1} ว่าง —`, icon: null }, ...stoneOpts.map((s) => ({ value: s.name, label: s.name, icon: `SS: ${s.name}` }))]} />
                               ))}
                             </div>
                           )}

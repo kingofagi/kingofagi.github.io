@@ -11,7 +11,8 @@ import { evaluate, HIT_WORDS, maxSkillLevel, rankSkills, type SkillData } from '
 import { ELEMENTS, SIZES, WEAPON_TYPES, DUAL_WIELD_TYPES, UNCONFIRMED, SKILL, type WeaponType } from '@/engine/constants.ts';
 import type { BuildPageData, CombatData } from '@/lib/data.ts';
 import { BuildLinkCard } from './BuildLinkCard.tsx';
-import { Card, NumberField, SelectField, Toggle, Segmented, Unconfirmed, fmt, fmtDuration } from './ui.tsx';
+import { Card, Field, NumberField, SelectField, Toggle, Segmented, Unconfirmed, fmt, fmtDuration } from './ui.tsx';
+import { IconSelect } from './IconSelect.tsx';
 import { WikiCredit, type Src } from './WikiCredit.tsx';
 import { ItemIcon, setImageMap } from './ItemIcon.tsx';
 
@@ -57,7 +58,7 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
         <Card title={t.attacker.title} right={<button type="button" onClick={() => confirm('รีเซ็ตค่าทั้งหมด?') && s.reset()} className="min-h-9 rounded-lg px-3 text-xs text-faint hover:bg-panel-2 ">{t.common.reset}</button>}>
           <p className="mb-3 text-xs text-faint">{s.fromBuild ? 'ค่ามาจากหน้าจัดชุดตัวละคร (รวมบัฟแล้ว) — แก้เลขเองได้ แต่จะถูกทับเมื่อบิลด์เปลี่ยน' : t.attacker.hint}</p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-            <SelectField label={t.attacker.job} value={s.job} onChange={(v) => s.set('job', v)} options={data.jobs.map((j) => ({ value: j.name, label: j.name }))} />
+            <Field label={t.attacker.job}><IconSelect aria-label={t.attacker.job} value={s.job} onChange={(v) => s.set('job', v)} options={data.jobs.map((j) => ({ value: j.name, label: j.name }))} /></Field>
             <NumberField label={t.attacker.pAtk} value={A.pAtk} onChange={pa('pAtk')} min={0} />
             <NumberField label={t.attacker.mAtk} value={A.mAtk} onChange={pa('mAtk')} min={0} />
             <NumberField label={t.attacker.critRate} value={A.critRate} onChange={pa('critRate')} min={0} />
@@ -93,18 +94,18 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
           </div>
           <div className="mt-1 grid grid-cols-1 gap-3 sm:grid-cols-2">
             {Array.from({ length: Math.min(40, Math.max(4, A.stoneNames.filter(Boolean).length + 1)) }, (_, i) => i).map((i) => (
-              <SelectField key={i} label={`${t.attacker.stones} ${i + 1}`} value={A.stoneNames.filter(Boolean)[i] ?? ''}
+              <Field key={i} label={`${t.attacker.stones} ${i + 1}`}><IconSelect aria-label={`${t.attacker.stones} ${i + 1}`} value={A.stoneNames.filter(Boolean)[i] ?? ''}
                 onChange={(v) => { const arr = [...A.stoneNames.filter(Boolean)]; if (v) arr[i] = v; else arr.splice(i, 1); s.patch('attacker', { stoneNames: arr.filter(Boolean) }); }}
-                options={[{ value: '', label: t.attacker.none }, ...data.stones.map((st) => ({ value: st.name, label: stoneLabel(st), group: st.equipSlot ?? '-' }))]} />
+                options={[{ value: '', label: t.attacker.none, icon: null }, ...data.stones.map((st) => ({ value: st.name, label: stoneLabel(st), icon: `SS: ${st.name}`, sub: `· ${st.equipSlot ?? '-'}` }))]} /></Field>
             ))}
           </div>
         </Card>
 
         <Card title={t.action.title}>
           <div className="grid grid-cols-2 gap-3">
-            <SelectField label={t.action.skill} value={action.kind === 'basic' ? '__basic' : action.skill.name}
+            <Field label={t.action.skill}><IconSelect aria-label={t.action.skill} value={action.kind === 'basic' ? '__basic' : action.skill.name}
               onChange={(v) => s.set('action', v === '__basic' ? { kind: 'basic' } : { kind: 'skill', skill: v, level: action.kind === 'skill' ? action.level : SKILL.maxLevel })}
-              options={[{ value: '__basic', label: t.action.basic }, ...skills.map((sk) => ({ value: sk.name, label: `${sk.name} (${sk.element ?? '-'})`, group: sk.group === 'Job' ? s.job : sk.group }))]} />
+              options={[{ value: '__basic', label: t.action.basic, icon: null }, ...skills.map((sk) => ({ value: sk.name, label: sk.name, sub: `(${sk.element ?? '-'}) · ${sk.group === 'Job' ? s.job : sk.group}` }))]} /></Field>
             {action.kind === 'skill' && (
               <SelectField label={t.action.level} value={String(action.level)} onChange={(v) => s.set('action', { kind: 'skill', skill: action.skill.name, level: Number(v) })}
                 options={action.skill.levels.map((l) => ({ value: String(l.level), label: `Lv.${l.level}${l.statRequired != null ? ` (${action.skill.scalingStat} ${l.statRequired})` : ''}` }))} />
@@ -120,8 +121,8 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
             {s.target.kind === 'monster' ? (
               <>
                 <div className="col-span-2 sm:col-span-3">
-                  <SelectField label={t.target.pick} value={s.target.monster} onChange={(v) => s.patch('target', { monster: v })}
-                    options={data.monsters.map((m) => ({ value: m.name, label: `${m.name} (Lv.${m.level ?? '?'})`, group: t.categories[m.category] }))} />
+                  <Field label={t.target.pick}><IconSelect aria-label={t.target.pick} value={s.target.monster} onChange={(v) => s.patch('target', { monster: v })}
+                    options={data.monsters.map((m) => ({ value: m.name, label: m.name, sub: `(Lv.${m.level ?? '?'}) · ${t.categories[m.category]}` }))} /></Field>
                 </div>
                 <Info label={t.target.def} value={fmt(target.def)} /><Info label={t.target.mdef} value={fmt(target.mdef)} /><Info label={t.target.hp} value={fmt(target.hp)} />
                 <Info label={t.target.element} value={target.defenceElement} /><Info label={t.target.race} value={target.race ?? '—'} /><Info label={t.target.size} value={target.size ?? '—'} />

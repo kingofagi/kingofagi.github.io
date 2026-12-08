@@ -14,6 +14,7 @@ import type { StatBlock } from '@/engine/stats.ts';
 import { Card, Segmented, Toggle, Unconfirmed, fmt } from '../ui.tsx';
 import { WikiCredit, type Src } from '../WikiCredit.tsx';
 import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
+import { IconSelect } from '../IconSelect.tsx';
 
 const inp = 'min-h-10 min-w-0 rounded-lg border border-bronze-dim bg-panel px-2.5 text-sm tabular-nums ';
 const btn = 'min-h-10 rounded-lg px-3 text-sm font-medium';
@@ -49,10 +50,8 @@ export function GearPlanner({ build: bd, combat, plan, gear: gd }: { build: Buil
     <div className={`space-y-4 ${ready ? '' : 'opacity-60'}`}>
       <Card title="จุดตั้งต้น" right={<Link href="/build/" className="text-sm text-gem underline">แก้บิลด์</Link>}>
         <p className="text-sm">ของใส่ {Object.keys(b.gear).length} ชิ้น · คิด DPS จาก {focusTxt || 'โจมตีปกติ'} · เป้า:</p>
-        <select className={`${inp} mt-1 w-full`} value={b.target} onChange={(e) => b.setField('target', e.target.value)}>
-          <option value="__dummy">หุ่นฝึก (ไม่มีป้องกัน)</option>
-          {combat.monsters.map((m) => <option key={m.name} value={m.name}>{m.name} (Lv.{m.level ?? '?'})</option>)}
-        </select>
+        <IconSelect aria-label="เป้า" className="mt-1" value={b.target} onChange={(v) => b.setField('target', v)}
+          options={[{ value: '__dummy', label: 'หุ่นฝึก (ไม่มีป้องกัน)', icon: null }, ...combat.monsters.map((m) => ({ value: m.name, label: m.name, sub: `(Lv.${m.level ?? '?'})` }))]} />
         <p className="mt-2 text-sm">DPS ตอนนี้: <b className="tabular-nums">{fmt(baseScore)}</b></p>
       </Card>
 
@@ -149,9 +148,9 @@ function UpgradeTab({ gd, bd, scoreGear, baseScore }: { gd: GearData; bd: BuildP
   return (
     <Card title="จำลองตีบวก">
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <label className="col-span-2 text-sm"><span className="text-xs text-faint">ไอเทม</span><select className={`${inp} w-full`} value={slot} onChange={(e) => setSlot(e.target.value)}>{slots.map((s) => <option key={s} value={s}>{b.gear[s].item} +{b.gear[s].upgrade}</option>)}</select></label>
+        <label className="col-span-2 text-sm"><span className="text-xs text-faint">ไอเทม</span><IconSelect aria-label="ไอเทม" value={slot} onChange={setSlot} options={slots.map((s) => ({ value: s, label: b.gear[s].item, icon: b.gear[s].item, sub: `+${b.gear[s].upgrade}` }))} /></label>
         <label className="text-sm"><span className="text-xs text-faint">เป้าหมาย</span><select className={`${inp} w-full`} value={to} onChange={(e) => setTo(Number(e.target.value))}>{Array.from({ length: 10 }, (_, i) => i + 1).filter((l) => l > from).map((l) => <option key={l} value={l}>+{l}</option>)}</select></label>
-        <label className="text-sm"><span className="text-xs text-faint">หินตีบวก</span><select className={`${inp} w-full`} value={stone} onChange={(e) => setStone(e.target.value as UpStone)}>{(['Solite', 'Lumite', 'Aurorite'] as const).map((x) => <option key={x}>{x}</option>)}</select></label>
+        <label className="text-sm"><span className="text-xs text-faint">หินตีบวก</span><IconSelect aria-label="หินตีบวก" value={stone} onChange={setStone} options={(['Solite', 'Lumite', 'Aurorite'] as const).map((x) => ({ value: x, label: x }))} /></label>
       </div>
       <div className="mt-2 flex flex-wrap gap-x-4">
         <Toggle label="เตา Erenna (+10% แต่ Tria ×2)" checked={opt.erenna} onChange={(v) => setOpt({ ...opt, erenna: v })} />
@@ -230,11 +229,11 @@ function TransmuteTab({ gd, bd, scoreGear, baseScore, data, raceStats }: { gd: G
       </ul>
       <div className="mt-3">
         <h3 className="text-sm font-semibold">วัตถุดิบ Heart</h3>
-        <div className="mt-1 max-w-xs"><select className={`${inp} w-full`} value={form} onChange={(e) => setForm(e.target.value as TransmuteForm)}>{gd.transmute.forms.map((f) => <option key={f.form} value={f.form}>{f.form} ({f.heart})</option>)}</select></div>
+        <div className="mt-1 max-w-xs"><IconSelect aria-label="วัตถุดิบ Heart" value={form} onChange={setForm} options={gd.transmute.forms.map((f) => ({ value: f.form as TransmuteForm, label: f.form, icon: f.heart, sub: `(${f.heart})` }))} /></div>
         {bk && (
           <div className="mt-2 grid gap-2 text-sm sm:grid-cols-2">
-            <div><p className="text-xs text-faint">ของดิบที่ต้องหา</p><ul>{[...bk.raw].map(([k, v]) => <li key={k}>{k} × <b>{fmt(v)}</b></li>)}</ul></div>
-            <div><p className="text-xs text-faint">ขั้นหลอม (Smelting)</p><ul>{[...bk.steps].map(([k, v]) => <li key={k}>{k} × {v.qty} · {fmt(v.hours, 1)} ชม.</li>)}</ul>
+            <div><p className="text-xs text-faint">ของดิบที่ต้องหา</p><ul className="space-y-1">{[...bk.raw].map(([k, v]) => <li key={k} className="flex items-center gap-2"><ItemIcon name={k} size={24} />{k} × <b>{fmt(v)}</b></li>)}</ul></div>
+            <div><p className="text-xs text-faint">ขั้นหลอม (Smelting)</p><ul className="space-y-1">{[...bk.steps].map(([k, v]) => <li key={k} className="flex items-center gap-2"><ItemIcon name={k} size={24} /><span>{k} × {v.qty} · {fmt(v.hours, 1)} ชม.</span></li>)}</ul>
               <p className="mt-1 text-xs">รวม {fmt([...bk.steps.values()].reduce((a, x) => a + x.hours, 0), 1)} ชม. ต่อ 1 crucible · เตามี 8 crucible ทำพร้อมกันได้</p></div>
           </div>
         )}
@@ -270,7 +269,7 @@ function IdentifyTab({ gd, bd, scoreGear, baseScore }: { gd: GearData; bd: Build
   return (
     <Card title="แนะนำการส่องค่า (Identify)">
       <div className="grid grid-cols-2 gap-2">
-        <label className="text-sm"><span className="text-xs text-faint">ช่อง</span><select className={`${inp} w-full`} value={slot} onChange={(e) => setSlot(e.target.value)}>{slots.map((s) => <option key={s} value={s}>{b.gear[s].item}</option>)}</select></label>
+        <label className="text-sm"><span className="text-xs text-faint">ช่อง</span><IconSelect aria-label="ช่อง" value={slot} onChange={setSlot} options={slots.map((s) => ({ value: s, label: b.gear[s].item }))} /></label>
         <label className="text-sm"><span className="text-xs text-faint">ประเมินที่ระดับ</span><select className={`${inp} w-full`} value={rarity} onChange={(e) => setRarity(e.target.value)}>{['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'].map((r) => <option key={r}>{r}</option>)}</select></label>
       </div>
       <p className={`mt-3 rounded-lg px-3 py-2 text-sm ${curGain >= ev ? 'bg-ok-bg text-gem-hi ' : 'bg-warn-bg text-ember '}`}>
@@ -320,14 +319,17 @@ function StonesTab({ gd, combat, scoreGear }: { gd: GearData; combat: CombatData
   return (
     <Card title="แนะนำหินวิญญาณ (Spirit Stone)">
       <Segmented value={mode} onChange={setMode} options={[{ value: 'target', label: 'เป้าที่เลือก' }, { value: 'abyss', label: 'ช่วงด่าน Abyss' }]} />
-      {mode === 'abyss' && <select className={`${inp} mt-2 w-full`} value={pool} onChange={(e) => setPool(Number(e.target.value))}>{gd.abyss.pools.map((p, i) => <option key={i} value={i}>ด่าน {p.gates.min}–{p.gates.max}: {p.monsters.join(', ')}</option>)}</select>}
+      {mode === 'abyss' && <>
+        <select className={`${inp} mt-2 w-full`} value={pool} onChange={(e) => setPool(Number(e.target.value))}>{gd.abyss.pools.map((p, i) => <option key={i} value={i}>ด่าน {p.gates.min}–{p.gates.max}: {p.monsters.join(', ')}</option>)}</select>
+        <ul className="mt-2 flex flex-wrap gap-x-3 gap-y-1 text-xs text-muted">{(gd.abyss.pools[pool]?.monsters ?? []).map((m) => <li key={m} className="flex items-center gap-1.5"><ItemIcon name={m} size={24} />{m}</li>)}</ul>
+      </>}
       <p className="mt-2 text-xs text-faint">{mode === 'abyss' ? `เฉลี่ย DPS กับมอน ${targets.length} ตัวในช่วงนี้` : 'คิดกับเป้าที่เลือกด้านบน'} · หินชนิดเดียวกันหลายก้อนนับซ้อน <Unconfirmed /></p>
       {!slots.length && <p className="mt-2 text-sm text-faint">ใส่อาวุธ/หมวก/เสื้อ/กางเกง/โล่ในหน้าจัดชุดตัวละคร ก่อน</p>}
       <ul className="mt-2 space-y-2">{result.map((r) => (
         <li key={r.slot} className="rounded-lg border border-bronze-dim p-2 text-sm ">
           <b className="break-words"><ItemIcon name={r.piece.item} size={24} className="mr-1 align-middle" />{r.piece.item} +{r.piece.upgrade}</b> <span className="text-xs text-faint">({r.max} ช่อง)</span>
-          {r.max > 0 ? <p>แนะนำ: <b>{r.best.join(' + ') || '—'}</b> {r.base > 0 && <span className="text-gem">+{fmt(((r.bestV - r.base) / r.base) * 100, 1)}%</span>}</p> : <p className="text-xs text-faint">ยังไม่มีช่องหิน (+5 และ +10 ได้เพิ่มช่องละ 1)</p>}
-          <ol className="mt-1 text-xs text-muted ">{r.ranked.map((x) => <li key={x.s.name}><ItemIcon name={x.s.name} size={18} className="mr-1 align-middle" />{x.s.name}: {r.base > 0 ? `+${fmt((x.v / r.base) * 100, 2)}%` : fmt(x.v)}</li>)}</ol>
+          {r.max > 0 ? <p className="flex flex-wrap items-center gap-x-1">แนะนำ: <b className="flex flex-wrap items-center gap-x-1">{r.best.length ? r.best.map((n, i) => <span key={i} className="inline-flex items-center gap-1">{i > 0 && '+ '}<ItemIcon name={`SS: ${n}`} size={20} />{n}</span>) : '—'}</b> {r.base > 0 && <span className="text-gem">+{fmt(((r.bestV - r.base) / r.base) * 100, 1)}%</span>}</p> : <p className="text-xs text-faint">ยังไม่มีช่องหิน (+5 และ +10 ได้เพิ่มช่องละ 1)</p>}
+          <ol className="mt-1 text-xs text-muted ">{r.ranked.map((x) => <li key={x.s.name}><ItemIcon name={`SS: ${x.s.name}`} size={18} className="mr-1 align-middle" />{x.s.name}: {r.base > 0 ? `+${fmt((x.v / r.base) * 100, 2)}%` : fmt(x.v)}</li>)}</ol>
         </li>))}</ul>
     </Card>
   );

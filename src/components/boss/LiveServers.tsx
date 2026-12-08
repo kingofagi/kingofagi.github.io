@@ -8,6 +8,8 @@ import type { TimerCard } from '@/engine/timers.ts';
 import { formatLeft } from '@/engine/timers.ts';
 import { PORTAL_MAPS, DEFAULT_HELPER, checkHelperUrl, fetchSnapshot, joinUrl, placeForZone, serverLabel, isLiveLabel, type LiveSnapshot } from '@/lib/live-servers.ts';
 import { Card } from '../ui.tsx';
+import { IconSelect } from '../IconSelect.tsx';
+import { ItemIcon } from '../ItemIcon.tsx';
 
 interface LiveSettings { on: boolean; url: string; place: number | null; boss: string }
 const LKEY = 'portal-live-settings-v1';
@@ -101,9 +103,8 @@ export function LiveServers({ bosses, cards, busy, onKill, onSnapshot, colorOf }
                 {PORTAL_MAPS.map((m) => <option key={m.id} value={m.id}>{m.name}</option>)}
               </select></label>
             <label className="text-sm"><span className="text-xs text-faint">บอสที่จับเวลา</span>
-              <select className={inp} value={bossName} onChange={(e) => { const b = bosses.find((x) => x.name === e.target.value); save({ boss: e.target.value, place: placeForZone(b?.zone) ?? st.place }); }}>
-                {bosses.map((b) => <option key={b.name} value={b.name}>{b.name}{b.zone ? ` · ${b.zone}` : ''}</option>)}
-              </select></label>
+              <IconSelect aria-label="บอสที่จับเวลา" value={bossName} onChange={(v) => { const b = bosses.find((x) => x.name === v); save({ boss: v, place: placeForZone(b?.zone) ?? st.place }); }}
+                options={bosses.map((b) => ({ value: b.name, label: b.name, sub: b.zone ? `· ${b.zone}` : undefined }))} /></label>
             <div className="col-span-2 flex items-end sm:col-span-1"><button type="button" className={`${btn} w-full border border-bronze-dim text-parchment`} onClick={() => { save({ on: false }); setSnap(null); }}>หยุด</button></div>
           </div>
           {boss?.zone && placeForZone(boss.zone) !== place && <p className="text-xs text-ember">{bossName} อยู่แมพ {boss.zone} — แมพที่เลือกไม่ตรง</p>}

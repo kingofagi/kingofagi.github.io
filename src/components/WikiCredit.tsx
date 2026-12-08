@@ -1,5 +1,6 @@
 /** เครดิต CC BY-SA + ลิงก์กลับหน้าต้นทาง + วันที่ดึง (สเปก 0.4, 14) — ใช้ได้ทั้ง server/client */
 import { t } from '@/i18n/th.ts';
+import { ItemIcon } from './ItemIcon.tsx';
 
 export interface Src { title: string; url: string; fetchedAt: string }
 
@@ -18,7 +19,7 @@ export function WikiCredit({ sources }: { sources: Src[] }) {
         <ul className="mt-1 flex flex-wrap gap-x-3 gap-y-1">
           {uniq.map((s) => (
             <li key={s.url} className="min-w-0 break-words">
-              <a className="underline decoration-dotted" href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>
+              <a className="inline-flex items-center gap-1 underline decoration-dotted" href={s.url} target="_blank" rel="noopener noreferrer"><ItemIcon name={s.title} size={16} />{s.title}</a>
             </li>
           ))}
         </ul>

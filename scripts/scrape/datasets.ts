@@ -511,6 +511,13 @@ export const images: Dataset = {
       for (const it of JSON.parse(readFileSync(path, 'utf8')).items) titles.add(it.source.title);
     }
     for (const it of JSON.parse(readFileSync('data/crops.json', 'utf8')).items) titles.add(it.name);
+    // อาชีพ/เผ่า + ของดรอป/วัตถุดิบ/เชื้อเพลิง/หินตีบวก — ทุกชื่อที่เว็บแสดง ถ้าวิกิมีภาพ
+    const read = (f: string) => (existsSync(`data/${f}.json`) ? JSON.parse(readFileSync(`data/${f}.json`, 'utf8')) : null);
+    for (const f of ['jobs', 'races']) for (const it of read(f)?.items ?? []) titles.add(it.source?.title ?? it.name);
+    for (const m of read('monsters')?.items ?? []) for (const d of [...(m.drops ?? []), ...(m.everyKillRolls ?? [])]) if (d.item) titles.add(d.item);
+    for (const r of read('recipes')?.items ?? []) { if (r.result) titles.add(r.result); for (const x of r.materials ?? []) if (x.item) titles.add(x.item); }
+    for (const fu of read('smelting-rules')?.data?.fuels ?? []) if (fu.name) titles.add(fu.name);
+    for (const t of ['Solite', 'Lumite', 'Aurorite', 'Magnifying Glass']) titles.add(t);
     const all = [...titles].sort(), map: Record<string, string> = {};
     for (let i = 0; i < all.length; i += 50) {
       const batch = all.slice(i, i + 50);

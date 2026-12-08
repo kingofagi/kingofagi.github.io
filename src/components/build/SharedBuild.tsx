@@ -20,7 +20,7 @@ import { skillPointsFromLevel, skillPointsTotal, skillPointsUsed } from '@/engin
 import { activeTh, FARM, nextFarmStops, nextGear, rankFarm, type FarmMonster } from '@/engine/farm-advice.ts';
 import { Card, Unconfirmed, fmt } from '../ui.tsx';
 import { WikiCredit, type Src } from '../WikiCredit.tsx';
-import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
+import { IconNames, ItemIcon, setImageMap } from '../ItemIcon.tsx';
 import { ALL_SLOTS } from './GearBoard.tsx';
 
 const btn = 'inline-flex min-h-11 items-center rounded-lg px-4 text-sm font-medium';
@@ -115,8 +115,8 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
       {/* ---------- หัว: ชื่อ + เผ่า/อาชีพ/เลเวล ตัวใหญ่ ---------- */}
       <Card title={<span className="text-lg break-words">{w.name}</span>}>
         <div className="grid grid-cols-3 gap-2 sm:gap-3">
-          <Big label="เผ่า" value={w.race} />
-          <Big label="อาชีพ" value={w.job} sub={job?.primaryStat ? `สเตตหลัก ${job.primaryStat}` : undefined} />
+          <Big label="เผ่า" value={w.race} icon={w.race} />
+          <Big label="อาชีพ" value={w.job} icon={w.job} sub={job?.primaryStat ? `สเตตหลัก ${job.primaryStat}` : undefined} />
           <Big label="เลเวล" value={`Lv.${w.level}`} />
         </div>
         <p className="mt-3 text-sm break-words text-muted">
@@ -161,7 +161,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
                     </ul>
                   )}
                   {it?.statRequirement && <p className="mt-1 text-xs text-faint">ต้องการ {it.statRequirement.stat} {it.statRequirement.value}</p>}
-                  {p.stones.filter(Boolean).length > 0 && <p className="mt-1 text-xs break-words text-parchment">หิน: {p.stones.filter(Boolean).join(', ')}</p>}
+                  {p.stones.filter(Boolean).length > 0 && <p className="mt-1 flex flex-wrap items-center gap-x-1 text-xs break-words text-parchment">หิน: <IconNames names={p.stones.filter(Boolean)} iconPrefix="SS: " /></p>}
                   {p.identify && <p className="text-xs text-parchment">Identify: {p.identify.stat} +{fmt(p.identify.value, 2)}</p>}
                   {piece?.warnings.map((x) => <p key={x} className="text-xs text-ember">{x}</p>)}
                 </section>
@@ -296,10 +296,11 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
   );
 }
 
-function Big({ label, value, sub }: { label: string; value: string; sub?: string }) {
+function Big({ label, value, sub, icon }: { label: string; value: string; sub?: string; icon?: string }) {
   return (
     <div className="clip-oct-sm flex min-w-0 flex-col items-center bg-panel-2 px-2 py-2.5 text-center">
       <span className="text-[11px] text-muted sm:text-xs">{label}</span>
+      {icon && <ItemIcon name={icon} size={40} />}
       <span className="font-display text-[19px] leading-tight font-bold break-words text-parchment-hi sm:text-[28px]">{value}</span>
       {sub && <span className="text-[11px] text-gem sm:text-xs">{sub}</span>}
     </div>

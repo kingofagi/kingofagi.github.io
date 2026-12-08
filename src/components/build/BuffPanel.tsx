@@ -8,6 +8,7 @@ import { BUFF_SKILL_RULES, type BuffInput, type BuildStats } from '@/engine/buil
 import { Card, Unconfirmed, inputCls } from '../ui.tsx';
 import { Diamond } from '../fantasy.tsx';
 import { ItemIcon } from '../ItemIcon.tsx';
+import { IconSelect } from '../IconSelect.tsx';
 
 export interface BuffFoodRow { name: string; effect: string | null; affects: string[] }
 export interface BuffSkillRow { name: string; job: string | null; levels: { level: number; extra: Record<string, number | string> }[] }
@@ -47,13 +48,8 @@ export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, 
           return (
             <label key={c.key} className="flex min-w-0 flex-col gap-1 text-sm">
               <span className="text-xs text-muted">{c.label}</span>
-              <span className="flex min-w-0 items-center gap-2">
-                <span className="clip-oct-sm flex size-11 shrink-0 items-center justify-center bg-card">{cur ? <ItemIcon name={cur} size={34} /> : <Diamond size={8} color="var(--color-faint)" />}</span>
-                <select className={inputCls} value={cur} onChange={(e) => setFood(c.key, e.target.value)}>
-                  <option value="">— ไม่กิน —</option>
-                  {list.map((f) => <option key={f.name} value={f.name}>{f.name}</option>)}
-                </select>
-              </span>
+              <IconSelect aria-label={c.label} size={28} value={cur} onChange={(v) => setFood(c.key, v)}
+                options={[{ value: '', label: '— ไม่กิน —', icon: null }, ...list.map((f) => ({ value: f.name, label: f.name }))]} />
               {info && <span className="text-[12px] break-words text-gem">{info.affects.join(' · ')}</span>}
             </label>
           );
@@ -77,7 +73,7 @@ export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, 
                 <span className={`flex size-5 shrink-0 items-center justify-center border ${on ? 'border-gem bg-gem-deep' : 'border-bronze-dim'}`} aria-hidden>{on && <Diamond size={8} />}</span>
                 <span className={`clip-oct-sm flex size-10 shrink-0 items-center justify-center ${on ? 'bg-card' : 'bg-card/50'}`}><ItemIcon name={s.name} size={30} className={on ? '' : 'opacity-60'} /></span>
                 <span className="min-w-0">
-                  <span className="block font-medium break-words text-parchment-hi">{s.name}{s.job ? <span className="ml-1 text-xs font-normal text-faint">({s.job})</span> : null}</span>
+                  <span className="block font-medium break-words text-parchment-hi">{s.name}{s.job ? <span className="ml-1 text-xs font-normal text-faint">(<ItemIcon name={s.job} size={14} className="mr-0.5 align-[-0.15em]" />{s.job})</span> : null}</span>
                   <span className="block text-xs">{rule.label}{typeof wiki === 'number' ? wiki : '?'}{rule.unit ?? ''} <span className="text-faint">ที่ Lv.{lv}</span></span>
                 </span>
               </button>
