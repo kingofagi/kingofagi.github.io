@@ -66,7 +66,7 @@ function DropTab({ data }: { data: ToolsData }) {
         <NumberField label="ค่าใช้จ่ายต่อครั้ง (0 = ไม่มี)" value={s.cost} onChange={(v) => set({ cost: v })} min={0} />
         <label className="text-sm"><span className="text-xs text-faint">สกุลเงินที่จ่าย</span><IconSelect aria-label="สกุลเงินที่จ่าย" value={s.currency} onChange={(v) => set({ currency: v })} options={Object.keys(s.rates).map((c) => ({ value: c, label: c }))} /></label>
       </div>
-      <details className="mt-2 text-sm"><summary className="min-h-10 cursor-pointer py-2">เรทแลกเป็นบาท (กรอกเอง)</summary>
+      <details className="mt-2 text-sm"><summary className="min-h-10 cursor-pointer py-2">เรตแลกเป็นบาท (กรอกเอง)</summary>
         <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">{Object.entries(s.rates).map(([k, v]) => <NumberField key={k} label={`1 ${k} = ? บาท`} value={v} onChange={(x) => set({ rates: { ...s.rates, [k]: x } })} min={0} />)}</div>
       </details>
       {mon && s.mode === 'monster' && <p className="mt-2 flex items-center gap-2 text-xs text-faint"><ItemIcon name={mon.name} size={24} />ช่องดรอปต่อการฆ่า: {mon.dropSlots.map((d) => `${d.slots} ช่อง ${d.chancePct}%`).join(' · ') || '—'}</p>}

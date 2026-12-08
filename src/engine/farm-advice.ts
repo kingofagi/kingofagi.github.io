@@ -67,7 +67,7 @@ const tierNum = (t: string | null) => { const m = /^T(\d+)$/.exec(t ?? ''); retu
 
 /**
  * ของชิ้นถัดไปต่อช่อง: tier ถัดไปที่สูงกว่าของเดิม (อาวุธ = ชนิด/มือเดียวกัน)
- * levelsAway = ต้องขึ้นกี่เลเวลถ้าลงแต้มสเตตนั้นทั้งหมด (3 แต้ม/เลเวล)
+ * levelsAway = ต้องขึ้นกี่เลเวลถ้าลงแต้มสเตตัสนั้นทั้งหมด (3 แต้ม/เลเวล)
  */
 export function nextGear(slots: string[], equipped: Record<string, string | undefined>, items: GearItem[], permanent: Record<string, number>, pointsPerLevel = 3): GearStep[] {
   const out: GearStep[] = [];
@@ -79,7 +79,7 @@ export function nextGear(slots: string[], equipped: Record<string, string | unde
     if (!pool.length) continue;
     const t = Math.min(...pool.map((i) => tierNum(i.tier)));
     const next = pool.filter((i) => tierNum(i.tier) === t).sort((a, b) => a.name.localeCompare(b.name));
-    // เลือกตัวที่ต้องการสเตตที่เรามีมากสุด (ใส่ได้เร็วสุด)
+    // เลือกตัวที่ต้องการสเตตัสที่เรามีมากสุด (ใส่ได้เร็วสุด)
     const best = [...next].sort((a, b) => (permanent[b.statRequirement!.stat] ?? 0) - (permanent[a.statRequirement!.stat] ?? 0))[0];
     const stat = best.statRequirement!.stat, need = best.statRequirement!.value, have = permanent[stat] ?? 0;
     out.push({ slot, current: cur?.name ?? null, next: next.slice(0, 3), stat, need, have, levelsAway: Math.max(0, Math.ceil((need - have) / pointsPerLevel)) });

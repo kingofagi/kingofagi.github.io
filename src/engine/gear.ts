@@ -1,4 +1,4 @@
-/** ไอเทม: roll %, rarity, ตีบวก, Transmute, Identify (สเปก 3.9) */
+/** ไอเท็ม: roll %, rarity, ตีบวก, Transmute, Identify (สเปก 3.9) */
 import { NOT_MULTIPLIED_BY_UPGRADE, RARITY_BANDS, STAT_ALIASES, TRANSMUTE_FORMS, UPGRADE, IDENTIFY_SLOTS, type Rarity, type TransmuteForm } from './constants.ts';
 import { clamp } from './defence.ts';
 
@@ -52,7 +52,7 @@ export interface GearStatRange { stat: string; min: number; max: number }
 export function transmute(o: {
   oldRanges: GearStatRange[];
   newRanges: GearStatRange[];
-  /** ค่าที่เห็นในเกม (หลังตีบวก) ของไอเทมเดิม */
+  /** ค่าที่เห็นในเกม (หลังตีบวก) ของไอเท็มเดิม */
   shown: Record<string, number>;
   upgradeLevel: number;
   form: TransmuteForm;

@@ -1,5 +1,5 @@
 'use client';
-/** M5: วางแผนสเตตและสกิล (สเปก 7) — ใช้ build จากหน้าช่องใส่ของเป็นจุดตั้งต้น */
+/** M5: วางแผนสเตตัสและสกิล (สเปก 7) — ใช้ build จากหน้าช่องใส่ของเป็นจุดตั้งต้น */
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { useBuild } from '@/lib/build-store.ts';
@@ -98,7 +98,7 @@ export function Planner({ build: bdata, combat, plan }: { build: BuildPageData; 
       </Card>
 
       <div className="grid gap-4 lg:grid-cols-2">
-        <Card title="แต้มถัดไปควรลงสเตตไหน">
+        <Card title="แต้มถัดไปควรลงสเตตัสไหน">
           <ul className="space-y-1.5">
             {marginal.map((m, i) => {
               const max = Math.max(...marginal.map((x) => x.gainPct ?? 0), 1e-9);
@@ -114,7 +114,7 @@ export function Planner({ build: bdata, combat, plan }: { build: BuildPageData; 
           <p className="mt-2 text-xs text-faint">คิดจาก {goalLabel} ของสกิลที่ติ๊กกับเป้าที่เลือก · ยังไม่รวมผลของสกิล passive (Mastery) และบัฟ</p>
         </Card>
 
-        <Card title="สกิลเป้าหมาย → สเตตขั้นต่ำ">
+        <Card title="สกิลเป้าหมาย → สเตตัสขั้นต่ำ">
           <ul className="max-h-80 space-y-1 overflow-y-auto pr-1">
             {jobSkillsAll.map((s) => (
               <li key={s.name} className="flex min-h-10 items-center justify-between gap-2 text-sm">
@@ -188,7 +188,7 @@ export function Planner({ build: bdata, combat, plan }: { build: BuildPageData; 
         )}
         {order.length > 0 && (
           <div className="mt-4">
-            <h3 className="text-sm font-semibold">ลำดับอ่านหนังสือที่คุ้มที่สุด (ด้วยสเตตตอนนี้)</h3>
+            <h3 className="text-sm font-semibold">ลำดับอ่านหนังสือที่คุ้มที่สุด (ด้วยสเตตัสตอนนี้)</h3>
             <ol className="mt-1 flex flex-wrap gap-1.5 text-xs">{order.map((o, i) => <li key={i} className="rounded-full bg-panel-2 px-2 py-1 ">{i + 1}. {o.skill} Lv.{o.level} <span className="text-gem">+{fmt(o.gain)}</span></li>)}</ol>
           </div>
         )}

@@ -1,6 +1,6 @@
 'use client';
 /**
- * หน้าคำนวณดาเมจ: แสดง/ซิงค์สเตตจากหน้าจัดชุดตัวละคร — บัฟอาหาร, สกิลบัฟ, หิน, Codex
+ * หน้าคำนวณดาเมจ: แสดง/ซิงค์สเตตัสจากหน้าจัดชุดตัวละคร — บัฟอาหาร, สกิลบัฟ, หิน, Codex
  * เปิดโหมดซิงค์ = ค่าผู้โจมตีอัปเดตตาม build ทุกครั้งที่ build/บัฟเปลี่ยน (แก้เลขเองได้ จนกว่า build จะเปลี่ยนอีก)
  */
 import { useEffect, useMemo, useRef } from 'react';
@@ -42,19 +42,19 @@ export function BuildLinkCard({ build, stones, target, compact }: { build: Build
   if (!ready) return <Card title="จากหน้าจัดชุดตัวละคร"><p className="text-sm text-faint">กำลังโหลดบิลด์…</p></Card>;
   if (!hasBuild) return (
     <Card title="จากหน้าจัดชุดตัวละคร">
-      <p className="text-sm text-muted">ยังไม่มีบิลด์ — ไปใส่ของ/แจกแต้มที่ <Link href="/build/" className="text-gem underline">หน้าจัดชุดตัวละคร</Link> แล้วสเตต บัฟ หิน โคเด็กซ์ จะมาขึ้นที่นี่เอง</p>
+      <p className="text-sm text-muted">ยังไม่มีบิลด์ — ไปใส่ของ/แจกแต้มที่ <Link href="/build/" className="text-gem underline">หน้าจัดชุดตัวละคร</Link> แล้วสเตตัส บัฟ หิน โคเด็กซ์ จะมาขึ้นที่นี่เอง</p>
     </Card>
   );
 
   if (compact) return (
     <Card title="ผู้โจมตี = บิลด์นี้">
-      <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตจากบิลด์ด้านบนอัตโนมัติ <span className="text-xs text-faint">(รวมบัฟ หิน โคเด็กซ์ แล้ว)</span></>} />
+      <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตัสจากบิลด์ด้านบนอัตโนมัติ <span className="text-xs text-faint">(รวมบัฟ หิน โคเด็กซ์ แล้ว)</span></>} />
       {!fromBuild && <p className="text-xs text-ember">ปิดอยู่ — ค่าผู้โจมตีด้านล่างเป็นค่าที่กรอกเอง</p>}
     </Card>
   );
   return (
     <Card title="จากหน้าจัดชุดตัวละคร" right={<Link href="/build/" className="inline-flex min-h-11 items-center px-2 text-sm text-gem underline">แก้บิลด์</Link>}>
-      <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตจากบิลด์ <b className="text-parchment-hi">{b.name}</b> อัตโนมัติ <span className="text-xs text-faint">({b.job} · {b.race} · Lv.{b.level})</span></>} />
+      <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตัสจากบิลด์ <b className="text-parchment-hi">{b.name}</b> อัตโนมัติ <span className="text-xs text-faint">({b.job} · {b.race} · Lv.{b.level})</span></>} />
       {!fromBuild && <p className="text-xs text-ember">ปิดอยู่ — ค่าผู้โจมตีด้านล่างเป็นค่าที่กรอกเอง</p>}
 
       <dl className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">

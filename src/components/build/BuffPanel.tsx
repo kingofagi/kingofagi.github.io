@@ -97,7 +97,7 @@ export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, 
       {stats.buffs.length > 0 && (
         <ul className="mt-4 flex flex-col gap-1 text-[13px]">
           {stats.buffs.map((x) => (
-            <li key={x.name} className="flex items-start gap-2"><ItemIcon name={x.name.replace(/ Lv\.\d+$/, '')} size={20} className="mt-0.5" /><span className="min-w-0 break-words"><span className="text-parchment-hi">{x.name}</span> <span className="text-gem">{x.effects.join(' · ') || 'ไม่มีผลต่อสเตตที่คำนวณ'}</span></span></li>
+            <li key={x.name} className="flex items-start gap-2"><ItemIcon name={x.name.replace(/ Lv\.\d+$/, '')} size={20} className="mt-0.5" /><span className="min-w-0 break-words"><span className="text-parchment-hi">{x.name}</span> <span className="text-gem">{x.effects.join(' · ') || 'ไม่มีผลต่อสเตตัสที่คำนวณ'}</span></span></li>
           ))}
           <li className="text-xs text-faint">Dmg Up จากบัฟบวกรวมกับ Dmg Up จากของใส่ (cap 150%)</li>
         </ul>

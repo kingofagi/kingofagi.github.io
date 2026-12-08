@@ -1,6 +1,6 @@
 /**
- * รวมสเตตของ build จากเผ่า + แต้ม + ของใส่ (ตีบวก/หิน/Identify/ร่าง Transmute) + สัตว์เลี้ยง + พาหนะ + ฉายา → Stat sheet
- * pure function: ข้อมูลไอเทม/หิน/สัตว์มาจาก /data
+ * รวมสเตตัสของ build จากเผ่า + แต้ม + ของใส่ (ตีบวก/หิน/Identify/ร่าง Transmute) + สัตว์เลี้ยง + พาหนะ + ฉายา → Stat sheet
+ * pure function: ข้อมูลไอเท็ม/หิน/สัตว์มาจาก /data
  */
 import type { Codex } from './codex.ts';
 import { CAPS, DUAL_WIELD_TYPES, STAT_KEYS, TRANSMUTE_FORMS, UPGRADE, type StatKey, type TransmuteForm } from './constants.ts';
@@ -8,7 +8,7 @@ import { baseFromUpgraded, rarityOf, rollPct, stoneSlots, upgradedValue } from '
 import { deriveStats, emptyStats, checkPoints, type DerivedKey, type DerivedStats, type StatBlock } from './stats.ts';
 import { checkSkillRequirement } from './skills.ts';
 
-/* ---------- ชื่อสเตตในวิกิ → ค่าใน Stat sheet ---------- */
+/* ---------- ชื่อสเตตัสในวิกิ → ค่าใน Stat sheet ---------- */
 const NAME_TO_KEY: Record<string, DerivedKey> = {
   'Physical Damage': 'P.ATK', 'P.ATK': 'P.ATK', 'Magic Damage': 'M.ATK', 'M.ATK': 'M.ATK',
   'Physical Defense': 'DEF', 'Physical Defence': 'DEF', DEF: 'DEF', 'Magic Defense': 'MDEF', 'Magic Defence': 'MDEF', MDEF: 'MDEF',
@@ -44,7 +44,7 @@ export interface TitleData { name: string; bonus: { stat: string; value: number 
 export interface PieceInput {
   item: string;
   upgrade: number;
-  /** ค่าที่เห็นในเกม (หลังตีบวก) ต่อสเตต — ไม่มี key = ไม่มีค่านี้ (Secondary ที่ไม่ออก) */
+  /** ค่าที่เห็นในเกม (หลังตีบวก) ต่อสเตตัส — ไม่มี key = ไม่มีค่านี้ (Secondary ที่ไม่ออก) */
   shown: Record<string, number>;
   initialSlots: number;
   stones: string[];
@@ -60,7 +60,7 @@ export interface BuildInput {
   mount?: string | null;
   title?: string | null;
   mountIgnoresCap?: boolean;
-  /** เลเวลสกิล (ใช้เฉพาะสกิล passive ในการรวมสเตต) */
+  /** เลเวลสกิล (ใช้เฉพาะสกิล passive ในการรวมสเตตัส) */
   skillLevels?: Record<string, number>;
   /** บัฟที่เปิดอยู่: อาหาร (ชื่อ) + สกิลบัฟ (ชื่อ → เลเวล, override = ค่าบัฟที่ผู้ใช้แก้เอง) */
   buffs?: BuffInput;
@@ -73,13 +73,13 @@ export interface BuffSkillData { name: string; levels: { level: number; extra: R
 
 /**
  * ความหมายของค่า "Buff"/"Stat Bonus" ของสกิลบัฟ — วิกิไม่ระบุหน่วย (ยังไม่ยืนยัน)
- * Battle Cry / Enchant Weapon = Dmg Up % (บวกเข้า Dmg Up ตัวเดียวกับของใส่ — cap 150 รวมกัน, ตามที่ผู้เล่นเห็นในเกม) · Iron Wall = DEF/MDEF +ค่า · Bless = สเตตหลักทุกตัว +ค่า
+ * Battle Cry / Enchant Weapon = Dmg Up % (บวกเข้า Dmg Up ตัวเดียวกับของใส่ — cap 150 รวมกัน, ตามที่ผู้เล่นเห็นในเกม) · Iron Wall = DEF/MDEF +ค่า · Bless = สเตตัสหลักทุกตัว +ค่า
  */
 export const BUFF_SKILL_RULES: Record<string, { key: string; kind: 'dmgUp' | 'atk' | 'def' | 'allStats'; label: string; unit?: string }> = {
   'Battle Cry': { key: 'Buff', kind: 'dmgUp', label: 'Dmg Up +', unit: '%' },
   'Enchant Weapon': { key: 'Buff', kind: 'dmgUp', label: 'Dmg Up +', unit: '%' },
   'Iron Wall': { key: 'Buff', kind: 'def', label: 'DEF/MDEF +' },
-  Bless: { key: 'Stat Bonus', kind: 'allStats', label: 'สเตตหลักทุกตัว +' },
+  Bless: { key: 'Stat Bonus', kind: 'allStats', label: 'สเตตัสหลักทุกตัว +' },
 };
 /** "+0.3x Atk Spd" / "+10% Crit Rate" / "+30 M.ATK" → { stat, value } */
 export function parseBuffEffect(s: string): { stat: string; value: number } | null {
@@ -175,7 +175,7 @@ export function computeBuild(b: BuildInput, d: BuildData): BuildStats {
     // ข้อมูลจากที่เก็บอาจไม่ครบ (ชุดของเก่า) → เติมค่าเริ่มต้น
     const p: PieceInput = { ...p0, shown: p0.shown && typeof p0.shown === 'object' ? p0.shown : {}, stones: Array.isArray(p0.stones) ? p0.stones : [], initialSlots: Number(p0.initialSlots) || 0, upgrade: Number(p0.upgrade) || 0 };
     const item = d.items.find((i) => i.name === p.item);
-    if (!item) { warnings.push(`${slot}: ไม่พบไอเทม "${p.item}" ในข้อมูล`); continue; }
+    if (!item) { warnings.push(`${slot}: ไม่พบไอเท็ม "${p.item}" ในข้อมูล`); continue; }
     const pw: string[] = [];
     const upgrade = Math.min(Math.max(Math.floor(p.upgrade || 0), 0), UPGRADE.maxLevel);
     if (slot === 'Main Hand' && item.type === 'Weapon') weaponType = weaponTypeOf(item); // ดูจากช่องที่ใส่จริง (ในวิกิอาวุธทุกชิ้นช่อง = Main Hand)
@@ -211,7 +211,7 @@ export function computeBuild(b: BuildInput, d: BuildData): BuildStats {
     // นับหินทุกก้อนที่ผู้ใช้ใส่ (ตามที่เห็นในเกม) แม้จะเกินจำนวนช่องตามกฎตีบวก — แค่เตือนให้ตรวจ
     const stones = (p.stones ?? []).map((n) => d.stones.find((s) => s.name === n)).filter((s): s is StoneData => !!s);
     const nStones = (p.stones ?? []).filter(Boolean).length;
-    if (nStones > maxSlots) pw.push(`ใส่หิน ${nStones} ก้อน เกิน ${maxSlots} ช่องตามกฎตีบวก — ยังนับให้ทุกก้อน (ตรวจช่องเริ่มต้นของไอเทม)`);
+    if (nStones > maxSlots) pw.push(`ใส่หิน ${nStones} ก้อน เกิน ${maxSlots} ช่องตามกฎตีบวก — ยังนับให้ทุกก้อน (ตรวจช่องเริ่มต้นของไอเท็ม)`);
     for (const st of stones) {
       if (cat && st.equipSlot && st.equipSlot !== cat) pw.push(`หิน ${st.name} ใส่ช่อง ${st.equipSlot} ไม่ใช่ ${cat}`);
       for (const ps of st.passive) if (ps.value != null) add(toBonus(ps.stat, ps.value, ps.text), `หิน ${st.name}`);
@@ -300,7 +300,7 @@ export function computeBuild(b: BuildInput, d: BuildData): BuildStats {
   return { permanent, bonusPoints, derived, points, pieces, other, stones: allStones, weaponType, offWeaponType, dualWield, passives, buffs, foodSizePct, codex: b.codex ?? null, warnings };
 }
 
-/** เช็คสเตตถาวรพอสำหรับเลเวลสกิลไหม */
+/** เช็กสเตตัสถาวรพอสำหรับเลเวลสกิลไหม */
 export function skillRequirementIssues(levels: Record<string, number>, scaling: Record<string, string | null>, permanent: StatBlock) {
   const out: { skill: string; stat: string; required: number; have: number }[] = [];
   for (const [skill, lv] of Object.entries(levels)) {

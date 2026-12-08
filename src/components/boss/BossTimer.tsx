@@ -88,7 +88,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
   const knownServers = useMemo(() => [...new Set(cards.map((c) => c.server).filter((x) => x !== 'ไม่ระบุ'))].slice(0, 30), [cards]);
   const totalKills = cards.reduce((n, c) => n + c.total, 0);
 
-  // แจ้งเตือน — เช็คทุก 5 วิ แม้แท็บอยู่เบื้องหลัง (นาฬิกาบนจอหยุดตอนซ่อนเพื่อประหยัด CPU แต่ตัวเช็คนี้ไม่หยุด)
+  // แจ้งเตือน — เช็กทุก 5 วิ แม้แท็บอยู่เบื้องหลัง (นาฬิกาบนจอหยุดตอนซ่อนเพื่อประหยัด CPU แต่ตัวเช็กนี้ไม่หยุด)
   // ใช้ ref เก็บค่าล่าสุด จะได้ไม่ต้องสร้าง interval ใหม่ทุกวินาที
   const [discordInfo, setDiscordInfo] = useState('');
   const alertState = useRef({ reports, s, bosses: data.bosses });

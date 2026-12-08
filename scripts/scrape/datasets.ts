@@ -157,7 +157,7 @@ function gearStats(t: WikiTable | undefined) {
   return (t?.rows ?? []).filter((r) => /\d/.test(col(r, 'Value') ?? '')).map((r) => {
     const v = col(r, 'Value') ?? '';
     const rg = range(v.replace(/^\+/, ''));
-    if (!rg) throw new Error(`อ่านค่าสเตตไอเทมไม่ได้: "${v}"`);
+    if (!rg) throw new Error(`อ่านค่าสเตตัสไอเท็มไม่ได้: "${v}"`);
     const type = (col(r, 'Type') ?? 'Fixed').trim();
     return {
       stat: col(r, 'Stat') ?? '', min: rg.min, max: rg.max, isPercent: v.includes('%'),
@@ -380,7 +380,7 @@ export const upgrade: Dataset = {
     // วิกิเขียนเป็นย่อหน้าตัวหนา: "The multiplier skips <b>Atk Spd</b>, ..."
     const notKey = Object.keys(d.sectionBold).find((k) => /does not touch/i.test(k));
     const notList = notKey ? d.sectionBold[notKey] : [];
-    if (!notList.length) throw new Error('ไม่พบรายการสเตตที่ตีบวกไม่คูณ (หัวข้อ What Upgrading Does Not Touch)');
+    if (!notList.length) throw new Error('ไม่พบรายการสเตตัสที่ตีบวกไม่คูณ (หัวข้อ What Upgrading Does Not Touch)');
     return {
       source: src(p), tables: rawTables(d),
       levels: (lv?.rows ?? []).map((r) => ({
@@ -499,7 +499,7 @@ export const smeltingRules: Dataset = {
   },
 };
 
-/** URL ภาพย่อของทุกหน้าที่ใช้ในเว็บ (ไอเทม/หิน/สัตว์/สกิล/มอน/หนังสือ/อาหาร/พืช) — เก็บแค่ลิงก์ */
+/** URL ภาพย่อของทุกหน้าที่ใช้ในเว็บ (ไอเท็ม/หิน/สัตว์/สกิล/มอน/หนังสือ/อาหาร/พืช) — เก็บแค่ลิงก์ */
 export const images: Dataset = {
   name: 'images', kind: 'single', schema: S.Images,
   async build(c, log) {

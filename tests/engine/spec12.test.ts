@@ -83,7 +83,7 @@ describe('5. Transmute Electrum Orrery +10 → Behemoth Staff +10', () => {
   });
   const want: [string, number, number][] = [['Magic Damage', 192, 1], ['Damage Up', 43, 1], ['Max MP', 283, 1], ['MP Regen', 21.7, 0.15]];
   it.each(want)('%s ≈ %d', (stat, v, tol) => {
-    expect(r.stats[stat], `ไม่พบ ${stat} ในเรนจ์ของไอเทม (ดู data/equipment.json)`).toBeDefined();
+    expect(r.stats[stat], `ไม่พบ ${stat} ในเรนจ์ของไอเท็ม (ดู data/equipment.json)`).toBeDefined();
     expect(Math.abs(r.stats[stat].after - v)).toBeLessThanOrEqual(tol);
   });
   // สเปกระบุ P.ATK 76 → 91 แต่วิกิ (ธ.ค. 2026) ไม่มี Physical Damage ในเรนจ์ของ Electrum Orrery/Behemoth Staff
@@ -94,7 +94,7 @@ describe('5. Transmute Electrum Orrery +10 → Behemoth Staff +10', () => {
     if (has) expect(Math.abs(r2.stats['Physical Damage'].after - 91)).toBeLessThanOrEqual(1);
     else expect(r2.stats['Physical Damage']).toBeUndefined();
   });
-  it('สูตรเดียวกันใช้กับ P.ATK เมื่อมีเรนจ์ (เรนจ์สมมติ ×1.2 ตามสัดส่วนสเตตอื่น)', () => {
+  it('สูตรเดียวกันใช้กับ P.ATK เมื่อมีเรนจ์ (เรนจ์สมมติ ×1.2 ตามสัดส่วนสเตตัสอื่น)', () => {
     const r3 = transmute({ oldRanges: [{ stat: 'P.ATK', min: 30, max: 60 }], newRanges: [{ stat: 'P.ATK', min: 36, max: 72 }], upgradeLevel: 10, form: 'Behemoth', kind: 'weapon', shown: { 'P.ATK': 76 } });
     expect(r3.stats['P.ATK'].after).toBeCloseTo(91.2, 6);
   });

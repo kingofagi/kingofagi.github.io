@@ -7,7 +7,7 @@ export interface SkillCostInfo { name: string; group?: string | null; levels: { 
 export const skillCostsPoints = (s: SkillCostInfo) => s.levels.length > 0 && !(SKILL_POINTS.freeGroups as readonly string[]).includes(s.group ?? '');
 
 export const clampRunes = (n: number) => Math.max(0, Math.min(SKILL_POINTS.runestoneMax, Math.floor(Number.isFinite(n) ? n : 0)));
-/** แต้มสกิลจากเลเวล = 2 × (เลเวล − 1) — เลเวลอัพแต่ละครั้งได้ 2 แต้ม */
+/** แต้มสกิลจากเลเวล = 2 × (เลเวล − 1) — เลเวลอัปแต่ละครั้งได้ 2 แต้ม */
 export function skillPointsFromLevel(level: number): number {
   const lv = Math.max(1, Math.min(100, Math.floor(Number.isFinite(level) ? level : 1)));
   return SKILL_POINTS.perLevel * (lv - 1);

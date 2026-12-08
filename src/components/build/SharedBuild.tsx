@@ -1,7 +1,7 @@
 'use client';
 /**
  * หน้า /b/#<code>: เปิดลิงก์ build ที่แชร์ → สรุปแบบอ่านง่าย
- * เผ่า/อาชีพ/เลเวลตัวใหญ่ · สเตตัสของแต่ละชิ้น · ตารางแต้มสเตต/สกิล · ฟาร์มที่ไหนดี · แผนต่อไป (ของ/สกิล/สเตต)
+ * เผ่า/อาชีพ/เลเวลตัวใหญ่ · สเตตัสของแต่ละชิ้น · ตารางแต้มสเตตัส/สกิล · ฟาร์มที่ไหนดี · แผนต่อไป (ของ/สกิล/สเตตัส)
  */
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
@@ -90,10 +90,10 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
     if (!ok || !st || !skillTable) return [];
     const out: string[] = [];
     const prim = job?.primaryStat as StatKey | undefined;
-    if (st.points.left > 0) out.push(`ยังเหลือแต้มสเตต ${st.points.left} แต้ม — ลง ${prim ?? 'สเตตหลัก'} ก่อน (สเตตหลักของ ${ok.w.job})`);
+    if (st.points.left > 0) out.push(`ยังเหลือแต้มสเตตัส ${st.points.left} แต้ม — ลง ${prim ?? 'สเตตัสหลัก'} ก่อน (สเตตัสหลักของ ${ok.w.job})`);
     if (prim && st.permanent[prim] < 99) out.push(`เลเวลละ 3 แต้ม — ลง ${prim} ต่อ: ตอนนี้ ${st.permanent[prim]} · อีก ~${Math.ceil((99 - st.permanent[prim]) / 3)} เลเวลถึงตัน 99 (ถ้าลงอย่างเดียว)`);
-    if (skillTable.left > 0) out.push(`เหลือแต้มสกิล ${skillTable.left} แต้ม — อัพ${dps?.best.name ? `สกิลแรงสุด (${dps.best.name.replace(/ Lv\.\d+$/, '')})` : 'สกิลโจมตีหลัก'} ก่อน แล้วค่อย Mastery ของอาวุธที่ถือ`);
-    if (skillTable.left < 0) out.push(`ใช้แต้มสกิลเกิน ${-skillTable.left} แต้ม — ในเกมจะอัพไม่ได้ ต้องรอเลเวล/ใช้ Runestone`);
+    if (skillTable.left > 0) out.push(`เหลือแต้มสกิล ${skillTable.left} แต้ม — อัป${dps?.best.name ? `สกิลแรงสุด (${dps.best.name.replace(/ Lv\.\d+$/, '')})` : 'สกิลโจมตีหลัก'} ก่อน แล้วค่อย Mastery ของอาวุธที่ถือ`);
+    if (skillTable.left < 0) out.push(`ใช้แต้มสกิลเกิน ${-skillTable.left} แต้ม — ในเกมจะอัปไม่ได้ ต้องรอเลเวล/ใช้ Runestone`);
     for (const r of skillTable.rows) if (r.stat && r.have < r.need) out.push(`${r.name} Lv.${r.level} ต้องมี ${r.stat} ${r.need} — ขาดอีก ${r.need - r.have} แต้ม (~${Math.ceil((r.need - r.have) / 3)} เลเวล)`);
     const empty = CORE_SLOTS.filter((s) => !ok.w.gear[s] && !(s === 'Off Hand' && /2H/.test(st.weaponType ?? '')));
     if (empty.length) out.push(`ช่องที่ยังว่าง: ${empty.map((s) => SLOT_TH[s] ?? s).join(', ')} — ใส่ของอะไรก็ได้ก่อน ดีกว่าว่าง`);
@@ -116,7 +116,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
       <Card title={<span className="text-lg break-words">{w.name}</span>}>
         <div className="grid grid-cols-3 gap-2 sm:gap-3">
           <Big label="เผ่า" value={w.race} icon={w.race} />
-          <Big label="อาชีพ" value={w.job} icon={w.job} sub={job?.primaryStat ? `สเตตหลัก ${job.primaryStat}` : undefined} />
+          <Big label="อาชีพ" value={w.job} icon={w.job} sub={job?.primaryStat ? `สเตตัสหลัก ${job.primaryStat}` : undefined} />
           <Big label="เลเวล" value={`Lv.${w.level}`} />
         </div>
         <p className="mt-3 text-sm break-words text-muted">
@@ -172,11 +172,11 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
       </Card>
 
       <div className="grid gap-5 lg:grid-cols-2">
-        {/* ---------- ตารางแต้มสเตต ---------- */}
-        <Card title="ตารางแต้มสเตต">
+        {/* ---------- ตารางแต้มสเตตัส ---------- */}
+        <Card title="ตารางแต้มสเตตัส">
           {st && (
             <table className="w-full text-sm tabular-nums">
-              <thead><tr className="text-xs text-muted"><th className="px-1 py-1.5 text-left">สเตต</th><th className="px-1 text-right">เผ่า</th><th className="px-1 text-right">แจก</th><th className="px-1 text-right">ถาวร</th><th className="px-1 text-right">+ของ</th></tr></thead>
+              <thead><tr className="text-xs text-muted"><th className="px-1 py-1.5 text-left">สเตตัส</th><th className="px-1 text-right">เผ่า</th><th className="px-1 text-right">แจก</th><th className="px-1 text-right">ถาวร</th><th className="px-1 text-right">+ของ</th></tr></thead>
               <tbody>
                 {STAT_KEYS.map((k) => (
                   <tr key={k} className={`border-t border-rune ${k === job?.primaryStat ? 'text-gem' : ''}`}>
@@ -186,7 +186,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
                   </tr>
                 ))}
               </tbody>
-              <tfoot><tr className="border-t border-bronze-dim text-xs"><td colSpan={5} className="px-1 pt-2">ใช้ {st.points.used} / {st.points.total} แต้ม · <span className={st.points.left < 0 ? 'text-danger' : 'text-gem'}>เหลือ {st.points.left}</span> (เลเวลละ 3 แต้ม · ★ = สเตตหลัก)</td></tr></tfoot>
+              <tfoot><tr className="border-t border-bronze-dim text-xs"><td colSpan={5} className="px-1 pt-2">ใช้ {st.points.used} / {st.points.total} แต้ม · <span className={st.points.left < 0 ? 'text-danger' : 'text-gem'}>เหลือ {st.points.left}</span> (เลเวลละ 3 แต้ม · ★ = สเตตัสหลัก)</td></tr></tfoot>
             </table>
           )}
         </Card>

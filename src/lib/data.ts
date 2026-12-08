@@ -52,7 +52,7 @@ export function getBuildData() {
   const mounts = list('mounts', S.Mount).map((m) => ({ name: m.name, rarity: m.rarity, moveSpeed: m.moveSpeed, source: m.source as SourceRef }));
   const titles = list('titles', S.Title).filter((x) => x.bonus.length).map((x) => ({ name: x.name, rarity: x.rarity, bonus: x.bonus }));
   const races = list('races', S.Race).map((r) => ({ name: r.name, stats: r.stats, source: r.source as SourceRef }));
-  // สกิล passive (Mastery) สำหรับรวมสเตต
+  // สกิล passive (Mastery) สำหรับรวมสเตตัส
   const passiveSkills = list('skills', S.Skill).filter((s) => s.type === 'Passive').map((s) => ({
     name: s.name, group: s.group, type: s.type, weaponRequired: s.weaponRequired, scalingStat: s.scalingStat,
     levels: s.levels.map((l) => ({ level: l.level, damagePct: l.damagePct, extra: l.extra })), source: s.source as SourceRef,
@@ -64,7 +64,7 @@ export function getBuildData() {
   const buffFoods = list('buff-foods', S.BuffFood).map((f) => ({ name: f.name, effect: f.effect, affects: f.affects, durationSec: f.durationSec, source: f.source as SourceRef }));
   const buffSkills = list('skills', S.Skill).filter((s) => s.levels.some((l) => 'Buff' in l.extra || 'Stat Bonus' in l.extra))
     .map((s) => ({ name: s.name, job: s.job, group: s.group, scalingStat: s.scalingStat, levels: s.levels.map((l) => ({ level: l.level, extra: l.extra })), source: s.source as SourceRef }));
-  // สกิลกดใช้ที่ไม่ใช่สกิลโจมตี (บัฟ/ฮีล/ซัพพอร์ต + สกิลติดตัวอาชีพ) — ให้เลือกอัพในหน้าจัดชุดตัวละคร ได้ครบทุกสกิลของสาย
+  // สกิลกดใช้ที่ไม่ใช่สกิลโจมตี (บัฟ/ฮีล/ซัพพอร์ต + สกิลติดตัวอาชีพ) — ให้เลือกอัปในหน้าจัดชุดตัวละคร ได้ครบทุกสกิลของสาย
   const supportSkills = list('skills', S.Skill).filter((s) => s.type === 'Active' && s.group !== 'Wing' && !isAttackSkill(s as never))
     .map((s) => ({ name: s.name, group: s.group, job: s.job, scalingStat: s.scalingStat, description: s.description, levels: s.levels.map((l) => ({ level: l.level, cooldown: l.cooldown, mpCost: l.mpCost, extra: l.extra })), source: s.source as SourceRef }));
   return {

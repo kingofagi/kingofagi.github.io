@@ -16,7 +16,7 @@ export interface TargetInput {
 }
 export interface CalcState {
   job: string;
-  /** ใช้สเตตจากหน้าจัดชุดตัวละครอัตโนมัติ */
+  /** ใช้สเตตัสจากหน้าจัดชุดตัวละครอัตโนมัติ */
   fromBuild: boolean;
   attacker: AttackerInput;
   action: { kind: 'basic' } | { kind: 'skill'; skill: string; level: number };

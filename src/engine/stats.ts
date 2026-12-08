@@ -1,4 +1,4 @@
-/** สเตตตัวละคร (สเปก 3.1–3.3, 5) — pure functions */
+/** สเตตัสตัวละคร (สเปก 3.1–3.3, 5) — pure functions */
 import { BASE, BASE_STAT_CAP, CAPS, PER_POINT, POINTS_PER_LEVEL, STAT_KEYS, SYMMETRIC_CAPS, type CapKey, type StatKey } from './constants.ts';
 
 export type StatBlock = Record<StatKey, number>;
@@ -11,7 +11,7 @@ export const totalStatPoints = (level: number, raceStart: StatBlock | number = 0
   pointsFromLevel(level) + (typeof raceStart === 'number' ? raceStart : STAT_KEYS.reduce((s, k) => s + (raceStart[k] ?? 0), 0));
 
 export interface PointCheck { total: number; used: number; left: number; overCap: StatKey[] }
-/** ตรวจการแจกแต้ม: basePoints = แต้มถาวรทั้งหมดต่อสเตต (รวมของเผ่า) */
+/** ตรวจการแจกแต้ม: basePoints = แต้มถาวรทั้งหมดต่อสเตตัส (รวมของเผ่า) */
 export function checkPoints(level: number, race: StatBlock, basePoints: StatBlock): PointCheck {
   const total = totalStatPoints(level, race);
   const used = STAT_KEYS.reduce((s, k) => s + Math.max(0, basePoints[k] ?? 0), 0);
@@ -36,7 +36,7 @@ export type DerivedStats = Record<DerivedKey, DerivedValue>;
 export interface DeriveInput {
   /** แต้มถาวร (เผ่า + ที่แจก) */
   basePoints: StatBlock;
-  /** สเตตหลักที่ได้เพิ่มจากของใส่/บัฟ (ไม่นับเป็นแต้มถาวร แต่มีผลกับค่าคำนวณ) */
+  /** สเตตัสหลักที่ได้เพิ่มจากของใส่/บัฟ (ไม่นับเป็นแต้มถาวร แต่มีผลกับค่าคำนวณ) */
   bonusPoints?: Partial<StatBlock>;
   /** โบนัสตรงๆ ต่อค่า เช่น { 'M.ATK': 160, 'Dmg Up': 36 } */
   flat?: Partial<Record<DerivedKey, number>>;
@@ -70,7 +70,7 @@ export function deriveStats(i: DeriveInput): DerivedStats {
       Block: 0, 'P.Block': 0, Pierce: 0, 'PvE Dmg': 0, 'PvE Resist': 0, 'PvP Dmg': 0, 'PvP Resist': 0,
     } as Record<DerivedKey, number>;
   };
-  // สเตตจากแต้มถาวรสูงสุด 99 (ของใส่ไม่ถูก cap นี้)
+  // สเตตัสจากแต้มถาวรสูงสุด 99 (ของใส่ไม่ถูก cap นี้)
   const perm = Object.fromEntries(STAT_KEYS.map((k) => [k, Math.min(i.basePoints[k] ?? 0, BASE_STAT_CAP)])) as StatBlock;
   const withBonus = Object.fromEntries(STAT_KEYS.map((k) => [k, perm[k] + (i.bonusPoints?.[k] ?? 0)])) as StatBlock;
   const base = calc(perm), total = calc(withBonus);

@@ -1,6 +1,6 @@
 'use client';
 /**
- * หน้าจัดชุดตัวละคร (ธีมแฟนตาซี): หัวหน้า → กระดานช่องใส่ของ + แผงไอเทมที่เลือก/สเตตัส → SKILL TOME
+ * หน้าจัดชุดตัวละคร (ธีมแฟนตาซี): หัวหน้า → กระดานช่องใส่ของ + แผงไอเท็มที่เลือก/สเตตัส → SKILL TOME
  * แตะช่อง = เลือก (แผงขวาเปลี่ยน) · ปุ่ม "เปลี่ยนของ" = เปิด PieceEditor
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -64,7 +64,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const raceStats = useMemo(() => Object.fromEntries(STAT_KEYS.map((k) => [k, race?.stats[k] ?? 0])) as Record<(typeof STAT_KEYS)[number], number>, [race]);
   const bd = useMemo<BuildData>(() => ({ items: data.items as never, stones: combat.stones as never, pets: data.pets, mounts: data.mounts, titles: data.titles, skills: data.passiveSkills, buffFoods: data.buffFoods, buffSkills: data.buffSkills }), [data, combat.stones]);
   const stats = useMemo(() => computeBuild({ race: raceStats, level: b.level, alloc: b.alloc, gear: b.gear, pet: b.pet, mount: b.mount || null, title: b.title || null, mountIgnoresCap: b.mountIgnoresCap, skillLevels: b.skillLevels, buffs: b.buffs, codex: b.codex }, bd), [raceStats, b.level, b.alloc, b.gear, b.pet, b.mount, b.title, b.mountIgnoresCap, b.skillLevels, b.buffs, b.codex, bd]);
-  // สเตตแบบไม่มีบัฟ (ไว้โชว์ว่าบัฟเพิ่มอะไร) — คำนวณเพิ่มเฉพาะตอนเปิดบัฟ
+  // สเตตัสแบบไม่มีบัฟ (ไว้โชว์ว่าบัฟเพิ่มอะไร) — คำนวณเพิ่มเฉพาะตอนเปิดบัฟ
   const hasBuffs = b.buffs.foods.length > 0 || Object.values(b.buffs.skills).some((v) => v.level > 0);
   const statsBase = useMemo(() => (hasBuffs ? computeBuild({ race: raceStats, level: b.level, alloc: b.alloc, gear: b.gear, pet: b.pet, mount: b.mount || null, title: b.title || null, mountIgnoresCap: b.mountIgnoresCap, skillLevels: b.skillLevels }, bd) : stats), [hasBuffs, stats, raceStats, b.level, b.alloc, b.gear, b.pet, b.mount, b.title, b.mountIgnoresCap, b.skillLevels, bd]);
   // จำนวนครั้งที่โดนจริง (ต่อสกิล: ลูก/ฟัน/ครั้ง) — ใช้คำนวณดาเมจรวมเมื่อโดนไม่ครบทุกลูก
@@ -76,7 +76,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const mon = combat.monsters.find((m) => m.name === b.target);
   const target = mon ? monsterTarget(mon as never) : DUMMY;
   const rows = useMemo(() => skills.map((s) => {
-    // ยังไม่ลง = 0 (อัพสกิลใช้แต้มสกิล)
+    // ยังไม่ลง = 0 (อัปสกิลใช้แต้มสกิล)
     const lv = Math.min(b.skillLevels[s.name] ?? 0, maxSkillLevel(s));
     const r = lv > 0 ? evaluate(attacker, target, { kind: 'skill', skill: s, level: lv }) : null;
     const st = s.scalingStat as (typeof STAT_KEYS)[number] | null;
@@ -186,13 +186,13 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
             </h1>
           </div>
         </div>
-        <p className="mt-2 max-w-[620px] text-[16px] text-muted sm:text-[17px]">ใส่ของทีละช่อง ดูค่าสเตตรวมได้ทันที แล้วแชร์เป็นลิงก์ให้เพื่อนในกิลด์เปิดดูบิลด์เดียวกัน</p>
+        <p className="mt-2 max-w-[620px] text-[16px] text-muted sm:text-[17px]">ใส่ของทีละช่อง ดูค่าสเตตัสรวมได้ทันที แล้วแชร์เป็นลิงก์ให้เพื่อนในกิลด์เปิดดูบิลด์เดียวกัน</p>
         <div className="mt-1 flex flex-wrap justify-center gap-2">
           <Chip><ItemIcon name={b.job} size={20} />{b.job}{job?.role ? ` · ${job.role}` : ''}</Chip>
-          {job?.primaryStat && <Chip>สเตตหลัก {job.primaryStat}</Chip>}
+          {job?.primaryStat && <Chip>สเตตัสหลัก {job.primaryStat}</Chip>}
           <Chip>เผ่า <ItemIcon name={b.race} size={20} />{b.race}</Chip>
           <Chip>Lv.{b.level}</Chip>
-          <Chip>แต้มสเตต {pointsLeft}/{stats.points.total}</Chip>
+          <Chip>แต้มสเตตัส {pointsLeft}/{stats.points.total}</Chip>
           <Chip>แต้มสกิล {sp.left}/{sp.total}</Chip>
         </div>
         <div className="mt-3 flex w-full flex-wrap justify-center gap-3">
@@ -212,7 +212,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
           <GearBoard view={view} selected={selected} onPick={(s) => setSelected(s.id)} onOpen={(s) => { setSelected(s.id); setEditing(s); }} />
           <p className="-mt-3 text-center text-xs text-faint">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก/แตะสองครั้ง = เปลี่ยนของ</p>
 
-          <Card title="ตัวละคร · แจกแต้มสเตต" right={<button type="button" className="min-h-11 px-3 text-xs text-muted hover:text-gem" onClick={() => confirm('ล้างบิลด์ทั้งหมด?') && b.reset()}>ล้างทั้งหมด</button>}>
+          <Card title="ตัวละคร · แจกแต้มสเตตัส" right={<button type="button" className="min-h-11 px-3 text-xs text-muted hover:text-gem" onClick={() => confirm('ล้างบิลด์ทั้งหมด?') && b.reset()}>ล้างทั้งหมด</button>}>
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               <L label="เผ่า"><IconSelect aria-label="เผ่า" value={race?.name ?? ''} onChange={(v) => b.setField('race', v)} options={data.races.map((r) => ({ value: r.name, label: r.name }))} /></L>
               <L label="สาย"><IconSelect aria-label="สาย" value={b.job} onChange={(v) => b.setField('job', v)} options={combat.jobs.map((j) => ({ value: j.name, label: j.name }))} /></L>
@@ -220,7 +220,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
               <L label="ฉายา"><select className={inputCls} value={b.title} onChange={(e) => b.setField('title', e.target.value)}><option value="">— ไม่มี —</option>{data.titles.map((t) => <option key={t.name} value={t.name}>{t.name} ({t.bonus.map((x) => `${x.stat}+${x.value}`).join(' ')})</option>)}</select></L>
             </div>
             <div className="mt-5 flex items-center justify-between gap-2">
-              <span className="font-display text-[12px] tracking-[0.25em] text-bronze">แจกแต้มสเตต</span>
+              <span className="font-display text-[12px] tracking-[0.25em] text-bronze">แจกแต้มสเตตัส</span>
               <span className={`clip-oct-sm px-3 py-1 text-xs font-semibold ${pointsLeft < 0 ? 'bg-[#c0392b] text-white' : 'bg-gem text-[#071311]'}`}>เหลือ {pointsLeft} แต้ม / {stats.points.total}</span>
             </div>
             <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
@@ -274,7 +274,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
             ) : (
               <div className="flex flex-col gap-2">
                 <h2 className="font-display text-[24px] font-bold text-parchment-hi">ช่องว่าง</h2>
-                <p className="text-muted">เลือกของสำหรับช่อง{selDef.label}จากรายการในวิกิ แล้วสเตตรวมจะอัปเดตทันที</p>
+                <p className="text-muted">เลือกของสำหรับช่อง{selDef.label}จากรายการในวิกิ แล้วสเตตัสรวมจะอัปเดตทันที</p>
               </div>
             )}
             <div className="flex flex-wrap gap-3">
@@ -302,7 +302,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
                     <span className="flex min-h-11 items-center font-semibold text-parchment-hi">{skillPointsFromLevel(b.level)} แต้ม</span></div>
                   <L label={`Runestone (0–${SKILL_POINTS.runestoneMax})`}><IntInput min={0} max={SKILL_POINTS.runestoneMax} value={b.skillRunes} onChange={(v) => b.setField('skillRunes', v)} aria-label="จำนวน Skill Point Runestone" /></L>
                 </div>
-                <p className="mt-2 text-[12px] text-faint">เลเวลอัพได้ 2 แต้ม (Lv.1 = 0 · Lv.15 = 28) · อัพสกิล 1 เลเวล = ใช้ 1 แต้ม (อ่านหนังสือสกิล 1 เล่ม) · ใช้ไป {sp.used} แต้ม · สกิลติดตัวอาชีพ/สกิลปีกไม่ใช้แต้ม · สกิลบัฟในแผงบัฟไม่นับ</p>
+                <p className="mt-2 text-[12px] text-faint">เลเวลอัปได้ 2 แต้ม (Lv.1 = 0 · Lv.15 = 28) · อัปสกิล 1 เลเวล = ใช้ 1 แต้ม (อ่านหนังสือสกิล 1 เล่ม) · ใช้ไป {sp.used} แต้ม · สกิลติดตัวอาชีพ/สกิลปีกไม่ใช้แต้ม · สกิลบัฟในแผงบัฟไม่นับ</p>
                 {sp.left < 0 && <p className="mt-1 text-xs text-danger">ใช้แต้มสกิลเกิน {-sp.left} แต้ม — ลดสกิลลงหรือเพิ่มเลเวล/Runestone</p>}
               </Card>
             <label className="flex w-full flex-col gap-1 text-left text-sm"><span className="text-xs text-muted">เป้าหมาย (ใช้คำนวณดาเมจสกิล)</span>
@@ -310,7 +310,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
             </label>
           </div>
             <h3 className="font-display text-[13px] tracking-[0.25em] text-bronze">สกิลโจมตี</h3>
-            <p className="-mt-3 text-xs text-faint">แสดงทุกสกิลที่ {b.job} อัพได้ — เลือกเองว่าจะลงสกิลไหน (เริ่มที่ “ไม่ลง”) แต้มสกิลจะลดตามเลเวลที่เลือก</p>
+            <p className="-mt-3 text-xs text-faint">แสดงทุกสกิลที่ {b.job} อัปได้ — เลือกเองว่าจะลงสกิลไหน (เริ่มที่ “ไม่ลง”) แต้มสกิลจะลดตามเลเวลที่เลือก</p>
             <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,250px),1fr))] gap-5">
               {rows.map(({ s, lv, r, reqOk, need, have }) => {
                 const maxHits = r?.hits ?? 1;
@@ -369,7 +369,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
                 );
               })}
             </div>
-            <p className="text-xs text-faint">เลือกอัพสกิลไหนก็ได้ตามแต้มที่มี · ผลบัฟต่อสเตต (Bless, Battle Cry ฯลฯ) เปิดใช้ได้ที่แผงบัฟในส่วนคำนวณดาเมจ</p>
+            <p className="text-xs text-faint">เลือกอัปสกิลไหนก็ได้ตามแต้มที่มี · ผลบัฟต่อสเตตัส (Bless, Battle Cry ฯลฯ) เปิดใช้ได้ที่แผงบัฟในส่วนคำนวณดาเมจ</p>
 
             <h3 className="mt-4 font-display text-[13px] tracking-[0.25em] text-bronze">สกิลแฝง (Passive)</h3>
             <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,250px),1fr))] gap-5">
@@ -396,9 +396,9 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         <div className="mb-6 flex flex-col items-center gap-2 text-center">
           <OrnamentHeading>เครื่องคำนวณ</OrnamentHeading>
           <h2 className="font-display text-[24px] font-bold text-parchment-hi sm:text-[28px]">คำนวณดาเมจละเอียด</h2>
-          <p className="max-w-[620px] text-sm text-muted">บัฟอาหาร/สกิลบัฟ/โคเด็กซ์ · ใช้สเตตจากบิลด์นี้อัตโนมัติ · แจกแจงทุกขั้น, TTK, สกิลดีที่สุดต่อเป้า, เป้าแบบกำหนดเอง/ผู้เล่น</p>
+          <p className="max-w-[620px] text-sm text-muted">บัฟอาหาร/สกิลบัฟ/โคเด็กซ์ · ใช้สเตตัสจากบิลด์นี้อัตโนมัติ · แจกแจงทุกขั้น, TTK, สกิลดีที่สุดต่อเป้า, เป้าแบบกำหนดเอง/ผู้เล่น</p>
         </div>
-        {/* บัฟ + Codex มีผลกับสเตตทั้งหน้า → แสดงตลอด แม้ยังไม่เปิดเครื่องคำนวณ */}
+        {/* บัฟ + Codex มีผลกับสเตตัสทั้งหน้า → แสดงตลอด แม้ยังไม่เปิดเครื่องคำนวณ */}
         <div className="mb-6 grid items-start gap-6 lg:grid-cols-2">
           <BuffPanel foods={data.buffFoods} skills={data.buffSkills} buffs={b.buffs} stats={stats} onChange={(v) => b.setField('buffs', v)} />
           <Card title="โคเด็กซ์ (Codex)" right={<span className="text-xs text-faint">ดูในเกม: Combat Stats → Codex vs …</span>}>

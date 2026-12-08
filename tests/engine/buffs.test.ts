@@ -17,7 +17,7 @@ const race = { STR: 1, VIT: 1, AGI: 1, DEX: 1, INT: 3, WIS: 3 };
 const base = (over: any = {}) => ({ race, level: 50, alloc: { ...emptyStats(), INT: 60, DEX: 20 }, gear: {}, ...over });
 
 describe('parseBuffEffect', () => {
-  it('แยกค่า/สเตต', () => {
+  it('แยกค่า/สเตตัส', () => {
     expect(parseBuffEffect('+30 M.ATK')).toEqual({ stat: 'M.ATK', value: 30 });
     expect(parseBuffEffect('+10% Crit Rate')).toEqual({ stat: 'Crit Rate', value: 10 });
     expect(parseBuffEffect('+0.3x Atk Spd')).toEqual({ stat: 'Atk Spd', value: 0.3 });
@@ -67,7 +67,7 @@ describe('บัฟใน computeBuild', () => {
     expect(r.derived.DEF.value).toBe(plain.derived.DEF.value + 54);
     expect(computeBuild(base({ buffs: { foods: [], skills: { 'Enchant Weapon': { level: 24 }, 'Battle Cry': { level: 24 } } } }), data).derived['Dmg Up'].value - plain.derived['Dmg Up'].value).toBeCloseTo(84, 6);
   });
-  it('Bless Lv24 = สเตตหลักทุกตัว +25 (ไม่นับเป็นแต้มถาวร)', () => {
+  it('Bless Lv24 = สเตตัสหลักทุกตัว +25 (ไม่นับเป็นแต้มถาวร)', () => {
     const r = computeBuild(base({ buffs: { foods: [], skills: { Bless: { level: 24 } } } }), data);
     expect(r.bonusPoints.INT).toBe(plain.bonusPoints.INT + 25);
     expect(r.permanent.INT).toBe(plain.permanent.INT);

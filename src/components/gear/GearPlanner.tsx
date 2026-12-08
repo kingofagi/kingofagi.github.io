@@ -148,7 +148,7 @@ function UpgradeTab({ gd, bd, scoreGear, baseScore }: { gd: GearData; bd: BuildP
   return (
     <Card title="จำลองตีบวก">
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
-        <label className="col-span-2 text-sm"><span className="text-xs text-faint">ไอเทม</span><IconSelect aria-label="ไอเทม" value={slot} onChange={setSlot} options={slots.map((s) => ({ value: s, label: b.gear[s].item, icon: b.gear[s].item, sub: `+${b.gear[s].upgrade}` }))} /></label>
+        <label className="col-span-2 text-sm"><span className="text-xs text-faint">ไอเท็ม</span><IconSelect aria-label="ไอเท็ม" value={slot} onChange={setSlot} options={slots.map((s) => ({ value: s, label: b.gear[s].item, icon: b.gear[s].item, sub: `+${b.gear[s].upgrade}` }))} /></label>
         <label className="text-sm"><span className="text-xs text-faint">เป้าหมาย</span><select className={`${inp} w-full`} value={to} onChange={(e) => setTo(Number(e.target.value))}>{Array.from({ length: 10 }, (_, i) => i + 1).filter((l) => l > from).map((l) => <option key={l} value={l}>+{l}</option>)}</select></label>
         <label className="text-sm"><span className="text-xs text-faint">หินตีบวก</span><IconSelect aria-label="หินตีบวก" value={stone} onChange={setStone} options={(['Solite', 'Lumite', 'Aurorite'] as const).map((x) => ({ value: x, label: x }))} /></label>
       </div>
@@ -222,7 +222,7 @@ function TransmuteTab({ gd, bd, scoreGear, baseScore, data, raceStats }: { gd: G
         {rows.map((r) => (
           <li key={r.form} className="rounded-lg border border-bronze-dim p-2 text-sm ">
             <div className="flex flex-wrap justify-between gap-2"><b className="flex items-center gap-2"><ItemIcon name={r.newName} size={28} />{r.form}: {r.newName}</b>
-              <span className="tabular-nums">{r.dps == null ? 'ไม่มีข้อมูลไอเทม' : `${fmt(r.dps)} DPS (${r.dps >= baseScore ? '+' : ''}${fmt(baseScore ? ((r.dps - baseScore) / baseScore) * 100 : 0, 1)}%)`}</span></div>
+              <span className="tabular-nums">{r.dps == null ? 'ไม่มีข้อมูลไอเท็ม' : `${fmt(r.dps)} DPS (${r.dps >= baseScore ? '+' : ''}${fmt(baseScore ? ((r.dps - baseScore) / baseScore) * 100 : 0, 1)}%)`}</span></div>
             <p className="text-xs text-faint">{gd.transmute.forms.find((f) => f.form === r.form)?.[slot === 'Off Hand' ? 'shieldBonus' : 'weaponBonus']}</p>
           </li>
         ))}

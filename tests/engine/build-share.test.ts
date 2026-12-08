@@ -56,7 +56,7 @@ describe('share code', () => {
 });
 
 describe('buildChecks', () => {
-  it('สเตตไม่พอ / Mastery ไม่ตรงอาวุธ / Dmg Up ใกล้ cap', () => {
+  it('สเตตัสไม่พอ / Mastery ไม่ตรงอาวุธ / Dmg Up ใกล้ cap', () => {
     const w = { ...web, alloc: { ...web.alloc, INT: 10 }, skillLevels: { 'Aqua Bloom': 18, 'Dagger Mastery': 5, 'Staff Mastery': 3 } };
     const c = buildChecks(stats(w), w.skillLevels, skills);
     expect(c.some((x) => /Aqua Bloom Lv.18 ต้องมี INT 54/.test(x.text))).toBe(true);

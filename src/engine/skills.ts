@@ -1,12 +1,12 @@
-/** สกิล: เลเวล/Tier/หนังสือ/สเตตที่ต้องมี (สเปก 3.8) */
+/** สกิล: เลเวล/Tier/หนังสือ/สเตตัสที่ต้องมี (สเปก 3.8) */
 import { SKILL } from './constants.ts';
 import { clamp } from './defence.ts';
 
 export type Tier = (typeof SKILL.tiers)[number];
 export const tierOf = (level: number): Tier | null => (level < 1 ? null : SKILL.tiers[Math.min(SKILL.tiers.length - 1, Math.floor((Math.min(level, SKILL.maxLevel) - 1) / SKILL.levelsPerTier))]);
-/** สเตตถาวรที่ต้องมี = เลเวลสกิล × 3 */
+/** สเตตัสถาวรที่ต้องมี = เลเวลสกิล × 3 */
 export const statRequiredFor = (skillLevel: number) => clamp(Math.floor(skillLevel), 0, SKILL.maxLevel) * SKILL.statRequiredPerLevel;
-/** เลเวลสกิลสูงสุดที่สเตตถาวรนี้รองรับ */
+/** เลเวลสกิลสูงสุดที่สเตตัสถาวรนี้รองรับ */
 export const maxSkillLevelForStat = (permanentStat: number) => clamp(Math.floor(permanentStat / SKILL.statRequiredPerLevel), 0, SKILL.maxLevel);
 
 /** หนังสือที่ต้องใช้จากเลเวล from → to แยกตาม Tier (1 เล่ม = 1 เลเวล) */

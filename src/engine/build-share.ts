@@ -78,7 +78,7 @@ export function fromSpecBuild(b: Build, raceStatsOf: (race: string) => StatBlock
   const race = raceStatsOf(b.race);
   if (!race) warnings.push(`ไม่รู้จักเผ่า "${b.race}" — ใช้แต้มทั้งหมดเป็นแต้มที่แจก`);
   const alloc = Object.fromEntries(STAT_KEYS.map((k) => [k, Math.max(0, b.basePoints[k] - (race?.[k] ?? 0))])) as StatBlock;
-  if (race && STAT_KEYS.some((k) => b.basePoints[k] < race[k])) warnings.push('แต้มบางสเตตต่ำกว่าแต้มเริ่มต้นของเผ่า — ปรับเป็นค่าเผ่า');
+  if (race && STAT_KEYS.some((k) => b.basePoints[k] < race[k])) warnings.push('แต้มบางสเตตัสต่ำกว่าแต้มเริ่มต้นของเผ่า — ปรับเป็นค่าเผ่า');
   const gear: Record<string, PieceInput> = {};
   for (const [slot, g] of Object.entries(b.gear)) {
     if (!g) continue;

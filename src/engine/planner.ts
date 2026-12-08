@@ -52,7 +52,7 @@ const add = (a: StatBlock, k: StatKey, n: number): StatBlock => ({ ...a, [k]: a[
 const sum = (a: StatBlock) => STAT_KEYS.reduce((s, k) => s + a[k], 0);
 const capOf = (race: StatBlock, k: StatKey) => BASE_STAT_CAP - (race[k] ?? 0);
 
-/** แต้มถัดไปลงสเตตไหนได้ดาเมจเพิ่มกี่ % (ใช้ +3 แต้ม = 1 เลเวล หารเฉลี่ย ลดผลจากการปัดเศษ) */
+/** แต้มถัดไปลงสเตตัสไหนได้ดาเมจเพิ่มกี่ % (ใช้ +3 แต้ม = 1 เลเวล หารเฉลี่ย ลดผลจากการปัดเศษ) */
 export function marginalValues(ctx: PlanContext, alloc: StatBlock, level: number) {
   const race = ctx.build.race;
   const base = score(ctx, alloc, level);
@@ -65,7 +65,7 @@ export function marginalValues(ctx: PlanContext, alloc: StatBlock, level: number
   }).sort((a, b) => (b.gainPct ?? -1) - (a.gainPct ?? -1));
 }
 
-/** สเตตถาวรขั้นต่ำจากสกิลเป้าหมาย (เลเวล × 3) */
+/** สเตตัสถาวรขั้นต่ำจากสกิลเป้าหมาย (เลเวล × 3) */
 export function locksFromSkills(targets: { skill: Pick<SkillData, 'scalingStat'>; level: number }[]): StatBlock {
   const out = emptyStats();
   for (const t of targets) {
@@ -87,8 +87,8 @@ export interface OptimizeResult {
 }
 
 /**
- * optimizer แบบ greedy: ใส่แต้มขั้นต่ำตามล็อกก่อน แล้วทีละ 1 แต้มไปที่สเตตที่ได้มากสุด (เคารพ cap 99)
- * ถ้าไม่มีสเตตไหนเพิ่มดาเมจแล้ว (เช่นคริชน cap) จะหยุดและบอกแต้มที่เหลือ
+ * optimizer แบบ greedy: ใส่แต้มขั้นต่ำตามล็อกก่อน แล้วทีละ 1 แต้มไปที่สเตตัสที่ได้มากสุด (เคารพ cap 99)
+ * ถ้าไม่มีสเตตัสไหนเพิ่มดาเมจแล้ว (เช่นคริชน cap) จะหยุดและบอกแต้มที่เหลือ
  */
 export function optimize(ctx: PlanContext, level: number, locks: StatBlock = emptyStats(), maxSteps = 2000): OptimizeResult {
   const race = ctx.build.race;
@@ -98,7 +98,7 @@ export function optimize(ctx: PlanContext, level: number, locks: StatBlock = emp
   for (const k of STAT_KEYS) alloc[k] = Math.min(Math.max(0, locks[k] - (race[k] ?? 0)), capOf(race, k));
   const need = sum(alloc);
   if (need > total) {
-    notes.push(`แต้มไม่พอสำหรับสเตตที่ล็อก: ต้องใช้ ${need} มี ${total}`);
+    notes.push(`แต้มไม่พอสำหรับสเตตัสที่ล็อก: ต้องใช้ ${need} มี ${total}`);
     return { ok: false, alloc, total, unspent: total - need, score: score(ctx, alloc, level), lockShortfall: need - total, notes };
   }
   let left = total - need;
@@ -119,7 +119,7 @@ export function optimize(ctx: PlanContext, level: number, locks: StatBlock = emp
         const s = score(ctx, add(alloc, k, n), level);
         if (s > bestScore + 1e-9) { bestScore = s; best = k; }
       }
-      if (!best) { notes.push(`ไม่มีสเตตไหนเพิ่มดาเมจได้อีก — เหลือ ${left} แต้มให้ลงตามสะดวก (เช่น VIT เพื่อความอึด)`); break; }
+      if (!best) { notes.push(`ไม่มีสเตตัสไหนเพิ่มดาเมจได้อีก — เหลือ ${left} แต้มให้ลงตามสะดวก (เช่น VIT เพื่อความอึด)`); break; }
       const n = Math.min(3, left, capOf(race, best) - alloc[best]);
       alloc = add(alloc, best, n); left -= n; cur = bestScore; continue;
     }
@@ -130,7 +130,7 @@ export function optimize(ctx: PlanContext, level: number, locks: StatBlock = emp
 
 export interface LevelStep { level: number; adds: Partial<Record<StatKey, number>> }
 /**
- * แผนรายเลเวล: ทุกเลเวลได้ 3 แต้ม → เติมสเตตที่ยังไม่ถึงล็อกก่อน (ขาดมากสุดก่อน) แล้ว greedy
+ * แผนรายเลเวล: ทุกเลเวลได้ 3 แต้ม → เติมสเตตัสที่ยังไม่ถึงล็อกก่อน (ขาดมากสุดก่อน) แล้ว greedy
  * คืนรายการ "เลเวล X ลง INT +3" ตั้งแต่ fromLevel+1 ถึง toLevel
  */
 export function levelPlan(ctx: PlanContext, fromLevel: number, toLevel: number, startAlloc: StatBlock, locks: StatBlock = emptyStats()) {
@@ -181,7 +181,7 @@ export interface SkillPlanRow {
   gain: number; gainPerBook: number;
   bookRefs: BookRef[];
 }
-/** แผนอัปสกิล from→to: หนังสือแต่ละ Tier, สเตตที่ต้องมี, DPS ที่เพิ่ม/หนังสือ 1 เล่ม */
+/** แผนอัปสกิล from→to: หนังสือแต่ละ Tier, สเตตัสที่ต้องมี, DPS ที่เพิ่ม/หนังสือ 1 เล่ม */
 export function skillPlan(ctx: PlanContext, alloc: StatBlock, level: number, items: { skill: SkillData; from: number; to: number }[], books: BookRef[]): SkillPlanRow[] {
   const st = computeBuild({ ...ctx.build, alloc, level }, ctx.data);
   const a = attackerFromStats(st);
@@ -205,7 +205,7 @@ export function skillPlan(ctx: PlanContext, alloc: StatBlock, level: number, ite
   }).sort((x, y) => y.gainPerBook - x.gainPerBook);
 }
 
-/** ลำดับอ่านหนังสือทีละเล่มแบบ greedy (เล่มที่เพิ่ม DPS มากสุดก่อน) ภายใต้สเตตถาวรปัจจุบัน */
+/** ลำดับอ่านหนังสือทีละเล่มแบบ greedy (เล่มที่เพิ่ม DPS มากสุดก่อน) ภายใต้สเตตัสถาวรปัจจุบัน */
 export function bookOrder(ctx: PlanContext, alloc: StatBlock, level: number, current: Record<string, number>, skills: SkillData[], maxBooks = 30) {
   const st = computeBuild({ ...ctx.build, alloc, level }, ctx.data);
   const a = attackerFromStats(st);

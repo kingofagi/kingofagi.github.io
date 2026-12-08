@@ -18,7 +18,7 @@ export const PER_POINT = {
 } as const;
 
 export const POINTS_PER_LEVEL = 3;
-/** สเตตจากแต้มสูงสุด (ไม่รวมของใส่) */
+/** สเตตัสจากแต้มสูงสุด (ไม่รวมของใส่) */
 export const BASE_STAT_CAP = 99;
 export const MAX_CHARACTER_LEVEL = 100; // ใช้จำกัดช่องกรอกเท่านั้น
 
@@ -91,11 +91,11 @@ export const SKILL = {
  * · สกิลติดตัวอาชีพ (innate) และสกิลจากปีกไม่ใช้แต้ม
  * ⚠️ วิกิยังไม่บอกว่าได้แต้มสกิลกี่แต้มต่อเลเวล → perLevel เป็นค่าเดา (ผู้ใช้แก้ได้ในหน้าจัดชุดตัวละคร)
  */
-/** แต้มสกิล: ได้ 2 แต้มทุกครั้งที่เลเวลอัพ (Lv.1 = 0) — ยืนยันจากในเกม: Lv.15 ไม่มี Runestone = 28 แต้ม (วิกิยังไม่ระบุ)
+/** แต้มสกิล: ได้ 2 แต้มทุกครั้งที่เลเวลอัป (Lv.1 = 0) — ยืนยันจากในเกม: Lv.15 ไม่มี Runestone = 28 แต้ม (วิกิยังไม่ระบุ)
  *  + Skill Point Runestone ได้สูงสุด 40 · สกิลปีกไม่ใช้แต้ม */
 export const SKILL_POINTS = { perLevel: 2, runestoneMax: 40, freeGroups: ['Wing'] } as const;
 
-/** 3.9 ไอเทม */
+/** 3.9 ไอเท็ม */
 export const RARITIES = ['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'] as const;
 export type Rarity = (typeof RARITIES)[number];
 /** ขอบบนของ rollPct (%) แต่ละระดับ */
@@ -106,11 +106,11 @@ export const UPGRADE = {
   dropSlotChance: [{ slots: 2, pct: 1 }, { slots: 1, pct: 10 }],
   forgeBonus: { erennaPct: 10, erennaTriaMult: 2, northernLightsPct: 10, maxSuccessPct: 100 },
 } as const;
-/** สเตตที่ตีบวกไม่คูณ — 'P.Block' ไม่มีในสเปก แต่หน้า Upgrade ระบุไว้ (ตรวจ ธ.ค. 2026) */
+/** สเตตัสที่ตีบวกไม่คูณ — 'P.Block' ไม่มีในสเปก แต่หน้า Upgrade ระบุไว้ (ตรวจ ธ.ค. 2026) */
 export const NOT_MULTIPLIED_BY_UPGRADE = [
   'Atk Spd', 'Cast Spd', 'Crop Speed', 'EXP Bonus', 'Mineral Chance', 'Mining Speed', 'Move Spd', 'P.Block', 'Process Speed', 'Produce Speed',
 ] as const;
-/** ชื่อเรียกอื่นของสเตตเดียวกัน (วิกิใช้หลายแบบ) */
+/** ชื่อเรียกอื่นของสเตตัสเดียวกัน (วิกิใช้หลายแบบ) */
 export const STAT_ALIASES: Record<string, string> = {
   'Attack Speed': 'Atk Spd', 'Cast Speed': 'Cast Spd', 'Move Speed': 'Move Spd', 'Movement Speed': 'Move Spd',
   'Physical Damage': 'P.ATK', 'Magic Damage': 'M.ATK', 'Physical Defence': 'DEF', 'Magic Defence': 'MDEF',

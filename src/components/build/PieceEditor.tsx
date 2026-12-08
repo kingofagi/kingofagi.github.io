@@ -1,5 +1,5 @@
 'use client';
-/** หน้าต่างแก้ช่องของ: เลือกไอเทม → ตีบวก, กรอกค่าที่เห็นในเกม, ช่องหิน, Identify */
+/** หน้าต่างแก้ช่องของ: เลือกไอเท็ม → ตีบวก, กรอกค่าที่เห็นในเกม, ช่องหิน, Identify */
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { BuildPageData, CombatData } from '@/lib/data.ts';
 import type { PieceInput } from '@/engine/build-stats.ts';
@@ -89,7 +89,7 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
                         </button>
                       </li>
                     ))}
-                    {!shownItems.length && <li className="text-sm text-faint">ไม่พบไอเทม</li>}
+                    {!shownItems.length && <li className="text-sm text-faint">ไม่พบไอเท็ม</li>}
                   </ul>
                 </div>
                 {piece && item && (
@@ -108,7 +108,7 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
                       <button type="button" className={`${btn} text-danger`} onClick={() => onPiece(null)}>ถอดออก</button>
                     </div>
                     <div>
-                      <h3 className="mb-1 text-sm font-semibold">ค่าสเตต <span className="text-xs font-normal text-faint">(กรอกตัวเลขที่เห็นในเกม หลังตีบวก)</span></h3>
+                      <h3 className="mb-1 text-sm font-semibold">ค่าสเตตัส <span className="text-xs font-normal text-faint">(กรอกตัวเลขที่เห็นในเกม หลังตีบวก)</span></h3>
                       <ul className="space-y-2">
                         {item.stats.map((s) => {
                           const fixed = s.min === s.max;

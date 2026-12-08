@@ -1,4 +1,4 @@
-/** รวมสเตตจากของใส่ — ใช้ข้อมูลจริงจาก /data */
+/** รวมสเตตัสจากของใส่ — ใช้ข้อมูลจริงจาก /data */
 import { describe, it, expect } from 'vitest';
 import { computeBuild, toBonus, weaponTypeOf, formOf, compareHit, skillRequirementIssues, stoneCategoryFor, type BuildData } from '../../src/engine/build-stats.ts';
 import { emptyStats } from '../../src/engine/stats.ts';
@@ -27,7 +27,7 @@ describe('toBonus', () => {
 });
 
 describe('computeBuild', () => {
-  it('ไม่มีของ = สเตตจากแต้มอย่างเดียว', () => {
+  it('ไม่มีของ = สเตตัสจากแต้มอย่างเดียว', () => {
     const r = computeBuild(base(), data);
     expect(r.permanent.INT).toBe(63);
     expect(r.derived['M.ATK'].value).toBe(63 * 2 + 3);
@@ -57,7 +57,7 @@ describe('computeBuild', () => {
     const r = computeBuild(base({ gear: { 'Main Hand': { item: 'Behemoth Staff', upgrade: 10, shown: {}, initialSlots: 0, stones: [] } } }), data);
     expect(r.derived['PvE Dmg'].value).toBe(20);
   });
-  it('หิน: เกินช่อง (+5 ได้ 1 ช่อง) ยังนับทุกก้อนแต่เตือน, passive เข้าสเตต, เผ่า/ขนาดส่งต่อ', () => {
+  it('หิน: เกินช่อง (+5 ได้ 1 ช่อง) ยังนับทุกก้อนแต่เตือน, passive เข้าสเตตัส, เผ่า/ขนาดส่งต่อ', () => {
     const r = computeBuild(base({ gear: { 'Main Hand': { item: 'Electrum Orrery', upgrade: 5, shown: {}, initialSlots: 0, stones: ['Spore Deer', 'Sagefrog'] } } }), data);
     expect(r.pieces[0].maxSlots).toBe(1);
     expect(r.stones.map((s) => s.name)).toEqual(['Spore Deer', 'Sagefrog']);
@@ -71,11 +71,11 @@ describe('computeBuild', () => {
     const r2 = computeBuild(base({ pet: { name: 'Snowcracker', level: 20 } }), data);
     expect(r2.derived.Pierce.value).toBe(20);
   });
-  it('ไอเทมไม่มีในข้อมูล/ค่าเสีย ไม่พัง', () => {
+  it('ไอเท็มไม่มีในข้อมูล/ค่าเสีย ไม่พัง', () => {
     const r = computeBuild(base({ gear: { X: { item: 'Nope', upgrade: 99, shown: { a: NaN }, initialSlots: 9, stones: ['zz'] } }, pet: { name: 'nope', level: 0 } }), data);
-    expect(r.warnings[0]).toMatch(/ไม่พบไอเทม/);
+    expect(r.warnings[0]).toMatch(/ไม่พบไอเท็ม/);
   });
-  it('แต้มเกิน / สกิลสเตตไม่พอ / เทียบดาเมจ', () => {
+  it('แต้มเกิน / สกิลสเตตัสไม่พอ / เทียบดาเมจ', () => {
     const r = computeBuild(base({ level: 2, alloc: { ...emptyStats(), INT: 50 } }), data);
     expect(r.warnings[0]).toMatch(/แจกแต้มเกิน/);
     expect(skillRequirementIssues({ 'Aqua Bloom': 24 }, { 'Aqua Bloom': 'INT' }, r.permanent)).toEqual([{ skill: 'Aqua Bloom', stat: 'INT', required: 72, have: 53 }]);

@@ -130,7 +130,7 @@ export function breakdown(item: string, qty: number, recipes: RecipeData[], dept
 /* ---------- Identify ---------- */
 export interface IdentifyData { statChance: { stat: string; pct: number }[]; rarityChance: { rarity: string; pct: number }[]; valueByRarity: Record<string, Record<string, { min: number; max: number }>> }
 const RAR = ['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'];
-/** โอกาสต่อการส่อง 1 ครั้ง ที่ได้สเตต S ระดับ ≥ R  และจำนวนแว่นที่คาดว่าต้องใช้ */
+/** โอกาสต่อการส่อง 1 ครั้ง ที่ได้สเตตัส S ระดับ ≥ R  และจำนวนแว่นที่คาดว่าต้องใช้ */
 export function identifyOdds(d: IdentifyData, stat: string, minRarity: string) {
   const ps = (d.statChance.find((x) => x.stat === stat)?.pct ?? 0) / 100;
   const idx = RAR.indexOf(minRarity);

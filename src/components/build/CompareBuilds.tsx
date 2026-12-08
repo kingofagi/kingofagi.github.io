@@ -1,5 +1,5 @@
 'use client';
-/** /compare/: เทียบ 2–3 build ข้างกัน (สเตต, DPS ต่อบอส, TTK) — สเปก 9 */
+/** /compare/: เทียบ 2–3 build ข้างกัน (สเตตัส, DPS ต่อบอส, TTK) — สเปก 9 */
 import { useEffect, useMemo, useState } from 'react';
 import type { BuildPageData, CombatData, PlannerData } from '@/lib/data.ts';
 import { useBuild } from '@/lib/build-store.ts';
@@ -89,7 +89,7 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
               <tr><th colSpan={cols.length + 1} className="pt-2 text-left text-xs font-semibold">DPS (สกิลที่ลงไว้รวมกัน) / TTK (สกิลแรงสุด)</th></tr>
               {bosses.map((m, k) => row(`${m.name}`, cols.map((c) => c.r!.perBoss[k].total), (v) => fmt(v), <ItemIcon name={m.name} size={20} className="mr-1 align-middle" />))}
               {bosses.map((m, k) => row(`TTK ${m.name}`, cols.map((c) => c.r!.perBoss[k].ttk), (v) => fmtDuration(v)))}
-              <tr><th colSpan={cols.length + 1} className="pt-2 text-left text-xs font-semibold">สเตต</th></tr>
+              <tr><th colSpan={cols.length + 1} className="pt-2 text-left text-xs font-semibold">สเตตัส</th></tr>
               {KEYS.map((k) => row(k, cols.map((c) => c.r!.st.derived[k].value)))}
               {row('ปัญหาที่ตรวจพบ', cols.map((c) => c.r!.st.warnings.length), (v) => String(v))}
             </tbody>

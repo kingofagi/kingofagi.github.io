@@ -111,7 +111,7 @@ describe('build codec', () => {
       overrides: { 'Max HP': 5, 'Weird Stat': 1.5 }, pet: { name: 'Meowchemist', level: 20 },
       target: { kind: 'custom', def: 10, mdef: 0, hp: 5000, element: 'Fire', race: 'Beast', size: 'Large' },
       gear: {
-        MainHand: { item: 'Junk Totem', upgrade: 10, rolls: { 'Magic Damage': 45, 'Damage Bonus': 12, 'สเตตใหม่': 1 }, stones: ['Spore Deer', 'Spore Deer'], slots: 2, transmuteForm: 'Seraph', identify: { stat: 'Crit Rate', value: 2.5 }, starred: false },
+        MainHand: { item: 'Junk Totem', upgrade: 10, rolls: { 'Magic Damage': 45, 'Damage Bonus': 12, 'สเตตัสใหม่': 1 }, stones: ['Spore Deer', 'Spore Deer'], slots: 2, transmuteForm: 'Seraph', identify: { stat: 'Crit Rate', value: 2.5 }, starred: false },
         Chest: { item: 'Patchwork Robe', upgrade: 0, rolls: {}, stones: [], identify: { stat: 'Unknown', value: 1 }, starred: true },
         Pet: { item: 'x', upgrade: 0, rolls: { 'Physical Defense': 22.5 }, stones: [] },
       },

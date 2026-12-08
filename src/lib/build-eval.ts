@@ -1,4 +1,4 @@
-/** ประเมิน WebBuild: สเตต + DPS กับเป้า (ใช้ในหน้า /b/ และ /compare/) */
+/** ประเมิน WebBuild: สเตตัส + DPS กับเป้า (ใช้ในหน้า /b/ และ /compare/) */
 import { computeBuild, type BuildData, type BuildStats } from '@/engine/build-stats.ts';
 import { attackerFromStats } from '@/engine/planner.ts';
 import { evaluate, isAttackSkill, type SkillData, type Target } from '@/engine/combat.ts';

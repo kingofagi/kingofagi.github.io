@@ -1,5 +1,5 @@
 'use client';
-/** รวมสเตตของ build ที่บันทึกไว้ (หน้าจัดชุดตัวละคร) เพื่อใช้ในหน้าอื่น — คำนวณเฉพาะตอนค่าเปลี่ยน */
+/** รวมสเตตัสของ build ที่บันทึกไว้ (หน้าจัดชุดตัวละคร) เพื่อใช้ในหน้าอื่น — คำนวณเฉพาะตอนค่าเปลี่ยน */
 import { useEffect, useMemo, useState } from 'react';
 import { computeBuild, type BuildData } from '@/engine/build-stats.ts';
 import { STAT_KEYS } from '@/engine/constants.ts';

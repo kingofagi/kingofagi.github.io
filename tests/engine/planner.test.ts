@@ -49,7 +49,7 @@ describe('optimizer', () => {
 });
 
 describe('marginal', () => {
-  it('เวทย์ที่ INT ยังน้อย: INT ได้มากสุด, สเตตที่ cap แล้วเป็น null', () => {
+  it('เวทย์ที่ INT ยังน้อย: INT ได้มากสุด, สเตตัสที่ cap แล้วเป็น null', () => {
     const m = marginalValues(ctx(), { ...emptyStats(), DEX: 20, INT: 96 }, 60);
     expect(m.find((x) => x.stat === 'INT')!.capped).toBe(true);
     const m2 = marginalValues(ctx(), { ...emptyStats(), INT: 20 }, 60);
@@ -73,7 +73,7 @@ describe('levelPlan', () => {
 });
 
 describe('skill planner', () => {
-  it('หนังสือ/สเตตที่ต้องมี/แหล่งดรอปจากวิกิ', () => {
+  it('หนังสือ/สเตตัสที่ต้องมี/แหล่งดรอปจากวิกิ', () => {
     const rows = skillPlan(ctx(), { ...emptyStats(), INT: 60 }, 60, [{ skill: S('Aqua Bloom'), from: 5, to: 14 }], books);
     expect(rows[0].books).toEqual({ I: 1, II: 6, III: 2, IV: 0 });
     expect(rows[0].statNeeded).toBe(42);
@@ -85,7 +85,7 @@ describe('skill planner', () => {
     expect(t).toHaveLength(24);
     expect(t[23].perCast).toBeGreaterThan(t[0].perCast);
   });
-  it('ลำดับอ่านหนังสือไม่ข้ามข้อจำกัดสเตต', () => {
+  it('ลำดับอ่านหนังสือไม่ข้ามข้อจำกัดสเตตัส', () => {
     const order = bookOrder(ctx(), { ...emptyStats(), INT: 15 }, 60, {}, [S('Aqua Bloom'), S('Meteor Shower')]);
     expect(order.length).toBeGreaterThan(0);
     for (const o of order) expect(o.level * 3).toBeLessThanOrEqual(18);

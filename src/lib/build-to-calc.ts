@@ -1,5 +1,5 @@
 'use client';
-/** แปลงสเตตจากหน้าจัดชุดตัวละคร → ค่าผู้โจมตีของหน้าคำนวณดาเมจ (ใช้ทั้งปุ่ม "ส่งไปคำนวณ" และโหมดซิงค์อัตโนมัติ) */
+/** แปลงสเตตัสจากหน้าจัดชุดตัวละคร → ค่าผู้โจมตีของหน้าคำนวณดาเมจ (ใช้ทั้งปุ่ม "ส่งไปคำนวณ" และโหมดซิงค์อัตโนมัติ) */
 import type { BuildStats } from '@/engine/build-stats.ts';
 import type { Codex } from '@/engine/codex.ts';
 import { attackerFromStats } from '@/engine/planner.ts';
