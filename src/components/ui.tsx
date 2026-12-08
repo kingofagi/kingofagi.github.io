@@ -1,6 +1,6 @@
 'use client';
 /** ชิ้นส่วน UI พื้นฐาน (ธีมแฟนตาซีมืด) — ปุ่ม/ช่องกรอกสูง ≥ 44px กดง่ายบนมือถือ */
-import { useEffect, useId, useState, type ReactNode } from 'react';
+import { useEffect, useId, useState, type InputHTMLAttributes, type ReactNode } from 'react';
 import { t } from '@/i18n/th.ts';
 
 /** แผงหลัก: ทรงแปดเหลี่ยม พื้น panel หัวข้อ font-display (API เดิม: title/right/children/className) */
@@ -52,6 +52,30 @@ export function NumberField({ label, value, onChange, min, max, step = 'any', hi
         onBlur={() => setText(String(Number.isFinite(safe) ? safe : 0))}
       />
     </Field>
+  );
+}
+
+/**
+ * ช่องจำนวนเต็มที่ลบตัวเลขจนว่างได้ (พิมพ์ใหม่ได้ทันที) — ค่าจะ commit เมื่อเป็นเลขที่ถูกต้อง
+ * ออกจากช่องตอนว่าง/ผิด = กลับเป็นค่าเดิม
+ */
+export function IntInput({ value, onChange, min, max, className, ...rest }: { value: number; onChange: (v: number) => void; min?: number; max?: number; className?: string } & Omit<InputHTMLAttributes<HTMLInputElement>, 'value' | 'onChange' | 'min' | 'max' | 'type'>) {
+  const [text, setText] = useState(String(value));
+  useEffect(() => { if (Number(text) !== value || text.trim() === '') setText(String(value)); }, [value]); // eslint-disable-line react-hooks/exhaustive-deps
+  const commit = (s: string) => {
+    if (s.trim() === '') return;
+    const n = Number(s);
+    if (!Number.isFinite(n)) return;
+    let v = Math.floor(n);
+    if (min != null) v = Math.max(min, v);
+    if (max != null) v = Math.min(max, v);
+    onChange(v);
+  };
+  return (
+    <input {...rest} type="number" inputMode="numeric" min={min} max={max} className={className ?? inputCls} value={text}
+      onChange={(e) => { setText(e.target.value); commit(e.target.value); }}
+      onFocus={(e) => e.currentTarget.select()}
+      onBlur={() => setText(String(value))} />
   );
 }
 

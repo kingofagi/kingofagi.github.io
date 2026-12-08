@@ -50,6 +50,9 @@ export const BuildSchema = z.object({
   weather: name.optional(),
   target: TargetSchema.optional(),
   overrides: z.record(name, z.number().finite()).optional(),
+  /** Skill Point Runestone ที่ใช้ (0–40) + แต้มสกิลต่อเลเวลที่ผู้แชร์ตั้งไว้ — โค้ดเก่าไม่มี = 0 / ค่าเริ่มต้น */
+  skillRunes: z.number().int().min(0).max(40).optional(),
+  skillPtsPerLevel: z.number().min(0.5).max(3).optional(),
 });
 export type Build = z.infer<typeof BuildSchema>;
 export const BUILD_VERSION = 1;

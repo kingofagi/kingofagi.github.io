@@ -5,6 +5,8 @@ import { persist, createJSONStorage } from 'zustand/middleware';
 import type { BuffInput, PieceInput } from '@/engine/build-stats.ts';
 import { emptyCodex, sanitizeCodex, type Codex } from '@/engine/codex.ts';
 import type { StatBlock } from '@/engine/stats.ts';
+import { SKILL_POINTS } from '@/engine/constants.ts';
+import { clampRunes, safePerLevel } from '@/engine/skill-points.ts';
 
 export interface BuildState {
   race: string;
@@ -30,6 +32,10 @@ export interface BuildState {
   buffs: BuffInput;
   /** Codex ของบัญชี (ไม่ผูกกับ build — ล้าง build แล้วยังอยู่) */
   codex: Codex;
+  /** แต้มสกิลต่อเลเวล (วิกิยังไม่ระบุ — ผู้ใช้ตั้งเอง) */
+  skillPtsPerLevel: number;
+  /** Skill Point Runestone ที่ใช้ไปแล้ว (0–40) */
+  skillRunes: number;
   setField: <K extends keyof BuildData>(k: K, v: BuildData[K]) => void;
   setPiece: (slot: string, p: PieceInput | null) => void;
   reset: () => void;
@@ -41,7 +47,7 @@ export interface GearSet { gear: Record<string, PieceInput>; pet: { name: string
 const initial = (): BuildData => ({
   race: 'Elf', level: 50, job: 'Enchanter',
   alloc: { STR: 0, VIT: 0, AGI: 0, DEX: 0, INT: 0, WIS: 0 },
-  gear: {}, pet: null, mount: '', title: '', skillLevels: {}, inGameHits: {}, target: '__dummy', mountIgnoresCap: true, presets: {}, name: 'Build ของฉัน', library: [], buffs: { foods: [], skills: {} }, codex: emptyCodex(),
+  gear: {}, pet: null, mount: '', title: '', skillLevels: {}, inGameHits: {}, target: '__dummy', mountIgnoresCap: true, presets: {}, name: 'Build ของฉัน', library: [], buffs: { foods: [], skills: {} }, codex: emptyCodex(), skillPtsPerLevel: SKILL_POINTS.perLevelDefault, skillRunes: 0,
 });
 const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
 const num = (v: unknown, d: number) => (typeof v === 'number' && Number.isFinite(v) ? v : d);
@@ -57,7 +63,7 @@ export const useBuild = create<BuildState>()(
         return { gear };
       }),
       // ล้าง build แต่เก็บคลังและชุดของไว้
-      reset: () => set((st) => ({ ...initial(), library: st.library, presets: st.presets, codex: st.codex })),
+      reset: () => set((st) => ({ ...initial(), library: st.library, presets: st.presets, codex: st.codex, skillPtsPerLevel: st.skillPtsPerLevel })),
     }),
     {
       name: 'portal-build-v1', version: 1, storage: createJSONStorage(() => localStorage), skipHydration: true,
@@ -92,6 +98,8 @@ export const useBuild = create<BuildState>()(
           mountIgnoresCap: typeof p.mountIgnoresCap === 'boolean' ? p.mountIgnoresCap : true,
           name: typeof p.name === 'string' ? p.name.slice(0, 80) : i.name,
           codex: sanitizeCodex(p.codex),
+          skillPtsPerLevel: safePerLevel(num(p.skillPtsPerLevel, i.skillPtsPerLevel)),
+          skillRunes: clampRunes(num(p.skillRunes, 0)),
           buffs: {
             foods: isObj(p.buffs) && Array.isArray(p.buffs.foods) ? p.buffs.foods.filter((x): x is string => typeof x === 'string').slice(0, 3) : [],
             skills: isObj(p.buffs) && isObj(p.buffs.skills) ? Object.fromEntries(Object.entries(p.buffs.skills).filter(([, v]) => isObj(v) && typeof v.level === 'number')

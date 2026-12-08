@@ -16,7 +16,7 @@ export interface SourceRef { title: string; url: string; fetchedAt: string }
 
 export function getCombatData() {
   const monsters = list('monsters', S.Monster).map((m) => ({
-    name: m.name, category: m.category, zone: m.zone, level: m.level, maxHp: m.maxHp, exp: m.exp, race: m.race, size: m.size,
+    name: m.name, category: m.category, zone: m.zone, level: m.level, maxHp: m.maxHp, exp: m.exp, tria: m.tria, respawnSec: m.respawnSec, race: m.race, size: m.size,
     defenceElement: m.defenceElement, attackElement: m.attackElement, active: m.active, stats: m.stats, source: m.source as SourceRef,
   }));
   const skills = list('skills', S.Skill).filter(isAttackSkill).map((s) => ({

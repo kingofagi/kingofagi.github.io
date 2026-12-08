@@ -15,7 +15,8 @@ import { Card, NumberField, SelectField, Toggle, Segmented, Unconfirmed, fmt, fm
 import { WikiCredit, type Src } from './WikiCredit.tsx';
 import { ItemIcon, setImageMap } from './ItemIcon.tsx';
 
-export function DamageCalc({ data, build, rules }: { data: CombatData; build: BuildPageData; rules: Src[] }) {
+/** embedded = ฝังในหน้าจัดชุดตัวละคร (ไม่ซ้ำการ์ดสรุป build/บัฟ ซึ่งหน้านั้นมีอยู่แล้ว) */
+export function DamageCalc({ data, build, rules, embedded }: { data: CombatData; build: BuildPageData; rules: Src[]; embedded?: boolean }) {
   setImageMap(build.images);
   const hydrated = useHydrated();
   const s = useCalc();
@@ -52,7 +53,7 @@ export function DamageCalc({ data, build, rules }: { data: CombatData; build: Bu
   return (
     <div className={`grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] ${hydrated ? '' : 'opacity-60'}`} aria-busy={!hydrated}>
       <div className="min-w-0 space-y-4">
-        <BuildLinkCard build={build} stones={data.stones} target={target} />
+        <BuildLinkCard build={build} stones={data.stones} target={target} compact={embedded} />
         <Card title={t.attacker.title} right={<button type="button" onClick={() => confirm('รีเซ็ตค่าทั้งหมด?') && s.reset()} className="min-h-9 rounded-lg px-3 text-xs text-faint hover:bg-panel-2 ">{t.common.reset}</button>}>
           <p className="mb-3 text-xs text-faint">{s.fromBuild ? 'ค่ามาจากหน้าจัดชุดตัวละคร (รวมบัฟแล้ว) — แก้เลขเองได้ แต่จะถูกทับเมื่อ build เปลี่ยน' : t.attacker.hint}</p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">

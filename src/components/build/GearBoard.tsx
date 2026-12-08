@@ -13,7 +13,7 @@ export const art = (f: string) => `${BASE}/art/${f}`;
 
 export interface SlotDef { id: string; label: string; art: string | null }
 export const LEFT: SlotDef[] = [
-  { id: 'Upper Headgear', label: 'หมวก', art: 'slot-hat.jpg' }, { id: 'Hands', label: 'ถุงมือ', art: 'slot-gloves.jpg' }, { id: 'Chest', label: 'เสื้อ', art: 'slot-chest.jpg' },
+  { id: 'Head', label: 'หมวกเกราะ', art: 'slot-hat.jpg' }, { id: 'Hands', label: 'ถุงมือ', art: 'slot-gloves.jpg' }, { id: 'Chest', label: 'เสื้อ', art: 'slot-chest.jpg' },
   { id: 'Legs', label: 'กางเกง', art: 'slot-pants.jpg' }, { id: 'Feet', label: 'รองเท้า', art: 'slot-boots.jpg' },
 ];
 export const RIGHT: SlotDef[] = [
@@ -22,7 +22,7 @@ export const RIGHT: SlotDef[] = [
 ];
 export const BOTTOM: SlotDef[] = [
   { id: 'Mount', label: 'พาหนะ', art: 'slot-mount.jpg' }, { id: 'Pet', label: 'สัตว์เลี้ยง', art: 'slot-pet.jpg' }, { id: 'Wing', label: 'ปีก', art: null },
-  { id: 'Head', label: 'หมวกเกราะ', art: null }, { id: 'Middle Headgear', label: 'หน้ากาก', art: null }, { id: 'Lower Headgear', label: 'ปิดปาก', art: null },
+  { id: 'Upper Headgear', label: 'หมวก', art: null }, { id: 'Middle Headgear', label: 'หน้ากาก', art: null }, { id: 'Lower Headgear', label: 'ปิดปาก', art: null },
 ];
 export const ALL_SLOTS = [...LEFT, ...RIGHT, ...BOTTOM];
 

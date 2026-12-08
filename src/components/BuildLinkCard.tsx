@@ -16,7 +16,7 @@ import { BuffPanel } from './build/BuffPanel.tsx';
 import { ItemIcon } from './ItemIcon.tsx';
 import { Card, Toggle, fmt } from './ui.tsx';
 
-export function BuildLinkCard({ build, stones, target }: { build: BuildPageData; stones: CombatData['stones']; target: Target }) {
+export function BuildLinkCard({ build, stones, target, compact }: { build: BuildPageData; stones: CombatData['stones']; target: Target; compact?: boolean }) {
   const { b, stats, ready, hasBuild } = useBuildStats(build, stones);
   const fromBuild = useCalc((s) => s.fromBuild);
   const set = useCalc((s) => s.set);
@@ -46,6 +46,12 @@ export function BuildLinkCard({ build, stones, target }: { build: BuildPageData;
     </Card>
   );
 
+  if (compact) return (
+    <Card title="ผู้โจมตี = build นี้">
+      <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตจาก build ด้านบนอัตโนมัติ <span className="text-xs text-faint">(รวมบัฟ หิน Codex แล้ว)</span></>} />
+      {!fromBuild && <p className="text-xs text-ember">ปิดอยู่ — ค่าผู้โจมตีด้านล่างเป็นค่าที่กรอกเอง</p>}
+    </Card>
+  );
   return (
     <Card title="จากหน้าจัดชุดตัวละคร" right={<Link href="/build/" className="inline-flex min-h-11 items-center px-2 text-sm text-gem underline">แก้ build</Link>}>
       <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตจาก build <b className="text-parchment-hi">{b.name}</b> อัตโนมัติ <span className="text-xs text-faint">({b.job} · {b.race} · Lv.{b.level})</span></>} />

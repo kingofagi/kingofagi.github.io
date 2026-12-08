@@ -1,14 +1,9 @@
 import type { Metadata } from 'next';
-import { getBuildData, getCombatData, getPlannerData } from '@/lib/data.ts';
-import { Planner } from '@/components/planner/Planner.tsx';
+import { Redirect } from '@/components/Redirect.tsx';
 
-export const metadata: Metadata = { title: 'แจกแต้ม & สกิล' };
+export const metadata: Metadata = { title: 'แจกแต้ม & สกิล (ย้ายแล้ว)' };
 
+/** เอาเมนูออก — แจกแต้ม/สกิลอยู่ในหน้าจัดชุดตัวละคร (user ขอ 2026-12-08) */
 export default function PlannerPage() {
-  return (
-    <div className="space-y-3">
-      <h1 className="text-xl font-bold">แจกแต้ม & สกิล</h1>
-      <Planner build={getBuildData()} combat={getCombatData()} plan={getPlannerData()} />
-    </div>
-  );
+  return <Redirect to="/build/#skills" label="หน้าจัดชุดตัวละคร" />;
 }

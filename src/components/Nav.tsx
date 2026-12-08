@@ -4,7 +4,7 @@ import { usePathname } from 'next/navigation';
 import { t } from '@/i18n/th.ts';
 import { Diamond } from './fantasy.tsx';
 
-const LINKS = [{ href: '/build/', label: 'จัดชุดตัวละคร' }, { href: '/damage/', label: t.site.damage }, { href: '/boss/', label: 'จับเวลาบอส' }, { href: '/planner/', label: 'แจกแต้ม & สกิล' }, { href: '/gear/', label: 'ตีบวก & หิน' }, { href: '/farm/', label: t.site.farm }, { href: '/tools/', label: 'เครื่องมืออื่นๆ' }];
+const LINKS = [{ href: '/build/', label: 'จัดชุดตัวละคร' }, { href: '/boss/', label: 'จับเวลาบอส' }, { href: '/gear/', label: 'ตีบวก & หิน' }, { href: '/farm/', label: t.site.farm }, { href: '/tools/', label: 'เครื่องมืออื่นๆ' }];
 
 /** เมนูหลัก: เลื่อนแนวนอนได้บนจอแคบ · หน้าปัจจุบัน = สีเพชร + เส้นใต้ + เพชรนำหน้า */
 export function Nav() {

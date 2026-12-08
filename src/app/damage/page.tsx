@@ -1,16 +1,9 @@
 import type { Metadata } from 'next';
-import { getBuildData, getCombatData, RULE_PAGES } from '@/lib/data.ts';
-import { DamageCalc } from '@/components/DamageCalc.tsx';
-import { t } from '@/i18n/th.ts';
+import { Redirect } from '@/components/Redirect.tsx';
 
-export const metadata: Metadata = { title: t.site.damage };
+export const metadata: Metadata = { title: 'คำนวณดาเมจ (ย้ายแล้ว)' };
 
+/** รวมเข้าหน้าจัดชุดตัวละครแล้ว (user ขอ 2026-12-08) */
 export default function DamagePage() {
-  const data = getCombatData();
-  return (
-    <div className="space-y-3">
-      <h1 className="text-xl font-bold">{t.site.damage}</h1>
-      <DamageCalc data={data} build={getBuildData()} rules={RULE_PAGES} />
-    </div>
-  );
+  return <Redirect to="/build/#damage" label="หน้าจัดชุดตัวละคร" />;
 }
