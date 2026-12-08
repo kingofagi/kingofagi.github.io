@@ -12,3 +12,4 @@ next-env.d.ts
 portal-item-pack/
 __pycache__/
 *.pyc
+assets/brand/

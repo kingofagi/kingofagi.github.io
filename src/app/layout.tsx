@@ -13,12 +13,16 @@ import './globals.css';
 import { t } from '@/i18n/th.ts';
 import { Nav } from '@/components/Nav.tsx';
 import { LangRuntime, LangToggle } from '@/components/LangRuntime.tsx';
-import { LogoGem } from '@/components/fantasy.tsx';
+import { brand } from '@/lib/brand.ts';
 import { getDataDate } from '@/lib/data.ts';
 
 export const metadata: Metadata = {
   title: { default: t.site.title, template: `%s · ${t.site.title}` },
   description: t.site.tagline,
+  // รูปแชร์ลิงก์ (app/opengraph-image.jpg) ต้องเป็น URL เต็ม — Next ต่อ basePath ให้เอง
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_ORIGIN || 'https://rattanan123.github.io'),
+  openGraph: { title: t.site.title, description: t.site.tagline, siteName: t.site.title, type: 'website' },
+  twitter: { card: 'summary_large_image' },
 };
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#0b0e13', colorScheme: 'dark' };
 
@@ -35,7 +39,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <header className="sticky top-0 z-20 border-b border-bronze-dim bg-night/95 backdrop-blur">
           <div className="mx-auto flex min-h-[72px] max-w-[1440px] flex-wrap items-center gap-x-3 gap-y-1 md:gap-x-8 px-4 md:px-[72px]">
             <Link href="/" className="flex min-h-11 items-center gap-3 text-parchment focus-visible:outline-2 focus-visible:outline-gem">
-              <LogoGem />
+              {/* eslint-disable-next-line @next/next/no-img-element -- static export ไม่มี image optimizer */}
+              <img src={brand('logo-96.webp')} alt="" width={44} height={44} decoding="async" className="size-11 shrink-0 drop-shadow-[0_0_6px_rgba(233,90,160,0.35)]" />
               <span className="font-display text-[18px] font-bold tracking-[0.12em] whitespace-nowrap sm:text-[20px]">PORTAL TOOLKIT</span>
             </Link>
             <LangToggle />

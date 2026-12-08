@@ -13,6 +13,8 @@ interface Settings {
   mode: 'local' | 'supabase';
   sbUrl: string; sbKey: string; guild: string; reporter: string;
   notify: boolean; minutesBefore: number; discord: string;
+  /** การ์ดตั้งค่ากางอยู่ไหม (ซ่อนได้ — user 2026-12-08) */
+  showSettings: boolean;
 }
 const SKEY = 'portal-boss-settings-v1';
 /** id การแจ้งเตือนที่ส่งไปแล้ว (เก็บในเครื่อง กันส่งซ้ำตอนรีโหลด/เปิดหลายแท็บ) */
@@ -28,7 +30,7 @@ function claimAlert(id: string, now: number): boolean {
   } catch { /* storage ใช้ไม่ได้ → ใช้แค่ set ในหน่วยความจำ */ }
   return true;
 }
-const DEF: Settings = { mode: 'local', sbUrl: '', sbKey: '', guild: '', reporter: '', notify: false, minutesBefore: 3, discord: '' };
+const DEF: Settings = { mode: 'local', sbUrl: '', sbKey: '', guild: '', reporter: '', notify: false, minutesBefore: 3, discord: '', showSettings: true };
 function loadSettings(): Settings {
   try {
     const v = JSON.parse(localStorage.getItem(SKEY) || '{}');
@@ -198,97 +200,113 @@ export function BossTimer({ data }: { data: BossPageData }) {
     if (p !== 'granted') setErr('ไม่ได้รับอนุญาตให้แจ้งเตือน — เปิดได้ในการตั้งค่าเบราว์เซอร์');
   };
 
-  return (
-    <div className={`grid gap-4 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)] ${ready ? '' : 'opacity-60'}`}>
-      <div className="min-w-0 space-y-4">
-        <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">ล่าแล้วรวม {totalKills} ตัว · {s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
-          <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
-            <label className="col-span-2 text-sm"><span className="text-xs text-faint">บอส</span>
-              <IconSelect aria-label="บอส" value={boss || data.bosses[0]?.name || ''} onChange={setBoss}
-                options={data.bosses.map((b) => ({ value: b.name, label: b.name, sub: `· ${b.category} · ${b.active === 'Always' ? 'ตลอด' : b.active === 'Day' ? 'กลางวัน' : 'กลางคืน'} · ${b.respawnSec != null ? `${b.respawnSec / 60} นาที` : 'ไม่ทราบรอบเกิด'}` }))} /></label>
-            <label className="text-sm"><span className="text-xs text-faint">เซิร์ฟ/ห้อง (ชื่อผู้เล่นคนแรก)</span>
-              <input className={inp} maxLength={40} value={server} onChange={(e) => setServer(e.target.value)} placeholder="ชื่อผู้เล่น" list="boss-servers" autoComplete="off" />
-              <datalist id="boss-servers">{knownServers.map((x) => <option key={x} value={x} />)}</datalist></label>
-            <label className="text-sm"><span className="text-xs text-faint">เหลือเวลาเกิด (นาที:วินาที)</span>
-              <input className={inp} inputMode="numeric" value={remain} onChange={(e) => setRemain(e.target.value)} placeholder="เช่น 12:30" /></label>
-            <label className="col-span-2 text-sm sm:col-span-4"><span className="text-xs text-faint">เวลาฆ่า (ว่าง = ตอนนี้ · ไม่ใช้ถ้ากรอกเวลาที่เหลือ)</span>
-              <input type="datetime-local" className={inp} value={killedAt} disabled={!!remain.trim()} max={toLocalInput(now + 5 * 60_000)} onChange={(e) => setKilledAt(e.target.value)} /></label>
+  // แยกฝั่ง: รอเกิด (ซ้าย) / เกิดแล้ว (ขวา) — user ขอ 2026-12-08 ให้กดง่ายไม่ต้องเลื่อนลง
+  const waiting = cards.filter((c) => c.status === 'waiting');
+  const spawned = cards.filter((c) => c.status !== 'waiting');
+  const [side, setSide] = useState<'waiting' | 'spawned'>('waiting');
+  // แท็บสลับฝั่ง (มือถือ) ติดอยู่ใต้หัวเว็บ — หัวเว็บสูงไม่เท่ากันตามความกว้างจอ (93–135px) จึงวัดจริง
+  const [hdrH, setHdrH] = useState(0);
+  useEffect(() => {
+    const h = document.querySelector('header');
+    if (!h || typeof ResizeObserver === 'undefined') return;
+    const ro = new ResizeObserver(() => setHdrH(h.offsetHeight));
+    ro.observe(h);
+    return () => ro.disconnect();
+  }, []);
+  const renderCard = (c: TimerCard) => {
+    const col = serverColor(c.server);
+    const ready = c.status !== 'waiting';
+    return (
+      <article key={c.key} className="clip-oct min-w-0 p-[2px]" style={{ background: `linear-gradient(160deg, ${col}, var(--color-leather) 55%, ${ready ? 'var(--color-ember)' : 'var(--color-gem-deep)'})` }}>
+        <div className="clip-oct flex h-full flex-col gap-3 bg-panel p-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <span className="clip-oct-sm inline-flex min-w-0 items-center gap-2 px-3 py-1.5 font-display text-[18px] font-bold break-all sm:text-[20px]" style={{ background: `color-mix(in srgb, ${col} 22%, transparent)`, color: col }} title="เซิร์ฟ/ห้อง">
+              <span className="size-2.5 shrink-0 rotate-45" style={{ background: col }} aria-hidden />{c.server}
+            </span>
+            <span className="ml-auto flex shrink-0 items-center gap-2">
+              <span className={`clip-oct-sm px-2.5 py-1 text-xs font-semibold ${ready ? 'bg-ember text-[#1a1208]' : 'bg-gem-deep/60 text-gem-hi'}`}>{ready ? 'น่าจะเกิดแล้ว' : 'รอเกิด'}</span>
+              <button type="button" className="min-h-11 rounded-lg border border-danger/70 px-3 text-sm font-semibold text-danger hover:bg-danger-bg disabled:opacity-50" onClick={() => removeCard(c)} disabled={busy}
+                aria-label={`ลบการ์ด ${c.boss.name} ${c.server}`}>ลบการ์ด</button>
+            </span>
           </div>
-          <button type="button" disabled={busy || !backend} onClick={submit} className={`${btn} mt-3 w-full bg-gem font-semibold text-[#071311] disabled:opacity-50 sm:w-auto`}>{busy ? 'กำลังบันทึก…' : 'รายงานว่าฆ่าแล้ว'}</button>
-          {err && <p className="mt-2 rounded-lg bg-danger-bg px-3 py-2 text-sm text-danger " role="alert">{err} <button type="button" className="underline" onClick={() => setErr('')}>ปิด</button></p>}
-        </Card>
-        {cards.length === 0 && <p className="clip-oct-sm bg-panel-2 px-4 py-3 text-sm text-muted">ยังไม่มีบอสที่จับเวลา — รายงานการฆ่าด้านบน แล้วเวลานับถอยหลังจะขึ้นตรงนี้</p>}
-        <div className="grid gap-3 sm:grid-cols-2">
-          {cards.map((c) => {
-            const col = serverColor(c.server);
-            const ready = c.status !== 'waiting';
-            return (
-            <article key={c.key} className="clip-oct min-w-0 p-[2px]" style={{ background: `linear-gradient(160deg, ${col}, var(--color-leather) 55%, ${ready ? 'var(--color-ember)' : 'var(--color-gem-deep)'})` }}>
-              <div className="clip-oct flex h-full flex-col gap-3 bg-panel p-4">
-                <div className="flex flex-wrap items-center justify-between gap-2">
-                  <span className="clip-oct-sm inline-flex min-w-0 items-center gap-2 px-3 py-1.5 font-display text-[18px] font-bold break-all sm:text-[20px]" style={{ background: `color-mix(in srgb, ${col} 22%, transparent)`, color: col }} title="เซิร์ฟ/ห้อง">
-                    <span className="size-2.5 shrink-0 rotate-45" style={{ background: col }} aria-hidden />{c.server}
-                  </span>
-                  <span className="ml-auto flex shrink-0 items-center gap-2">
-                    <span className={`clip-oct-sm px-2.5 py-1 text-xs font-semibold ${ready ? 'bg-ember text-[#1a1208]' : 'bg-gem-deep/60 text-gem-hi'}`}>{ready ? 'น่าจะเกิดแล้ว' : 'รอเกิด'}</span>
-                    <button type="button" className="min-h-11 rounded-lg border border-danger/70 px-3 text-sm font-semibold text-danger hover:bg-danger-bg disabled:opacity-50" onClick={() => removeCard(c)} disabled={busy}
-                      aria-label={`ลบการ์ด ${c.boss.name} ${c.server}`}>ลบการ์ด</button>
-                  </span>
-                </div>
-                <div className="flex min-w-0 items-center gap-3">
-                  <span className="clip-oct size-[84px] flex-none p-[2px]" style={{ background: col }}>
-                    <span className="clip-oct flex h-full w-full items-center justify-center bg-card"><ItemIcon name={c.boss.name} size={72} fallback="☠" /></span>
-                  </span>
-                  <div className="min-w-0">
-                    <h3 className="font-display text-[20px] leading-tight font-bold break-words text-parchment-hi">{c.boss.name}</h3>
-                    <p className="text-xs break-words text-muted">{c.boss.zone ?? ''}{c.boss.respawnSec != null ? ` · รอบเกิด ${Math.round(c.boss.respawnSec / 60)} นาที` : ''}</p>
-                    <p className="mt-1 text-sm text-parchment">ล่าแล้ว <b className="font-display text-[20px] text-gem tabular-nums">{c.total}</b> ตัว</p>
-                  </div>
-                </div>
-                <div>
-                  <p className="text-xs text-muted">{ready ? 'เกิดมาแล้ว' : 'จะเกิดในอีก'}</p>
-                  <p className={`font-display text-[44px] leading-none font-bold tabular-nums sm:text-[52px] ${ready ? 'animate-pulse text-ember' : (c.msLeft ?? 0) < 3 * 60_000 ? 'text-gem-hi' : 'text-gem'}`} aria-live="off">
-                    {ready ? `+${formatLeft(-(c.msLeft ?? 0))}` : formatLeft(c.msLeft)}
-                  </p>
-                  <p className="mt-1 text-xs text-faint">เกิด {timeStr(c.nextSpawn)} · ฆ่าเมื่อ {timeStr(c.last.killedAt)}{c.last.reporter ? ` โดย ${c.last.reporter}` : ''}</p>
-                  {c.windowWarning && <p className="mt-1 text-xs text-ember">ตกช่วง{c.boss.active === 'Day' ? 'กลางคืน' : 'กลางวัน'} — น่าจะออก {timeStr(c.windowWarning.nextWindowStart)} <Unconfirmed /></p>}
-                </div>
-                <div className="grid grid-cols-2 gap-2">
-                  <button type="button" className={`${btn} col-span-2 bg-gem font-semibold text-[#071311] disabled:opacity-50`} onClick={() => quickKill(c)} disabled={busy}>ฆ่าแล้ว (เริ่มนับใหม่)</button>
-                  <button type="button" className={`${btn} col-span-2 border border-bronze-dim text-parchment`} onClick={() => startEdit(c)}>แก้เวลาที่เหลือ</button>
-                </div>
-                {editKey === c.key && (
-                  <form className="flex flex-wrap items-end gap-2" onSubmit={(e) => { e.preventDefault(); saveEdit(c); }}>
-                    <label className="text-sm"><span className="block text-xs text-faint">เหลือเวลาเกิดตอนนี้ (นาที:วินาที)</span>
-                      <input autoFocus inputMode="numeric" className={`${inp} w-32`} value={editVal} onChange={(e) => setEditVal(e.target.value)} placeholder="12:30" /></label>
-                    <button type="submit" className={`${btn} bg-gem text-[#071311]`}>บันทึก</button>
-                    <button type="button" className={`${btn} text-faint`} onClick={() => setEditKey(null)}>ยกเลิก</button>
-                  </form>
-                )}
-                {c.total > 1 && (
-                  <details className="text-xs text-faint"><summary className="min-h-11 cursor-pointer py-2">ประวัติ ({c.total}{c.total > c.history.length ? ` · แสดง ${c.history.length} ล่าสุด` : ''})</summary>
-                    <ul className="divide-y divide-rune">{c.history.map((h, i) => (
-                      <li key={h.id} className="flex items-center justify-between gap-2">
-                        <span className="min-w-0 break-words">#{c.total - i} · {new Date(h.killedAt).toLocaleString('th-TH', { dateStyle: 'short', timeStyle: 'short' })} {h.reporter && `· ${h.reporter}`}</span>
-                        <button type="button" className="min-h-11 shrink-0 px-2 text-danger disabled:opacity-50" disabled={busy} onClick={() => removeOne(h)} aria-label={`ลบรายการ ${new Date(h.killedAt).toLocaleTimeString('th-TH')}`}>ลบ</button>
-                      </li>))}</ul>
-                  </details>
-                )}
-              </div>
-            </article>
-            );
-          })}
+          <div className="flex min-w-0 items-center gap-3">
+            <span className="clip-oct size-[84px] flex-none p-[2px]" style={{ background: col }}>
+              <span className="clip-oct flex h-full w-full items-center justify-center bg-card"><ItemIcon name={c.boss.name} size={72} fallback="☠" /></span>
+            </span>
+            <div className="min-w-0">
+              <h3 className="font-display text-[20px] leading-tight font-bold break-words text-parchment-hi">{c.boss.name}</h3>
+              <p className="text-xs break-words text-muted">{c.boss.zone ?? ''}{c.boss.respawnSec != null ? ` · รอบเกิด ${Math.round(c.boss.respawnSec / 60)} นาที` : ''}</p>
+              <p className="mt-1 text-sm text-parchment">ล่าแล้ว <b className="font-display text-[20px] text-gem tabular-nums">{c.total}</b> ตัว</p>
+            </div>
+          </div>
+          <div>
+            <p className="text-xs text-muted">{ready ? 'เกิดมาแล้ว' : 'จะเกิดในอีก'}</p>
+            <p className={`font-display text-[44px] leading-none font-bold tabular-nums sm:text-[52px] ${ready ? 'animate-pulse text-ember' : (c.msLeft ?? 0) < 3 * 60_000 ? 'text-gem-hi' : 'text-gem'}`} aria-live="off">
+              {ready ? `+${formatLeft(-(c.msLeft ?? 0))}` : formatLeft(c.msLeft)}
+            </p>
+            <p className="mt-1 text-xs text-faint">เกิด {timeStr(c.nextSpawn)} · ฆ่าเมื่อ {timeStr(c.last.killedAt)}{c.last.reporter ? ` โดย ${c.last.reporter}` : ''}</p>
+            {c.windowWarning && <p className="mt-1 text-xs text-ember">ตกช่วง{c.boss.active === 'Day' ? 'กลางคืน' : 'กลางวัน'} — น่าจะออก {timeStr(c.windowWarning.nextWindowStart)} <Unconfirmed /></p>}
+          </div>
+          <div className="grid grid-cols-2 gap-2">
+            <button type="button" className={`${btn} col-span-2 bg-gem font-semibold text-[#071311] disabled:opacity-50`} onClick={() => quickKill(c)} disabled={busy}>ฆ่าแล้ว (เริ่มนับใหม่)</button>
+            <button type="button" className={`${btn} col-span-2 border border-bronze-dim text-parchment`} onClick={() => startEdit(c)}>แก้เวลาที่เหลือ</button>
+          </div>
+          {editKey === c.key && (
+            <form className="flex flex-wrap items-end gap-2" onSubmit={(e) => { e.preventDefault(); saveEdit(c); }}>
+              <label className="text-sm"><span className="block text-xs text-faint">เหลือเวลาเกิดตอนนี้ (นาที:วินาที)</span>
+                <input autoFocus inputMode="numeric" className={`${inp} w-32`} value={editVal} onChange={(e) => setEditVal(e.target.value)} placeholder="12:30" /></label>
+              <button type="submit" className={`${btn} bg-gem text-[#071311]`}>บันทึก</button>
+              <button type="button" className={`${btn} text-faint`} onClick={() => setEditKey(null)}>ยกเลิก</button>
+            </form>
+          )}
+          {c.total > 1 && (
+            <details className="text-xs text-faint"><summary className="min-h-11 cursor-pointer py-2">ประวัติ ({c.total}{c.total > c.history.length ? ` · แสดง ${c.history.length} ล่าสุด` : ''})</summary>
+              <ul className="divide-y divide-rune">{c.history.map((h, i) => (
+                <li key={h.id} className="flex items-center justify-between gap-2">
+                  <span className="min-w-0 break-words">#{c.total - i} · {new Date(h.killedAt).toLocaleString('th-TH', { dateStyle: 'short', timeStyle: 'short' })} {h.reporter && `· ${h.reporter}`}</span>
+                  <button type="button" className="min-h-11 shrink-0 px-2 text-danger disabled:opacity-50" disabled={busy} onClick={() => removeOne(h)} aria-label={`ลบรายการ ${new Date(h.killedAt).toLocaleTimeString('th-TH')}`}>ลบ</button>
+                </li>))}</ul>
+            </details>
+          )}
         </div>
+      </article>
+    );
+  };
+  const settingsSummary = [s.mode === 'local' ? 'เฉพาะเครื่องนี้' : 'กิลด์', s.notify ? 'แจ้งเตือนเปิด' : 'แจ้งเตือนปิด', s.discord && !discordErr ? 'Discord: ส่งอยู่' : 'Discord: ไม่ส่ง'];
 
-        <Card title="ยังไม่มีข้อมูล">
-          {data.bosses.some((b) => !covered.has(b.name))
-            ? <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted">{data.bosses.filter((b) => !covered.has(b.name)).map((b) => <li key={b.name} className="flex items-center gap-2"><ItemIcon name={b.name} size={28} />{b.name}</li>)}</ul>
-            : <p className="text-sm text-muted">มีข้อมูลครบทุกบอส</p>}
-        </Card>
-      </div>
-
-      <div className="min-w-0 space-y-4">
-        <Card title="ตั้งค่า">
+  return (
+    <div className={`space-y-4 ${ready ? '' : 'opacity-60'}`}>
+      <div className="grid items-start gap-4 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+      <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">ล่าแล้วรวม {totalKills} ตัว · {s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+          <label className="col-span-2 text-sm"><span className="text-xs text-faint">บอส</span>
+            <IconSelect aria-label="บอส" value={boss || data.bosses[0]?.name || ''} onChange={setBoss}
+              options={data.bosses.map((b) => ({ value: b.name, label: b.name, sub: `· ${b.category} · ${b.active === 'Always' ? 'ตลอด' : b.active === 'Day' ? 'กลางวัน' : 'กลางคืน'} · ${b.respawnSec != null ? `${b.respawnSec / 60} นาที` : 'ไม่ทราบรอบเกิด'}` }))} /></label>
+          <label className="text-sm"><span className="text-xs text-faint">เซิร์ฟ/ห้อง (ชื่อผู้เล่นคนแรก)</span>
+            <input className={inp} maxLength={40} value={server} onChange={(e) => setServer(e.target.value)} placeholder="ชื่อผู้เล่น" list="boss-servers" autoComplete="off" />
+            <datalist id="boss-servers">{knownServers.map((x) => <option key={x} value={x} />)}</datalist></label>
+          <label className="text-sm"><span className="text-xs text-faint">เหลือเวลาเกิด (นาที:วินาที)</span>
+            <input className={inp} inputMode="numeric" value={remain} onChange={(e) => setRemain(e.target.value)} placeholder="เช่น 12:30" /></label>
+          <label className="col-span-2 text-sm sm:col-span-4"><span className="text-xs text-faint">เวลาฆ่า (ว่าง = ตอนนี้ · ไม่ใช้ถ้ากรอกเวลาที่เหลือ)</span>
+            <input type="datetime-local" className={inp} value={killedAt} disabled={!!remain.trim()} max={toLocalInput(now + 5 * 60_000)} onChange={(e) => setKilledAt(e.target.value)} /></label>
+        </div>
+        <button type="button" disabled={busy || !backend} onClick={submit} className={`${btn} mt-3 w-full bg-gem font-semibold text-[#071311] disabled:opacity-50 sm:w-auto`}>{busy ? 'กำลังบันทึก…' : 'รายงานว่าฆ่าแล้ว'}</button>
+        {err && <p className="mt-2 rounded-lg bg-danger-bg px-3 py-2 text-sm text-danger " role="alert">{err} <button type="button" className="underline" onClick={() => setErr('')}>ปิด</button></p>}
+      </Card>
+        <section className="clip-oct min-w-0 bg-panel p-5 text-parchment sm:p-6">
+          <button type="button" aria-expanded={s.showSettings} aria-controls="boss-settings" onClick={() => save({ showSettings: !s.showSettings })}
+            className="flex min-h-11 w-full flex-wrap items-center justify-between gap-x-3 gap-y-1 text-left">
+            <span className="font-display text-[20px] leading-tight font-bold tracking-[0.03em] text-parchment-hi sm:text-[22px]">ตั้งค่า</span>
+            <span className="ml-auto inline-flex items-center gap-2 text-sm text-gem">{s.showSettings ? 'ซ่อน' : 'กางออก'}<span aria-hidden className={`inline-block transition-transform ${s.showSettings ? 'rotate-180' : ''}`}>▾</span></span>
+          </button>
+          {!s.showSettings && (
+            <p className="mt-1 flex flex-wrap gap-x-2 gap-y-1 text-xs text-faint">
+              {settingsSummary.map((x) => <span key={x} className="clip-oct-sm bg-panel-2 px-2 py-0.5">{x}</span>)}
+              {sbErr && <span className="text-danger">ตั้งค่ากิลด์ยังไม่ครบ</span>}
+            </p>
+          )}
+          {s.showSettings && (
+          <div id="boss-settings" className="mt-3">
           <Segmented value={s.mode} onChange={(v) => save({ mode: v })} options={[{ value: 'local', label: 'เฉพาะเครื่องนี้' }, { value: 'supabase', label: 'กิลด์ (Supabase)' }]} />
           {s.mode === 'supabase' && (
             <div className="mt-3 grid gap-2">
@@ -313,9 +331,56 @@ export function BossTimer({ data }: { data: BossPageData }) {
           {discordErr && <p className="mt-1 text-xs break-words text-danger">{discordErr}</p>}
           {!discordErr && s.discord && <p className="mt-1 text-xs text-gem">เปิดใช้แล้ว — จะส่งเข้า Discord ก่อนบอสเกิด {s.minutesBefore} นาที{discordInfo ? ` · ${discordInfo}` : ''}</p>}
           <p className="mt-1 text-xs text-faint">แจ้งเตือนทำงานตอนหน้านี้เปิดอยู่ (สลับไปแท็บ/เกมอื่นได้ แต่ห้ามปิดแท็บ) · ถ้าใช้โหมดกิลด์ ให้ใส่ webhook แค่เครื่องเดียว ไม่งั้นจะเด้งซ้ำ · ห้ามแชร์ URL webhook ให้คนนอก</p>
-        </Card>
-        <WikiCredit sources={data.bosses.map((b) => b.source)} />
+          </div>
+          )}
+        </section>
       </div>
+
+      {cards.length === 0 ? <p className="clip-oct-sm bg-panel-2 px-4 py-3 text-sm text-muted">ยังไม่มีบอสที่จับเวลา — รายงานการฆ่าด้านบน แล้วเวลานับถอยหลังจะขึ้นตรงนี้</p> : (
+        <>
+          {/* มือถือ: สลับฝั่งด้วยแท็บ (จอแคบวางสองคอลัมน์ไม่พอ) · แท็บเล็ตขึ้นไป: ซ้าย/ขวาพร้อมกัน */}
+          <div className="clip-oct-sm sticky z-10 flex gap-1 bg-panel-2 p-1 shadow-lg md:hidden" style={{ top: hdrH + 6 }} role="tablist" aria-label="สถานะบอส">
+            <SideTab active={side === 'waiting'} onClick={() => setSide('waiting')} label="รอเกิด" n={waiting.length} tone="gem" />
+            <SideTab active={side === 'spawned'} onClick={() => setSide('spawned')} label="เกิดแล้ว" n={spawned.length} tone="ember" />
+          </div>
+          <div className="grid items-start gap-4 md:grid-cols-2">
+            <SideColumn hidden={side !== 'waiting'} title="รอเกิด" n={waiting.length} tone="gem" empty="ไม่มีบอสที่กำลังรอเกิด">{waiting.map(renderCard)}</SideColumn>
+            <SideColumn hidden={side !== 'spawned'} title="เกิดแล้ว" n={spawned.length} tone="ember" empty="ยังไม่มีบอสที่เกิดแล้ว">{spawned.map(renderCard)}</SideColumn>
+          </div>
+        </>
+      )}
+
+      <Card title="ยังไม่มีข้อมูล">
+        {data.bosses.some((b) => !covered.has(b.name))
+          ? <ul className="flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted">{data.bosses.filter((b) => !covered.has(b.name)).map((b) => <li key={b.name} className="flex items-center gap-2"><ItemIcon name={b.name} size={28} />{b.name}</li>)}</ul>
+          : <p className="text-sm text-muted">มีข้อมูลครบทุกบอส</p>}
+      </Card>
+      <WikiCredit sources={data.bosses.map((b) => b.source)} />
     </div>
+  );
+}
+
+type Tone = 'gem' | 'ember';
+const TONE = {
+  gem: { on: 'bg-gem text-[#071311]', bar: 'bg-gem', text: 'text-gem' },
+  ember: { on: 'bg-ember text-[#1a1208]', bar: 'bg-ember', text: 'text-ember' },
+} as const;
+function SideTab({ active, onClick, label, n, tone }: { active: boolean; onClick: () => void; label: string; n: number; tone: Tone }) {
+  return (
+    <button type="button" role="tab" aria-selected={active} onClick={onClick}
+      className={`clip-oct-sm inline-flex min-h-11 flex-1 items-center justify-center gap-2 px-3 text-sm font-semibold ${active ? TONE[tone].on : 'text-muted hover:text-gem'}`}>
+      {label}<span className={`min-w-6 rounded-full px-1.5 text-xs tabular-nums ${active ? 'bg-black/20' : 'bg-panel'}`}>{n}</span>
+    </button>
+  );
+}
+function SideColumn({ hidden, title, n, tone, empty, children }: { hidden: boolean; title: string; n: number; tone: Tone; empty: string; children: React.ReactNode }) {
+  return (
+    <section className={`@container min-w-0 ${hidden ? 'hidden md:block' : ''}`} aria-label={title}>
+      <h2 className="mb-3 hidden items-center gap-2 font-display text-[20px] font-bold text-parchment-hi md:flex">
+        <span className={`h-5 w-1.5 ${TONE[tone].bar}`} aria-hidden />{title}<span className={`text-base tabular-nums ${TONE[tone].text}`}>({n})</span>
+      </h2>
+      {n === 0 ? <p className="clip-oct-sm bg-panel-2 px-4 py-3 text-sm text-muted">{empty}</p>
+        : <div className="grid gap-3 @2xl:grid-cols-2">{children}</div>}
+    </section>
   );
 }
