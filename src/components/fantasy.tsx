@@ -48,13 +48,21 @@ export function FrameCard({ children, className = '', innerClassName = '', frame
   );
 }
 
-type Btn = ButtonHTMLAttributes<HTMLButtonElement> & { variant?: 'primary' | 'secondary'; size?: 'md' | 'sm' };
+type Btn = ButtonHTMLAttributes<HTMLButtonElement> & { variant?: 'primary' | 'secondary' | 'danger'; size?: 'md' | 'sm' };
 /** ปุ่มทรงหกเหลี่ยม: primary = พื้นเพชร · secondary = กรอบ bronze 1px */
 export function GemButton({ variant = 'primary', size = 'md', className = '', children, ...rest }: Btn) {
   const h = size === 'sm' ? 'min-h-11 px-6 text-sm' : 'min-h-12 px-9';
   const focus = 'focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-gem';
   if (variant === 'primary') {
     return <button type="button" className={`clip-hex inline-flex items-center justify-center bg-gem font-medium text-[#071311] transition hover:brightness-115 disabled:opacity-50 ${h} ${focus} ${className}`} {...rest}>{children}</button>;
+  }
+  if (variant === 'danger') {
+    // ปุ่มล้าง/รีเซ็ต — ขอบแดงเห็นชัด แยกจากปุ่มปกติ
+    return (
+      <span className={`clip-hex inline-flex bg-danger p-px ${className}`}>
+        <button type="button" className={`clip-hex inline-flex w-full items-center justify-center bg-panel font-medium text-danger transition hover:bg-danger-bg disabled:opacity-50 ${h} ${focus}`} {...rest}>{children}</button>
+      </span>
+    );
   }
   return (
     <span className={`clip-hex inline-flex bg-bronze p-px ${className}`}>

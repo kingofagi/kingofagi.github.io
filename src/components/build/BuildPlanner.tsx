@@ -200,6 +200,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
           <GemButton variant="secondary" onClick={share.copyLink}>คัดลอกลิงก์แชร์</GemButton>
           <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" className={linkSecondaryCls()}>เทียบบิลด์</Link></span>
           <GemButton variant="secondary" onClick={share.saveLib}>บันทึกลงคลัง</GemButton>
+          <GemButton variant="danger" onClick={() => confirm('ล้างบิลด์ทั้งหมด? (ของใส่ แต้ม สกิล บัฟ จะกลับเป็นค่าเริ่มต้น — บิลด์ในคลังไม่หาย)') && b.reset()}>ล้างบิลด์ทั้งหมด</GemButton>
         </div>
       </section>
 
@@ -212,7 +213,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
           <GearBoard view={view} selected={selected} onPick={(s) => setSelected(s.id)} onOpen={(s) => { setSelected(s.id); setEditing(s); }} />
           <p className="-mt-3 text-center text-xs text-faint">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก/แตะสองครั้ง = เปลี่ยนของ</p>
 
-          <Card title="ตัวละคร · แจกแต้มสเตตัส" right={<button type="button" className="min-h-11 px-3 text-xs text-muted hover:text-gem" onClick={() => confirm('ล้างบิลด์ทั้งหมด?') && b.reset()}>ล้างทั้งหมด</button>}>
+          <Card title="ตัวละคร · แจกแต้มสเตตัส">
             <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
               <L label="เผ่า"><IconSelect aria-label="เผ่า" value={race?.name ?? ''} onChange={(v) => b.setField('race', v)} options={data.races.map((r) => ({ value: r.name, label: r.name }))} /></L>
               <L label="สาย"><IconSelect aria-label="สาย" value={b.job} onChange={(v) => b.setField('job', v)} options={combat.jobs.map((j) => ({ value: j.name, label: j.name }))} /></L>

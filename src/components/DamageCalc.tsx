@@ -11,6 +11,7 @@ import { evaluate, HIT_WORDS, maxSkillLevel, rankSkills, type SkillData } from '
 import { ELEMENTS, SIZES, WEAPON_TYPES, DUAL_WIELD_TYPES, UNCONFIRMED, SKILL, type WeaponType } from '@/engine/constants.ts';
 import type { BuildPageData, CombatData } from '@/lib/data.ts';
 import { BuildLinkCard } from './BuildLinkCard.tsx';
+import { GemButton } from './fantasy.tsx';
 import { Card, Field, NumberField, SelectField, Toggle, Segmented, Unconfirmed, fmt, fmtDuration } from './ui.tsx';
 import { IconSelect } from './IconSelect.tsx';
 import { WikiCredit, type Src } from './WikiCredit.tsx';
@@ -53,9 +54,13 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
 
   return (
     <div className={`grid gap-4 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] ${hydrated ? '' : 'opacity-60'}`} aria-busy={!hydrated}>
+      {/* ปุ่มรีเซ็ตอยู่บนสุดของเครื่องคำนวณ เห็นชัด กดง่าย (user 2026-12-08) */}
+      <div className="flex justify-end lg:col-span-2">
+        <GemButton variant="danger" size="sm" onClick={() => confirm('รีเซ็ตค่าเครื่องคำนวณดาเมจทั้งหมด?') && s.reset()}>รีเซ็ตค่าทั้งหมด</GemButton>
+      </div>
       <div className="min-w-0 space-y-4">
         <BuildLinkCard build={build} stones={data.stones} target={target} compact={embedded} />
-        <Card title={t.attacker.title} right={<button type="button" onClick={() => confirm('รีเซ็ตค่าทั้งหมด?') && s.reset()} className="min-h-9 rounded-lg px-3 text-xs text-faint hover:bg-panel-2 ">{t.common.reset}</button>}>
+        <Card title={t.attacker.title}>
           <p className="mb-3 text-xs text-faint">{s.fromBuild ? 'ค่ามาจากหน้าจัดชุดตัวละคร (รวมบัฟแล้ว) — แก้เลขเองได้ แต่จะถูกทับเมื่อบิลด์เปลี่ยน' : t.attacker.hint}</p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             <Field label={t.attacker.job}><IconSelect aria-label={t.attacker.job} value={s.job} onChange={(v) => s.set('job', v)} options={data.jobs.map((j) => ({ value: j.name, label: j.name }))} /></Field>
