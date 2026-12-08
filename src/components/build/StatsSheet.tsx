@@ -75,7 +75,7 @@ export const StatsSheet = memo(function StatsSheet({ stats, base, race, codex }:
         <Line k="Mineral Chance" v={`${fmt(mineral, 1)}%`} />
       </dl>
       {rest.length > 0 && <p className="mt-3 text-xs text-faint">อื่นๆ: {rest.map((o) => `${o.name} +${fmt(o.value, 2)}`).join(' · ')}</p>}
-      <p className="mt-3 text-[12px] text-faint">
+      <p className="mt-3 text-[13px] text-faint">
         <span className="text-gem">สีเขียว</span> = จากของใส่/หิน/สัตว์/ฉายา/passive · <span className="rounded bg-gem-deep/60 px-1 text-gem-hi">บัฟ</span> = จากอาหาร/สกิลบัฟที่เปิดอยู่
       </p>
     </Card>
@@ -85,14 +85,14 @@ export const StatsSheet = memo(function StatsSheet({ stats, base, race, codex }:
 function Tile({ label, value, bonus = '', buff = '', lost = '', extra = '', attack = false }: { label: string; value: string; bonus?: string; buff?: string; lost?: string; extra?: string; attack?: boolean }) {
   return (
     <div className={`clip-oct-sm flex min-w-0 flex-col px-3 py-2 ${buff ? 'bg-gem-deep/30' : 'bg-panel-2'}`}>
-      <dt className="text-[12px] text-muted">{label}</dt>
+      <dt className="text-[13px] text-muted">{label}</dt>
       <dd className={`font-display text-[19px] leading-tight font-bold break-all tabular-nums ${lost ? 'text-danger' : attack ? 'text-gem' : 'text-parchment-hi'}`}>
         {value}
-        {bonus && <span className={`ml-1 font-sans text-[12px] font-normal ${bonus.startsWith('−') ? 'text-danger' : 'text-[#7ee08a]'}`}>{bonus}</span>}
+        {bonus && <span className={`ml-1 font-sans text-[13px] font-normal ${bonus.startsWith('−') ? 'text-danger' : 'text-[#7ee08a]'}`}>{bonus}</span>}
       </dd>
-      {buff && <span className="mt-0.5 self-start rounded bg-gem-deep/60 px-1.5 text-[11px] text-gem-hi">บัฟ {buff}</span>}
-      {extra && <span className="mt-0.5 text-[11px] break-words text-gem-hi">{extra}</span>}
-      {lost && <span className="text-[11px] text-danger">{lost}</span>}
+      {buff && <span className="mt-0.5 self-start rounded bg-gem-deep/60 px-1.5 text-[12px] text-gem-hi">บัฟ {buff}</span>}
+      {extra && <span className="mt-0.5 text-[12px] break-words text-gem-hi">{extra}</span>}
+      {lost && <span className="text-[12px] text-danger">{lost}</span>}
     </div>
   );
 }
@@ -100,7 +100,7 @@ function Line({ k, v, note, gem, icon }: { k: string; v: string; note?: string; 
   return (
     <div className="flex min-w-0 items-baseline justify-between gap-3 border-b border-rune py-1.5">
       <dt className="min-w-0 break-words text-muted">{k}</dt>
-      <dd className={`text-right tabular-nums ${gem ? 'text-gem' : 'text-parchment'}`}>{icon && <ItemIcon name={icon} size={18} className="mr-1 align-[-0.25em]" />}{v}{note && <span className="block text-[10px] text-faint">{note}</span>}</dd>
+      <dd className={`text-right tabular-nums ${gem ? 'text-gem' : 'text-parchment'}`}>{icon && <ItemIcon name={icon} size={18} className="mr-1 align-[-0.25em]" />}{v}{note && <span className="block text-[11px] text-faint">{note}</span>}</dd>
     </div>
   );
 }

@@ -97,7 +97,7 @@ export function BuildLinkCard({ build, stones, target, compact }: { build: Build
 function Mini({ k, v }: { k: string; v: string }) {
   return (
     <div className="clip-oct-sm flex min-w-0 flex-col bg-panel-2 px-2.5 py-1.5">
-      <dt className="text-[11px] text-muted">{k}</dt>
+      <dt className="text-[12px] text-muted">{k}</dt>
       <dd className="font-display text-[16px] font-bold break-words text-gem tabular-nums">{v}</dd>
     </div>
   );

@@ -29,7 +29,7 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
         <Link href="/" className="flex min-h-[76px] items-center gap-3 border-b border-bronze-dim px-4 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem" title="หน้าแรก">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={brand('logo-96.webp')} alt="" width={44} height={44} decoding="async" className="size-11 shrink-0 drop-shadow-[0_0_8px_rgba(233,90,160,0.35)]" />
-          {!collapsed && <span className="font-display text-[17px] leading-tight font-bold tracking-[0.1em] text-parchment-hi">PORTAL<br /><span className="text-[12px] tracking-[0.32em] text-bronze">TOOLKIT</span></span>}
+          {!collapsed && <span className="font-display text-[17px] leading-tight font-bold tracking-[0.1em] text-parchment-hi">PORTAL<br /><span className="text-[13px] tracking-[0.32em] text-bronze">TOOLKIT</span></span>}
         </Link>
         <nav aria-label="เมนูหลัก" className="flex flex-1 flex-col gap-1 overflow-y-auto px-3 py-4 [scrollbar-width:thin]">
           {NAV.map((l) => {
@@ -77,7 +77,7 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
           const on = isActive(path, l.href);
           return (
             <Link key={l.href} href={l.href} aria-current={on ? 'page' : undefined}
-              className={`relative flex min-h-[64px] flex-col items-center justify-center gap-1 text-[11px] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem ${on ? 'text-gem' : 'text-muted'}`}>
+              className={`relative flex min-h-[64px] flex-col items-center justify-center gap-1 text-[12px] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem ${on ? 'text-gem' : 'text-muted'}`}>
               {on && <span aria-hidden className="absolute top-0 h-[3px] w-8 bg-gem shadow-[0_0_10px_rgba(63,208,189,.8)]" />}
               <Icon name={l.icon} size={22} className={on ? 'drop-shadow-[0_0_6px_rgba(63,208,189,.7)]' : ''} />
               <span className="leading-none">{l.short}</span>

@@ -41,7 +41,8 @@
 @keyframes portal-pulse { 0%, 100% { opacity: 0.55; } 50% { opacity: 0.9; } }
 
 :root { color-scheme: dark; }
-html { -webkit-text-size-adjust: 100%; background: var(--color-obsidian); }
+/* ตัวอักษรฐาน 17px (ใหญ่กว่าค่าเริ่มต้น 16px) — ทุกขนาดแบบ rem ขยายตาม */
+html { -webkit-text-size-adjust: 100%; background: var(--color-obsidian); font-size: 106.25%; }
 body { font-family: var(--font-sans); overflow-x: hidden; }
 a { text-underline-offset: 3px; }
 /* หัวข้อทุกระดับใช้ฟอนต์ display (Cinzel + Noto Serif Thai) */

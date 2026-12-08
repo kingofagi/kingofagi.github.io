@@ -30,7 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="th" className="dark">
       <body className="min-h-dvh bg-obsidian text-[16px] leading-[1.55] text-parchment antialiased">
         <AppShell footer={
-          <footer className="border-t border-bronze-dim px-4 py-5 text-[13px] text-faint sm:px-5 lg:px-7">
+          <footer className="border-t border-bronze-dim px-4 py-5 text-[14px] text-faint sm:px-5 lg:px-7">
             <p className="mx-auto max-w-[1920px]">
               ข้อมูลเกมจาก <a className="text-[#e9d6b4] hover:text-gem" href="https://roblox-the-portal.fandom.com" target="_blank" rel="noopener noreferrer">The Portal Wiki</a>
               {' '}— สัญญาอนุญาต <a className="text-[#e9d6b4] hover:text-gem" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer license">CC BY-SA 3.0</a>

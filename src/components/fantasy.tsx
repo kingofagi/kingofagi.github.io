@@ -26,7 +26,7 @@ export const orn = (text: ReactNode) => (typeof text === 'string' && /[\u0E00-\u
 export function OrnamentHeading({ children, full = false, align = 'center', className = '' }: { children: ReactNode; full?: boolean; align?: 'center' | 'left'; className?: string }) {
   const line = full ? 'h-px flex-1 bg-bronze-dim' : 'h-px w-14 bg-bronze sm:w-[72px]';
   return (
-    <div className={`flex items-center gap-3 font-display text-[12px] text-bronze sm:text-[13px] ${orn(children)} ${align === 'center' ? 'justify-center' : ''} ${className}`}>
+    <div className={`flex items-center gap-3 font-display text-[13px] text-bronze sm:text-[14px] ${orn(children)} ${align === 'center' ? 'justify-center' : ''} ${className}`}>
       {(align === 'center' || !full) && <span className={line} aria-hidden />}
       <span className="whitespace-nowrap">{children}</span>
       <span className={line} aria-hidden />
@@ -36,7 +36,7 @@ export function OrnamentHeading({ children, full = false, align = 'center', clas
 
 export function Chip({ children, className = '' }: { children: ReactNode; className?: string }) {
   return (
-    <span className={`clip-oct-sm inline-flex items-center gap-2 bg-panel-2 px-3.5 py-1.5 text-[13px] text-[#e9d6b4] ${className}`}>
+    <span className={`clip-oct-sm inline-flex items-center gap-2 bg-panel-2 px-3.5 py-1.5 text-[14px] text-[#e9d6b4] ${className}`}>
       <Diamond size={8} />{children}
     </span>
   );
@@ -83,7 +83,7 @@ export function linkSecondaryCls(size: 'md' | 'sm' = 'md') {
 export function WarnRow({ children, level = 'error' }: { children: ReactNode; level?: 'error' | 'warn' | 'info' }) {
   const c = level === 'error' ? '#ff8a80' : level === 'warn' ? 'var(--color-ember)' : 'var(--color-faint)';
   return (
-    <li className="clip-oct-sm flex items-start gap-2 bg-panel-2 px-3 py-2 text-[13px]" style={{ color: c }}>
+    <li className="clip-oct-sm flex items-start gap-2 bg-panel-2 px-3 py-2 text-[14px]" style={{ color: c }}>
       <Diamond size={9} color={c} className="mt-1.5" /><span className="min-w-0">{children}</span>
     </li>
   );

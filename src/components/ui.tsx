@@ -112,7 +112,7 @@ export function Toggle({ checked, onChange, label, badge }: { checked: boolean; 
 
 export function Unconfirmed() {
   return (
-    <span className="clip-oct-sm ml-1 inline-block bg-warn-bg px-2 py-0.5 align-middle text-[11px] font-medium text-ember">
+    <span className="clip-oct-sm ml-1 inline-block bg-warn-bg px-2 py-0.5 align-middle text-[12px] font-medium text-ember">
       {t.unconfirmed.badge}
     </span>
   );

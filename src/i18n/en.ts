@@ -1102,4 +1102,12 @@ export const EN: Record<string, string> = {
   'ย่อเมนู': 'Collapse menu',
   'ขยายเมนู': 'Expand menu',
   'ข้ามไปเนื้อหา': 'Skip to content',
+  'ช่องที่ต่างกัน': 'slots that differ',
+  'ยังไม่มีบิลด์ไหนใส่ของ': 'No build has gear yet',
+  'หินที่ใส่รวม': 'Stones socketed',
+  'คลิกเพื่อเปลี่ยนชื่อบิลด์': 'Click to rename the build',
+  'ของที่ใส่': 'Gear',
+  'จับเวลามินิบอส แจ้งเตือนในเครื่อง': 'Mini-boss timers, alerts on this device',
+  'ที่สุดกับบิลด์นี้': 'best for this build',
+  'ใส่ของ แจกแต้ม สกิล ดาเมจ แชร์ลิงก์': 'Gear, stat points, skills, damage, share link',
 };

@@ -12,9 +12,9 @@ export function PageHeader({ title, desc, icon, actions, eyebrow }: { title: Rea
           </span>
         )}
         <div className="min-w-0">
-          {eyebrow && <p className="font-display text-[11px] tracking-orn text-bronze" lang="en">{eyebrow}</p>}
+          {eyebrow && <p className="font-display text-[12px] tracking-orn text-bronze" lang="en">{eyebrow}</p>}
           <h1 className="font-display text-[22px] leading-tight font-bold text-parchment-hi sm:text-[26px]">{title}</h1>
-          {desc && <p className="mt-0.5 text-[13px] text-muted sm:text-sm">{desc}</p>}
+          {desc && <p className="mt-0.5 text-[14px] text-muted sm:text-sm">{desc}</p>}
         </div>
       </div>
       {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}

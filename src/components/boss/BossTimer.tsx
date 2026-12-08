@@ -378,7 +378,7 @@ function Stat({ label, v, tone }: { label: string; v: number; tone: string }) {
   return (
     <div className="clip-oct-sm flex flex-col items-center bg-panel px-2 py-2.5">
       <span className={`font-display text-[26px] leading-none font-bold tabular-nums ${tone}`}>{v}</span>
-      <span className="mt-1 text-[11px] text-muted">{label}</span>
+      <span className="mt-1 text-[12px] text-muted">{label}</span>
     </div>
   );
 }

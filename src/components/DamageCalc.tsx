@@ -244,7 +244,7 @@ function stoneLabel(st: CombatData['stones'][number]) {
 function Stat({ label, value, big }: { label: string; value: string; big?: boolean }) {
   return (
     <div className="min-w-0 rounded-lg bg-panel-2 px-2.5 py-2 ">
-      <div className="text-[11px] leading-tight text-faint ">{label}</div>
+      <div className="text-[12px] leading-tight text-faint ">{label}</div>
       <div className={`break-words tabular-nums font-semibold ${big ? 'text-lg' : 'text-base'}`}>{value}</div>
     </div>
   );

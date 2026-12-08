@@ -115,7 +115,7 @@ function SetsTab({ bd, data, scoreGear, raceStats }: { bd: BuildPageData; data: 
           <tbody>
             {rows.map((r) => (
               <tr key={r.n} className="border-t border-rune ">
-                <td className="py-1.5 font-medium break-words">{r.n}<span className="block text-[11px] font-normal text-faint">{Object.keys(r.s.gear).length} ชิ้น</span></td>
+                <td className="py-1.5 font-medium break-words">{r.n}<span className="block text-[12px] font-normal text-faint">{Object.keys(r.s.gear).length} ชิ้น</span></td>
                 <td className="text-right font-semibold tabular-nums">{fmt(r.dps)}</td>
                 {KEYS.map((k) => <td key={k} className="text-right tabular-nums">{fmt(r.st.derived[k].value, 1)}</td>)}
                 <td className="text-right">{r.n !== '(ตอนนี้)' && (
@@ -348,6 +348,6 @@ function StonesTab({ gd, combat, scoreGear }: { gd: GearData; combat: CombatData
 }
 
 function Stat({ label, value, good, bad }: { label: React.ReactNode; value: string; good?: boolean; bad?: boolean }) {
-  return <div className="min-w-0 rounded-lg bg-panel-2 p-2 "><div className="text-[11px] text-faint">{label}</div><div className={`font-semibold tabular-nums ${good ? 'text-gem' : bad ? 'text-danger' : ''}`}>{value}</div></div>;
+  return <div className="min-w-0 rounded-lg bg-panel-2 p-2 "><div className="text-[12px] text-faint">{label}</div><div className={`font-semibold tabular-nums ${good ? 'text-gem' : bad ? 'text-danger' : ''}`}>{value}</div></div>;
 }
 void attackerFromStats;

@@ -41,9 +41,9 @@ export function Tabs<T extends string>({ tabs, value, onChange, className = '', 
         return (
           <button key={t.id} type="button" role="tab" data-tab={t.id} id={`${base}-${t.id}`} aria-selected={on} tabIndex={on ? 0 : -1}
             onClick={() => onChange(t.id)}
-            className={`relative flex shrink-0 items-center gap-2 whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem ${size === 'sm' ? 'min-h-11 px-3 text-[14px]' : 'min-h-12 px-4 text-[15px]'} ${on ? 'font-medium text-gem' : 'text-muted hover:text-parchment-hi'}`}>
+            className={`relative flex shrink-0 items-center gap-2 whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem ${size === 'sm' ? 'min-h-11 px-3 text-[14px]' : 'min-h-12 px-3.5 text-[15px]'} ${on ? 'font-medium text-gem' : 'text-muted hover:text-parchment-hi'}`}>
             {t.icon}{t.label}
-            {t.badge != null && t.badge !== '' && <span className={`clip-oct-sm px-1.5 text-[11px] leading-[18px] ${on ? 'bg-gem text-[#071311]' : 'bg-panel-2 text-muted'}`}>{t.badge}</span>}
+            {t.badge != null && t.badge !== '' && <span className={`clip-oct-sm px-1.5 text-[12px] leading-[18px] ${on ? 'bg-gem text-[#071311]' : 'bg-panel-2 text-muted'}`}>{t.badge}</span>}
           </button>
         );
       })}

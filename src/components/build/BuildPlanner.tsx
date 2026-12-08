@@ -210,11 +210,11 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   ];
 
   const gearTab = (
-    <div className="grid items-start gap-5 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+    <div className="max-w-3xl">
       <FrameCard aria-live="polite" innerClassName="flex flex-col gap-4">
         <div className="flex items-center justify-between gap-3">
-          <span className="font-display text-[13px] font-bold text-bronze">ช่องที่เลือก · {selDef.label}</span>
-          {selView?.upgrade ? <span className="clip-oct-sm bg-gem px-2.5 py-0.5 font-display text-[13px] font-bold text-[#071311]">+{selView.upgrade}</span> : null}
+          <span className="font-display text-[14px] font-bold text-bronze">ช่องที่เลือก · {selDef.label}</span>
+          {selView?.upgrade ? <span className="clip-oct-sm bg-gem px-2.5 py-0.5 font-display text-[14px] font-bold text-[#071311]">+{selView.upgrade}</span> : null}
         </div>
         {selView ? (
           <>
@@ -227,7 +227,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
               </span>
               <div className="flex min-w-0 flex-col gap-0.5">
                 <h2 className="font-display text-[22px] leading-tight font-bold break-words text-parchment-hi">{selView.name}</h2>
-                <span className="text-[13px] text-muted">{selMeta}</span>
+                <span className="text-[14px] text-muted">{selMeta}</span>
               </div>
             </div>
             {selRows.length > 0 && (
@@ -256,33 +256,6 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         </div>
       </FrameCard>
 
-      <section className="clip-oct min-w-0 bg-panel p-4 sm:p-5">
-        <div className="mb-2 flex items-center justify-between gap-2">
-          <h2 className="text-[18px] font-bold">ของที่ใส่ทั้งหมด</h2>
-          <span className="text-xs text-faint">แตะแถว = เลือกช่อง</span>
-        </div>
-        <ul className="grid grid-cols-1 gap-1 sm:grid-cols-2 xl:grid-cols-1 2xl:grid-cols-2">
-          {ALL_SLOTS.map((s) => {
-            const v = view(s.id), on = s.id === selected;
-            const ic = v ? imageUrl(v.name, 48) ?? (s.art ? art(s.art) : null) : null;
-            return (
-              <li key={s.id}>
-                <button type="button" onClick={() => setSelected(s.id)} onDoubleClick={() => { setSelected(s.id); setEditing(s); }} aria-pressed={on}
-                  className={`clip-oct-sm flex min-h-11 w-full items-center gap-2.5 px-2.5 py-1 text-left text-sm transition-colors focus-visible:outline-2 focus-visible:outline-gem ${on ? 'bg-gem/15 text-gem' : 'bg-panel-2/60 hover:bg-panel-2'}`}>
-                  <span className={`clip-oct-sm flex size-8 shrink-0 items-center justify-center ${v ? 'bg-card' : 'bg-rune'}`}>
-                    {/* eslint-disable-next-line @next/next/no-img-element */}
-                    {ic ? <img src={ic} alt="" referrerPolicy="no-referrer" className="size-[85%] object-contain" /> : <Diamond size={8} color="var(--color-bronze-dim)" />}
-                  </span>
-                  <span className="w-[72px] shrink-0 text-xs text-bronze">{s.label}</span>
-                  <span className={`min-w-0 flex-1 truncate ${v ? 'text-parchment' : 'text-faint'}`}>{v?.name ?? 'ว่าง'}</span>
-                  {v?.upgrade ? <span className="font-display text-xs font-bold text-gem">+{v.upgrade}</span> : v?.level ? <span className="text-xs text-gem">Lv.{v.level}</span> : null}
-                  {v?.warn && <Diamond size={8} color="#ff8a80" />}
-                </button>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
     </div>
   );
 
@@ -305,13 +278,13 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
               <button type="button" className={`relative ${stepBtn}`} onClick={() => setAlloc(k, b.alloc[k] - 1)} aria-label={`ลด ${k}`}>−</button>
               <IntInput min={0} className={`relative ${inputCls} px-1 text-center`} value={b.alloc[k]} onChange={(v) => setAlloc(k, v)} aria-label={`แต้ม ${k}`} />
               <button type="button" className={`relative ${stepBtn}`} onClick={() => setAlloc(k, b.alloc[k] + 1)} aria-label={`เพิ่ม ${k}`}>+</button>
-              <button type="button" className={`relative ${stepBtn} w-auto px-2 text-[11px]`} onClick={() => setAlloc(k, b.alloc[k] + 10)} aria-label={`เพิ่ม ${k} 10 แต้ม`} disabled={pointsLeft <= 0}>+10</button>
+              <button type="button" className={`relative ${stepBtn} w-auto px-2 text-[12px]`} onClick={() => setAlloc(k, b.alloc[k] + 10)} aria-label={`เพิ่ม ${k} 10 แต้ม`} disabled={pointsLeft <= 0}>+10</button>
               <span className="relative w-14 shrink-0 pr-1 text-right text-xs text-muted tabular-nums" title="ถาวร (+ของใส่)"><Flash v={stats.permanent[k]} />{stats.bonusPoints[k] ? <span className="text-gem"> +{fmt(stats.bonusPoints[k], 1)}</span> : ''}</span>
             </div>
           );
         })}
       </div>
-      <p className="mt-3 text-[12px] text-faint">ตัวเลขขวา = สเตตัสถาวรรวมเผ่า · <span className="text-gem">+เขียว</span> = จากของใส่/หิน/ฉายา · แถบพื้นหลัง = เทียบกับ 99</p>
+      <p className="mt-3 text-[13px] text-faint">ตัวเลขขวา = สเตตัสถาวรรวมเผ่า · <span className="text-gem">+เขียว</span> = จากของใส่/หิน/ฉายา · แถบพื้นหลัง = เทียบกับ 99</p>
     </Card>
   );
 
@@ -368,7 +341,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
                         <Num label={maxHits > 1 ? `รวม ${hw.short(n)} (เฉลี่ยรวมคริ)` : 'ต่อการร่าย (เฉลี่ยรวมคริ)'} v={r.perHit.expected * n} strong />
                         <Num label="DPS" v={r.dps} />
                       </dl>
-                      {maxHits > 1 && <p className="text-[11px] text-faint">ทั้งการร่าย ({hw.count(maxHits)}) ≈ {fmt(r.perCast)} · ตามตัวเลือก “% ต่อ 1 ครั้งที่โดน”</p>}
+                      {maxHits > 1 && <p className="text-[12px] text-faint">ทั้งการร่าย ({hw.count(maxHits)}) ≈ {fmt(r.perCast)} · ตามตัวเลือก “% ต่อ 1 ครั้งที่โดน”</p>}
                     </>
                   )}
                 </SkillCard>
@@ -430,7 +403,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
       <div id="codex" className="scroll-mt-24">
         <Card title="โคเด็กซ์ (Codex)" right={<span className="text-xs text-faint">ดาเมจ + สเตตัสจากสมุดมอน</span>}>
           <CodexEditor value={b.codex} onChange={(c) => b.setField('codex', c)} />
-          <p className="mt-3 text-[12px] text-faint">โบนัสดาเมจ (all/เผ่า/ขนาด) รวมเป็นตัวคูณเดียวกับเป้าที่ตรง <Unconfirmed /> · โบนัสสเตตัสบวกเข้าสเตตัสแล้ว · ค่านี้ผูกกับบัญชี ไม่หายตอนล้างบิลด์</p>
+          <p className="mt-3 text-[13px] text-faint">โบนัสดาเมจ (all/เผ่า/ขนาด) รวมเป็นตัวคูณเดียวกับเป้าที่ตรง <Unconfirmed /> · โบนัสสเตตัสบวกเข้าสเตตัสแล้ว · ค่านี้ผูกกับบัญชี ไม่หายตอนล้างบิลด์</p>
         </Card>
       </div>
     </div>
@@ -463,25 +436,30 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
           <div className="flex flex-wrap items-center gap-3">
             <div className="clip-hex max-w-full bg-bronze p-[2px]">
               <div className="clip-hex bg-panel px-6 py-1.5 sm:px-8">
-                <h1 className="font-display text-[20px] leading-[1.3] font-bold text-parchment-hi sm:text-[24px]">
-                  {buildTitle(b.job, stats, offIsShield).split(' · ').map((part, i) => <span key={i}>{i > 0 && <span className="text-gem"> · </span>}{i === 0 && <ItemIcon name={b.job} size={26} className="mr-2 align-[-0.2em]" />}{part}</span>)}
-                </h1>
+                <h1 className="sr-only">{b.name || 'บิลด์ของฉัน'} — {buildTitle(b.job, stats, offIsShield)}</h1>
+                <label className="group flex items-center gap-2" title="คลิกเพื่อเปลี่ยนชื่อบิลด์">
+                  <span className="sr-only">ชื่อบิลด์</span>
+                  <input value={b.name} maxLength={80} placeholder="บิลด์ของฉัน" onChange={(e) => b.setField('name', e.target.value)}
+                    onKeyDown={(e) => { if (e.key === 'Enter' || e.key === 'Escape') (e.target as HTMLInputElement).blur(); }}
+                    size={Math.min(28, Math.max(6, (b.name || 'บิลด์ของฉัน').length + 1))}
+                    className="min-w-0 border-b border-dashed border-transparent bg-transparent font-display text-[22px] leading-[1.3] font-bold text-parchment-hi outline-none placeholder:text-faint group-hover:border-bronze focus:border-gem sm:text-[26px]" />
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden className="shrink-0 text-bronze transition-colors group-hover:text-gem"><path d="M4 20h4L19 9l-4-4L4 16z" /><path d="m13.5 6.5 4 4" /></svg>
+                </label>
               </div>
             </div>
           </div>
           <div className="flex flex-wrap gap-1.5">
-            <Chip><ItemIcon name={b.job} size={18} />{b.job}{job?.role ? ` · ${job.role}` : ''}</Chip>
+            <Chip><ItemIcon name={b.job} size={18} />{buildTitle(b.job, stats, offIsShield)}{job?.role ? ` · ${job.role}` : ''}</Chip>
             {job?.primaryStat && <Chip>สเตตัสหลัก {job.primaryStat}</Chip>}
             <Chip>เผ่า <ItemIcon name={b.race} size={18} />{b.race}</Chip>
             <Chip>Lv.{b.level}</Chip>
-            <span className="self-center text-sm text-faint">{b.name || 'บิลด์ของฉัน'}</span>
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <GemButton size="sm" onClick={sendToCalc}><Icon name="calc" size={18} className="mr-2" />คำนวณดาเมจ</GemButton>
-          <GemButton size="sm" variant="secondary" onClick={share.copyLink}><Icon name="link" size={18} className="sm:mr-2" /><span className="sr-only sm:not-sr-only">คัดลอกลิงก์</span></GemButton>
-          <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} className="sm:mr-2" /><span className="sr-only sm:not-sr-only">เทียบ</span></Link></span>
-          <GemButton size="sm" variant="secondary" onClick={share.saveLib}><Icon name="save" size={18} className="sm:mr-2" /><span className="sr-only sm:not-sr-only">บันทึก</span></GemButton>
+          <GemButton size="sm" variant="secondary" onClick={share.copyLink} title="คัดลอกลิงก์"><Icon name="link" size={18} className="2xl:mr-2" /><span className="sr-only 2xl:not-sr-only">คัดลอกลิงก์</span></GemButton>
+          <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" title="เทียบบิลด์" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} className="2xl:mr-2" /><span className="sr-only 2xl:not-sr-only">เทียบ</span></Link></span>
+          <GemButton size="sm" variant="secondary" onClick={share.saveLib} title="บันทึก"><Icon name="save" size={18} className="2xl:mr-2" /><span className="sr-only 2xl:not-sr-only">บันทึก</span></GemButton>
           <GemButton size="sm" variant="danger" aria-label="ล้างบิลด์ทั้งหมด" title="ล้างบิลด์ทั้งหมด" onClick={() => confirm('ล้างบิลด์ทั้งหมด? (ของใส่ แต้ม สกิล บัฟ จะกลับเป็นค่าเริ่มต้น — บิลด์ในคลังไม่หาย)') && b.reset()}><Icon name="reset" size={18} /><span className="ml-2 hidden 2xl:inline">ล้างบิลด์</span></GemButton>
         </div>
       </header>
@@ -491,11 +469,11 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         <div className={`flex min-w-0 flex-col gap-3 lg:overflow-y-auto lg:pr-1 ${wide ? 'lg:hidden' : ''}`}>
           <div className="lg:hidden"><GearBoard view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
           <div className="hidden lg:block"><GearBoard compact view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
-          <p className="text-center text-[11px] text-faint">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก = เปลี่ยนของ</p>
+          <p className="text-center text-[12px] text-faint">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก = เปลี่ยนของ</p>
           <dl className="grid grid-cols-4 gap-1.5">
             {quick.map((q) => (
               <div key={q.k} className="clip-oct-sm flex min-w-0 flex-col bg-panel px-2 py-1.5">
-                <dt className="truncate text-[10.5px] text-muted">{q.k}</dt>
+                <dt className="truncate text-[11.5px] text-muted">{q.k}</dt>
                 <dd className={`truncate font-display text-[15px] leading-tight font-bold tabular-nums ${q.gem ? 'text-gem' : 'text-parchment-hi'}`}><Flash v={q.v} /></dd>
               </div>
             ))}
@@ -555,7 +533,7 @@ function SkillCard({ name, tag, level, levels, onLevel, plusBlocked, fixed, chil
           </span>
           <div className="flex min-w-0 flex-col">
             <h3 className="font-display text-[18px] leading-tight font-bold break-words text-parchment-hi">{name}</h3>
-            <span className="text-[12px] text-gem">{tag}</span>
+            <span className="text-[13px] text-gem">{tag}</span>
           </div>
         </div>
         {fixed ? <p className="clip-oct-sm bg-panel-2 px-3 py-2.5 text-center text-sm text-gem">{fixed}</p> : <div className="flex items-center gap-1.5">
@@ -574,9 +552,9 @@ function SkillCard({ name, tag, level, levels, onLevel, plusBlocked, fixed, chil
 function Num({ label, v, hint, strong }: { label: string; v: number; hint?: string; strong?: boolean }) {
   return (
     <div className={`clip-oct-sm flex min-w-0 flex-col px-2.5 py-1.5 ${strong ? 'bg-gem-deep/40' : 'bg-panel-2'}`}>
-      <dt className="text-[11px] leading-tight break-words text-muted">{label}</dt>
+      <dt className="text-[12px] leading-tight break-words text-muted">{label}</dt>
       <dd className={`font-display font-bold break-all tabular-nums ${strong ? 'text-[19px] text-gem-hi' : 'text-[17px] text-gem'}`}>{fmt(v)}</dd>
-      {hint && <span className="text-[10px] text-faint tabular-nums">{hint}</span>}
+      {hint && <span className="text-[11px] text-faint tabular-nums">{hint}</span>}
     </div>
   );
 }

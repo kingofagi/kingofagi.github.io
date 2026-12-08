@@ -50,14 +50,14 @@ export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, 
               <span className="text-xs text-muted">{c.label}</span>
               <IconSelect aria-label={c.label} size={28} value={cur} onChange={(v) => setFood(c.key, v)}
                 options={[{ value: '', label: '— ไม่กิน —', icon: null }, ...list.map((f) => ({ value: f.name, label: f.name }))]} />
-              {info && <span className="text-[12px] break-words text-gem">{info.affects.join(' · ')}</span>}
+              {info && <span className="text-[13px] break-words text-gem">{info.affects.join(' · ')}</span>}
             </label>
           );
         })}
       </div>
 
       <div className="mt-5 flex flex-col gap-2">
-        <span className="font-display text-[12px] font-bold text-bronze">สกิลบัฟ <Unconfirmed /></span>
+        <span className="font-display text-[13px] font-bold text-bronze">สกิลบัฟ <Unconfirmed /></span>
         {ruleSkills.map((s) => {
           const rule = BUFF_SKILL_RULES[s.name];
           const cfg = buffs.skills[s.name];
@@ -95,14 +95,14 @@ export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, 
       </div>
 
       {stats.buffs.length > 0 && (
-        <ul className="mt-4 flex flex-col gap-1 text-[13px]">
+        <ul className="mt-4 flex flex-col gap-1 text-[14px]">
           {stats.buffs.map((x) => (
             <li key={x.name} className="flex items-start gap-2"><ItemIcon name={x.name.replace(/ Lv\.\d+$/, '')} size={20} className="mt-0.5" /><span className="min-w-0 break-words"><span className="text-parchment-hi">{x.name}</span> <span className="text-gem">{x.effects.join(' · ') || 'ไม่มีผลต่อสเตตัสที่คำนวณ'}</span></span></li>
           ))}
           <li className="text-xs text-faint">Dmg Up จากบัฟบวกรวมกับ Dmg Up จากของใส่ (cap 150%)</li>
         </ul>
       )}
-      <p className="mt-3 text-[12px] text-faint">อาหารกินได้หมวดละ 1 จาน (ทับกันไม่ได้) <Unconfirmed /> · ช่องตัวเลข = แก้ค่าบัฟเอง เว้นว่างใช้ค่าวิกิ</p>
+      <p className="mt-3 text-[13px] text-faint">อาหารกินได้หมวดละ 1 จาน (ทับกันไม่ได้) <Unconfirmed /> · ช่องตัวเลข = แก้ค่าบัฟเอง เว้นว่างใช้ค่าวิกิ</p>
     </Card>
   );
 });

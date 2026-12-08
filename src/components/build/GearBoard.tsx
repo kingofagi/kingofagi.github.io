@@ -63,13 +63,13 @@ function Tile({ s, v, selected, onPick, onOpen, compact }: { s: SlotDef; v: Slot
             <img src={art(s.art)} alt="" loading="lazy" className={`h-full w-full object-cover ${v ? '' : 'opacity-25 grayscale'}`} />
           ) : <EmptyGlyph />}
         </span>
-        {v?.upgrade ? <span className="absolute top-1.5 left-2 font-display text-[13px] font-bold text-obsidian sm:text-[14px]">+{v.upgrade}</span> : null}
-        {v?.level ? <span className="absolute top-1.5 left-2 font-display text-[12px] font-bold text-obsidian">Lv.{v.level}</span> : null}
-        {v?.tier && <span className={`clip-oct-sm absolute right-1 bottom-1 bg-obsidian px-1.5 font-medium text-gem ${compact ? 'text-[10px] leading-[15px]' : 'text-[11px] leading-[18px]'}`}>{v.tier}</span>}
+        {v?.upgrade ? <span className="absolute top-1.5 left-2 font-display text-[14px] font-bold text-obsidian sm:text-[14px]">+{v.upgrade}</span> : null}
+        {v?.level ? <span className="absolute top-1.5 left-2 font-display text-[13px] font-bold text-obsidian">Lv.{v.level}</span> : null}
+        {v?.tier && <span className={`clip-oct-sm absolute right-1 bottom-1 bg-obsidian px-1.5 font-medium text-gem ${compact ? 'text-[11px] leading-[15px]' : 'text-[12px] leading-[18px]'}`}>{v.tier}</span>}
         {v?.rarity === 'Legendary' && <span className="absolute top-1.5 right-1.5" title="ระดับตำนาน"><Diamond size={12} color="#ffd36a" /></span>}
       </span>
-      <span className={`truncate text-center font-display font-bold ${compact ? 'text-[11px]' : 'text-[12px]'} ${v ? 'text-bronze-hi' : 'text-bronze'}`}>{s.label}</span>
-      {!compact && <span className="-mt-1.5 truncate text-center text-[12px] text-[#e9e0cf]">{v?.name ?? 'ว่าง'}</span>}
+      <span className={`truncate text-center font-display font-bold ${compact ? 'text-[12px]' : 'text-[13px]'} ${v ? 'text-bronze-hi' : 'text-bronze'}`}>{s.label}</span>
+      {!compact && <span className="-mt-1.5 truncate text-center text-[13px] text-[#e9e0cf]">{v?.name ?? 'ว่าง'}</span>}
     </button>
   );
 }
@@ -80,7 +80,7 @@ export function GearBoard({ view, onPick, onOpen, selected, heroAlt, compact }: 
   if (compact) {
     return (
       <section aria-label="ช่องใส่ของ" className="flex min-w-0 flex-col gap-3">
-        <div className="grid grid-cols-[minmax(0,70px)_minmax(0,1fr)_minmax(0,70px)] gap-2.5">
+        <div className="grid grid-cols-[minmax(0,64px)_minmax(0,1fr)_minmax(0,64px)] gap-2.5">
           <div className="flex flex-col gap-2">{LEFT.map(tile)}</div>
           <Character filled={filled} total={ALL_SLOTS.length} alt={heroAlt} compact />
           <div className="flex flex-col gap-2">{RIGHT.map(tile)}</div>
@@ -128,7 +128,7 @@ function Character({ filled, total, alt, compact }: { filled: number; total: num
       <img src={art('hero-adventurer.webp')} alt={alt ?? 'ตัวละครนักผจญภัย ยืนเต็มตัว'} draggable={false}
         className={`relative block h-[88%] max-w-[94%] object-contain ${compact ? 'mb-7 max-h-[470px]' : 'mb-8 max-h-[440px] sm:mb-11 sm:max-h-[560px]'}`}
         style={{ transform: `rotateY(${deg}deg)`, filter: 'drop-shadow(0 0 24px rgba(63,208,189,.25))' }} />
-      <figcaption className="absolute top-2 right-2 left-2 flex flex-wrap justify-between gap-2 text-[11px] sm:top-3 sm:right-3 sm:left-3 sm:text-[12px]">
+      <figcaption className="absolute top-2 right-2 left-2 flex flex-wrap justify-between gap-2 text-[12px] sm:top-3 sm:right-3 sm:left-3 sm:text-[13px]">
         <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-[#e9d6b4] sm:px-3">ลากเพื่อหมุนตัวละคร</span>
         <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-gem sm:px-3">ใส่แล้ว {filled} / {total} ช่อง</span>
       </figcaption>

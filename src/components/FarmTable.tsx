@@ -90,7 +90,7 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
               <div className="clip-oct flex h-full items-center gap-3 bg-panel p-4">
                 <span className="relative flex size-12 shrink-0 items-center justify-center">
                   <ItemIcon name={r.monster.name} size={44} />
-                  <span className="clip-oct-sm absolute -top-1 -left-1 px-1.5 font-display text-[12px] font-bold text-obsidian" style={{ background: MEDAL[i] }}>{i + 1}</span>
+                  <span className="clip-oct-sm absolute -top-1 -left-1 px-1.5 font-display text-[13px] font-bold text-obsidian" style={{ background: MEDAL[i] }}>{i + 1}</span>
                 </span>
                 <div className="min-w-0 flex-1">
                   <p className="font-display text-[16px] leading-tight font-bold break-words text-parchment-hi">{r.monster.name}</p>
@@ -98,7 +98,7 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
                 </div>
                 <div className="text-right">
                   <p className="font-display text-[20px] leading-none font-bold text-gem tabular-nums">{r.expPerEffHp == null ? t.farm.immune : fmt(r.expPerEffHp * 1000, 2)}</p>
-                  <p className="mt-1 text-[10px] text-faint">EXP / 1k HP</p>
+                  <p className="mt-1 text-[11px] text-faint">EXP / 1k HP</p>
                 </div>
               </div>
             </li>
@@ -147,7 +147,7 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
           <tbody className="divide-y divide-rune ">
             {rows.map((r) => (
               <tr key={r.monster.name} className={`transition-colors hover:bg-gem/6 ${r.rank <= 3 ? 'bg-gem/[0.04]' : ''}`}>
-                <td className="px-2 py-1.5 break-words"><span className="flex items-center gap-2"><ItemIcon name={r.monster.name} size={28} /><span>{r.rank <= 3 && <Diamond size={8} color={MEDAL[r.rank - 1]} className="mr-1 inline" />}{r.rank}. {r.monster.name}<span className="block text-[11px] text-faint">{t.categories[r.monster.category]}</span></span></span></td>
+                <td className="px-2 py-1.5 break-words"><span className="flex items-center gap-2"><ItemIcon name={r.monster.name} size={28} /><span>{r.rank <= 3 && <Diamond size={8} color={MEDAL[r.rank - 1]} className="mr-1 inline" />}{r.rank}. {r.monster.name}<span className="block text-[12px] text-faint">{t.categories[r.monster.category]}</span></span></span></td>
                 <td className="px-2 tabular-nums">{r.monster.level ?? '?'}</td>
                 <td className="px-2 break-words text-xs">{r.monster.zone ?? '—'}</td>
                 <td className="px-2 text-xs">{timeLabel(r.monster.active)}</td>

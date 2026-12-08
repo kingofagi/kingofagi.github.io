@@ -12,8 +12,11 @@ import type { DerivedKey } from '@/engine/stats.ts';
 import { Card, fmtDuration, fmt } from '../ui.tsx';
 import { WikiCredit } from '../WikiCredit.tsx';
 import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
+import { ALL_SLOTS } from './GearBoard.tsx';
+import { Diamond } from '../fantasy.tsx';
+import { inputCls } from '../ui.tsx';
 
-const inp = 'min-h-10 w-full min-w-0 rounded-lg border border-bronze-dim bg-panel px-2 text-sm ';
+const inp = inputCls;
 const KEYS: DerivedKey[] = ['M.ATK', 'P.ATK', 'Crit Rate', 'Crit Dmg', 'Dmg Up', 'Ign DEF', 'Cast Spd', 'Atk Spd', 'Max HP', 'Max MP', 'MP/s', 'DEF', 'MDEF', 'Move Spd', 'PvE Dmg', 'PvP Dmg', 'PvP Resist'];
 const LOWER_IS_BETTER = new Set(['TTK']);
 
@@ -80,6 +83,7 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
           ))}
         </div>
       </Card>
+      {cols.length > 0 && <GearCompare builds={cols.map((c) => c.r!.w)} />}
       {cols.length === 0 ? <p className="text-sm text-faint">เลือกอย่างน้อย 1 บิลด์ — บันทึกบิลด์ลงคลังได้ที่หน้าจัดชุดตัวละคร</p> : (
         <Card title="เทียบ">
           <table className="w-full table-fixed text-sm">
@@ -99,5 +103,67 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
       )}
       <WikiCredit sources={bosses.map((m) => m.source)} />
     </div>
+  );
+}
+
+interface Cell { name: string; upgrade?: number; level?: number; stones: string[] }
+function cellOf(w: WebBuild, id: string): Cell | null {
+  if (id === 'Pet') return w.pet?.name ? { name: w.pet.name, level: w.pet.level, stones: [] } : null;
+  if (id === 'Mount') return w.mount ? { name: w.mount, stones: [] } : null;
+  const g = w.gear[id];
+  return g?.item ? { name: g.item, upgrade: g.upgrade, stones: (g.stones ?? []).filter(Boolean) } : null;
+}
+const sig = (c: Cell | null) => (c ? `${c.name}|${c.upgrade ?? ''}|${c.level ?? ''}|${c.stones.join(',')}` : '');
+
+/** ของที่ใส่ + หิน (Spirit Stone) ของแต่ละบิลด์ แถวละช่อง — แถวที่ต่างกันมีเพชรสีเขียวนำหน้า */
+function GearCompare({ builds }: { builds: WebBuild[] }) {
+  const rows = ALL_SLOTS.map((s) => ({ s, cells: builds.map((w) => cellOf(w, s.id)) })).filter((r) => r.cells.some(Boolean));
+  const stoneCount = builds.map((w) => Object.values(w.gear).reduce((n, g) => n + (g.stones ?? []).filter(Boolean).length, 0));
+  return (
+    <Card title="ของที่ใส่ & หิน" right={<span className="text-xs text-faint"><Diamond size={8} color="var(--color-gem)" className="mr-1 inline" />= ช่องที่ต่างกัน</span>}>
+      {rows.length === 0 ? <p className="text-sm text-faint">ยังไม่มีบิลด์ไหนใส่ของ</p> : (
+        <div className="overflow-x-auto">
+          <table className="w-full min-w-[560px] table-fixed text-sm">
+            <colgroup><col className="w-[120px] sm:w-[150px]" />{builds.map((_, i) => <col key={i} />)}</colgroup>
+            <thead><tr><th />{builds.map((w, i) => <th key={i} className="pb-2 text-left font-display text-[15px] font-bold break-words text-parchment-hi">{w.name}</th>)}</tr></thead>
+            <tbody>
+              {rows.map(({ s, cells }) => {
+                const diff = builds.length > 1 && new Set(cells.map(sig)).size > 1;
+                return (
+                  <tr key={s.id} className={`border-t border-rune align-top ${diff ? 'bg-gem/[0.04]' : ''}`}>
+                    <th className="py-2.5 pr-2 text-left text-[14px] font-normal text-bronze-hi">
+                      {diff && <Diamond size={8} color="var(--color-gem)" className="mr-1.5 inline" />}{s.label}
+                    </th>
+                    {cells.map((c, i) => (
+                      <td key={i} className="py-2.5 pr-3">
+                        {c ? (
+                          <div className="flex min-w-0 flex-col gap-1.5">
+                            <span className="flex min-w-0 items-center gap-2">
+                              <span className="clip-oct-sm flex size-9 shrink-0 items-center justify-center bg-card"><ItemIcon name={c.name} size={30} /></span>
+                              <span className="min-w-0 break-words text-parchment">{c.name}</span>
+                              {c.upgrade ? <span className="shrink-0 font-display text-[14px] font-bold text-gem">+{c.upgrade}</span> : null}
+                              {c.level ? <span className="shrink-0 text-[14px] text-gem">Lv.{c.level}</span> : null}
+                            </span>
+                            {c.stones.length > 0 && (
+                              <span className="flex flex-wrap gap-1 pl-11">
+                                {c.stones.map((st, k) => <span key={k} className="clip-oct-sm flex items-center gap-1 bg-panel-2 px-1.5 py-0.5 text-[13px] text-muted"><ItemIcon name={st} size={16} />{st}</span>)}
+                              </span>
+                            )}
+                          </div>
+                        ) : <span className="text-faint">—</span>}
+                      </td>
+                    ))}
+                  </tr>
+                );
+              })}
+              <tr className="border-t border-bronze-dim">
+                <th className="py-2.5 text-left text-[14px] font-normal text-bronze-hi">หินที่ใส่รวม</th>
+                {stoneCount.map((n, i) => <td key={i} className="py-2.5 font-display font-bold text-gem">{n} ก้อน</td>)}
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      )}
+    </Card>
   );
 }

@@ -266,7 +266,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
           )}
           {gearNext.length > 0 && (
             <>
-              <h3 className="mt-4 mb-2 font-display text-[12px] font-bold text-bronze">ของชิ้นถัดไป</h3>
+              <h3 className="mt-4 mb-2 font-display text-[13px] font-bold text-bronze">ของชิ้นถัดไป</h3>
               <ul className="space-y-1.5 text-sm">
                 {gearNext.map((g) => (
                   <li key={g.slot} className="min-w-0 border-b border-rune pb-1.5 break-words">
@@ -299,17 +299,17 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
 function Big({ label, value, sub, icon }: { label: string; value: string; sub?: string; icon?: string }) {
   return (
     <div className="clip-oct-sm flex min-w-0 flex-col items-center bg-panel-2 px-2 py-2.5 text-center">
-      <span className="text-[11px] text-muted sm:text-xs">{label}</span>
+      <span className="text-[12px] text-muted sm:text-xs">{label}</span>
       {icon && <ItemIcon name={icon} size={40} />}
       <span className="font-display text-[19px] leading-tight font-bold break-words text-parchment-hi sm:text-[28px]">{value}</span>
-      {sub && <span className="text-[11px] text-gem sm:text-xs">{sub}</span>}
+      {sub && <span className="text-[12px] text-gem sm:text-xs">{sub}</span>}
     </div>
   );
 }
 function Mini({ k, v }: { k: string; v: string }) {
   return (
     <div className="flex min-w-0 flex-col rounded bg-obsidian/50 px-1 py-1">
-      <dt className="text-[10px] text-muted">{k}</dt>
+      <dt className="text-[11px] text-muted">{k}</dt>
       <dd className="text-sm font-semibold break-words text-gem tabular-nums">{v}</dd>
     </div>
   );
