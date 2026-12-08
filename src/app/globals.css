@@ -64,12 +64,11 @@ input[type='number'] { -moz-appearance: textfield; }
 /* ป้ายหัวข้อแบบยืดช่องไฟ — ใช้กับข้อความอังกฤษเท่านั้น (ภาษาไทยยืดแล้วสระ/วรรณยุกต์ลอย) */
 @utility tracking-orn { letter-spacing: .25em; }
 
-/* แถบเลื่อนธีมมืด */
-* { scrollbar-color: #4a3826 transparent; scrollbar-width: thin; }
-::-webkit-scrollbar { width: 10px; height: 10px; }
-::-webkit-scrollbar-thumb { background: #4a3826; border: 3px solid transparent; background-clip: padding-box; border-radius: 10px; }
-::-webkit-scrollbar-thumb:hover { background-color: #5a4330; }
-::-webkit-scrollbar-track { background: transparent; }
+/* แถบเลื่อนธีมมืด — อยู่ใน @layer base เพื่อให้คลาส [scrollbar-width:none] (แถบแท็บ/เมนู) ชนะได้
+   (CSS นอก layer มีน้ำหนักมากกว่า utility ของ Tailwind ทุกตัว → เคยทำให้แถบเลื่อนโผล่ใต้แท็บบนมือถือ) */
+@layer base {
+  * { scrollbar-color: #4a3826 transparent; scrollbar-width: thin; }
+}
 
 /* จอคอมกว้าง (1920px ขึ้นไปที่ซูม 100%) — ขยายทั้งหน้าตามสัดส่วน ไม่ให้ตัวอักษร/ปุ่มดูเล็ก
    ใช้ zoom เพราะมีขนาดแบบ px หลายจุด (ช่องใส่ของ, ไอคอน) — rem อย่างเดียวขยายไม่ครบ

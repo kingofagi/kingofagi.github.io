@@ -35,7 +35,7 @@ export function Tabs<T extends string>({ tabs, value, onChange, className = '', 
   };
   return (
     <div ref={list} role="tablist" aria-label={label} onKeyDown={key}
-      className={`relative flex min-w-0 gap-1 overflow-x-auto border-b border-bronze-dim [scrollbar-width:none] ${className}`}>
+      className={`relative flex min-w-0 gap-1 overflow-x-auto border-b border-bronze-dim [scrollbar-width:none] [&::-webkit-scrollbar]:hidden ${className}`}>
       {tabs.map((t) => {
         const on = t.id === value;
         return (
