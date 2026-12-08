@@ -55,7 +55,7 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
       <div className="min-w-0 space-y-4">
         <BuildLinkCard build={build} stones={data.stones} target={target} compact={embedded} />
         <Card title={t.attacker.title} right={<button type="button" onClick={() => confirm('รีเซ็ตค่าทั้งหมด?') && s.reset()} className="min-h-9 rounded-lg px-3 text-xs text-faint hover:bg-panel-2 ">{t.common.reset}</button>}>
-          <p className="mb-3 text-xs text-faint">{s.fromBuild ? 'ค่ามาจากหน้าจัดชุดตัวละคร (รวมบัฟแล้ว) — แก้เลขเองได้ แต่จะถูกทับเมื่อ build เปลี่ยน' : t.attacker.hint}</p>
+          <p className="mb-3 text-xs text-faint">{s.fromBuild ? 'ค่ามาจากหน้าจัดชุดตัวละคร (รวมบัฟแล้ว) — แก้เลขเองได้ แต่จะถูกทับเมื่อบิลด์เปลี่ยน' : t.attacker.hint}</p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             <SelectField label={t.attacker.job} value={s.job} onChange={(v) => s.set('job', v)} options={data.jobs.map((j) => ({ value: j.name, label: j.name }))} />
             <NumberField label={t.attacker.pAtk} value={A.pAtk} onChange={pa('pAtk')} min={0} />
@@ -84,7 +84,7 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
             </div>
           )}
           <details className="mt-3 border-t border-rune pt-2" open={!codexIsEmpty(A.codex)}>
-            <summary className="flex min-h-11 cursor-pointer items-center gap-2 text-sm text-parchment">Codex <span className="text-xs text-faint">(ใช้ค่าที่ตรงกับเผ่า/ขนาดของเป้า + all) — ตอนนี้ได้ {codexPctFor(A.codex, target.race, target.size)}%</span></summary>
+            <summary className="flex min-h-11 cursor-pointer items-center gap-2 text-sm text-parchment">โคเด็กซ์ <span className="text-xs text-faint">(ใช้ค่าที่ตรงกับเผ่า/ขนาดของเป้า + all) — ตอนนี้ได้ {codexPctFor(A.codex, target.race, target.size)}%</span></summary>
             <div className="pt-2"><CodexEditor value={A.codex} onChange={(c) => s.patch('attacker', { codex: c })} /></div>
           </details>
           <div className="mt-3 flex items-center justify-between gap-2 text-xs text-muted">

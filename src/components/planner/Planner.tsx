@@ -72,7 +72,7 @@ export function Planner({ build: bdata, combat, plan }: { build: BuildPageData; 
 
   return (
     <div className={`space-y-4 ${ready ? '' : 'opacity-60'}`}>
-      <Card title="จุดตั้งต้น (จากหน้าจัดชุดตัวละคร)" right={<Link href="/build/" className="text-sm text-gem underline">แก้ Build</Link>}>
+      <Card title="จุดตั้งต้น (จากหน้าจัดชุดตัวละคร)" right={<Link href="/build/" className="text-sm text-gem underline">แก้บิลด์</Link>}>
         <p className="text-sm">{b.race} · {b.job} · Lv.{b.level} · ของใส่ {Object.keys(b.gear).length} ชิ้น · แต้มใช้ {used}/{total}{' '}
           {STAT_KEYS.map((k) => <span key={k} className="mr-2 inline-block tabular-nums">{k} {b.alloc[k] + raceStats[k]}</span>)}</p>
         <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
@@ -133,7 +133,7 @@ export function Planner({ build: bdata, combat, plan }: { build: BuildPageData; 
       <Card title="จัดแต้มอัตโนมัติ (optimizer)">
         <div className="flex flex-wrap gap-2">
           <button type="button" disabled={busy} className={`${btn} bg-gem text-[#071311] disabled:opacity-50`} onClick={() => run(() => setOpt(optimize(ctx, b.level, locks)))}>{busy ? 'กำลังคำนวณ…' : `คำนวณแต้มที่ดีที่สุดที่ Lv.${b.level}`}</button>
-          {opt?.ok && <button type="button" className={`${btn} border border-bronze-dim `} onClick={() => { if (confirm('แทนที่แต้มในหน้า Build ด้วยผลนี้?')) b.setField('alloc', opt.alloc); }}>ใช้กับ Build</button>}
+          {opt?.ok && <button type="button" className={`${btn} border border-bronze-dim `} onClick={() => { if (confirm('แทนที่แต้มในหน้าจัดชุดตัวละคร ด้วยผลนี้?')) b.setField('alloc', opt.alloc); }}>ใช้กับบิลด์</button>}
         </div>
         {opt && (
           <div className="mt-3">
@@ -165,7 +165,7 @@ export function Planner({ build: bdata, combat, plan }: { build: BuildPageData; 
       </Card>
 
       <Card title="แผนอัปสกิล & หนังสือ">
-        {planRows.length === 0 ? <p className="text-sm text-faint">ตั้งเลเวลเป้าหมายของสกิลในการ์ด “สกิลเป้าหมาย” (มากกว่าเลเวลปัจจุบันในหน้า Build)</p> : (
+        {planRows.length === 0 ? <p className="text-sm text-faint">ตั้งเลเวลเป้าหมายของสกิลในการ์ด “สกิลเป้าหมาย” (มากกว่าเลเวลปัจจุบันในหน้าจัดชุดตัวละคร)</p> : (
           <ul className="space-y-2">
             {planRows.map((r) => (
               <li key={r.skill.name} className="rounded-lg border border-bronze-dim p-2 text-sm ">

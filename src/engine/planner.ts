@@ -1,6 +1,6 @@
 /**
  * M5 — Stat & Skill Planner (สเปก 7) — pure functions
- * ทุกการประเมินใช้ build จริง (ของใส่/หิน/สัตว์) ผ่าน computeBuild + evaluate เพื่อให้ตัวเลขตรงกับหน้า Build/คำนวณดาเมจ
+ * ทุกการประเมินใช้ build จริง (ของใส่/หิน/สัตว์) ผ่าน computeBuild + evaluate เพื่อให้ตัวเลขตรงกับหน้าจัดชุดตัวละคร/คำนวณดาเมจ
  */
 import { BASE_STAT_CAP, POINTS_PER_LEVEL, SKILL, STAT_KEYS, WEAPON_TYPES, type StatKey, type WeaponType } from './constants.ts';
 import { computeBuild, type BuildData, type BuildInput, type BuildStats } from './build-stats.ts';

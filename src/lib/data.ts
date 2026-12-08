@@ -40,7 +40,7 @@ export const RULE_PAGES: SourceRef[] = ['Derived Stats', 'Elements and Races', '
   title: t, url: `https://roblox-the-portal.fandom.com/wiki/${t.replace(/ /g, '_')}`, fetchedAt: '',
 }));
 
-/** ช่องที่หน้า Build ใช้ (ชื่อตามวิกิ) */
+/** ช่องที่หน้าจัดชุดตัวละคร ใช้ (ชื่อตามวิกิ) */
 export const GEAR_SLOTS = ['Upper Headgear', 'Middle Headgear', 'Lower Headgear', 'Head', 'Hands', 'Chest', 'Legs', 'Feet', 'Necklace', 'Bracelet', 'Main Hand', 'Off Hand', 'Bag', 'Wing'] as const;
 
 export function getBuildData() {
@@ -64,8 +64,11 @@ export function getBuildData() {
   const buffFoods = list('buff-foods', S.BuffFood).map((f) => ({ name: f.name, effect: f.effect, affects: f.affects, durationSec: f.durationSec, source: f.source as SourceRef }));
   const buffSkills = list('skills', S.Skill).filter((s) => s.levels.some((l) => 'Buff' in l.extra || 'Stat Bonus' in l.extra))
     .map((s) => ({ name: s.name, job: s.job, group: s.group, scalingStat: s.scalingStat, levels: s.levels.map((l) => ({ level: l.level, extra: l.extra })), source: s.source as SourceRef }));
+  // สกิลกดใช้ที่ไม่ใช่สกิลโจมตี (บัฟ/ฮีล/ซัพพอร์ต + สกิลติดตัวอาชีพ) — ให้เลือกอัพในหน้าจัดชุดตัวละคร ได้ครบทุกสกิลของสาย
+  const supportSkills = list('skills', S.Skill).filter((s) => s.type === 'Active' && s.group !== 'Wing' && !isAttackSkill(s as never))
+    .map((s) => ({ name: s.name, group: s.group, job: s.job, scalingStat: s.scalingStat, description: s.description, levels: s.levels.map((l) => ({ level: l.level, cooldown: l.cooldown, mpCost: l.mpCost, extra: l.extra })), source: s.source as SourceRef }));
   return {
-    items, pets, mounts, titles, races, passiveSkills, images, buffFoods, buffSkills,
+    items, pets, mounts, titles, races, passiveSkills, images, buffFoods, buffSkills, supportSkills,
     identify: { slots: identify.slots, stats: identify.statChance.map((x) => x.stat), valueByRarity: identify.valueByRarity, source: identify.source as SourceRef },
     titleSource: { title: 'Title', url: 'https://roblox-the-portal.fandom.com/wiki/Title', fetchedAt: '' } as SourceRef,
   };

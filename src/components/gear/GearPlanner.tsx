@@ -47,7 +47,7 @@ export function GearPlanner({ build: bd, combat, plan, gear: gd }: { build: Buil
 
   return (
     <div className={`space-y-4 ${ready ? '' : 'opacity-60'}`}>
-      <Card title="จุดตั้งต้น" right={<Link href="/build/" className="text-sm text-gem underline">แก้ Build</Link>}>
+      <Card title="จุดตั้งต้น" right={<Link href="/build/" className="text-sm text-gem underline">แก้บิลด์</Link>}>
         <p className="text-sm">ของใส่ {Object.keys(b.gear).length} ชิ้น · คิด DPS จาก {focusTxt || 'โจมตีปกติ'} · เป้า:</p>
         <select className={`${inp} mt-1 w-full`} value={b.target} onChange={(e) => b.setField('target', e.target.value)}>
           <option value="__dummy">หุ่นฝึก (ไม่มีป้องกัน)</option>
@@ -92,7 +92,7 @@ function SetsTab({ bd, data, scoreGear, raceStats }: { bd: BuildPageData; data: 
     setName('');
   };
   return (
-    <Card title="ชุดของ (presets)">
+    <Card title="ชุดของที่บันทึกไว้">
       <div className="flex flex-wrap gap-2">
         <input className={`${inp} flex-1`} list="preset-names" maxLength={40} value={name} onChange={(e) => setName(e.target.value)} placeholder="ชื่อชุด เช่น ตีบอส" />
         <datalist id="preset-names">{['ฟาร์ม', 'ตีบอส', 'PvP', 'ขุดแร่', 'วิ่งไว'].map((x) => <option key={x} value={x} />)}</datalist>
@@ -117,7 +117,7 @@ function SetsTab({ bd, data, scoreGear, raceStats }: { bd: BuildPageData; data: 
           </tbody>
         </table>
       </div>
-      {!names.length && <p className="mt-2 text-xs text-faint">ยังไม่มีชุดที่บันทึก — ใส่ของในหน้า Build แล้วกดบันทึก เช่น ชุดฟาร์ม / ตีบอส / PvP / ขุดแร่ / วิ่งไว</p>}
+      {!names.length && <p className="mt-2 text-xs text-faint">ยังไม่มีชุดที่บันทึก — ใส่ของในหน้าจัดชุดตัวละคร แล้วกดบันทึก เช่น ชุดฟาร์ม / ตีบอส / PvP / ขุดแร่ / วิ่งไว</p>}
       <p className="mt-1 text-xs text-faint">ตารางเลื่อนซ้าย-ขวาได้บนจอเล็ก · DPS คิดกับเป้าและสกิลเดียวกันทุกชุด</p>
       {void bd}
     </Card>
@@ -145,7 +145,7 @@ function UpgradeTab({ gd, bd, scoreGear, baseScore }: { gd: GearData; bd: BuildP
       return { lv, dps: scoreGear({ ...b.gear, [slot]: { ...piece, upgrade: lv, shown } }), slots: stoneSlots(piece.initialSlots, lv) };
     });
   }, [piece, from, slot, b.gear]); // eslint-disable-line react-hooks/exhaustive-deps
-  if (!slots.length) return <Card title="จำลองตีบวก"><p className="text-sm text-faint">ยังไม่ได้ใส่ของในหน้า Build</p></Card>;
+  if (!slots.length) return <Card title="จำลองตีบวก"><p className="text-sm text-faint">ยังไม่ได้ใส่ของในหน้าจัดชุดตัวละคร</p></Card>;
   return (
     <Card title="จำลองตีบวก">
       <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
@@ -215,9 +215,9 @@ function TransmuteTab({ gd, bd, scoreGear, baseScore, data, raceStats }: { gd: G
   const [form, setForm] = useState<TransmuteForm>('Azrael');
   const heart = gd.transmute.forms.find((f) => f.form === form)?.heart;
   const bk = useMemo(() => (heart && hearts ? breakdown(heart, hearts, gd.recipes) : null), [heart, hearts, gd.recipes]);
-  if (!piece || !res) return <Card title="Transmute"><p className="text-sm text-faint">ใส่อาวุธ/โล่ T4 ที่ Transmute ได้ในหน้า Build ก่อน ({gd.transmute.eligible.map((e) => e.item).join(', ')})</p></Card>;
+  if (!piece || !res) return <Card title="แปลงค่าของ (Transmute)"><p className="text-sm text-faint">ใส่อาวุธ/โล่ T4 ที่ Transmute ได้ในหน้าจัดชุดตัวละคร ก่อน ({gd.transmute.eligible.map((e) => e.item).join(', ')})</p></Card>;
   return (
-    <Card title={`Transmute: ${piece.item} +${piece.upgrade}`}>
+    <Card title={`แปลงค่า: ${piece.item} +${piece.upgrade}`}>
       <p className="text-xs text-faint">ทำได้ครั้งเดียว · เก็บระดับตีบวก หิน ช่อง และความดีของค่าสุ่มเดิม · ต้องใช้ Heart {hearts ?? '?'} อัน</p>
       <ul className="mt-2 space-y-1.5">
         {rows.map((r) => (
@@ -265,10 +265,10 @@ function IdentifyTab({ gd, bd, scoreGear, baseScore }: { gd: GearData; bd: Build
   }, [piece, rarity, withoutId]); // eslint-disable-line react-hooks/exhaustive-deps
   const ev = useMemo(() => (piece ? identifyExpected(gd.identify, (st, v) => gainOf(st, v) - withoutId) : 0), [piece, withoutId]); // eslint-disable-line react-hooks/exhaustive-deps
   const curGain = piece?.identify ? baseScore - withoutId : 0;
-  if (!slots.length) return <Card title="Identify Advisor"><p className="text-sm text-faint">ใส่ของช่องที่ส่องได้ก่อน: {gd.identify.slots.join(', ')}</p></Card>;
+  if (!slots.length) return <Card title="แนะนำการส่องค่า (Identify)"><p className="text-sm text-faint">ใส่ของช่องที่ส่องได้ก่อน: {gd.identify.slots.join(', ')}</p></Card>;
   const target = ranked.find((r) => r.stat === want) ?? ranked[0];
   return (
-    <Card title="Identify Advisor">
+    <Card title="แนะนำการส่องค่า (Identify)">
       <div className="grid grid-cols-2 gap-2">
         <label className="text-sm"><span className="text-xs text-faint">ช่อง</span><select className={`${inp} w-full`} value={slot} onChange={(e) => setSlot(e.target.value)}>{slots.map((s) => <option key={s} value={s}>{b.gear[s].item}</option>)}</select></label>
         <label className="text-sm"><span className="text-xs text-faint">ประเมินที่ระดับ</span><select className={`${inp} w-full`} value={rarity} onChange={(e) => setRarity(e.target.value)}>{['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'].map((r) => <option key={r}>{r}</option>)}</select></label>
@@ -318,11 +318,11 @@ function StonesTab({ gd, combat, scoreGear }: { gd: GearData; combat: CombatData
     return { slot, piece, max, base, ranked: ranked.slice(0, 5), best, bestV: best.length ? avg({ ...b.gear, [slot]: { ...piece, stones: best } }) : base };
   }), [b.gear, targets]); // eslint-disable-line react-hooks/exhaustive-deps
   return (
-    <Card title="Spirit Stone Advisor">
+    <Card title="แนะนำหินวิญญาณ (Spirit Stone)">
       <Segmented value={mode} onChange={setMode} options={[{ value: 'target', label: 'เป้าที่เลือก' }, { value: 'abyss', label: 'ช่วงด่าน Abyss' }]} />
       {mode === 'abyss' && <select className={`${inp} mt-2 w-full`} value={pool} onChange={(e) => setPool(Number(e.target.value))}>{gd.abyss.pools.map((p, i) => <option key={i} value={i}>ด่าน {p.gates.min}–{p.gates.max}: {p.monsters.join(', ')}</option>)}</select>}
       <p className="mt-2 text-xs text-faint">{mode === 'abyss' ? `เฉลี่ย DPS กับมอน ${targets.length} ตัวในช่วงนี้` : 'คิดกับเป้าที่เลือกด้านบน'} · หินชนิดเดียวกันหลายก้อนนับซ้อน <Unconfirmed /></p>
-      {!slots.length && <p className="mt-2 text-sm text-faint">ใส่อาวุธ/หมวก/เสื้อ/กางเกง/โล่ในหน้า Build ก่อน</p>}
+      {!slots.length && <p className="mt-2 text-sm text-faint">ใส่อาวุธ/หมวก/เสื้อ/กางเกง/โล่ในหน้าจัดชุดตัวละคร ก่อน</p>}
       <ul className="mt-2 space-y-2">{result.map((r) => (
         <li key={r.slot} className="rounded-lg border border-bronze-dim p-2 text-sm ">
           <b className="break-words"><ItemIcon name={r.piece.item} size={24} className="mr-1 align-middle" />{r.piece.item} +{r.piece.upgrade}</b> <span className="text-xs text-faint">({r.max} ช่อง)</span>

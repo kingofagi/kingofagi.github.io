@@ -22,7 +22,7 @@ export function decodeBuild(code: string): DecodeResult {
   try { raw = JSON.parse(json); } catch { return { ok: false, error: 'โค้ดเสีย (JSON ไม่ถูกต้อง)' }; }
   const migrated = migrate(raw);
   const r = BuildSchema.safeParse(migrated);
-  if (!r.success) return { ok: false, error: 'ข้อมูล build ไม่ถูกต้อง: ' + r.error.issues.slice(0, 3).map((i) => `${i.path.join('.')} ${i.message}`).join('; ') };
+  if (!r.success) return { ok: false, error: 'ข้อมูลบิลด์ไม่ถูกต้อง: ' + r.error.issues.slice(0, 3).map((i) => `${i.path.join('.')} ${i.message}`).join('; ') };
   return { ok: true, build: r.data };
 }
 

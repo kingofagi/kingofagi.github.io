@@ -1,6 +1,6 @@
 'use client';
 /**
- * หน้า Build (ธีมแฟนตาซี): หัวหน้า → กระดานช่องใส่ของ + แผงไอเทมที่เลือก/สเตตัส → SKILL TOME
+ * หน้าจัดชุดตัวละคร (ธีมแฟนตาซี): หัวหน้า → กระดานช่องใส่ของ + แผงไอเทมที่เลือก/สเตตัส → SKILL TOME
  * แตะช่อง = เลือก (แผงขวาเปลี่ยน) · ปุ่ม "เปลี่ยนของ" = เปิด PieceEditor
  */
 import { useEffect, useMemo, useRef, useState } from 'react';
@@ -84,7 +84,10 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   }), [skills, b.skillLevels, attacker, target, stats.permanent]);
 
   // แต้มสกิล: นับสกิลโจมตีของอาชีพนี้ + passive (สกิลบัฟในแผงบัฟไม่นับ เพราะอาจเป็นบัฟจากเพื่อน)
-  const costList = useMemo(() => [...skills.map((s) => ({ name: s.name, group: s.group, levels: s.levels })), ...data.passiveSkills.map((s) => ({ name: s.name, group: s.group, levels: s.levels }))], [skills, data.passiveSkills]);
+  // สกิลบัฟ/ซัพพอร์ต/ติดตัว ของสายนี้ (General = ทุกสาย · Job = ตรงสาย หรือวิกิระบุว่าสายนี้ใช้ได้ด้วย)
+  const support = useMemo(() => data.supportSkills.filter((s) => s.group !== 'Job' || s.job === b.job || new RegExp(`\\b${b.job}\\b`).test(s.description ?? ''))
+    .sort((x, y) => Number(x.levels.length === 0) - Number(y.levels.length === 0) || Number(y.group === 'Job') - Number(x.group === 'Job') || x.name.localeCompare(y.name)), [data.supportSkills, b.job]);
+  const costList = useMemo(() => [...skills.map((s) => ({ name: s.name, group: s.group, levels: s.levels })), ...support.map((s) => ({ name: s.name, group: s.group, levels: s.levels })), ...data.passiveSkills.map((s) => ({ name: s.name, group: s.group, levels: s.levels }))], [skills, support, data.passiveSkills]);
   const effLevels = b.skillLevels;
   const sp = useMemo(() => {
     const total = skillPointsTotal(b.level, b.skillPtsPerLevel, b.skillRunes);
@@ -166,7 +169,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const sources: Src[] = [
     ...stats.pieces.map((p) => (p.item as unknown as { source: Src }).source), ...(race ? [race.source] : []),
     ...(b.pet ? [data.pets.find((p) => p.name === b.pet!.name)?.source] : []), ...(mon ? [mon.source] : []),
-    ...rows.filter((r) => r.lv > 0).map((r) => r.s.source), ...(b.title ? [data.titleSource] : []),
+    ...rows.filter((r) => r.lv > 0).map((r) => r.s.source), ...support.filter((s) => (b.skillLevels[s.name] ?? 0) > 0).map((s) => s.source), ...(b.title ? [data.titleSource] : []),
   ].filter(Boolean) as Src[];
 
   return (
@@ -174,7 +177,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
       {/* ---------- หัวหน้า ---------- */}
       <section className="-mx-4 -mt-6 flex flex-col items-center gap-3 px-4 pt-10 pb-6 text-center md:-mx-[72px] md:px-[72px] md:pt-12"
         style={{ background: 'radial-gradient(ellipse 60% 100% at 50% 0%, rgba(63,208,189,.10), transparent 70%)' }}>
-        <OrnamentHeading>BUILD PLANNER</OrnamentHeading>
+        <OrnamentHeading>จัดชุดตัวละคร</OrnamentHeading>
         <div className="clip-hex max-w-full bg-bronze p-[2px]">
           <div className="clip-hex bg-panel px-8 py-2.5 sm:px-14">
             <h1 className="font-display text-[26px] leading-[1.3] font-bold tracking-[0.04em] text-parchment-hi sm:text-[40px]">
@@ -182,7 +185,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
             </h1>
           </div>
         </div>
-        <p className="mt-2 max-w-[620px] text-[16px] text-muted sm:text-[17px]">ใส่ของทีละช่อง ดูค่าสเตตรวมได้ทันที แล้วแชร์เป็นลิงก์ให้เพื่อนในกิลด์เปิดดู build เดียวกัน</p>
+        <p className="mt-2 max-w-[620px] text-[16px] text-muted sm:text-[17px]">ใส่ของทีละช่อง ดูค่าสเตตรวมได้ทันที แล้วแชร์เป็นลิงก์ให้เพื่อนในกิลด์เปิดดูบิลด์เดียวกัน</p>
         <div className="mt-1 flex flex-wrap justify-center gap-2">
           <Chip>{b.job}{job?.role ? ` · ${job.role}` : ''}</Chip>
           {job?.primaryStat && <Chip>สเตตหลัก {job.primaryStat}</Chip>}
@@ -194,22 +197,42 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         <div className="mt-3 flex w-full flex-wrap justify-center gap-3">
           <GemButton onClick={sendToCalc} className="w-full sm:w-auto">คำนวณดาเมจละเอียด ↓</GemButton>
           <GemButton variant="secondary" onClick={share.copyLink}>คัดลอกลิงก์แชร์</GemButton>
-          <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" className={linkSecondaryCls()}>เทียบ build</Link></span>
+          <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" className={linkSecondaryCls()}>เทียบบิลด์</Link></span>
           <GemButton variant="secondary" onClick={share.saveLib}>บันทึกลงคลัง</GemButton>
         </div>
       </section>
 
-      {/* ---------- กระดาน + คอลัมน์ขวา ---------- */}
+      {/* ---------- ตรวจ build · คลัง (บนสุด) ---------- */}
+      <div className="pt-6"><ShareCard races={data.races} checks={checks} flash={flash} /></div>
+
+      {/* ---------- กระดาน + การ์ดแจกแต้ม | คอลัมน์ขวา ---------- */}
       <div className="flex flex-wrap items-start gap-8 pt-6 pb-16">
         <div className="flex min-w-0 flex-[999_1_640px] flex-col gap-6">
-          <GearBoard view={view} selected={selected} onPick={(s) => setSelected(s.id)} />
+          <GearBoard view={view} selected={selected} onPick={(s) => setSelected(s.id)} onOpen={(s) => { setSelected(s.id); setEditing(s); }} />
+          <p className="-mt-3 text-center text-xs text-faint">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก/แตะสองครั้ง = เปลี่ยนของ</p>
 
-
-          <BuffPanel foods={data.buffFoods} skills={data.buffSkills} buffs={b.buffs} stats={stats} onChange={(v) => b.setField('buffs', v)} />
-
-          <Card title="Codex" right={<span className="text-xs text-faint">ดูในเกม: Combat Stats → Codex vs …</span>}>
-            <CodexEditor value={b.codex} onChange={(c) => b.setField('codex', c)} />
-            <p className="mt-3 text-[12px] text-faint">ใช้กับเป้าที่ตรงเผ่า/ขนาด + all รวมกันเป็นตัวคูณเดียว <Unconfirmed /> · ค่านี้ผูกกับบัญชี ไม่หายตอนล้าง build</p>
+          <Card title="ตัวละคร · แจกแต้มสเตต" right={<button type="button" className="min-h-11 px-3 text-xs text-muted hover:text-gem" onClick={() => confirm('ล้างบิลด์ทั้งหมด?') && b.reset()}>ล้างทั้งหมด</button>}>
+            <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              <L label="เผ่า"><select className={inputCls} value={race?.name} onChange={(e) => b.setField('race', e.target.value)}>{data.races.map((r) => <option key={r.name}>{r.name}</option>)}</select></L>
+              <L label="สาย"><select className={inputCls} value={b.job} onChange={(e) => b.setField('job', e.target.value)}>{combat.jobs.map((j) => <option key={j.name}>{j.name}</option>)}</select></L>
+              <L label="เลเวล"><IntInput min={1} max={100} value={b.level} onChange={(v) => b.setField('level', v)} aria-label="เลเวลตัวละคร" /></L>
+              <L label="ฉายา"><select className={inputCls} value={b.title} onChange={(e) => b.setField('title', e.target.value)}><option value="">— ไม่มี —</option>{data.titles.map((t) => <option key={t.name} value={t.name}>{t.name} ({t.bonus.map((x) => `${x.stat}+${x.value}`).join(' ')})</option>)}</select></L>
+            </div>
+            <div className="mt-5 flex items-center justify-between gap-2">
+              <span className="font-display text-[12px] tracking-[0.25em] text-bronze">แจกแต้มสเตต</span>
+              <span className={`clip-oct-sm px-3 py-1 text-xs font-semibold ${pointsLeft < 0 ? 'bg-[#c0392b] text-white' : 'bg-gem text-[#071311]'}`}>เหลือ {pointsLeft} แต้ม / {stats.points.total}</span>
+            </div>
+            <div className="mt-3 grid grid-cols-1 gap-2 sm:grid-cols-2">
+              {STAT_KEYS.map((k) => (
+                <div key={k} className="clip-oct-sm flex min-w-0 items-center gap-1.5 bg-panel-2 p-1.5">
+                  <span className="w-10 shrink-0 pl-1 font-display text-sm font-bold text-parchment-hi">{k}</span>
+                  <button type="button" className="clip-oct-sm size-11 shrink-0 bg-rune text-lg text-parchment hover:text-gem focus-visible:outline-2 focus-visible:outline-gem" onClick={() => setAlloc(k, b.alloc[k] - 1)} aria-label={`ลด ${k}`}>−</button>
+                  <IntInput min={0} className={`${inputCls} px-1 text-center`} value={b.alloc[k]} onChange={(v) => setAlloc(k, v)} aria-label={`แต้ม ${k}`} />
+                  <button type="button" className="clip-oct-sm size-11 shrink-0 bg-rune text-lg text-parchment hover:text-gem focus-visible:outline-2 focus-visible:outline-gem" onClick={() => setAlloc(k, b.alloc[k] + 1)} aria-label={`เพิ่ม ${k}`}>+</button>
+                  <span className="w-14 shrink-0 pr-1 text-right text-xs text-muted tabular-nums" title="ถาวร (+ของใส่)">{stats.permanent[k]}{stats.bonusPoints[k] ? <span className="text-gem"> +{fmt(stats.bonusPoints[k], 1)}</span> : ''}</span>
+                </div>
+              ))}
+            </div>
           </Card>
         </div>
 
@@ -261,63 +284,38 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
 
           <StatsSheet stats={stats} base={statsBase} race={b.race} codex={b.codex} />
 
-          <ShareCard races={data.races} checks={checks} flash={flash} />
         </aside>
       </div>
 
-      {/* ---------- แจกแต้มสเตต + สกิล + passive (ข้างกัน) ---------- */}
+      {/* ---------- แต้มสกิล + สกิล + passive ---------- */}
       <section id="skills" className="-mx-4 border-t border-bronze-dim bg-night px-4 pt-12 pb-16 md:-mx-[72px] md:px-[72px]">
         <div className="mb-8 flex flex-col items-center gap-2 text-center">
-          <OrnamentHeading>STATS · SKILL TOME</OrnamentHeading>
-          <h2 className="font-display text-[26px] font-bold text-parchment-hi sm:text-[32px]">แจกแต้ม & สกิลของ {b.job}</h2>
+          <OrnamentHeading>ตำราสกิล</OrnamentHeading>
+          <h2 className="font-display text-[26px] font-bold text-parchment-hi sm:text-[32px]">สกิลของ {b.job}</h2>
         </div>
-        <div className="grid items-start gap-6 lg:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
-          <div className="flex min-w-0 flex-col gap-6 lg:sticky lg:top-4">
-                  <Card title="ตัวละคร · แจกแต้มสเตต" right={<button type="button" className="min-h-11 px-3 text-xs text-muted hover:text-gem" onClick={() => confirm('ล้าง build ทั้งหมด?') && b.reset()}>ล้างทั้งหมด</button>}>
-                    <div className="grid grid-cols-2 gap-3">
-                      <L label="เผ่า"><select className={inputCls} value={race?.name} onChange={(e) => b.setField('race', e.target.value)}>{data.races.map((r) => <option key={r.name}>{r.name}</option>)}</select></L>
-                      <L label="สาย"><select className={inputCls} value={b.job} onChange={(e) => b.setField('job', e.target.value)}>{combat.jobs.map((j) => <option key={j.name}>{j.name}</option>)}</select></L>
-                      <L label="เลเวล"><IntInput min={1} max={100} value={b.level} onChange={(v) => b.setField('level', v)} aria-label="เลเวลตัวละคร" /></L>
-                      <L label="ฉายา"><select className={inputCls} value={b.title} onChange={(e) => b.setField('title', e.target.value)}><option value="">— ไม่มี —</option>{data.titles.map((t) => <option key={t.name} value={t.name}>{t.name} ({t.bonus.map((x) => `${x.stat}+${x.value}`).join(' ')})</option>)}</select></L>
-                    </div>
-                    <div className="mt-5 flex items-center justify-between gap-2">
-                      <span className="font-display text-[12px] tracking-[0.25em] text-bronze">แจกแต้มสเตต</span>
-                      <span className={`clip-oct-sm px-3 py-1 text-xs font-semibold ${pointsLeft < 0 ? 'bg-[#c0392b] text-white' : 'bg-gem text-[#071311]'}`}>เหลือ {pointsLeft} แต้ม / {stats.points.total}</span>
-                    </div>
-                    <div className="mt-3 grid grid-cols-1 gap-2">
-                      {STAT_KEYS.map((k) => (
-                        <div key={k} className="clip-oct-sm flex min-w-0 items-center gap-1.5 bg-panel-2 p-1.5">
-                          <span className="w-10 shrink-0 pl-1 font-display text-sm font-bold text-parchment-hi">{k}</span>
-                          <button type="button" className="clip-oct-sm size-11 shrink-0 bg-rune text-lg text-parchment hover:text-gem focus-visible:outline-2 focus-visible:outline-gem" onClick={() => setAlloc(k, b.alloc[k] - 1)} aria-label={`ลด ${k}`}>−</button>
-                          <IntInput min={0} className={`${inputCls} px-1 text-center`} value={b.alloc[k]} onChange={(v) => setAlloc(k, v)} aria-label={`แต้ม ${k}`} />
-                          <button type="button" className="clip-oct-sm size-11 shrink-0 bg-rune text-lg text-parchment hover:text-gem focus-visible:outline-2 focus-visible:outline-gem" onClick={() => setAlloc(k, b.alloc[k] + 1)} aria-label={`เพิ่ม ${k}`}>+</button>
-                          <span className="w-14 shrink-0 pr-1 text-right text-xs text-muted tabular-nums" title="ถาวร (+ของใส่)">{stats.permanent[k]}{stats.bonusPoints[k] ? <span className="text-gem"> +{fmt(stats.bonusPoints[k], 1)}</span> : ''}</span>
-                        </div>
-                      ))}
-                    </div>
-                  </Card>
-            <Card title="แต้มสกิล" right={<span className={`clip-oct-sm px-3 py-1 text-xs font-semibold ${sp.left < 0 ? 'bg-[#c0392b] text-white' : 'bg-gem text-[#071311]'}`}>เหลือ {sp.left} / {sp.total}</span>}>
-              <div className="grid grid-cols-2 gap-3">
-                <L label={<>แต้มต่อเลเวล <Unconfirmed /></>}>
-                  <select className={inputCls} value={b.skillPtsPerLevel} onChange={(e) => b.setField('skillPtsPerLevel', Number(e.target.value))}>
-                    {SKILL_POINTS.perLevelChoices.map((x) => <option key={x} value={x}>{x} แต้ม/เลเวล</option>)}
-                  </select>
-                </L>
-                <L label={`Runestone (0–${SKILL_POINTS.runestoneMax})`}><IntInput min={0} max={SKILL_POINTS.runestoneMax} value={b.skillRunes} onChange={(v) => b.setField('skillRunes', v)} aria-label="จำนวน Skill Point Runestone" /></L>
-              </div>
-              <p className="mt-2 text-[12px] text-faint">อัพสกิล 1 เลเวล = ใช้ 1 แต้ม (อ่านหนังสือสกิล 1 เล่ม) · ใช้ไป {sp.used} แต้ม · สกิลติดตัวอาชีพ/สกิลปีกไม่ใช้แต้ม · สกิลบัฟในแผงบัฟไม่นับ</p>
-              {sp.left < 0 && <p className="mt-1 text-xs text-danger">ใช้แต้มสกิลเกิน {-sp.left} แต้ม — ลดสกิลลงหรือเพิ่มเลเวล/Runestone</p>}
-            </Card>
-          </div>
-
-          <div className="flex min-w-0 flex-col gap-5">
-            <label className="flex w-full max-w-md flex-col gap-1 text-left text-sm"><span className="text-xs text-muted">เป้าหมาย (ใช้คำนวณดาเมจสกิล)</span>
+        <div className="flex min-w-0 flex-col gap-5">
+          <div className="grid items-start gap-5 md:grid-cols-2">
+              <Card title="แต้มสกิล" right={<span className={`clip-oct-sm px-3 py-1 text-xs font-semibold ${sp.left < 0 ? 'bg-[#c0392b] text-white' : 'bg-gem text-[#071311]'}`}>เหลือ {sp.left} / {sp.total}</span>}>
+                <div className="grid grid-cols-2 gap-3">
+                  <L label={<>แต้มต่อเลเวล <Unconfirmed /></>}>
+                    <select className={inputCls} value={b.skillPtsPerLevel} onChange={(e) => b.setField('skillPtsPerLevel', Number(e.target.value))}>
+                      {SKILL_POINTS.perLevelChoices.map((x) => <option key={x} value={x}>{x} แต้ม/เลเวล</option>)}
+                    </select>
+                  </L>
+                  <L label={`Runestone (0–${SKILL_POINTS.runestoneMax})`}><IntInput min={0} max={SKILL_POINTS.runestoneMax} value={b.skillRunes} onChange={(v) => b.setField('skillRunes', v)} aria-label="จำนวน Skill Point Runestone" /></L>
+                </div>
+                <p className="mt-2 text-[12px] text-faint">อัพสกิล 1 เลเวล = ใช้ 1 แต้ม (อ่านหนังสือสกิล 1 เล่ม) · ใช้ไป {sp.used} แต้ม · สกิลติดตัวอาชีพ/สกิลปีกไม่ใช้แต้ม · สกิลบัฟในแผงบัฟไม่นับ</p>
+                {sp.left < 0 && <p className="mt-1 text-xs text-danger">ใช้แต้มสกิลเกิน {-sp.left} แต้ม — ลดสกิลลงหรือเพิ่มเลเวล/Runestone</p>}
+              </Card>
+            <label className="flex w-full flex-col gap-1 text-left text-sm"><span className="text-xs text-muted">เป้าหมาย (ใช้คำนวณดาเมจสกิล)</span>
               <select className={inputCls} value={b.target} onChange={(e) => b.setField('target', e.target.value)}>
                 <option value="__dummy">หุ่นฝึก (ไม่มีป้องกัน, ธาตุ Neutral)</option>
                 {combat.monsters.map((m) => <option key={m.name} value={m.name}>{m.name} (Lv.{m.level ?? '?'})</option>)}
               </select>
             </label>
+          </div>
             <h3 className="font-display text-[13px] tracking-[0.25em] text-bronze">สกิลโจมตี</h3>
+            <p className="-mt-3 text-xs text-faint">แสดงทุกสกิลที่ {b.job} อัพได้ — เลือกเองว่าจะลงสกิลไหน (เริ่มที่ “ไม่ลง”) แต้มสกิลจะลดตามเลเวลที่เลือก</p>
             <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,250px),1fr))] gap-5">
               {rows.map(({ s, lv, r, reqOk, need, have }) => {
                 const maxHits = r?.hits ?? 1;
@@ -356,7 +354,29 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
                 );
               })}
             </div>
-            <h3 className="mt-4 font-display text-[13px] tracking-[0.25em] text-bronze">PASSIVE</h3>
+            <h3 className="mt-4 font-display text-[13px] tracking-[0.25em] text-bronze">สกิลบัฟ · ฮีล · ซัพพอร์ต</h3>
+            <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,250px),1fr))] gap-5">
+              {support.map((s) => {
+                const innate = s.levels.length === 0;
+                const lv = innate ? 0 : Math.min(b.skillLevels[s.name] ?? 0, s.levels.length ? Math.max(...s.levels.map((l) => l.level)) : 0);
+                const row = s.levels.find((l) => l.level === lv) ?? s.levels[0];
+                const st = s.scalingStat as (typeof STAT_KEYS)[number] | null;
+                const need = lv * 3, have = st ? stats.permanent[st] : 0;
+                const fx = row ? [...Object.entries(row.extra).map(([k, v]) => `${k} ${typeof v === 'number' ? fmt(v, 2) : v}`), row.cooldown != null ? `CD ${row.cooldown} วิ` : '', row.mpCost != null ? `MP ${row.mpCost}` : ''].filter(Boolean) : [];
+                return innate ? (
+                  <SkillCard key={s.name} name={s.name} tag={`ติดตัวอาชีพ · ${s.scalingStat ?? '—'}`} level={0} levels={[]} onLevel={() => {}} fixed="ได้ตอนเลือกอาชีพ · ไม่ใช้แต้ม" />
+                ) : (
+                  <SkillCard key={s.name} name={s.name} tag={`${s.group === 'Job' ? b.job : 'ทุกสาย'} · ${s.scalingStat ?? '—'}`}
+                    level={lv} levels={s.levels.map((l) => l.level)} onLevel={(v) => setSkill(s.name, v)} plusBlocked={sp.left <= 0}>
+                    {lv > 0 && st && have < need && <p className="text-xs text-danger">ต้องมี {st} {need} (แต้มถาวร) — มี {have}</p>}
+                    {fx.length > 0 && <p className="text-xs break-words text-muted"><span className="text-gem">{lv > 0 ? `Lv.${lv}: ` : 'ตัวอย่าง Lv.1: '}</span>{fx.join(' · ')}</p>}
+                  </SkillCard>
+                );
+              })}
+            </div>
+            <p className="text-xs text-faint">เลือกอัพสกิลไหนก็ได้ตามแต้มที่มี · ผลบัฟต่อสเตต (Bless, Battle Cry ฯลฯ) เปิดใช้ได้ที่แผงบัฟในส่วนคำนวณดาเมจ</p>
+
+            <h3 className="mt-4 font-display text-[13px] tracking-[0.25em] text-bronze">สกิลแฝง (Passive)</h3>
             <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,250px),1fr))] gap-5">
               {data.passiveSkills.map((s) => {
                 const lv = b.skillLevels[s.name] ?? 0;
@@ -373,19 +393,26 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
               })}
             </div>
             <p className="text-xs text-faint">ค่า “Damage” ของ Mastery คิดเป็น Dmg Up % (วิกิไม่ระบุหน่วย) <Unconfirmed /> · ถือคู่ได้ Mastery ของทั้ง 2 มือ</p>
-          </div>
         </div>
       </section>
 
       {/* ---------- คำนวณดาเมจละเอียด (รวมจากหน้า /damage/ เดิม) ---------- */}
       <section id="damage" className="scroll-mt-4 pt-12">
         <div className="mb-6 flex flex-col items-center gap-2 text-center">
-          <OrnamentHeading>DAMAGE CALCULATOR</OrnamentHeading>
+          <OrnamentHeading>เครื่องคำนวณ</OrnamentHeading>
           <h2 className="font-display text-[24px] font-bold text-parchment-hi sm:text-[28px]">คำนวณดาเมจละเอียด</h2>
-          <p className="max-w-[620px] text-sm text-muted">ใช้สเตตจาก build นี้อัตโนมัติ · แจกแจงทุกขั้น, TTK, สกิลดีที่สุดต่อเป้า, เป้าแบบกำหนดเอง/ผู้เล่น</p>
-          {!calcOpen && <GemButton className="mt-2" onClick={() => setCalcOpen(true)}>เปิดเครื่องคำนวณดาเมจ</GemButton>}
+          <p className="max-w-[620px] text-sm text-muted">บัฟอาหาร/สกิลบัฟ/โคเด็กซ์ · ใช้สเตตจากบิลด์นี้อัตโนมัติ · แจกแจงทุกขั้น, TTK, สกิลดีที่สุดต่อเป้า, เป้าแบบกำหนดเอง/ผู้เล่น</p>
         </div>
-        {calcOpen && <DamageCalc data={combat} build={data} rules={rules} embedded />}
+        {/* บัฟ + Codex มีผลกับสเตตทั้งหน้า → แสดงตลอด แม้ยังไม่เปิดเครื่องคำนวณ */}
+        <div className="mb-6 grid items-start gap-6 lg:grid-cols-2">
+          <BuffPanel foods={data.buffFoods} skills={data.buffSkills} buffs={b.buffs} stats={stats} onChange={(v) => b.setField('buffs', v)} />
+          <Card title="โคเด็กซ์ (Codex)" right={<span className="text-xs text-faint">ดูในเกม: Combat Stats → Codex vs …</span>}>
+            <CodexEditor value={b.codex} onChange={(c) => b.setField('codex', c)} />
+            <p className="mt-3 text-[12px] text-faint">ใช้กับเป้าที่ตรงเผ่า/ขนาด + all รวมกันเป็นตัวคูณเดียว <Unconfirmed /> · ค่านี้ผูกกับบัญชี ไม่หายตอนล้างบิลด์</p>
+          </Card>
+        </div>
+        {calcOpen ? <DamageCalc data={combat} build={data} rules={rules} embedded />
+          : <div className="flex justify-center"><GemButton onClick={() => setCalcOpen(true)}>เปิดเครื่องคำนวณดาเมจ</GemButton></div>}
       </section>
 
       <div className="pt-8"><WikiCredit sources={sources} /></div>
@@ -407,7 +434,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
 
 /** การ์ดสกิล: กรอบ bronze-dim 1px 2 ชั้น + วงรูน 44px */
 const stepBtn = 'clip-oct-sm size-11 shrink-0 bg-rune text-lg text-parchment hover:text-gem disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-gem';
-function SkillCard({ name, tag, level, levels, onLevel, plusBlocked, children }: { name: string; tag: string; level: number; levels: number[]; onLevel: (v: number) => void; plusBlocked?: boolean; children?: React.ReactNode }) {
+function SkillCard({ name, tag, level, levels, onLevel, plusBlocked, fixed, children }: { name: string; tag: string; level: number; levels: number[]; onLevel: (v: number) => void; plusBlocked?: boolean; fixed?: string; children?: React.ReactNode }) {
   const icon = imageUrl(name, 96);
   const maxLv = levels.length ? Math.max(...levels) : 0;
   return (
@@ -426,14 +453,14 @@ function SkillCard({ name, tag, level, levels, onLevel, plusBlocked, children }:
             <span className="text-[12px] text-gem">{tag}</span>
           </div>
         </div>
-        <div className="flex items-center gap-1.5">
+        {fixed ? <p className="clip-oct-sm bg-panel-2 px-3 py-2.5 text-center text-sm text-gem">{fixed}</p> : <div className="flex items-center gap-1.5">
           <button type="button" className={stepBtn} disabled={level <= 0} onClick={() => onLevel(level - 1)} aria-label={`ลดเลเวล ${name}`}>−</button>
           <select className={`${inputCls} px-1 text-center`} value={level} onChange={(e) => onLevel(Number(e.target.value))} aria-label={`เลเวล ${name}`}>
             <option value={0}>ไม่ลง</option>
             {levels.map((l) => <option key={l} value={l}>Lv.{l}</option>)}
           </select>
           <button type="button" className={stepBtn} disabled={level >= maxLv || plusBlocked} onClick={() => onLevel(level + 1)} aria-label={`เพิ่มเลเวล ${name}`} title={plusBlocked ? 'แต้มสกิลหมด' : undefined}>+</button>
-        </div>
+        </div>}
         {children}
       </div>
     </article>

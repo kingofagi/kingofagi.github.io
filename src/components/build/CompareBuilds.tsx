@@ -66,11 +66,11 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
 
   return (
     <div className={`space-y-4 ${ready ? '' : 'opacity-60'}`}>
-      <Card title="เลือก build (สูงสุด 3)">
+      <Card title="เลือกบิลด์ (สูงสุด 3)">
         <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
           {[0, 1, 2].map((i) => (
             <div key={i} className="min-w-0">
-              <select className={inp} value={picks[i]} onChange={(e) => setPicks(picks.map((p, j) => (j === i ? e.target.value : p)))} aria-label={`build ที่ ${i + 1}`}>
+              <select className={inp} value={picks[i]} onChange={(e) => setPicks(picks.map((p, j) => (j === i ? e.target.value : p)))} aria-label={`บิลด์ที่ ${i + 1}`}>
                 {options.map((o) => <option key={o.v} value={o.v}>{o.l}</option>)}
               </select>
               {picks[i] === 'paste' && <input className={`${inp} mt-1`} placeholder="วางโค้ด/ลิงก์" value={pasted[i]} onChange={(e) => setPasted(pasted.map((p, j) => (j === i ? e.target.value.trim() : p)))} />}
@@ -80,7 +80,7 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
           ))}
         </div>
       </Card>
-      {cols.length === 0 ? <p className="text-sm text-faint">เลือกอย่างน้อย 1 build — บันทึก build ลงคลังได้ที่หน้าจัดชุดตัวละคร</p> : (
+      {cols.length === 0 ? <p className="text-sm text-faint">เลือกอย่างน้อย 1 บิลด์ — บันทึกบิลด์ลงคลังได้ที่หน้าจัดชุดตัวละคร</p> : (
         <Card title="เทียบ">
           <table className="w-full table-fixed text-sm">
             <colgroup><col className="w-[34%]" />{cols.map((c) => <col key={c.i} />)}</colgroup>
@@ -94,7 +94,7 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
               {row('ปัญหาที่ตรวจพบ', cols.map((c) => c.r!.st.warnings.length), (v) => String(v))}
             </tbody>
           </table>
-          <p className="mt-2 text-xs text-faint">ตัวหนาสีเขียว = ดีที่สุดในแถว · DPS แต่ละ build คิดจากสกิลที่ build นั้นลงไว้ · ยังไม่รวมบัฟ/สกิล passive</p>
+          <p className="mt-2 text-xs text-faint">ตัวหนาสีเขียว = ดีที่สุดในแถว · DPS แต่ละบิลด์คิดจากสกิลที่บิลด์นั้นลงไว้ · ยังไม่รวมบัฟ/สกิลแฝง</p>
         </Card>
       )}
       <WikiCredit sources={bosses.map((m) => m.source)} />

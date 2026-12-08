@@ -1,5 +1,5 @@
 'use client';
-/** กรอก Codex ตามหน้า Combat Stats ในเกม (Codex vs เผ่า / ขนาด / all) — ใช้ทั้งหน้า Build และหน้าคำนวณดาเมจ */
+/** กรอก Codex ตามหน้า Combat Stats ในเกม (Codex vs เผ่า / ขนาด / all) — ใช้ทั้งหน้าจัดชุดตัวละคร และหน้าคำนวณดาเมจ */
 import { memo } from 'react';
 import { CODEX_RACES, CODEX_SIZES, type Codex } from '@/engine/codex.ts';
 import { inputCls } from './ui.tsx';

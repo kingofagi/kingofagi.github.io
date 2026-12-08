@@ -39,7 +39,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
     Promise.resolve(useBuild.persist.rehydrate());
     const read = () => {
       const code = decodeURIComponent(location.hash.replace(/^#/, ''));
-      if (!code) { setState({ error: 'ลิงก์ไม่มีโค้ด build' }); return; }
+      if (!code) { setState({ error: 'ลิงก์ไม่มีโค้ดบิลด์' }); return; }
       const r = decodeCode(code, bd.races);
       setState(r.ok ? { w: r.build, warnings: r.warnings, code } : { error: r.error });
     };
@@ -106,7 +106,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
   }, [ok, st, skillTable, job, dps]);
 
   if (!state) return <p className="text-sm text-faint">กำลังอ่านลิงก์…</p>;
-  if ('error' in state) return <Card title="เปิด build ไม่ได้"><p className="text-sm text-danger">{state.error}</p><Link href="/build/" className="mt-2 inline-block text-sm text-gem underline">ไปหน้าจัดชุดตัวละคร</Link></Card>;
+  if ('error' in state) return <Card title="เปิดบิลด์ไม่ได้"><p className="text-sm text-danger">{state.error}</p><Link href="/build/" className="mt-2 inline-block text-sm text-gem underline">ไปหน้าจัดชุดตัวละคร</Link></Card>;
   const { w, warnings, code } = state;
   const gearList = Object.entries(w.gear).sort(([a], [b]) => SLOT_ORDER.indexOf(a) - SLOT_ORDER.indexOf(b));
 
@@ -125,14 +125,14 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
         {st && st.buffs.length > 0 && <p className="mt-1 text-xs break-words text-gem">บัฟที่เปิด: {st.buffs.map((x) => x.name).join(' · ')}</p>}
         {warnings.map((x) => <p key={x} className="text-xs text-ember">{x}</p>)}
         <div className="mt-4 flex flex-wrap gap-2">
-          <button type="button" className={`${btn} bg-gem text-[#071311]`} onClick={() => { if (confirm('ใช้ build นี้แทน build ปัจจุบันของคุณ?')) { applyWeb(w); router.push('/build/'); } }}>ใช้ build นี้</button>
+          <button type="button" className={`${btn} bg-gem text-[#071311]`} onClick={() => { if (confirm('ใช้บิลด์นี้แทนบิลด์ปัจจุบันของคุณ?')) { applyWeb(w); router.push('/build/'); } }}>ใช้บิลด์นี้</button>
           <button type="button" className={`${btn} border border-bronze-dim`} onClick={() => {
             const lib = useBuild.getState().library;
             if (lib.some((e) => e.code === code)) { alert('มีในคลังแล้ว'); return; }
             if (lib.length >= 50) { alert('คลังเต็ม (50)'); return; }
             useBuild.getState().setField('library', [{ id: newId(), name: w.name, code, savedAt: Date.now() }, ...lib]); alert('บันทึกลงคลังแล้ว');
           }}>บันทึกลงคลัง</button>
-          <Link href={`/compare/#${encodeURIComponent(code)}`} className={`${btn} border border-bronze-dim`}>เทียบกับ build ของฉัน</Link>
+          <Link href={`/compare/#${encodeURIComponent(code)}`} className={`${btn} border border-bronze-dim`}>เทียบกับบิลด์ของฉัน</Link>
         </div>
       </Card>
 
@@ -196,7 +196,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
           {skillTable && (skillTable.rows.length === 0 ? <p className="text-sm text-faint">ยังไม่ได้ลงสกิล · มี {skillTable.total} แต้ม</p> : (
             <table className="w-full table-fixed text-sm tabular-nums">
               <colgroup><col /><col className="w-10" /><col className="w-12" /><col className="w-[34%]" /></colgroup>
-              <thead><tr className="text-xs text-muted"><th className="px-1 py-1.5 text-left">สกิล</th><th className="px-1 text-right">Lv</th><th className="px-1 text-right">แต้ม</th><th className="px-1 text-right">ต้องมี</th></tr></thead>
+              <thead><tr className="text-xs text-muted"><th className="px-1 py-1.5 text-left">สกิล</th><th className="px-1 text-right">เลเวล</th><th className="px-1 text-right">แต้ม</th><th className="px-1 text-right">ต้องมี</th></tr></thead>
               <tbody>
                 {skillTable.rows.map((r) => (
                   <tr key={r.name} className="border-t border-rune">
@@ -215,7 +215,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
 
       {/* ---------- ฟาร์มที่ไหนดี ---------- */}
       <Card title={`ฟาร์มที่ไหนดี (Lv.${w.level} กับของชุดนี้)`}>
-        {!farm || farm.picks.length === 0 ? <p className="text-sm text-faint">ไม่พบมอนในช่วงเลเวลนี้ที่ build นี้ตีเข้า — ลองลงสกิลโจมตี/ใส่อาวุธก่อน</p> : (
+        {!farm || farm.picks.length === 0 ? <p className="text-sm text-faint">ไม่พบมอนในช่วงเลเวลนี้ที่บิลด์นี้ตีเข้า — ลองลงสกิลโจมตี/ใส่อาวุธก่อน</p> : (
           <>
             <ol className="grid gap-3 md:grid-cols-2">
               {farm.picks.map((p, i) => (
@@ -236,7 +236,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
               ))}
             </ol>
             <p className="mt-3 text-xs text-faint">
-              คิดจาก DPS สกิลแรงสุดของ build นี้ต่อมอนแต่ละตัว (ธาตุ/ขนาด/เผ่า/ป้องกัน) + เดินหามอน ~{FARM.searchSec} วิ/ตัว · ดูมอนเลเวล {Math.max(1, w.level - FARM.below)}–{w.level + FARM.above} ·
+              คิดจาก DPS สกิลแรงสุดของบิลด์นี้ต่อมอนแต่ละตัว (ธาตุ/ขนาด/เผ่า/ป้องกัน) + เดินหามอน ~{FARM.searchSec} วิ/ตัว · ดูมอนเลเวล {Math.max(1, w.level - FARM.below)}–{w.level + FARM.above} ·
               มอนเลเวลห่างจากเรามากอาจได้ EXP ลดลง <Unconfirmed /> · มอน “กลางวัน/กลางคืน” ออกตามเวลาในเกมเท่านั้น
             </p>
           </>
@@ -261,7 +261,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
         </Card>
 
         <Card title="ควรทำอะไรต่อ">
-          {tips.length === 0 ? <p className="text-sm text-gem">build นี้ลงแต้มครบ ไม่มีจุดที่ต้องแก้ด่วน</p> : (
+          {tips.length === 0 ? <p className="text-sm text-gem">บิลด์นี้ลงแต้มครบ ไม่มีจุดที่ต้องแก้ด่วน</p> : (
             <ul className="list-disc space-y-1.5 pl-5 text-sm break-words">{tips.map((t) => <li key={t}>{t}</li>)}</ul>
           )}
           {gearNext.length > 0 && (

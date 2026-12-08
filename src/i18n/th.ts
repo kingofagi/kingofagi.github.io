@@ -35,7 +35,7 @@ export const th = {
     immune: 'ตีไม่เข้า', empty: 'ไม่มีมอนตรงเงื่อนไข', count: 'รายการ',
   },
   categories: { Normal: 'ปกติ', Elite: 'อีลีท', MiniBoss: 'มินิบอส', Boss: 'บอส' } as Record<string, string>,
-  home: { intro: 'เครื่องมือคำนวณสำหรับผู้เล่น The Portal — ข้อมูลอัปเดตจากวิกิทุกวัน', soon: 'เร็ว ๆ นี้', soonList: 'Boss Timer · วางแผนสเตต/สกิล · Gear Planner · Build Planner' },
+  home: { intro: 'เครื่องมือคำนวณสำหรับผู้เล่น The Portal — ข้อมูลอัปเดตจากวิกิทุกวัน', soon: 'เร็ว ๆ นี้', soonList: 'จับเวลาบอส · วางแผนสเตต/สกิล · วางแผนของ · จัดชุดตัวละคร' },
   common: { reset: 'รีเซ็ต', loading: 'กำลังโหลด…', yes: 'ใช่', no: 'ไม่' },
 } as const;
 export type Dict = typeof th;

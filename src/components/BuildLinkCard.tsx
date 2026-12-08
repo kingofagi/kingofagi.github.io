@@ -39,22 +39,22 @@ export function BuildLinkCard({ build, stones, target, compact }: { build: Build
   const codexNow = codexPctFor(b.codex, target.race, target.size);
   const D = stats.derived;
 
-  if (!ready) return <Card title="จากหน้าจัดชุดตัวละคร"><p className="text-sm text-faint">กำลังโหลด build…</p></Card>;
+  if (!ready) return <Card title="จากหน้าจัดชุดตัวละคร"><p className="text-sm text-faint">กำลังโหลดบิลด์…</p></Card>;
   if (!hasBuild) return (
     <Card title="จากหน้าจัดชุดตัวละคร">
-      <p className="text-sm text-muted">ยังไม่มี build — ไปใส่ของ/แจกแต้มที่ <Link href="/build/" className="text-gem underline">หน้าจัดชุดตัวละคร</Link> แล้วสเตต บัฟ หิน Codex จะมาขึ้นที่นี่เอง</p>
+      <p className="text-sm text-muted">ยังไม่มีบิลด์ — ไปใส่ของ/แจกแต้มที่ <Link href="/build/" className="text-gem underline">หน้าจัดชุดตัวละคร</Link> แล้วสเตต บัฟ หิน โคเด็กซ์ จะมาขึ้นที่นี่เอง</p>
     </Card>
   );
 
   if (compact) return (
-    <Card title="ผู้โจมตี = build นี้">
-      <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตจาก build ด้านบนอัตโนมัติ <span className="text-xs text-faint">(รวมบัฟ หิน Codex แล้ว)</span></>} />
+    <Card title="ผู้โจมตี = บิลด์นี้">
+      <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตจากบิลด์ด้านบนอัตโนมัติ <span className="text-xs text-faint">(รวมบัฟ หิน โคเด็กซ์ แล้ว)</span></>} />
       {!fromBuild && <p className="text-xs text-ember">ปิดอยู่ — ค่าผู้โจมตีด้านล่างเป็นค่าที่กรอกเอง</p>}
     </Card>
   );
   return (
-    <Card title="จากหน้าจัดชุดตัวละคร" right={<Link href="/build/" className="inline-flex min-h-11 items-center px-2 text-sm text-gem underline">แก้ build</Link>}>
-      <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตจาก build <b className="text-parchment-hi">{b.name}</b> อัตโนมัติ <span className="text-xs text-faint">({b.job} · {b.race} · Lv.{b.level})</span></>} />
+    <Card title="จากหน้าจัดชุดตัวละคร" right={<Link href="/build/" className="inline-flex min-h-11 items-center px-2 text-sm text-gem underline">แก้บิลด์</Link>}>
+      <Toggle checked={fromBuild} onChange={turnOn} label={<>ใช้สเตตจากบิลด์ <b className="text-parchment-hi">{b.name}</b> อัตโนมัติ <span className="text-xs text-faint">({b.job} · {b.race} · Lv.{b.level})</span></>} />
       {!fromBuild && <p className="text-xs text-ember">ปิดอยู่ — ค่าผู้โจมตีด้านล่างเป็นค่าที่กรอกเอง</p>}
 
       <dl className="mt-3 grid grid-cols-2 gap-2 sm:grid-cols-4">
@@ -76,8 +76,8 @@ export function BuildLinkCard({ build, stones, target, compact }: { build: Build
             return <span key={name} className="inline-flex items-center gap-1.5"><ItemIcon name={name} size={22} /><span className="text-parchment-hi">{name} Lv.{v.level}</span>{info ? <span className="text-xs text-gem">{info.effects.join(' · ')}</span> : null}</span>;
           }) : <span className="text-faint">ไม่ได้เปิด</span>}
         </Row>
-        <Row label="Spirit Stone">{stats.stones.length ? <span className="text-parchment">{stats.stones.length} ก้อน <span className="text-xs text-faint">({stats.stones.map((s) => s.name).join(', ')})</span></span> : <span className="text-faint">ไม่มี</span>}</Row>
-        <Row label="Codex">{codexNow > 0 ? <span className="text-gem">+{fmt(codexNow, 1)}% กับเป้านี้</span> : <span className="text-faint">0% กับเป้านี้</span>}</Row>
+        <Row label="หินวิญญาณ">{stats.stones.length ? <span className="text-parchment">{stats.stones.length} ก้อน <span className="text-xs text-faint">({stats.stones.map((s) => s.name).join(', ')})</span></span> : <span className="text-faint">ไม่มี</span>}</Row>
+        <Row label="โคเด็กซ์">{codexNow > 0 ? <span className="text-gem">+{fmt(codexNow, 1)}% กับเป้านี้</span> : <span className="text-faint">0% กับเป้านี้</span>}</Row>
         {stats.dualWield && <Row label="อาวุธ"><span className="text-parchment">ถือคู่ {stats.weaponType} + {stats.offWeaponType}</span></Row>}
       </ul>
 

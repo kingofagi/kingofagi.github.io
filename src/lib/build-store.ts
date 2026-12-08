@@ -1,5 +1,5 @@
 'use client';
-/** state ของหน้า Build (ช่องใส่ของ) — เก็บใน localStorage แยกจากหน้าคำนวณดาเมจ */
+/** state ของหน้าจัดชุดตัวละคร (ช่องใส่ของ) — เก็บใน localStorage แยกจากหน้าคำนวณดาเมจ */
 import { create } from 'zustand';
 import { persist, createJSONStorage } from 'zustand/middleware';
 import type { BuffInput, PieceInput } from '@/engine/build-stats.ts';
@@ -47,7 +47,7 @@ export interface GearSet { gear: Record<string, PieceInput>; pet: { name: string
 const initial = (): BuildData => ({
   race: 'Elf', level: 50, job: 'Enchanter',
   alloc: { STR: 0, VIT: 0, AGI: 0, DEX: 0, INT: 0, WIS: 0 },
-  gear: {}, pet: null, mount: '', title: '', skillLevels: {}, inGameHits: {}, target: '__dummy', mountIgnoresCap: true, presets: {}, name: 'Build ของฉัน', library: [], buffs: { foods: [], skills: {} }, codex: emptyCodex(), skillPtsPerLevel: SKILL_POINTS.perLevelDefault, skillRunes: 0,
+  gear: {}, pet: null, mount: '', title: '', skillLevels: {}, inGameHits: {}, target: '__dummy', mountIgnoresCap: true, presets: {}, name: 'บิลด์ของฉัน', library: [], buffs: { foods: [], skills: {} }, codex: emptyCodex(), skillPtsPerLevel: SKILL_POINTS.perLevelDefault, skillRunes: 0,
 });
 const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
 const num = (v: unknown, d: number) => (typeof v === 'number' && Number.isFinite(v) ? v : d);

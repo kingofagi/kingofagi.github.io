@@ -41,7 +41,7 @@ export const StatsSheet = memo(function StatsSheet({ stats, base, race, codex }:
   const rest = stats.other.filter((o) => !shownOther.has(o.name.toLowerCase()));
 
   return (
-    <Card title="สเตตัส · Combat Stats">
+    <Card title="สเตตัสการต่อสู้">
       {stats.warnings.length > 0 && <ul className="mb-4 space-y-1.5">{stats.warnings.slice(0, 12).map((w) => <WarnRow key={w} level={/เกิน/.test(w) ? 'warn' : 'error'}>{w}</WarnRow>)}</ul>}
       <dl className="grid grid-cols-2 gap-2">
         {ROWS.map((r) => {
@@ -62,7 +62,7 @@ export const StatsSheet = memo(function StatsSheet({ stats, base, race, codex }:
         })}
       </dl>
 
-      <OrnamentHeading full align="left" className="mt-5 mb-2">เผ่า · ธาตุ · ขนาด · CODEX</OrnamentHeading>
+      <OrnamentHeading full align="left" className="mt-5 mb-2">เผ่า · ธาตุ · ขนาด · โคเด็กซ์</OrnamentHeading>
       <dl className="grid grid-cols-1 gap-x-4 text-sm sm:grid-cols-2">
         <Line k="Race" v={race} />
         <Line k="Element ATK" v={element} />

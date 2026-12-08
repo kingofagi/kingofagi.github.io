@@ -1,5 +1,5 @@
 'use client';
-/** ตัวช่วยแปลง state หน้า Build ↔ WebBuild / ลิงก์แชร์ (ใช้ร่วมกันหลายหน้า) */
+/** ตัวช่วยแปลง state หน้าจัดชุดตัวละคร ↔ WebBuild / ลิงก์แชร์ (ใช้ร่วมกันหลายหน้า) */
 import { useBuild, type BuildState } from './build-store.ts';
 import { encodeWebBuild, decodeWebBuild, type WebBuild } from '@/engine/build-share.ts';
 import { STAT_KEYS } from '@/engine/constants.ts';

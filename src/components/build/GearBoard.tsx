@@ -1,7 +1,7 @@
 'use client';
 /**
  * กระดานช่องใส่ของรอบตัวละคร (ธีมแฟนตาซี ตาม design/build-page.reference.html)
- * แตะช่อง = เลือกช่อง (แผงขวาแสดงรายละเอียด) · ตัวละครกลางลากหมุนได้ ±25° (ภาพ 2D)
+ * แตะช่อง = เลือกช่อง (แผงขวาแสดงรายละเอียด) · ดับเบิลคลิก/แตะสองครั้ง = เปิดหน้าเปลี่ยนของ · ตัวละครกลางลากหมุนได้ ±25° (ภาพ 2D)
  */
 import { useRef, useState, type PointerEvent } from 'react';
 import type { BuildStats } from '@/engine/build-stats.ts';
@@ -47,12 +47,12 @@ function EmptyGlyph() {
   );
 }
 
-function Tile({ s, v, selected, onPick }: { s: SlotDef; v: SlotView | null; selected: boolean; onPick: (s: SlotDef) => void }) {
+function Tile({ s, v, selected, onPick, onOpen }: { s: SlotDef; v: SlotView | null; selected: boolean; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void }) {
   const wiki = v ? imageUrl(v.name, 96) : null;
   const frame = selected ? SELECTED_FRAME : v ? RARITY_FRAME[v.rarity ?? 'Common'] ?? RARITY_FRAME.Common : '#2a333d';
   return (
-    <button type="button" onClick={() => onPick(s)} aria-pressed={selected} aria-label={`${s.label}: ${v?.name ?? 'ว่าง'}`}
-      className={`group flex min-w-0 cursor-pointer flex-col items-stretch gap-1.5 text-left transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem motion-safe:hover:-translate-y-[3px] ${selected ? '[filter:drop-shadow(0_0_12px_rgba(63,208,189,.55))]' : 'hover:[filter:drop-shadow(0_0_10px_rgba(63,208,189,.35))]'}`}>
+    <button type="button" onClick={() => onPick(s)} onDoubleClick={onOpen ? () => onOpen(s) : undefined} aria-pressed={selected} aria-label={`${s.label}: ${v?.name ?? 'ว่าง'}`} title={onOpen ? 'ดับเบิลคลิกเพื่อเปลี่ยนของ' : undefined}
+      className={`group flex min-w-0 cursor-pointer touch-manipulation flex-col items-stretch gap-1.5 text-left transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem motion-safe:hover:-translate-y-[3px] ${selected ? '[filter:drop-shadow(0_0_12px_rgba(63,208,189,.55))]' : 'hover:[filter:drop-shadow(0_0_10px_rgba(63,208,189,.35))]'}`}>
       <span className={`clip-oct relative block aspect-square p-[3px] ${v?.warn ? 'outline-2 outline-[#ff8a80]' : ''}`} style={{ background: frame }}>
         <span className={`clip-oct flex h-full w-full items-center justify-center overflow-hidden ${v || s.art ? 'bg-card' : 'bg-[#141a21]'}`}>
           {v && wiki ? (
@@ -66,7 +66,7 @@ function Tile({ s, v, selected, onPick }: { s: SlotDef; v: SlotView | null; sele
         {v?.upgrade ? <span className="absolute top-1.5 left-2 font-display text-[13px] font-bold text-obsidian sm:text-[14px]">+{v.upgrade}</span> : null}
         {v?.level ? <span className="absolute top-1.5 left-2 font-display text-[12px] font-bold text-obsidian">Lv.{v.level}</span> : null}
         {v?.tier && <span className="clip-oct-sm absolute right-1.5 bottom-1.5 bg-obsidian px-1.5 text-[11px] leading-[18px] font-medium text-gem">{v.tier}</span>}
-        {v?.rarity === 'Legendary' && <span className="absolute top-1.5 right-1.5" title="Legendary"><Diamond size={12} color="#ffd36a" /></span>}
+        {v?.rarity === 'Legendary' && <span className="absolute top-1.5 right-1.5" title="ระดับตำนาน"><Diamond size={12} color="#ffd36a" /></span>}
       </span>
       <span className="truncate text-center font-display text-[12px] tracking-[0.06em] text-bronze">{s.label}</span>
       <span className="-mt-1.5 truncate text-center text-[12px] text-[#e9e0cf]">{v?.name ?? 'ว่าง'}</span>
@@ -74,9 +74,9 @@ function Tile({ s, v, selected, onPick }: { s: SlotDef; v: SlotView | null; sele
   );
 }
 
-export function GearBoard({ view, onPick, selected, heroAlt }: { view: (id: string) => SlotView | null; onPick: (s: SlotDef) => void; selected: string; heroAlt?: string }) {
+export function GearBoard({ view, onPick, onOpen, selected, heroAlt }: { view: (id: string) => SlotView | null; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void; selected: string; heroAlt?: string }) {
   const filled = ALL_SLOTS.filter((s) => view(s.id)).length;
-  const tile = (s: SlotDef) => <Tile key={s.id} s={s} v={view(s.id)} selected={selected === s.id} onPick={onPick} />;
+  const tile = (s: SlotDef) => <Tile key={s.id} s={s} v={view(s.id)} selected={selected === s.id} onPick={onPick} onOpen={onOpen} />;
   return (
     <section aria-label="ช่องใส่ของ" className="flex min-w-0 flex-col gap-6">
       <div className="grid grid-cols-[minmax(0,72px)_minmax(0,1fr)_minmax(0,72px)] gap-2.5 sm:grid-cols-[minmax(0,108px)_minmax(0,1fr)_minmax(0,108px)] sm:gap-4">
@@ -84,7 +84,7 @@ export function GearBoard({ view, onPick, selected, heroAlt }: { view: (id: stri
         <Character filled={filled} total={ALL_SLOTS.length} alt={heroAlt} />
         <div className="flex flex-col gap-2.5 sm:gap-3.5">{RIGHT.map(tile)}</div>
       </div>
-      <OrnamentHeading full>COMPANIONS · COSMETICS</OrnamentHeading>
+      <OrnamentHeading full>สัตว์เลี้ยง · พาหนะ · แฟชั่น</OrnamentHeading>
       <div className="grid grid-cols-3 gap-3 sm:grid-cols-[repeat(auto-fill,minmax(92px,1fr))] sm:gap-4">{BOTTOM.map(tile)}</div>
     </section>
   );
