@@ -52,7 +52,8 @@ export const BuildSchema = z.object({
   overrides: z.record(name, z.number().finite()).optional(),
   /** Skill Point Runestone ที่ใช้ (0–40) + แต้มสกิลต่อเลเวลที่ผู้แชร์ตั้งไว้ — โค้ดเก่าไม่มี = 0 / ค่าเริ่มต้น */
   skillRunes: z.number().int().min(0).max(40).optional(),
-  skillPtsPerLevel: z.number().min(0.5).max(3).optional(),
+  /** เลิกใช้ (สูตรแต้มสกิลตายตัวแล้ว) — เก็บไว้ให้ลิงก์เก่าเปิดได้ */
+  skillPtsPerLevel: z.number().optional(),
 });
 export type Build = z.infer<typeof BuildSchema>;
 export const BUILD_VERSION = 1;

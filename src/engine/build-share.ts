@@ -29,7 +29,6 @@ export interface WebBuild {
   target: string;
   buffs?: BuffInput;
   skillRunes?: number;
-  skillPtsPerLevel?: number;
 }
 const encodeBuffs = (b?: BuffInput): string[] => [
   ...(b?.foods ?? []).map((f) => `food:${f}`),
@@ -70,7 +69,6 @@ export function toSpecBuild(w: WebBuild, raceStats: StatBlock): Build {
     titles: w.title ? [w.title] : [], buffs: encodeBuffs(w.buffs),
     ...(w.target && w.target !== '__dummy' ? { target: { kind: 'monster' as const, monster: w.target } } : {}),
     ...(w.skillRunes ? { skillRunes: Math.max(0, Math.min(40, Math.floor(w.skillRunes))) } : {}),
-    ...(w.skillPtsPerLevel ? { skillPtsPerLevel: w.skillPtsPerLevel } : {}),
   };
 }
 
@@ -97,7 +95,7 @@ export function fromSpecBuild(b: Build, raceStatsOf: (race: string) => StatBlock
     build: {
       name: b.name, race: b.race, job: b.job, level: b.level, alloc, gear, pet: b.pet ?? null, mount: b.mount ?? '', title: b.titles[0] ?? '',
       skillLevels: b.skills, target: b.target?.kind === 'monster' && b.target.monster ? b.target.monster : '__dummy', buffs: decodeBuffs(b.buffs),
-      skillRunes: b.skillRunes ?? 0, ...(b.skillPtsPerLevel ? { skillPtsPerLevel: b.skillPtsPerLevel } : {}),
+      skillRunes: b.skillRunes ?? 0,
     },
   };
 }

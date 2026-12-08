@@ -13,12 +13,16 @@ const raceOf = (n: string) => races.find((r) => r.name === n)?.stats ?? null;
 
 describe('แต้มสกิล', () => {
   it('รวม = เลเวล × แต้ม/เลเวล + Runestone (ตัดที่ 40) · ค่าแปลกใช้ค่าเริ่มต้น', () => {
-    expect(skillPointsTotal(50)).toBe(50);
-    expect(skillPointsTotal(50, 2, 10)).toBe(110);
-    expect(skillPointsTotal(50, 1, 99)).toBe(90);
-    expect(skillPointsTotal(50, 1, -5)).toBe(50);
-    expect(skillPointsTotal(NaN, 7 as never, NaN)).toBe(1);
-    expect(skillPointsTotal(7, 0.5)).toBe(3);
+    // ในเกม: Lv.15 ไม่มี Runestone = 28 แต้ม
+    expect(skillPointsTotal(15)).toBe(28);
+    expect(skillPointsTotal(1)).toBe(0);
+    expect(skillPointsTotal(2)).toBe(2);
+    expect(skillPointsTotal(50, 10)).toBe(108);
+    expect(skillPointsTotal(50, 99)).toBe(138);
+    expect(skillPointsTotal(50, -5)).toBe(98);
+    expect(skillPointsTotal(NaN, NaN)).toBe(0);
+    expect(skillPointsTotal(0)).toBe(0);
+    expect(skillPointsTotal(999)).toBe(198);
   });
   it('สกิลติดตัว/สกิลปีกไม่ใช้แต้ม · ไม่นับสกิลที่ไม่อยู่ในรายการ', () => {
     const by = (n: string) => skills.find((s) => s.name === n);
@@ -75,13 +79,12 @@ describe('ของชิ้นถัดไป', () => {
   });
 });
 
-describe('แชร์ Runestone/แต้มต่อเลเวล', () => {
-  const w: WebBuild = { name: 'x', race: 'Elf', job: 'Warrior', level: 30, alloc: { STR: 10, VIT: 0, AGI: 0, DEX: 0, INT: 0, WIS: 0 }, gear: {}, pet: null, mount: '', title: '', skillLevels: { 'Blade Circuit': 5 }, target: '__dummy', skillRunes: 12, skillPtsPerLevel: 2 };
+describe('แชร์ Runestone', () => {
+  const w: WebBuild = { name: 'x', race: 'Elf', job: 'Warrior', level: 30, alloc: { STR: 10, VIT: 0, AGI: 0, DEX: 0, INT: 0, WIS: 0 }, gear: {}, pet: null, mount: '', title: '', skillLevels: { 'Blade Circuit': 5 }, target: '__dummy', skillRunes: 12 };
   it('ไป-กลับครบ · โค้ดเก่าไม่มี field = 0', () => {
     const back = decodeWebBuild(encodeWebBuild(w, raceOf('Elf')), raceOf);
     expect(back.ok && back.build.skillRunes).toBe(12);
-    expect(back.ok && back.build.skillPtsPerLevel).toBe(2);
-    const old = decodeWebBuild(encodeWebBuild({ ...w, skillRunes: 0, skillPtsPerLevel: undefined }, raceOf('Elf')), raceOf);
+    const old = decodeWebBuild(encodeWebBuild({ ...w, skillRunes: 0 }, raceOf('Elf')), raceOf);
     expect(old.ok && old.build.skillRunes).toBe(0);
   });
 });

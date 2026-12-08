@@ -26,7 +26,7 @@ import { PieceEditor } from './PieceEditor.tsx';
 import { Card, IntInput, Unconfirmed, fmt, inputCls } from '../ui.tsx';
 import { DamageCalc } from '../DamageCalc.tsx';
 import { SKILL_POINTS } from '@/engine/constants.ts';
-import { clampSkillLevel, skillCostsPoints, skillPointsTotal, skillPointsUsed } from '@/engine/skill-points.ts';
+import { clampSkillLevel, skillCostsPoints, skillPointsFromLevel, skillPointsTotal, skillPointsUsed } from '@/engine/skill-points.ts';
 import { Chip, Diamond, FrameCard, GemButton, OrnamentHeading, WarnRow, linkSecondaryCls } from '../fantasy.tsx';
 import { WikiCredit, type Src } from '../WikiCredit.tsx';
 
@@ -90,10 +90,10 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const costList = useMemo(() => [...skills.map((s) => ({ name: s.name, group: s.group, levels: s.levels })), ...support.map((s) => ({ name: s.name, group: s.group, levels: s.levels })), ...data.passiveSkills.map((s) => ({ name: s.name, group: s.group, levels: s.levels }))], [skills, support, data.passiveSkills]);
   const effLevels = b.skillLevels;
   const sp = useMemo(() => {
-    const total = skillPointsTotal(b.level, b.skillPtsPerLevel, b.skillRunes);
+    const total = skillPointsTotal(b.level, b.skillRunes);
     const { used } = skillPointsUsed(effLevels, costList);
     return { total, used, left: total - used };
-  }, [b.level, b.skillPtsPerLevel, b.skillRunes, effLevels, costList]);
+  }, [b.level, b.skillRunes, effLevels, costList]);
   const setSkill = (name: string, want: number) => {
     const c = costList.find((x) => x.name === name);
     const cur = effLevels[name] ?? 0;
@@ -297,14 +297,11 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
           <div className="grid items-start gap-5 md:grid-cols-2">
               <Card title="แต้มสกิล" right={<span className={`clip-oct-sm px-3 py-1 text-xs font-semibold ${sp.left < 0 ? 'bg-[#c0392b] text-white' : 'bg-gem text-[#071311]'}`}>เหลือ {sp.left} / {sp.total}</span>}>
                 <div className="grid grid-cols-2 gap-3">
-                  <L label={<>แต้มต่อเลเวล <Unconfirmed /></>}>
-                    <select className={inputCls} value={b.skillPtsPerLevel} onChange={(e) => b.setField('skillPtsPerLevel', Number(e.target.value))}>
-                      {SKILL_POINTS.perLevelChoices.map((x) => <option key={x} value={x}>{x} แต้ม/เลเวล</option>)}
-                    </select>
-                  </L>
+                  <div className="flex flex-col gap-1 text-sm"><span className="text-xs text-muted">จากเลเวล {b.level}</span>
+                    <span className="flex min-h-11 items-center font-semibold text-parchment-hi">{skillPointsFromLevel(b.level)} แต้ม</span></div>
                   <L label={`Runestone (0–${SKILL_POINTS.runestoneMax})`}><IntInput min={0} max={SKILL_POINTS.runestoneMax} value={b.skillRunes} onChange={(v) => b.setField('skillRunes', v)} aria-label="จำนวน Skill Point Runestone" /></L>
                 </div>
-                <p className="mt-2 text-[12px] text-faint">อัพสกิล 1 เลเวล = ใช้ 1 แต้ม (อ่านหนังสือสกิล 1 เล่ม) · ใช้ไป {sp.used} แต้ม · สกิลติดตัวอาชีพ/สกิลปีกไม่ใช้แต้ม · สกิลบัฟในแผงบัฟไม่นับ</p>
+                <p className="mt-2 text-[12px] text-faint">เลเวลอัพได้ 2 แต้ม (Lv.1 = 0 · Lv.15 = 28) · อัพสกิล 1 เลเวล = ใช้ 1 แต้ม (อ่านหนังสือสกิล 1 เล่ม) · ใช้ไป {sp.used} แต้ม · สกิลติดตัวอาชีพ/สกิลปีกไม่ใช้แต้ม · สกิลบัฟในแผงบัฟไม่นับ</p>
                 {sp.left < 0 && <p className="mt-1 text-xs text-danger">ใช้แต้มสกิลเกิน {-sp.left} แต้ม — ลดสกิลลงหรือเพิ่มเลเวล/Runestone</p>}
               </Card>
             <label className="flex w-full flex-col gap-1 text-left text-sm"><span className="text-xs text-muted">เป้าหมาย (ใช้คำนวณดาเมจสกิล)</span>

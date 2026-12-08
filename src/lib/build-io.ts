@@ -5,11 +5,11 @@ import { encodeWebBuild, decodeWebBuild, type WebBuild } from '@/engine/build-sh
 import { STAT_KEYS } from '@/engine/constants.ts';
 import type { StatBlock } from '@/engine/stats.ts';
 
-export const webFromState = (s: Pick<BuildState, 'name' | 'race' | 'job' | 'level' | 'alloc' | 'gear' | 'pet' | 'mount' | 'title' | 'skillLevels' | 'target' | 'buffs'> & Partial<Pick<BuildState, 'skillRunes' | 'skillPtsPerLevel'>>): WebBuild => ({
-  name: s.name, race: s.race, job: s.job, level: s.level, alloc: s.alloc, gear: s.gear, pet: s.pet, mount: s.mount, title: s.title, skillLevels: s.skillLevels, target: s.target, buffs: s.buffs, skillRunes: s.skillRunes ?? 0, skillPtsPerLevel: s.skillPtsPerLevel,
+export const webFromState = (s: Pick<BuildState, 'name' | 'race' | 'job' | 'level' | 'alloc' | 'gear' | 'pet' | 'mount' | 'title' | 'skillLevels' | 'target' | 'buffs'> & Partial<Pick<BuildState, 'skillRunes'>>): WebBuild => ({
+  name: s.name, race: s.race, job: s.job, level: s.level, alloc: s.alloc, gear: s.gear, pet: s.pet, mount: s.mount, title: s.title, skillLevels: s.skillLevels, target: s.target, buffs: s.buffs, skillRunes: s.skillRunes ?? 0,
 });
 export function applyWeb(w: WebBuild) {
-  useBuild.setState({ name: w.name, race: w.race, job: w.job, level: w.level, alloc: w.alloc, gear: w.gear, pet: w.pet, mount: w.mount, title: w.title, skillLevels: w.skillLevels, target: w.target, inGameHits: {}, buffs: w.buffs ?? { foods: [], skills: {} }, skillRunes: w.skillRunes ?? 0, ...(w.skillPtsPerLevel ? { skillPtsPerLevel: w.skillPtsPerLevel } : {}) });
+  useBuild.setState({ name: w.name, race: w.race, job: w.job, level: w.level, alloc: w.alloc, gear: w.gear, pet: w.pet, mount: w.mount, title: w.title, skillLevels: w.skillLevels, target: w.target, inGameHits: {}, buffs: w.buffs ?? { foods: [], skills: {} }, skillRunes: w.skillRunes ?? 0 });
 }
 export const raceLookup = (races: { name: string; stats: Record<string, number | null> }[]) => (name: string): StatBlock | null => {
   const r = races.find((x) => x.name === name);

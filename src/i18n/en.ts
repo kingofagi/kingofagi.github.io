@@ -960,6 +960,8 @@ export const EN: Record<string, string> = {
 
   // ---- lib ----
   'บิลด์ของฉัน': 'My build',
+  'จากเลเวล': 'From level',
+  'เลเวลอัพได้': 'each level-up gives',
   'กดไอคอนหน้าที่อยู่เว็บ': 'click the icon left of the address bar',
   'การตั้งค่าเว็บไซต์': 'Site settings',
   'ตัวช่วยตอบ': 'helper returned',

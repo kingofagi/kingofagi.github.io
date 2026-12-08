@@ -14,9 +14,9 @@ import type { BuildData } from '@/engine/build-stats.ts';
 import type { WebBuild } from '@/engine/build-share.ts';
 import { isAttackSkill, monsterTarget, type SkillData, type Target } from '@/engine/combat.ts';
 import { DERIVED_KEYS } from '@/engine/stats.ts';
-import { STAT_KEYS, SKILL_POINTS, type StatKey } from '@/engine/constants.ts';
+import { STAT_KEYS, type StatKey } from '@/engine/constants.ts';
 import { statRequiredFor } from '@/engine/skills.ts';
-import { skillPointsTotal, skillPointsUsed } from '@/engine/skill-points.ts';
+import { skillPointsFromLevel, skillPointsTotal, skillPointsUsed } from '@/engine/skill-points.ts';
 import { activeTh, FARM, nextFarmStops, nextGear, rankFarm, type FarmMonster } from '@/engine/farm-advice.ts';
 import { Card, Unconfirmed, fmt } from '../ui.tsx';
 import { WikiCredit, type Src } from '../WikiCredit.tsx';
@@ -60,7 +60,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
     if (!ok || !st) return null;
     const mine = plan.skills.filter((s) => s.group !== 'Job' || s.job === ok.w.job);
     const { used, rows } = skillPointsUsed(ok.w.skillLevels, mine);
-    const total = skillPointsTotal(ok.w.level, ok.w.skillPtsPerLevel, ok.w.skillRunes ?? 0);
+    const total = skillPointsTotal(ok.w.level, ok.w.skillRunes ?? 0);
     return {
       used, total, left: total - used,
       rows: rows.map((r) => {
@@ -207,7 +207,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
                   </tr>
                 ))}
               </tbody>
-              <tfoot><tr className="border-t border-bronze-dim text-xs"><td colSpan={4} className="px-1 pt-2">ใช้ {skillTable.used} / {skillTable.total} แต้มสกิล · <span className={skillTable.left < 0 ? 'text-danger' : 'text-gem'}>เหลือ {skillTable.left}</span> · {w.skillPtsPerLevel ?? SKILL_POINTS.perLevelDefault} แต้ม/เลเวล <Unconfirmed />{w.skillRunes ? ` + Runestone ${w.skillRunes}` : ''}</td></tr></tfoot>
+              <tfoot><tr className="border-t border-bronze-dim text-xs"><td colSpan={4} className="px-1 pt-2">ใช้ {skillTable.used} / {skillTable.total} แต้มสกิล · <span className={skillTable.left < 0 ? 'text-danger' : 'text-gem'}>เหลือ {skillTable.left}</span> · จากเลเวล {skillPointsFromLevel(w.level)}{w.skillRunes ? ` + Runestone ${w.skillRunes}` : ''}</td></tr></tfoot>
             </table>
           ))}
         </Card>

@@ -91,7 +91,9 @@ export const SKILL = {
  * · สกิลติดตัวอาชีพ (innate) และสกิลจากปีกไม่ใช้แต้ม
  * ⚠️ วิกิยังไม่บอกว่าได้แต้มสกิลกี่แต้มต่อเลเวล → perLevel เป็นค่าเดา (ผู้ใช้แก้ได้ในหน้าจัดชุดตัวละคร)
  */
-export const SKILL_POINTS = { perLevelDefault: 1, perLevelChoices: [0.5, 1, 2, 3], runestoneMax: 40, freeGroups: ['Wing'] } as const;
+/** แต้มสกิล: ได้ 2 แต้มทุกครั้งที่เลเวลอัพ (Lv.1 = 0) — ยืนยันจากในเกม: Lv.15 ไม่มี Runestone = 28 แต้ม (วิกิยังไม่ระบุ)
+ *  + Skill Point Runestone ได้สูงสุด 40 · สกิลปีกไม่ใช้แต้ม */
+export const SKILL_POINTS = { perLevel: 2, runestoneMax: 40, freeGroups: ['Wing'] } as const;
 
 /** 3.9 ไอเทม */
 export const RARITIES = ['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'] as const;

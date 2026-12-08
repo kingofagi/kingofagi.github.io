@@ -7,12 +7,14 @@ export interface SkillCostInfo { name: string; group?: string | null; levels: { 
 export const skillCostsPoints = (s: SkillCostInfo) => s.levels.length > 0 && !(SKILL_POINTS.freeGroups as readonly string[]).includes(s.group ?? '');
 
 export const clampRunes = (n: number) => Math.max(0, Math.min(SKILL_POINTS.runestoneMax, Math.floor(Number.isFinite(n) ? n : 0)));
-export const safePerLevel = (n: number) => ((SKILL_POINTS.perLevelChoices as readonly number[]).includes(n) ? n : SKILL_POINTS.perLevelDefault);
-
-/** แต้มสกิลทั้งหมด = floor(เลเวล × แต้มต่อเลเวล) + Runestone */
-export function skillPointsTotal(level: number, perLevel: number = SKILL_POINTS.perLevelDefault, runes = 0): number {
+/** แต้มสกิลจากเลเวล = 2 × (เลเวล − 1) — เลเวลอัพแต่ละครั้งได้ 2 แต้ม */
+export function skillPointsFromLevel(level: number): number {
   const lv = Math.max(1, Math.min(100, Math.floor(Number.isFinite(level) ? level : 1)));
-  return Math.floor(lv * safePerLevel(perLevel)) + clampRunes(runes);
+  return SKILL_POINTS.perLevel * (lv - 1);
+}
+/** แต้มสกิลทั้งหมด = แต้มจากเลเวล + Runestone */
+export function skillPointsTotal(level: number, runes = 0): number {
+  return skillPointsFromLevel(level) + clampRunes(runes);
 }
 
 export interface SkillPointRow { name: string; level: number; cost: number }
