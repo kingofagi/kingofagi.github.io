@@ -204,6 +204,8 @@ function UpgradeTab({ gd, bd, scoreGear, baseScore }: { gd: GearData; bd: BuildP
 }
 
 /* ---------- Transmute ---------- */
+interface StatDiff { stat: string; before: number; after: number; roll: number | null }
+const fmtStat = (v: number) => fmt(v, Number.isInteger(Math.round(v * 10) / 10) ? 0 : 1);
 function TransmuteTab({ gd, bd, scoreGear, baseScore, data, raceStats }: { gd: GearData; bd: BuildPageData; scoreGear: ScoreGear; baseScore: number; data: BuildData; raceStats: StatBlock }) {
   const b = useBuild();
   const slot = ['Main Hand', 'Off Hand'].find((s) => b.gear[s] && gd.transmute.results[b.gear[s].item]) ?? '';
@@ -215,14 +217,17 @@ function TransmuteTab({ gd, bd, scoreGear, baseScore, data, raceStats }: { gd: G
     if (!piece || !res || !oldItem) return [];
     return (Object.keys(res) as TransmuteForm[]).map((form) => {
       const newName = res[form], newItem = bd.items.find((i) => i.name === newName);
-      if (!newItem) return { form, newName, dps: null as number | null, stats: null as null | Record<string, number> };
+      if (!newItem) return { form, newName, dps: null as number | null, stats: null as null | Record<string, number>, diffs: [] as StatDiff[] };
       const t = transmute({ oldRanges: oldItem.stats, newRanges: newItem.stats, shown: piece.shown, upgradeLevel: piece.upgrade, form, kind: slot === 'Off Hand' ? 'shield' : 'weapon' });
       const shown = Object.fromEntries(Object.entries(t.stats).map(([k, v]) => [k, v.after]));
+      // ค่าก่อน → หลังแปลง (รวมตีบวกแล้ว) ให้เห็นว่า P.ATK ฯลฯ ขึ้นเท่าไหร่ — user ขอ 2026-12-10
+      const diffs: StatDiff[] = Object.entries(t.stats).filter(([, v]) => v.rollPct != null || v.after !== v.before).map(([stat, v]) => ({ stat, before: v.before, after: v.after, roll: v.rollPct })); // ค่าตายตัว (Attack Speed) ไม่เปลี่ยน → ไม่แสดง
       const gear = { ...b.gear, [slot]: { ...piece, item: newName, shown } };
       const st = computeBuild({ race: raceStats, level: b.level, alloc: b.alloc, gear, pet: b.pet, mount: b.mount || null, title: b.title || null, skillLevels: b.skillLevels, buffs: b.buffs, codex: b.codex }, data);
-      return { form, newName, dps: scoreGear(gear), stats: { 'Max HP': st.derived['Max HP'].value, DEF: st.derived.DEF.value, 'Crit Rate': st.derived['Crit Rate'].value, 'PvP Dmg': st.derived['PvP Dmg'].value } };
+      return { form, newName, dps: scoreGear(gear), stats: { 'Max HP': st.derived['Max HP'].value, DEF: st.derived.DEF.value, 'Crit Rate': st.derived['Crit Rate'].value, 'PvP Dmg': st.derived['PvP Dmg'].value }, diffs };
     }).sort((x, y) => (y.dps ?? 0) - (x.dps ?? 0));
   }, [piece, res, oldItem, slot, b.gear, b.alloc, b.level, b.pet, b.mount, b.title, b.buffs, raceStats, data]); // eslint-disable-line react-hooks/exhaustive-deps
+  const noShown = !!piece && !Object.values(piece.shown ?? {}).some((v) => Number(v) > 0);
   const [form, setForm] = useState<TransmuteForm>('Azrael');
   const heart = gd.transmute.forms.find((f) => f.form === form)?.heart;
   const bk = useMemo(() => (heart && hearts ? breakdown(heart, hearts, gd.recipes) : null), [heart, hearts, gd.recipes]);
@@ -230,11 +235,27 @@ function TransmuteTab({ gd, bd, scoreGear, baseScore, data, raceStats }: { gd: G
   return (
     <Card title={`แปลงค่า: ${piece.item} +${piece.upgrade}`}>
       <p className="text-xs text-faint">ทำได้ครั้งเดียว · เก็บระดับตีบวก หิน ช่อง และความดีของค่าสุ่มเดิม · ต้องใช้ Heart {hearts ?? '?'} อัน</p>
+      {noShown
+        ? <p className="mt-2 rounded-lg bg-warn-bg px-3 py-2 text-xs text-ember">ยังไม่ได้กรอกค่าสเตตัสที่เห็นในเกมของ {piece.item} — กรอกที่ <Link href="/build/" className="underline">หน้าจัดชุดตัวละคร</Link> แล้วจะเห็นว่าหลังแปลง P.ATK/M.ATK ขึ้นเท่าไหร่</p>
+        : <p className="mt-1 text-xs text-faint">ค่าหลังแปลง = ค่าสุ่มเดิมดีแค่ไหน (% ในช่วง) เทียบบนช่วงของร่างใหม่ แล้วคูณตีบวก +{piece.upgrade} · ยังไม่รวมโบนัสร่าง</p>}
       <ul className="mt-2 space-y-1.5">
         {rows.map((r) => (
           <li key={r.form} className="rounded-lg border border-bronze-dim p-2 text-sm ">
             <div className="flex flex-wrap justify-between gap-2"><b className="flex items-center gap-2"><ItemIcon name={r.newName} size={28} />{r.form}: {r.newName}</b>
               <span className="tabular-nums">{r.dps == null ? 'ไม่มีข้อมูลไอเท็ม' : `${fmt(r.dps)} DPS (${r.dps >= baseScore ? '+' : ''}${fmt(baseScore ? ((r.dps - baseScore) / baseScore) * 100 : 0, 1)}%)`}</span></div>
+            {r.diffs.length > 0 && (
+              <ul className="mt-1 flex flex-wrap gap-x-4 gap-y-0.5">
+                {r.diffs.map((d) => {
+                  const dv = d.after - d.before;
+                  return (
+                    <li key={d.stat} className="tabular-nums" title={d.roll == null ? undefined : `ค่าสุ่มเดิมอยู่ที่ ${fmt(d.roll, 0)}% ของช่วง`}>
+                      <span className="text-muted">{d.stat}</span> {fmtStat(d.before)} → <b className="text-parchment-hi">{fmtStat(d.after)}</b>{' '}
+                      <span className={dv > 0 ? 'text-gem' : dv < 0 ? 'text-danger' : 'text-faint'}>({dv > 0 ? '+' : ''}{fmtStat(dv)})</span>
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
             <p className="text-xs text-faint">{gd.transmute.forms.find((f) => f.form === r.form)?.[slot === 'Off Hand' ? 'shieldBonus' : 'weaponBonus']}</p>
           </li>
         ))}
