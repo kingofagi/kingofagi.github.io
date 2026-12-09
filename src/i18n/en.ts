@@ -1137,4 +1137,12 @@ export const EN: Record<string, string> = {
   'เทียบบนช่วงของร่างใหม่ แล้วคูณตีบวก': 'mapped onto the new form range, then multiplied by upgrade',
   'แล้วจะเห็นว่าหลังแปลง': 'to see how much',
   'ในช่วง': 'within range',
+  'บันทึกว่าฆ่า': 'Record kill of',
+  'อนุญาตป๊อปอัปของเว็บนี้แล้วกดอีกครั้ง': 'allow popups for this site and try again',
+  'ช่องกลาง': 'Middle box',
+  'ตัวเลขใหญ่': 'Big number',
+  'สเตตัสถาวร': 'permanent stat',
+  'แต้มที่แจก': 'allocated points',
+  'แต้มที่แจก พิมพ์ตัวเลขได้': 'allocated points, you can type a number',
+  'แต้มที่แจกให้': 'Points allocated to',
 };

@@ -184,7 +184,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
     setTab(t);
     if (t === 'damage') setCalcOpen(true);
     // มือถือ: เลื่อนให้แถบแท็บอยู่บนจอ (จอคอมเห็นอยู่แล้ว)
-    if (typeof window !== 'undefined' && window.innerWidth < 1024) requestAnimationFrame(() => tabsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
+    if (typeof window !== 'undefined' && window.innerWidth < 1280) requestAnimationFrame(() => tabsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
   };
   useEffect(() => { if (tab === 'damage') setCalcOpen(true); }, [tab]);
   const issues = checks.filter((c) => c.level !== 'info').length;
@@ -268,23 +268,36 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         <L label="ฉายา"><select className={inputCls} value={b.title} onChange={(e) => b.setField('title', e.target.value)}><option value="">— ไม่มี —</option>{data.titles.map((t) => <option key={t.name} value={t.name}>{t.name} ({t.bonus.map((x) => `${x.stat}+${x.value}`).join(' ')})</option>)}</select></L>
       </div>
       <OrnamentHeading full align="left" className="mt-5 mb-3">แจกแต้มสเตตัส</OrnamentHeading>
-      <div className="grid grid-cols-1 gap-2 sm:grid-cols-2 2xl:grid-cols-3">
+      <div className="grid grid-cols-[repeat(auto-fill,minmax(min(100%,280px),1fr))] gap-3">
         {STAT_KEYS.map((k) => {
-          const pct = Math.min(100, ((stats.permanent[k] ?? 0) / 99) * 100);
+          const perm = stats.permanent[k] ?? 0;
+          const pct = Math.min(100, (perm / 99) * 100);
+          const bonus = stats.bonusPoints[k] ?? 0;
           return (
-            <div key={k} className="clip-oct-sm relative flex min-w-0 items-center gap-1.5 overflow-hidden bg-panel-2 p-1.5">
-              <span aria-hidden className="absolute inset-y-0 left-0 bg-gem/8 transition-[width] duration-300" style={{ width: `${pct}%` }} />
-              <span className="relative w-10 shrink-0 pl-1 font-display text-sm font-bold text-parchment-hi">{k}</span>
-              <button type="button" className={`relative ${stepBtn}`} onClick={() => setAlloc(k, b.alloc[k] - 1)} aria-label={`ลด ${k}`}>−</button>
-              <IntInput min={0} className={`relative ${inputCls} px-1 text-center`} value={b.alloc[k]} onChange={(v) => setAlloc(k, v)} aria-label={`แต้ม ${k}`} />
-              <button type="button" className={`relative ${stepBtn}`} onClick={() => setAlloc(k, b.alloc[k] + 1)} aria-label={`เพิ่ม ${k}`}>+</button>
-              <button type="button" className={`relative ${stepBtn} w-auto px-2 text-[12px]`} onClick={() => setAlloc(k, b.alloc[k] + 10)} aria-label={`เพิ่ม ${k} 10 แต้ม`} disabled={pointsLeft <= 0}>+10</button>
-              <span className="relative w-14 shrink-0 pr-1 text-right text-xs text-muted tabular-nums" title="ถาวร (+ของใส่)"><Flash v={stats.permanent[k]} />{stats.bonusPoints[k] ? <span className="text-gem"> +{fmt(stats.bonusPoints[k], 1)}</span> : ''}</span>
+            <div key={k} className="clip-oct-sm relative flex min-w-0 flex-col gap-2.5 overflow-hidden bg-panel-2 px-3.5 pt-3 pb-3.5">
+              <div className="flex items-baseline justify-between gap-3">
+                <span className="font-display text-[18px] font-bold text-parchment-hi">{k}</span>
+                <span className="text-right whitespace-nowrap tabular-nums" title="สเตตัสถาวร (เผ่า + แต้มที่แจก) · +เขียว = จากของใส่/หิน/ฉายา">
+                  <span className="font-display text-[24px] leading-none font-bold text-gem"><Flash v={perm} /></span>
+                  {bonus ? <span className="ml-1 text-[14px] text-gem">+{fmt(bonus, 1)}</span> : null}
+                  <span className="ml-1 text-[13px] text-faint">/ 99</span>
+                </span>
+              </div>
+              <div aria-hidden className="h-1.5 overflow-hidden rounded-full bg-rune">
+                <div className="h-full rounded-full bg-gem transition-[width] duration-300" style={{ width: `${pct}%` }} />
+              </div>
+              <div className="flex flex-wrap items-center gap-1.5">
+                <button type="button" className={stepBtn} onClick={() => setAlloc(k, b.alloc[k] - 1)} disabled={b.alloc[k] <= 0} aria-label={`ลด ${k}`}>−</button>
+                <IntInput min={0} className={`${inputCls} min-w-[3.5rem] flex-1 px-1 text-center text-[18px] font-semibold`} value={b.alloc[k]} onChange={(v) => setAlloc(k, v)} aria-label={`แต้มที่แจกให้ ${k}`} />
+                <button type="button" className={stepBtn} onClick={() => setAlloc(k, b.alloc[k] + 1)} disabled={pointsLeft <= 0} aria-label={`เพิ่ม ${k}`}>+</button>
+                <button type="button" className={`${stepBtn} w-auto px-3 text-[14px]`} onClick={() => setAlloc(k, b.alloc[k] + 10)} disabled={pointsLeft <= 0} aria-label={`เพิ่ม ${k} 10 แต้ม`}>+10</button>
+              </div>
+              <span className="text-[13px] text-muted">เผ่า {raceStats[k] ?? 0} + แจก {b.alloc[k]}</span>
             </div>
           );
         })}
       </div>
-      <p className="mt-3 text-[13px] text-faint">ตัวเลขขวา = สเตตัสถาวรรวมเผ่า · <span className="text-gem">+เขียว</span> = จากของใส่/หิน/ฉายา · แถบพื้นหลัง = เทียบกับ 99</p>
+      <p className="mt-3 text-[13px] text-faint">ตัวเลขใหญ่ = สเตตัสถาวร (เผ่า + แจก) เต็ม 99 · <span className="text-gem">+เขียว</span> = จากของใส่/หิน/ฉายา · ช่องกลาง = แต้มที่แจก พิมพ์ตัวเลขได้</p>
     </Card>
   );
 
@@ -465,11 +478,11 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
       </header>
 
       {/* ---------- พื้นที่ทำงาน: กระดาน (ซ้าย) | แท็บ (ขวา) ---------- */}
-      <div className={`flex flex-col gap-5 lg:grid lg:h-[calc(100dvh/var(--z,1)-124px)] lg:min-h-[640px] lg:gap-6 ${wide ? 'lg:grid-cols-1' : 'lg:grid-cols-[minmax(380px,460px)_minmax(0,1fr)]'}`}>
-        <div className={`flex min-w-0 flex-col gap-3 lg:overflow-y-auto lg:pr-1 ${wide ? 'lg:hidden' : ''}`}>
-          <div className="lg:hidden"><GearBoard view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
-          <div className="hidden lg:block"><GearBoard compact view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
-          <p className="text-center text-[12px] text-faint lg:hidden">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก = เปลี่ยนของ</p>
+      <div className={`flex flex-col gap-5 xl:grid xl:h-[calc(100dvh/var(--z,1)-124px)] xl:min-h-[640px] xl:gap-6 ${wide ? 'xl:grid-cols-1' : 'xl:grid-cols-[minmax(380px,460px)_minmax(0,1fr)]'}`}>
+        <div className={`flex min-w-0 flex-col gap-3 xl:overflow-y-auto xl:pr-1 ${wide ? 'xl:hidden' : ''}`}>
+          <div className="xl:hidden"><GearBoard view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
+          <div className="hidden xl:block"><GearBoard compact view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
+          <p className="text-center text-[12px] text-faint xl:hidden">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก = เปลี่ยนของ</p>
           <dl className="grid grid-cols-4 gap-1.5 min-[1880px]:grid-cols-8">
             {quick.map((q) => (
               <div key={q.k} className="clip-oct-sm flex min-w-0 flex-col bg-panel px-2 py-1.5 min-[1880px]:px-1.5" title={q.k}>
@@ -481,10 +494,10 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         </div>
 
         <div ref={tabsRef} className="flex min-h-0 min-w-0 scroll-mt-14 flex-col lg:scroll-mt-0">
-          <div className="sticky top-14 z-20 -mx-3 bg-obsidian/95 px-3 backdrop-blur sm:-mx-5 sm:px-5 lg:static lg:mx-0 lg:bg-transparent lg:px-0">
+          <div className="sticky top-14 z-20 -mx-3 bg-obsidian/95 px-3 backdrop-blur sm:-mx-5 sm:px-5 lg:top-0 lg:-mx-7 lg:px-7 xl:static xl:mx-0 xl:bg-transparent xl:px-0">
             <Tabs label="ส่วนของบิลด์" tabs={tabs} value={tab} onChange={goTab} />
           </div>
-          <div key={tab} role="tabpanel" aria-label={tabs.find((t) => t.id === tab)?.label as string} className="min-h-0 flex-1 pt-4 motion-safe:animate-[page-in_.25s_ease-out] lg:overflow-y-auto lg:pr-2 lg:pb-6">
+          <div key={tab} role="tabpanel" aria-label={tabs.find((t) => t.id === tab)?.label as string} className="min-h-0 flex-1 pt-4 motion-safe:animate-[page-in_.25s_ease-out] xl:overflow-y-auto xl:pr-2 xl:pb-6">
             {panels[tab]}
           </div>
         </div>
