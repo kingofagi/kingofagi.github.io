@@ -11,8 +11,8 @@ export function WikiCredit({ sources }: { sources: Src[] }) {
     <aside className="clip-oct-sm bg-panel-2 p-4 text-xs text-muted">
       <p>
         {t.credit.sources}: ข้อมูลจาก{' '}
-        <a className="text-[#e9d6b4] underline hover:text-gem" href="https://roblox-the-portal.fandom.com" target="_blank" rel="noopener noreferrer">The Portal Wiki</a>{' '}
-        (<a className="text-[#e9d6b4] underline hover:text-gem" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer license">{t.credit.license}</a>)
+        <a className="text-[#e8e8e8] underline hover:text-gem" href="https://roblox-the-portal.fandom.com" target="_blank" rel="noopener noreferrer">The Portal Wiki</a>{' '}
+        (<a className="text-[#e8e8e8] underline hover:text-gem" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer license">{t.credit.license}</a>)
         {latest && <> · {t.credit.fetched} {new Date(latest).toLocaleDateString('th-TH', { dateStyle: 'medium' })}</>}
       </p>
       {uniq.length > 0 && (

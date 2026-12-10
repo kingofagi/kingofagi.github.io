@@ -54,7 +54,7 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
     <div className={hydrated ? '' : 'opacity-60'} aria-busy={!hydrated}>
       <PageHeader icon="farm" title={t.farm.title} desc={t.farm.intro} />
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(300px,340px)_minmax(0,1fr)]">
-      <div className="flex flex-col gap-4 lg:sticky lg:top-6">
+      <div className="flex flex-col gap-4 lg:sticky lg:top-[92px]">
       <Card title={t.farm.profile}>
         <Toggle label={`${t.farm.useCalc} (${actionName})`} checked={f.useCalc} onChange={(v) => s.patch('farm', { useCalc: v })} />
         <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-2">

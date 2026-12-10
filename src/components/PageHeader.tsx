@@ -1,20 +1,23 @@
-/** หัวหน้าแบบกะทัดรัด 1 แถว: ไอคอน + ชื่อหน้า + คำอธิบายสั้น · ปุ่มด้านขวา (ขึ้นบรรทัดใหม่บนจอแคบ) */
+/** หัวหน้าแบบโชว์รูม: ไอคอนภาพวาดของหน้า + ป้ายเล็ก + ชื่อหน้าตัวหนาใหญ่ + คำอธิบาย · ปุ่มด้านขวา (ขึ้นบรรทัดใหม่บนจอแคบ) */
 import type { ReactNode } from 'react';
-import { Icon, type IconName } from './shell/icons.tsx';
+import type { IconName } from './shell/icons.tsx';
+import { TOOL_ART, artIcon } from '@/lib/art.ts';
+
+const ICON_PAGE: Partial<Record<IconName, string>> = { build: '/build/', compare: '/compare/', gear: '/gear/', farm: '/farm/', boss: '/boss/', tools: '/tools/' };
 
 export function PageHeader({ title, desc, icon, actions, eyebrow }: { title: ReactNode; desc?: ReactNode; icon?: IconName; actions?: ReactNode; eyebrow?: string }) {
+  const art = icon && ICON_PAGE[icon] ? TOOL_ART[ICON_PAGE[icon]!] : null;
   return (
-    <header className="mb-4 flex flex-wrap items-center gap-x-5 gap-y-3 lg:mb-5">
-      <div className="flex min-w-0 flex-1 items-center gap-3.5">
-        {icon && (
-          <span className="clip-oct relative hidden size-12 shrink-0 items-center justify-center bg-gradient-to-br from-bronze to-gem-deep p-[2px] sm:flex">
-            <span className="clip-oct flex h-full w-full items-center justify-center bg-panel text-gem"><Icon name={icon} size={24} /></span>
-          </span>
+    <header className="mb-5 flex flex-wrap items-end gap-x-6 gap-y-3 border-b border-bronze-dim pb-5 lg:mb-7">
+      <div className="flex min-w-0 flex-1 items-center gap-4">
+        {art && (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={artIcon(art.icon)} alt="" aria-hidden width={56} height={56} decoding="async" className="hidden size-14 shrink-0 object-cover sm:block" />
         )}
         <div className="min-w-0">
-          {eyebrow && <p className="font-display text-[12px] tracking-orn text-bronze" lang="en">{eyebrow}</p>}
-          <h1 className="font-display text-[22px] leading-tight font-bold text-parchment-hi sm:text-[26px]">{title}</h1>
-          {desc && <p className="mt-0.5 text-[14px] text-muted sm:text-sm">{desc}</p>}
+          {eyebrow && <p className="eyebrow text-faint" lang="en">{eyebrow}</p>}
+          <h1 className="font-display text-[26px] leading-[1.1] font-bold tracking-tight text-parchment-hi sm:text-[34px]">{title}</h1>
+          {desc && <p className="mt-1.5 max-w-[80ch] text-[14px] text-muted sm:text-[15px]">{desc}</p>}
         </div>
       </div>
       {actions && <div className="flex flex-wrap items-center gap-2">{actions}</div>}

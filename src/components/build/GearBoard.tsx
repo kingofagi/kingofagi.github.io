@@ -1,13 +1,14 @@
 'use client';
 /**
- * กระดานช่องใส่ของรอบตัวละคร (ธีมแฟนตาซี ตาม design/build-page.reference.html)
- * แตะช่อง = เลือกช่อง (แผงขวาแสดงรายละเอียด) · ดับเบิลคลิก/แตะสองครั้ง = เปิดหน้าเปลี่ยนของ · ตัวละครกลางลากหมุนได้ ±25° (ภาพ 2D)
+ * กระดานช่องใส่ของรอบตัวละคร (ดีไซน์มินิมอล: ภาพตัวละครประจำเว็บตรงกลาง)
+ * แตะช่อง = เลือกช่อง (แผงขวาแสดงรายละเอียด) · ดับเบิลคลิก/แตะสองครั้ง = เปิดหน้าเปลี่ยนของ · ภาพตัวละครกลางเลือกได้ 6 ตัว ลากเพื่อเลื่อนมุมมอง
  */
 import { useRef, useState, type PointerEvent } from 'react';
 import type { BuildStats } from '@/engine/build-stats.ts';
 import { imageUrl } from '../ItemIcon.tsx';
 import { Diamond, OrnamentHeading } from '../fantasy.tsx';
-import { THEME_PORTRAIT, useSiteTheme } from '../shell/ThemePicker.tsx';
+import { CHARACTERS, charArt } from '@/lib/art.ts';
+import { useChar } from '@/lib/use-char.ts';
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 export const art = (f: string) => `${BASE}/art/${f}`;
@@ -29,13 +30,13 @@ export const ALL_SLOTS = [...LEFT, ...RIGHT, ...BOTTOM];
 
 /** กรอบไล่สีตาม rarity (Common = bronze) */
 const RARITY_FRAME: Record<string, string> = {
-  Common: 'linear-gradient(135deg,#e0aa6c,#c08a52 40%,#5a4330)',
+  Common: 'linear-gradient(135deg,#d0d0d0,#8a8a8a 40%,#3a3a3c)',
   Uncommon: 'linear-gradient(135deg,#9be3a4,#4caf6a 40%,#24573a)',
   Rare: 'linear-gradient(135deg,#9fd3ff,#4a9be0 40%,#24476b)',
   Epic: 'linear-gradient(135deg,#d7b8ff,#9b6be0 40%,#4a2d6b)',
   Legendary: 'linear-gradient(135deg,#ffe49a,#e0b84a 40%,#6b5224)',
 };
-const SELECTED_FRAME = 'linear-gradient(135deg,var(--color-gem-hi),var(--color-gem) 40%,var(--color-gem-deep))';
+const SELECTED_FRAME = '#ffffff';
 
 export interface SlotView { name: string; upgrade?: number; level?: number; rarity?: string | null; tier?: string | null; warn?: boolean }
 
@@ -50,12 +51,12 @@ function EmptyGlyph() {
 
 function Tile({ s, v, selected, onPick, onOpen, compact }: { s: SlotDef; v: SlotView | null; selected: boolean; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void; compact?: boolean }) {
   const wiki = v ? imageUrl(v.name, 96) : null;
-  const frame = selected ? SELECTED_FRAME : v ? RARITY_FRAME[v.rarity ?? 'Common'] ?? RARITY_FRAME.Common : '#2a333d';
+  const frame = selected ? SELECTED_FRAME : v ? RARITY_FRAME[v.rarity ?? 'Common'] ?? RARITY_FRAME.Common : '#2c2c2e';
   return (
     <button type="button" onClick={() => onPick(s)} onDoubleClick={onOpen ? () => onOpen(s) : undefined} aria-pressed={selected} aria-label={`${s.label}: ${v?.name ?? 'ว่าง'}`} title={`${s.label}: ${v?.name ?? 'ว่าง'}${onOpen ? ' · ดับเบิลคลิกเพื่อเปลี่ยนของ' : ''}`}
-      className={`group flex min-w-0 cursor-pointer touch-manipulation flex-col items-stretch ${compact ? 'gap-1' : 'gap-1.5'} text-left transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem motion-safe:hover:-translate-y-[3px] ${selected ? '[filter:drop-shadow(0_0_12px_color-mix(in_srgb,var(--color-gem)_55%,transparent))]' : 'hover:[filter:drop-shadow(0_0_10px_color-mix(in_srgb,var(--color-gem)_35%,transparent))]'}`}>
+      className={`group flex min-w-0 cursor-pointer touch-manipulation flex-col items-stretch ${compact ? 'gap-1' : 'gap-1.5'} text-left transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem motion-safe:hover:-translate-y-[3px]`}>
       <span className={`clip-oct relative block aspect-square p-[3px] ${v?.warn ? 'outline-2 outline-[#ff8a80]' : ''}`} style={{ background: frame }}>
-        <span className={`clip-oct flex h-full w-full items-center justify-center overflow-hidden ${v || s.art ? 'bg-card' : 'bg-[#141a21]'}`}>
+        <span className={`clip-oct flex h-full w-full items-center justify-center overflow-hidden ${v || s.art ? 'bg-card' : 'bg-[#141414]'}`}>
           {v && wiki ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={wiki} alt="" referrerPolicy="no-referrer" loading="lazy" className="h-[82%] w-[82%] object-contain" />
@@ -103,60 +104,40 @@ export function GearBoard({ view, onPick, onOpen, selected, heroAlt, compact, pl
   );
 }
 
-/** ตัวละครกลาง + วงแหวนพอร์ทัล · ลากหมุนได้ ±25° */
+/** เวทีกลาง: ภาพตัวละครประจำเว็บ (เลือกได้ 6 ตัว จำไว้ในเครื่อง) · ลากเพื่อเลื่อนมุมมองซ้าย-ขวาเล็กน้อย */
 function Character({ filled, total, alt, compact, plaque }: { filled: number; total: number; alt?: string; compact?: boolean; plaque?: { name: string; sub: string } }) {
-  const theme = useSiteTheme();
-  const portrait = THEME_PORTRAIT[theme];
+  const [ch, setCh] = useChar();
+  const info = CHARACTERS.find((c) => c.id === ch)!;
   const [deg, setDeg] = useState(0);
   const drag = useRef<{ x: number; d: number } | null>(null);
-  const down = (e: PointerEvent) => { drag.current = { x: e.clientX, d: deg }; (e.currentTarget as Element).setPointerCapture?.(e.pointerId); };
+  const down = (e: PointerEvent) => { if ((e.target as Element).closest('button')) return; drag.current = { x: e.clientX, d: deg }; (e.currentTarget as Element).setPointerCapture?.(e.pointerId); };
   const move = (e: PointerEvent) => { if (drag.current) setDeg(Math.max(-25, Math.min(25, drag.current.d + (e.clientX - drag.current.x) * 0.4))); };
   const up = () => { drag.current = null; };
   return (
-    <figure className={`relative m-0 flex touch-pan-y items-end justify-center overflow-hidden border-y border-bronze-dim select-none [perspective:900px] ${compact ? 'min-h-[300px]' : 'min-h-[400px] sm:min-h-[600px]'}`}
-      style={{ background: 'radial-gradient(circle at 50% 44%, #11302d 0%, #0d1a1d 32%, #0b0e13 64%)' }}
+    <figure className={`relative m-0 flex touch-pan-y items-end justify-center overflow-hidden bg-panel select-none ${compact ? 'min-h-[300px]' : 'min-h-[400px] sm:min-h-[600px]'}`}
       onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
-      {portrait ? (
-        <>
-          {/* ธีมที่มีภาพตัวละครจริง (2D illustration): แสดงเต็มเวที · ลากเพื่อเลื่อนมุมมองซ้าย-ขวาเล็กน้อย (ไม่ใช่โมเดล 3D) */}
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src={portrait} alt={alt ?? 'ภาพตัวละครของธีม'} draggable={false} decoding="async"
-            className="absolute inset-0 h-full w-full object-cover motion-safe:transition-[object-position] motion-safe:duration-150"
-            style={{ objectPosition: `${50 + deg * 0.6}% 16%` }} />
-          <div aria-hidden className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,0) 45%, color-mix(in srgb, var(--color-obsidian) 88%, transparent) 100%)' }} />
-        </>
-      ) : (
-        <>
-      <div aria-hidden className="absolute top-[44%] left-1/2 aspect-square w-[74%] -translate-x-1/2 -translate-y-1/2 rounded-full motion-safe:animate-[portal-pulse_5s_ease-in-out_infinite]"
-        style={{ background: 'radial-gradient(circle, color-mix(in srgb, var(--color-gem) 28%, transparent) 0%, color-mix(in srgb, var(--color-gem) 6%, transparent) 45%, color-mix(in srgb, var(--color-gem) 0%, transparent) 70%)', opacity: 0.7 }} />
-      <div aria-hidden className="absolute top-[44%] left-1/2 aspect-square w-[82%] -translate-x-1/2 -translate-y-1/2">
-        <div className="absolute inset-0 rounded-full border border-dashed border-[rgba(192,138,82,.55)] motion-safe:animate-[spin_60s_linear_infinite]" />
-        <div className="absolute inset-[7%] rounded-full border-2 border-dotted border-[color-mix(in_srgb,var(--color-gem)_45%,transparent)] motion-safe:animate-[spin-rev_90s_linear_infinite]" />
-        <div className="absolute inset-[14%] rounded-full border border-[rgba(192,138,82,.35)]" />
-        <span className="absolute top-[calc(50%-8px)] -left-2"><Diamond size={16} /></span>
-        <span className="absolute top-[calc(50%-8px)] -right-2"><Diamond size={16} /></span>
-        <span className="absolute -top-1.5 left-[calc(50%-6px)]"><Diamond size={12} color="var(--color-bronze)" /></span>
-      </div>
-      <div aria-hidden className="absolute bottom-6 left-1/2 h-[34px] w-[56%] -translate-x-1/2 rounded-[50%] sm:bottom-[34px]" style={{ background: 'radial-gradient(ellipse, color-mix(in srgb, var(--color-gem) 35%, transparent), color-mix(in srgb, var(--color-gem) 0%, transparent) 70%)' }} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={art('hero-adventurer.webp')} alt={alt ?? 'ตัวละครนักผจญภัย ยืนเต็มตัว'} draggable={false}
-        className={`relative block h-[88%] max-w-[94%] object-contain ${compact ? 'mb-7 max-h-[470px]' : 'mb-8 max-h-[440px] sm:mb-11 sm:max-h-[560px]'} ${plaque ? '!mb-16 sm:!mb-[72px]' : ''}`}
-        style={{ transform: `rotateY(${deg}deg)`, filter: 'drop-shadow(0 0 24px color-mix(in srgb, var(--color-gem) 25%, transparent))' }} />
-        </>
-      )}
+      <img key={ch} src={charArt(ch)} alt={alt ?? info.th} draggable={false} decoding="async"
+        className="absolute inset-0 h-full w-full object-cover motion-safe:animate-[page-in_.4s_ease-out] motion-safe:transition-[object-position] motion-safe:duration-150"
+        style={{ objectPosition: `${50 + deg * 0.6}% 22%` }} />
+      <div aria-hidden className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,.35) 0%, rgba(0,0,0,0) 22%, rgba(0,0,0,0) 55%, rgba(0,0,0,.9) 100%)' }} />
       {plaque && (
-        <div className="pointer-events-none absolute inset-x-0 bottom-2 flex justify-center px-3 sm:bottom-3">
-          <div className="clip-hex max-w-full bg-bronze p-[1.5px]">
-            <div className="clip-hex bg-obsidian/90 px-8 py-1.5 text-center">
-              <div className="truncate font-display text-[17px] leading-tight font-bold text-parchment-hi sm:text-[19px]">{plaque.name}</div>
-              <div className="truncate text-[12px] text-muted">{plaque.sub}</div>
-            </div>
-          </div>
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 px-4 pb-3 sm:px-5 sm:pb-4">
+          <div className="truncate font-display text-[20px] leading-tight font-bold tracking-tight text-parchment-hi sm:text-[26px]">{plaque.name}</div>
+          <div className="mt-0.5 flex items-center gap-2 truncate text-[12px] text-muted sm:text-[13px]"><span aria-hidden className="h-3 w-[3px] shrink-0 bg-signal" />{plaque.sub}</div>
         </div>
       )}
-      <figcaption className="absolute top-2 right-2 left-2 flex flex-wrap justify-between gap-2 text-[12px] sm:top-3 sm:right-3 sm:left-3 sm:text-[13px]">
-        <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-[#e9d6b4] sm:px-3">{portrait ? 'ภาพตัวละครธีม · ลากเพื่อเลื่อนมุมมอง' : 'ลากเพื่อหมุนตัวละคร'}</span>
-        <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-gem sm:px-3">ใส่แล้ว {filled} / {total} ช่อง</span>
+      <figcaption className="absolute top-2 right-2 left-2 flex flex-wrap items-start justify-between gap-2 text-[12px] sm:top-3 sm:right-3 sm:left-3 sm:text-[13px]">
+        <span role="group" aria-label="เลือกภาพตัวละคร" className="flex gap-1">
+          {CHARACTERS.map((c) => (
+            <button key={c.id} type="button" onClick={() => setCh(c.id)} aria-pressed={ch === c.id} title={c.th}
+              className={`size-8 overflow-hidden border sm:size-9 ${ch === c.id ? 'border-parchment-hi' : 'border-transparent opacity-70 hover:opacity-100'}`}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={charArt(c.id, 400)} alt="" aria-hidden className="h-full w-full object-cover" />
+            </button>
+          ))}
+        </span>
+        <span className="bg-obsidian/85 px-2.5 py-1 text-parchment-hi tabular-nums sm:px-3">ใส่แล้ว {filled} / {total} ช่อง</span>
       </figcaption>
     </figure>
   );

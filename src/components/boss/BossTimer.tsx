@@ -282,7 +282,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
   return (
     <div className={ready ? '' : 'opacity-60'}>
       <div className="grid items-start gap-5 lg:grid-cols-[minmax(320px,380px)_minmax(0,1fr)]">
-      <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-6 lg:max-h-[calc(100dvh/var(--z,1)-48px)] lg:overflow-y-auto lg:pr-1">
+      <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-[92px] lg:max-h-[calc(100dvh/var(--z,1)-116px)] lg:overflow-y-auto lg:pr-1">
       <button type="button" onClick={mini.win ? mini.close : mini.open} disabled={!mini.win && cards.length === 0}
         title={canPip ? 'หน้าต่างเล็กลอยอยู่บนสุด วางไว้มุมจอระหว่างเล่นเกมได้' : 'เบราว์เซอร์นี้เปิดเป็นป๊อปอัปเล็ก (ไม่ลอยบนสุด) — ใช้ Chrome/Edge เพื่อให้ลอยบนสุด'}
         className={`clip-hex flex min-h-12 items-center justify-center gap-2 px-6 font-semibold transition hover:brightness-115 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gem disabled:cursor-not-allowed disabled:opacity-40 ${mini.win ? 'bg-panel-2 text-gem ring-1 ring-gem' : 'bg-gem text-[#071311]'}`}>

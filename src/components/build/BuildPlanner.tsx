@@ -178,7 +178,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const [hdr, setHdr] = useState(124);
   useEffect(() => {
     const el = headerRef.current; if (!el) return;
-    const ro = new ResizeObserver(() => setHdr(Math.round(el.offsetHeight + 56)));
+    const ro = new ResizeObserver(() => setHdr(Math.round(el.offsetHeight + 140)));
     ro.observe(el); return () => ro.disconnect();
   }, []);
   const unequip = () => {
@@ -256,7 +256,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         {selView ? (
           <>
             <div className="flex items-center gap-4">
-              <span key={selView.name} className="clip-oct size-[76px] flex-none bg-bronze p-[2px] motion-safe:animate-[pop-in_.35s_ease-out]">
+              <span key={selView.name} className="size-[76px] flex-none bg-bronze-dim p-px motion-safe:animate-[pop-in_.35s_ease-out]">
                 <span className="clip-oct flex h-full w-full items-center justify-center bg-card">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   {selIcon && <img src={selIcon} alt="" referrerPolicy="no-referrer" className="h-[86%] w-[86%] object-contain" />}
@@ -479,8 +479,8 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         {/* แถว 1: ชื่อบิลด์ + คลัง | ปุ่มทำงาน */}
         <div className="flex flex-wrap items-center gap-x-4 gap-y-2.5">
           <div className="flex min-w-0 flex-wrap items-center gap-2.5">
-            <div className="clip-hex max-w-full bg-bronze p-[2px]">
-              <div className="clip-hex bg-panel px-6 py-1.5 sm:px-8">
+            <div className="max-w-full border border-bronze-dim">
+              <div className="bg-panel px-5 py-1.5 sm:px-6">
                 <h1 className="sr-only">{b.name || 'บิลด์ของฉัน'} — {buildTitle(b.job, stats, offIsShield)}</h1>
                 <label className="group flex items-center gap-2" title="คลิกเพื่อเปลี่ยนชื่อบิลด์">
                   <span className="sr-only">ชื่อบิลด์</span>
@@ -499,7 +499,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
           <GearImageButton pieces={imgPieces} buildName={b.name} autoOpen={openHash === 'market'} />
           <CharacterCardButton data={cardData} autoOpen={openHash === 'card'} />
           <GemButton size="sm" variant="secondary" onClick={share.copyLink} title="แชร์บิลด์ (คัดลอกลิงก์)"><Icon name="share" size={18} /><span className="sr-only">แชร์บิลด์</span></GemButton>
-          <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" title="เปรียบเทียบบิลด์" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} /><span className="sr-only">เปรียบเทียบบิลด์</span></Link></span>
+          <span className="inline-flex"><Link href="/compare/" title="เปรียบเทียบบิลด์" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} /><span className="sr-only">เปรียบเทียบบิลด์</span></Link></span>
           <GemButton size="sm" variant="secondary" onClick={share.saveLib} title="บันทึกบิลด์"><Icon name="save" size={18} /><span className="sr-only">บันทึกบิลด์</span></GemButton>
           <GemButton size="sm" variant="danger" aria-label="รีเซ็ตค่าบิลด์" title="รีเซ็ตค่าบิลด์" onClick={() => confirm('ล้างบิลด์ทั้งหมด? (ของใส่ แต้ม สกิล บัฟ จะกลับเป็นค่าเริ่มต้น — บิลด์ในคลังไม่หาย)') && b.reset()}><Icon name="reset" size={18} /><span className="sr-only">ล้างบิลด์</span></GemButton>
           </div>
@@ -534,8 +534,8 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
           </dl>
         </div>
 
-        <div ref={tabsRef} className="flex min-h-0 min-w-0 scroll-mt-14 flex-col lg:scroll-mt-0">
-          <div className="sticky top-14 z-20 -mx-3 bg-obsidian/95 px-3 backdrop-blur sm:-mx-5 sm:px-5 lg:top-0 lg:-mx-7 lg:px-7 xl:static xl:mx-0 xl:bg-transparent xl:px-0">
+        <div ref={tabsRef} className="flex min-h-0 min-w-0 scroll-mt-14 flex-col lg:scroll-mt-[68px]">
+          <div className="sticky top-14 z-20 -mx-3 bg-obsidian/95 px-3 backdrop-blur sm:-mx-5 sm:px-5 lg:top-[68px] lg:-mx-10 lg:px-10 xl:static xl:mx-0 xl:bg-transparent xl:px-0">
             <Tabs label="ส่วนของบิลด์" tabs={tabs} value={tab} onChange={goTab} />
           </div>
           <div key={tab} role="tabpanel" aria-label={tabs.find((t) => t.id === tab)?.label as string} className="min-h-0 flex-1 pt-4 motion-safe:animate-[page-in_.25s_ease-out] xl:overflow-y-auto xl:pr-2 xl:pb-6">

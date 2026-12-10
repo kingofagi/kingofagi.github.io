@@ -7,7 +7,7 @@
     python3 scripts/qa/smoke.py [base_url]
 
 ตรวจ: เปิดทุกหน้าแบบ direct entry + refresh, ไม่มี JS error, ไม่มีคำ NaN/Infinity/undefined บนหน้า,
-ไม่มีสกรอลล์แนวนอนทั้งหน้า (ยกเว้นตารางที่เลื่อนในกรอบตัวเอง), เมนู/แท็บ/ภาษา/ธีม/ปุ่มหลักกดได้
+ไม่มีสกรอลล์แนวนอนทั้งหน้า (ยกเว้นตารางที่เลื่อนในกรอบตัวเอง), เมนู/แท็บ/ภาษา/ปุ่มหลักกดได้
 ไม่กดปุ่มที่มีผลภายนอก (ส่ง webhook, รายงานบอสโหมดกิลด์)
 """
 import sys, re, json
@@ -53,10 +53,10 @@ with sync_playwright() as p:
     ctx = b.new_context(viewport={'width': 1440, 'height': 900}); pg = ctx.new_page(); errs = []
     pg.on('pageerror', lambda e: errs.append(str(e)))
     pg.goto(BASE + '/'); pg.wait_for_timeout(600)
-    for theme in ['gothic', 'mythic', 'isekai', 'cozy', 'cyber', 'portal']:
-        pg.evaluate(f"localStorage.setItem('portal-theme-v1','{theme}')"); pg.reload(); pg.wait_for_timeout(400)
-        got = pg.evaluate('document.documentElement.dataset.theme')
-        results.append({'test': f'theme {theme}', 'ok': got == theme}); fails += got != theme
+    # ระบบธีมถูกลบแล้ว (ดีไซน์เดียว) — ค่าธีมเก่าที่ค้างในเครื่องต้องไม่มีผล
+    pg.evaluate("localStorage.setItem('portal-theme-v1','cyber')"); pg.reload(); pg.wait_for_timeout(400)
+    got = pg.evaluate('document.documentElement.dataset.theme || ""')
+    results.append({'test': 'no theme system', 'ok': got == ''}); fails += got != ''
     pg.locator('button[lang="en"]:visible').first.click(); pg.wait_for_timeout(600)
     for r in ROUTES[:7]:
         pg.goto(BASE + r); pg.wait_for_timeout(700); check(pg, f'EN {r}')

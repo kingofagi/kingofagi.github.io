@@ -6,7 +6,7 @@ import { t } from '@/i18n/th.ts';
 /** แผงหลัก: ทรงแปดเหลี่ยม พื้น panel หัวข้อ font-display (API เดิม: title/right/children/className) */
 export function Card({ title, children, right, className = '' }: { title?: ReactNode; children: ReactNode; right?: ReactNode; className?: string }) {
   return (
-    <section className={`clip-oct min-w-0 bg-panel p-5 text-parchment sm:p-6 ${className}`}>
+    <section className={`min-w-0 border border-bronze-dim bg-panel p-5 text-parchment sm:p-6 ${className}`}>
       {title && (
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
           <h2 className="font-display text-[20px] leading-tight font-bold text-parchment-hi sm:text-[22px]">{title}</h2>

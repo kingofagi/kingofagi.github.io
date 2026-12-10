@@ -151,10 +151,10 @@ export function LangRuntime() {
 export function LangToggle() {
   const lang = useLang((s) => s.lang), setLang = useLang((s) => s.setLang);
   return (
-    <div role="group" aria-label="ภาษา / Language" data-no-translate="" className="ml-auto flex shrink-0 md:order-last overflow-hidden rounded border border-bronze-dim text-[14px] font-medium">
+    <div role="group" aria-label="ภาษา / Language" data-no-translate="" className="ml-auto flex shrink-0 md:order-last overflow-hidden border border-rune text-[13px] font-semibold">
       {(['th', 'en'] as const).map((l) => (
         <button key={l} type="button" onClick={() => setLang(l)} aria-pressed={lang === l} lang={l}
-          className={`min-h-9 min-w-10 px-2 transition-colors focus-visible:outline-2 focus-visible:outline-gem ${lang === l ? 'bg-bronze-dim text-gem' : 'text-muted hover:text-gem'}`}>
+          className={`min-h-9 min-w-10 px-2 transition-colors focus-visible:outline-2 focus-visible:outline-gem ${lang === l ? 'bg-parchment-hi text-black' : 'text-muted hover:text-parchment-hi'}`}>
           {l === 'th' ? 'ไทย' : 'EN'}
         </button>
       ))}

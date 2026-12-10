@@ -49,7 +49,7 @@ export function GearPlanner({ build: bd, combat, plan, gear: gd }: { build: Buil
 
   return (
     <div className={`grid items-start gap-5 lg:grid-cols-[minmax(280px,320px)_minmax(0,1fr)] ${ready ? '' : 'opacity-60'}`}>
-      <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-6">
+      <div className="flex min-w-0 flex-col gap-4 lg:sticky lg:top-[92px]">
       <section className="clip-oct p-[2px]" style={{ background: 'linear-gradient(160deg, var(--color-bronze), var(--color-leather) 45%, var(--color-gem-deep))' }}>
         <div className="clip-oct bg-panel p-5">
           <p className="text-xs text-muted">DPS ตอนนี้</p>

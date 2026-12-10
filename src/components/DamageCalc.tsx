@@ -165,7 +165,7 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
         </Card>
       </div>
 
-      <div id="result" className="min-w-0 scroll-mt-20 space-y-4 pb-16 lg:sticky lg:top-16 lg:self-start lg:pb-0">
+      <div id="result" className="min-w-0 scroll-mt-20 space-y-4 pb-16 lg:sticky lg:top-[84px] lg:self-start lg:pb-0">
         <Card title={<span className="flex items-center gap-2">{action.kind === 'skill' && <ItemIcon name={action.skill.name} size={28} />}{t.result.title}: {result.label}</span>}>
           {!result.supported ? (
             <p className="text-sm text-danger">{t.result.unsupported}: {result.reason}</p>

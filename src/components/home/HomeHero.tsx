@@ -1,112 +1,143 @@
-'use client';
 /**
- * หน้าแรกแบบ cinematic ตามธีม (handoff 10 ธ.ค.): ภาพตัวละครของธีม + ชื่อเว็บ + การ์ดเครื่องมือพร้อมภาพประกอบ + ทางลัด
- * ปุ่ม/ข้อความทั้งหมดเป็น HTML จริง (ไม่มีข้อความฝังในภาพ) · ธีม Portal ใช้ปก King of Agi และไอคอนเดิม
+ * หน้าแรก (ดีไซน์มินิมอลแบบโชว์รูม): ภาพหลักเต็มกว้าง + ชื่อเว็บตัวใหญ่ + ปุ่มหลัก
+ * → กริดเครื่องมือ 6 ใบ (ภาพตัวละคร/ฉาก) → ทางลัด (ไอคอนภาพวาด) → เครื่องมือด่วน → แถวตัวละคร
+ * ข้อความ/ปุ่มทั้งหมดเป็น HTML จริง (ไม่มีข้อความฝังในภาพ)
  */
 import Link from 'next/link';
 import { t as T } from '@/i18n/th.ts';
-import { brand } from '@/lib/brand.ts';
+import { CHARACTERS, TOOL_ART, artIcon, charArt, sceneArt, type ArtIcon } from '@/lib/art.ts';
 import { NAV } from '../shell/links.ts';
 import { Icon, type IconName } from '../shell/icons.tsx';
-import { THEME_PORTRAIT, toolArt, useSiteTheme, type ToolArt } from '../shell/ThemePicker.tsx';
 
-const ART: Record<string, ToolArt> = { '/build/': 'build', '/compare/': 'compare', '/gear/': 'gear', '/farm/': 'farm', '/boss/': 'boss', '/tools/': 'tools' };
-const QUICK: { href: string; label: string; icon: IconName }[] = [
-  { href: '/build/#open=library', label: 'เปิดคลังบิลด์', icon: 'book' },
-  { href: '/build/#open=market', label: 'สร้างรูปโพสต์ตลาด', icon: 'scroll' },
-  { href: '/build/#open=card', label: 'สร้างการ์ดตัวละคร', icon: 'portrait' },
+const QUICK: { href: string; label: string; desc: string; icon: ArtIcon }[] = [
+  { href: '/build/#open=library', label: 'เปิดคลังบิลด์', desc: 'บิลด์ที่บันทึกไว้ในเครื่อง', icon: 'bag' },
+  { href: '/build/#open=market', label: 'สร้างรูปโพสต์ตลาด', desc: 'ซื้อ / ขาย / แลก — สีตามระดับค่าสุ่ม', icon: 'market' },
+  { href: '/build/#open=card', label: 'สร้างการ์ดตัวละคร', desc: 'โปรไฟล์ 1920×1080 จากบิลด์จริง', icon: 'profile' },
 ];
 const TOOLS: { tab: string; label: string; icon: IconName }[] = [
   { tab: 'drop', label: 'ดรอป/กาชา', icon: 'dice' }, { tab: 'speed', label: 'ความเร็วเดิน', icon: 'boot' }, { tab: 'crop', label: 'ฟาร์มพืช', icon: 'leaf' },
   { tab: 'smelt', label: 'หลอมแร่', icon: 'ingot' }, { tab: 'power', label: 'ไฟฟ้า', icon: 'bolt' }, { tab: 'mining', label: 'ขุดแร่', icon: 'pick' },
 ];
 
-export function HomeHero() {
-  const theme = useSiteTheme();
-  const portrait = THEME_PORTRAIT[theme];
-  const tools = NAV.filter((l) => l.href !== '/');
-  const fitArt = theme === 'gothic' ? 'object-contain' : 'object-cover';
+const Arrow = () => (
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden className="shrink-0 transition-transform group-hover:translate-x-1"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
+);
 
+function SectionHead({ eyebrow, title, right }: { eyebrow: string; title: string; right?: React.ReactNode }) {
   return (
-    <section className="clip-oct relative isolate overflow-hidden bg-panel">
-      {/* พื้นหลัง: ภาพเดียวกันแบบเบลอ (บรรยากาศ) */}
-      {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={portrait ?? brand('cover-640.webp')} alt="" aria-hidden decoding="async"
-        className="pointer-events-none absolute inset-0 -z-20 h-full w-full scale-110 object-cover opacity-45 blur-2xl saturate-150" />
-      <div aria-hidden className="absolute inset-0 -z-10" style={{ background: 'linear-gradient(90deg, color-mix(in srgb, var(--color-obsidian) 20%, transparent) 0%, color-mix(in srgb, var(--color-obsidian) 70%, transparent) 42%, color-mix(in srgb, var(--color-obsidian) 86%, transparent) 100%)' }} />
-
-      <div className="grid xl:grid-cols-[minmax(300px,34%)_minmax(0,1fr)]">
-        {/* ภาพตัวละครของธีม (ซ้าย) */}
-        <div className="relative h-60 overflow-hidden sm:h-80 xl:h-auto xl:min-h-[640px]">
-          {portrait ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={portrait} alt="ภาพตัวละครของธีม" fetchPriority="high" decoding="async"
-              className="absolute inset-0 h-full w-full object-cover object-[50%_18%] motion-safe:animate-[page-in_.6s_ease-out]" />
-          ) : (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={brand('cover-640.webp')} srcSet={`${brand('cover-640.webp')} 640w, ${brand('cover-1100.webp')} 1100w`} sizes="(min-width: 1280px) 34vw, 100vw"
-              alt="King of Agi · The Portal" fetchPriority="high" decoding="async" className="absolute inset-0 h-full w-full object-cover object-top" />
-          )}
-          <div aria-hidden className="absolute inset-0 hidden xl:block" style={{ background: 'linear-gradient(90deg, transparent 55%, color-mix(in srgb, var(--color-obsidian) 80%, transparent) 100%)' }} />
-          <div aria-hidden className="absolute inset-0 xl:hidden" style={{ background: 'linear-gradient(180deg, transparent 50%, color-mix(in srgb, var(--color-obsidian) 92%, transparent) 100%)' }} />
-        </div>
-
-        {/* ชื่อเว็บ + การ์ดเครื่องมือ (ขวา) */}
-        <div className="flex min-w-0 flex-col gap-5 p-4 sm:p-6 xl:p-8">
-          <div className="text-center xl:text-left">
-            <p className="font-display text-[12px] font-bold tracking-orn text-bronze-hi" lang="en">GAME UTILITY FOR THE PORTAL</p>
-            <h1 className="mt-1 bg-gradient-to-b from-parchment-hi via-bronze-hi to-bronze bg-clip-text font-display text-[34px] leading-[1.05] font-bold text-transparent drop-shadow-[0_2px_12px_rgba(0,0,0,.6)] sm:text-[46px] xl:text-[56px]" lang="en">
-              THE PORTAL <span className="block text-[0.62em] tracking-[0.28em]">TOOLKIT</span>
-              <span className="mt-1 block text-[0.3em] tracking-[0.4em] text-bronze-hi">BY KINGOFAGI</span>
-            </h1>
-            <p className="mt-2 text-sm text-muted sm:text-base">{T.home.intro}</p>
-          </div>
-
-          <nav aria-label="เครื่องมือทั้งหมด" className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-            {tools.map((p, i) => {
-              const art = ART[p.href] ? toolArt(theme, ART[p.href]) : null;
-              return (
-                <Link key={p.href} href={p.href}
-                  className="group clip-oct relative flex flex-col overflow-hidden bg-bronze-dim p-[1.5px] transition duration-300 focus-visible:outline-2 focus-visible:outline-gem motion-safe:hover:-translate-y-1 motion-safe:animate-[page-in_.4s_ease-out_both] hover:bg-bronze"
-                  style={{ animationDelay: `${i * 50}ms` }}>
-                  <span className="clip-oct flex h-full flex-col bg-night/95">
-                    <span className="relative block aspect-[4/3] overflow-hidden bg-obsidian">
-                      {art ? (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img src={art} alt="" aria-hidden loading="lazy" decoding="async" className={`h-full w-full ${fitArt} transition-transform duration-500 group-hover:scale-105`} />
-                      ) : (
-                        <span className="flex h-full w-full items-center justify-center text-gem" style={{ background: 'radial-gradient(circle at 50% 45%, color-mix(in srgb, var(--color-gem) 18%, transparent), transparent 70%)' }}><Icon name={p.icon} size={52} /></span>
-                      )}
-                    </span>
-                    <span className="flex flex-1 flex-col gap-0.5 px-3 pt-2 pb-3">
-                      <span className="flex items-center gap-1.5 font-display text-[16px] leading-tight font-bold text-parchment-hi group-hover:text-gem sm:text-[18px]"><Icon name={p.icon} size={18} />{p.label}</span>
-                      <span className="text-[12.5px] leading-snug text-muted">{p.desc}</span>
-                    </span>
-                  </span>
-                </Link>
-              );
-            })}
-          </nav>
-
-          <div className="flex flex-col gap-2">
-            <div className="flex flex-wrap gap-2">
-              {QUICK.map((q) => (
-                <Link key={q.href} href={q.href} className="clip-hex inline-flex min-h-11 items-center gap-2 bg-panel-2/90 px-4 text-sm text-parchment ring-1 ring-bronze-dim transition hover:text-gem hover:ring-gem">
-                  <Icon name={q.icon} size={20} />{q.label}
-                </Link>
-              ))}
-            </div>
-            <div className="flex flex-wrap items-center gap-1.5">
-              <span className="mr-1 text-[13px] text-faint">เครื่องมือด่วน</span>
-              {TOOLS.map((x) => (
-                <Link key={x.tab} href={`/tools/#tab=${x.tab}`} className="inline-flex min-h-11 items-center gap-1.5 border border-rune bg-obsidian/60 px-3 text-[13px] text-muted transition hover:border-gem hover:text-gem">
-                  <Icon name={x.icon} size={18} />{x.label}
-                </Link>
-              ))}
-            </div>
-          </div>
-        </div>
+    <div className="mb-5 flex flex-wrap items-end justify-between gap-3 lg:mb-7">
+      <div>
+        <p className="eyebrow flex items-center gap-2 text-faint" lang="en"><span aria-hidden className="h-3 w-[3px] bg-signal" />{eyebrow}</p>
+        <h2 className="mt-2 font-display text-[24px] leading-tight font-bold tracking-tight text-parchment-hi sm:text-[30px]">{title}</h2>
       </div>
-    </section>
+      {right}
+    </div>
+  );
+}
+
+export function HomeHero() {
+  const tools = NAV.filter((l) => l.href !== '/');
+  return (
+    <div className="flex flex-col gap-14 lg:gap-20">
+      {/* ---------- ภาพหลัก ---------- */}
+      <section className="relative isolate -mx-3 -mt-4 overflow-hidden bg-obsidian sm:-mx-5 lg:-mx-10 lg:-mt-8">
+        <div className="relative h-[56vw] max-h-[460px] min-h-[260px] lg:h-[min(76vh,760px)] lg:max-h-none">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={charArt('healer', 'full')} alt="นักเยียวยาแห่งป่า — ภาพตัวละครของเว็บ" fetchPriority="high" decoding="async"
+            className="absolute inset-0 h-full w-full object-cover object-[60%_22%] lg:left-auto lg:w-[64%] lg:object-[50%_20%]" />
+          <div aria-hidden className="absolute inset-0 hidden lg:block" style={{ background: 'linear-gradient(90deg, #000 38%, rgba(0,0,0,.75) 48%, rgba(0,0,0,0) 68%)' }} />
+          <div aria-hidden className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,0) 55%, #000 100%)' }} />
+        </div>
+        <div className="relative px-4 pb-2 sm:px-6 lg:absolute lg:inset-y-0 lg:left-0 lg:flex lg:w-[52%] lg:flex-col lg:justify-center lg:px-10 lg:pb-0">
+          <p className="eyebrow text-faint" lang="en">Game utility · The Portal on Roblox</p>
+          <h1 className="mt-3 font-display text-[44px] leading-[0.92] font-extrabold tracking-[-0.03em] text-parchment-hi sm:text-[64px] xl:text-[92px]" lang="en">
+            THE PORTAL<br />TOOLKIT
+          </h1>
+          <p className="mt-3 text-[13px] font-semibold tracking-[0.32em] text-faint" lang="en">BY KINGOFAGI</p>
+          <p className="mt-5 max-w-[46ch] text-[15px] text-muted sm:text-[17px]">{T.home.intro}</p>
+          <div className="mt-7 flex flex-wrap gap-3">
+            <Link href="/build/" className="group inline-flex min-h-12 items-center gap-3 bg-parchment-hi px-7 text-[15px] font-semibold text-black transition hover:bg-[#d6d6d6] focus-visible:outline-2 focus-visible:outline-offset-3 focus-visible:outline-gem">
+              จัดชุดตัวละคร <Arrow />
+            </Link>
+            <Link href="/boss/" className="group inline-flex min-h-12 items-center gap-3 border border-parchment-hi/80 px-7 text-[15px] font-medium text-parchment-hi transition hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-gem">
+              จับเวลาบอส <Arrow />
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* ---------- เครื่องมือ ---------- */}
+      <section aria-labelledby="tools-h">
+        <SectionHead eyebrow="Tools" title="เครื่องมือทั้งหมด" right={<span className="text-[13px] text-faint tabular-nums" lang="en">0{tools.length} TOOLS</span>} />
+        <nav aria-label="เครื่องมือทั้งหมด" id="tools-h" className="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 xl:grid-cols-3">
+          {tools.map((p, i) => {
+            const a = TOOL_ART[p.href];
+            const src = a?.char ? charArt(a.char) : a?.scene ? sceneArt(a.scene) : null;
+            return (
+              <Link key={p.href} href={p.href} className="group flex flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem">
+                <span className="relative block aspect-[16/10] overflow-hidden bg-panel">
+                  {src && (
+                    // eslint-disable-next-line @next/next/no-img-element
+                    <img src={src} alt="" aria-hidden loading="lazy" decoding="async" className="h-full w-full object-cover object-[50%_30%] transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
+                  )}
+                </span>
+                <span className="mt-4 flex items-baseline gap-3 border-t border-bronze-dim pt-4">
+                  <span className="text-[13px] font-semibold text-faint tabular-nums" lang="en">0{i + 1}</span>
+                  <span className="min-w-0 flex-1">
+                    <span className="flex items-center justify-between gap-3 font-display text-[19px] leading-tight font-bold text-parchment-hi sm:text-[21px]">
+                      <span className="decoration-signal decoration-2 underline-offset-[6px] group-hover:underline">{p.label}</span><Arrow />
+                    </span>
+                    <span className="mt-1 block text-[14px] leading-snug text-muted">{p.desc}</span>
+                  </span>
+                </span>
+              </Link>
+            );
+          })}
+        </nav>
+      </section>
+
+      {/* ---------- ทางลัด ---------- */}
+      <section>
+        <SectionHead eyebrow="Shortcuts" title="ทางลัด" />
+        <div className="grid grid-cols-1 gap-px bg-bronze-dim sm:grid-cols-3">
+          {QUICK.map((q) => (
+            <Link key={q.href} href={q.href} className="group flex min-h-24 items-center gap-4 bg-obsidian p-4 transition hover:bg-panel focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem sm:p-5">
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={artIcon(q.icon)} alt="" aria-hidden width={64} height={64} loading="lazy" decoding="async" className="size-16 shrink-0 object-cover" />
+              <span className="min-w-0 flex-1">
+                <span className="block text-[16px] font-semibold text-parchment-hi">{q.label}</span>
+                <span className="block text-[13px] text-faint">{q.desc}</span>
+              </span>
+              <Arrow />
+            </Link>
+          ))}
+        </div>
+        <div className="mt-6 flex flex-wrap items-center gap-2">
+          <span className="mr-2 text-[13px] text-faint">เครื่องมือด่วน</span>
+          {TOOLS.map((x) => (
+            <Link key={x.tab} href={`/tools/#tab=${x.tab}`} className="inline-flex min-h-11 items-center gap-2 border border-rune px-3.5 text-[13px] text-muted transition hover:border-parchment-hi hover:text-parchment-hi">
+              <Icon name={x.icon} size={18} />{x.label}
+            </Link>
+          ))}
+        </div>
+      </section>
+
+      {/* ---------- ตัวละคร ---------- */}
+      <section>
+        <SectionHead eyebrow="Characters" title="ตัวละครประจำเว็บ" right={<span className="max-w-[44ch] text-[13px] text-faint">เลือกใช้เป็นภาพบนการ์ดตัวละคร รูปโพสต์ตลาด และฉากหน้าจัดชุด</span>} />
+        <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-6">
+          {CHARACTERS.map((c) => (
+            <li key={c.id} className="group">
+              <div className="aspect-square overflow-hidden bg-panel">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={charArt(c.id, 400)} alt={c.th} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
+              </div>
+              <p className="mt-2 text-[14px] font-semibold text-parchment-hi">{c.th}</p>
+              <p className="text-[12px] text-faint" lang="en">{c.en}</p>
+            </li>
+          ))}
+        </ul>
+      </section>
+    </div>
   );
 }

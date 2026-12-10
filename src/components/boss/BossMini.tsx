@@ -114,7 +114,7 @@ export function BossMini({ win, reports, bosses, minutesBefore, busy, onKill, se
                     <p className="mt-0.5 text-[11px] text-faint">{spawned ? 'เกิดแล้ว' : `เกิด ${new Date(c.nextSpawn!).toLocaleTimeString('th-TH', { hour: '2-digit', minute: '2-digit' })}`}</p>
                   </div>
                   <button type="button" disabled={busy} onClick={() => onKill(c)} title={`บันทึกว่าฆ่า ${c.boss.name} (${c.server}) ตอนนี้`}
-                    className="clip-oct-sm min-h-9 shrink-0 bg-panel-2 px-2.5 text-[12px] text-[#e9d6b4] transition hover:bg-gem hover:text-[#071311] focus-visible:outline-2 focus-visible:outline-gem disabled:opacity-50">
+                    className="clip-oct-sm min-h-9 shrink-0 bg-panel-2 px-2.5 text-[12px] text-[#e8e8e8] transition hover:bg-gem hover:text-[#071311] focus-visible:outline-2 focus-visible:outline-gem disabled:opacity-50">
                     ฆ่าแล้ว
                   </button>
                 </div>
