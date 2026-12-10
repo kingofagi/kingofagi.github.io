@@ -66,7 +66,7 @@ function SignIn() {
           <button type="button" disabled={busy} onClick={() => run(signInDiscord)} className={`${btnPrimary} !min-h-12 !px-7`}><DiscordMark />เข้าสู่ระบบด้วย Discord</button>
         </div>
         <div className="mt-3"><Msg /></div>
-        <p className="mt-4 max-w-[52ch] text-[12px] text-faint">เว็บขอแค่ชื่อและรูปโปรไฟล์ Discord (สิทธิ์ identify) — ไม่เห็นข้อความหรือเซิร์ฟเวอร์ของคุณ</p>
+        <p className="mt-4 max-w-[52ch] text-[12px] text-faint">เว็บขอแค่ชื่อ รูปโปรไฟล์ และอีเมลของบัญชี Discord (ระบบล็อกอินต้องใช้ ไม่แสดงให้ใครเห็น) — ไม่เห็นข้อความหรือเซิร์ฟเวอร์ของคุณ</p>
       </Hero>
       <ul className="grid grid-cols-1 gap-px bg-bronze-dim sm:grid-cols-2 xl:grid-cols-4">
         {[['01', 'จัดการสมาชิก', 'ยศ อาชีพ เลเวล บิลด์ของแต่ละคน'], ['02', 'นัดกิจกรรม', 'ตอบรับ จัดปาร์ตี้ เช็คชื่อ แจ้ง Discord'], ['03', 'แบ่งของ', 'แต้ม DKP ทอยเต๋า หรือตามคิว'], ['04', 'จัดการคลัง', 'ฝาก/เบิกของ พร้อมประวัติ']].map(([n, t, d]) => (

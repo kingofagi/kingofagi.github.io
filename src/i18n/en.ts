@@ -1632,4 +1632,6 @@ export const EN: Record<string, string> = {
   'ไม่ว่าง': 'Busy',
   'ไม่สำเร็จ': 'failed',
   'ไม่เห็นข้อความหรือเซิร์ฟเวอร์ของคุณ': 'it cannot see your messages or servers',
+  'เว็บขอแค่ชื่อ รูปโปรไฟล์ และอีเมลของบัญชี': 'The site only asks for your Discord name, avatar and email',
+  'ระบบล็อกอินต้องใช้ ไม่แสดงให้ใครเห็น': 'required for sign-in, never shown to anyone',
 };
