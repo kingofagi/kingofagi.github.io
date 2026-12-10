@@ -9,8 +9,8 @@ export interface DiscordRole { id: string; name: string }
 export interface Guild { id: string; emblem: string; discord_roles: DiscordRole[]; name: string; tag: string; description: string; discord_invite: string; server: string; join_code: string; join_open: boolean; dkp_attend: number; created_at: string }
 export interface Member { guild_id: string; user_id: string; role: Role; name: string; discord: string; discord_name: string; discord_id: string; game_uid: string; avatar: string; job: string; race: string; level: number; build_name: string; build_code: string; note: string; joined_at: string; last_active: string }
 export interface Post { id: string; guild_id: string; author: string | null; kind: 'news' | 'rule'; title: string; body: string; pinned: boolean; created_at: string }
-export type EventKind = 'boss' | 'dungeon' | 'raid' | 'other';
-export interface GEvent { id: string; guild_id: string; kind: EventKind; title: string; boss: string; server: string; starts_at: string; note: string; points: number | null; mentions: string[]; closed: boolean; created_by: string | null; created_at: string }
+export type EventKind = 'boss' | 'abyss' | 'dungeon' | 'raid' | 'other';
+export interface GEvent { id: string; guild_id: string; kind: EventKind; title: string; boss: string; server: string; starts_at: string; note: string; points: number | null; mentions: string[]; image: string; announce: boolean; closed: boolean; created_by: string | null; created_at: string }
 export type PartyRole = 'tank' | 'dps' | 'heal' | 'support';
 export interface Rsvp { event_id: string; user_id: string; status: 'yes' | 'maybe' | 'no'; role: PartyRole; party: number | null; attended: boolean }
 export type LootMethod = 'dkp' | 'roll' | 'queue' | 'assign';
@@ -23,12 +23,23 @@ export interface Wish { id: string; user_id: string; kind: WishKind; item: strin
 
 export interface GuildData {
   guild: Guild; me: Member; members: Member[]; posts: Post[]; events: GEvent[]; rsvps: Rsvp[];
-  loot: Loot[]; points: PointLog[]; bank: BankItem[]; bankLogs: BankLog[]; wishes: Wish[]; webhook: string | null;
+  loot: Loot[]; points: PointLog[]; bank: BankItem[]; bankLogs: BankLog[]; wishes: Wish[]; webhooks: Partial<Record<RoomId, string>> | null;
 }
 
 export const ROLE_TH: Record<Role, string> = { leader: 'หัวหน้า', officer: 'รองหัวหน้า', member: 'สมาชิก' };
 export const PROLE_TH: Record<PartyRole, string> = { tank: 'แทงก์', dps: 'ดาเมจ', heal: 'ฮีล', support: 'ซัพพอร์ต' };
-export const EKIND_TH: Record<EventKind, string> = { boss: 'ตีบอส', dungeon: 'ลงดันเจี้ยน', raid: 'เรด', other: 'อื่นๆ' };
+export const EKIND_TH: Record<EventKind, string> = { boss: 'ตีบอส', abyss: 'ลงอะบิส', dungeon: 'ลงดันเจี้ยน', raid: 'เรด', other: 'อื่นๆ' };
+/** ห้อง Discord (webhook) แต่ละห้อง — ส่งจากฐานข้อมูล (supabase/guild.sql: events_notify / wishes_notify) */
+export const ROOMS = [
+  { id: 'events', label: 'ประกาศ / นัดทั่วไป', desc: 'นัดเรด ดันเจี้ยน และกิจกรรมอื่น · ห้องสำรองของห้องนัดที่ยังไม่ได้ตั้ง' },
+  { id: 'boss', label: 'หาตี้ตีบอส', desc: 'นัด/โพสต์หาตี้ประเภทตีบอส' },
+  { id: 'abyss', label: 'หาตี้ลงอะบิส', desc: 'นัด/โพสต์หาตี้ประเภทลงอะบิส' },
+  { id: 'buy', label: 'หาของ (ต้องการซื้อ)', desc: 'สมาชิกลงของที่ตามหา' },
+  { id: 'sell', label: 'ขายไอเท็ม', desc: 'สมาชิกลงของที่อยากขาย' },
+  { id: 'trade', label: 'แลกของ', desc: 'ว่าง = ใช้ห้องหาของ' },
+] as const;
+export type RoomId = (typeof ROOMS)[number]['id'];
+export const roomOfEvent = (k: EventKind): RoomId => (k === 'boss' ? 'boss' : k === 'abyss' ? 'abyss' : 'events');
 export const LOOT_TH: Record<LootMethod, string> = { dkp: 'ใช้แต้ม', roll: 'ทอยเต๋า', queue: 'ตามคิว', assign: 'หัวหน้ามอบ' };
 export const WISH_TH: Record<WishKind, string> = { buy: 'ต้องการซื้อ', sell: 'ต้องการขาย', trade: 'ต้องการแลก' };
 export const isOfficer = (m: Member | null | undefined) => m?.role === 'leader' || m?.role === 'officer';
@@ -97,9 +108,12 @@ async function loadAll(gid: string, uid: string): Promise<GuildData> {
   const me = members.find((m) => m.user_id === uid);
   if (!guild || !me) throw new Error('ไม่ได้เป็นสมาชิกกิลด์นี้แล้ว');
   const rsvps = events.length ? await q<Rsvp[]>(c.from('event_rsvps').select('event_id, user_id, status, role, party, attended').in('event_id', events.map((e) => e.id))) : [];
-  let webhook: string | null = null;
-  if (isOfficer(me)) { const s = await q<{ webhook: string }[]>(c.from('guild_secrets').select('webhook').eq('guild_id', gid)); webhook = s[0]?.webhook ?? ''; }
-  return { guild, me, members, posts, events, rsvps, loot, points, bank, bankLogs, wishes, webhook };
+  let webhooks: GuildData['webhooks'] = null;
+  if (isOfficer(me)) {
+    const s = await q<{ webhook: string; webhooks: Record<string, string> | null }[]>(c.from('guild_secrets').select('webhook, webhooks').eq('guild_id', gid));
+    webhooks = { ...(s[0]?.webhook ? { events: s[0].webhook } : {}), ...(s[0]?.webhooks ?? {}) };
+  }
+  return { guild, me, members, posts, events, rsvps, loot, points, bank, bankLogs, wishes, webhooks };
 }
 
 /** โหลดข้อมูลกิลด์ทั้งหมด + โหลดใหม่ทุก 30 วิ/ตอนกลับมาที่แท็บ */
@@ -145,3 +159,12 @@ export function toLocalInput(d: Date) {
   return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}T${p(d.getHours())}:${p(d.getMinutes())}`;
 }
 export function daysAgo(iso: string) { return Math.floor((Date.now() - Date.parse(iso)) / 86400_000); }
+
+/** URL ห้องที่จะใช้จริง (ห้องว่าง → ห้องประกาศ ยกเว้นห้องของที่ต้องการ: แลกของ → หาของ) — ใช้แสดงผลฝั่งหัวหน้า/รอง */
+export function hookOf(w: GuildData['webhooks'], room: RoomId): string {
+  if (!w) return '';
+  if (w[room]) return w[room]!;
+  if (room === 'trade') return w.buy ?? '';
+  if (room === 'buy' || room === 'sell') return '';
+  return w.events ?? '';
+}

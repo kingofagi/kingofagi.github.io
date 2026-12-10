@@ -24,8 +24,8 @@ DB = {
   ],
   'guild_posts': [{'id': 'p1', 'guild_id': G, 'author': A, 'kind': 'rule', 'title': 'กฎกิลด์', 'body': 'ห้ามขายของกิลด์\nเข้าตีบอสให้ตรงเวลา', 'pinned': True, 'created_at': iso(-5e5)},
                   {'id': 'p2', 'guild_id': G, 'author': B, 'kind': 'news', 'title': 'สัปดาห์นี้ตีบอสวันเสาร์', 'body': '', 'pinned': False, 'created_at': iso(-1e5)}],
-  'guild_events': [{'id': 'e1', 'guild_id': G, 'kind': 'boss', 'title': 'ตีบอสเสาร์', 'boss': '', 'server': 'Asia 3', 'starts_at': iso(7200), 'note': 'รวมที่ประตูพอร์ทัล 5 นาทีก่อนเวลา\nเตรียมยา 20 ขวด', 'mentions': ['123456789012345678', 'here'], 'points': None, 'closed': False, 'created_by': A, 'created_at': iso(-1000)},
-                   {'id': 'e2', 'guild_id': G, 'kind': 'dungeon', 'title': 'ลงดัน', 'boss': '', 'server': '', 'starts_at': iso(-86400 * 3), 'note': '', 'mentions': [], 'points': 15, 'closed': True, 'created_by': A, 'created_at': iso(-86400 * 4)}],
+  'guild_events': [{'id': 'e1', 'guild_id': G, 'kind': 'boss', 'title': 'ตีบอสเสาร์', 'boss': '', 'server': 'Asia 3', 'starts_at': iso(7200), 'note': 'รวมที่ประตูพอร์ทัล 5 นาทีก่อนเวลา\nเตรียมยา 20 ขวด', 'mentions': ['123456789012345678', 'here'], 'image': '', 'announce': True, 'points': None, 'closed': False, 'created_by': A, 'created_at': iso(-1000)},
+                   {'id': 'e2', 'guild_id': G, 'kind': 'dungeon', 'title': 'ลงดัน', 'boss': '', 'server': '', 'starts_at': iso(-86400 * 3), 'note': '', 'mentions': [], 'image': '', 'announce': True, 'points': 15, 'closed': True, 'created_by': A, 'created_at': iso(-86400 * 4)}],
   'event_rsvps': [{'event_id': 'e1', 'user_id': A, 'status': 'yes', 'role': 'dps', 'party': 1, 'attended': False},
                   {'event_id': 'e1', 'user_id': B, 'status': 'yes', 'role': 'tank', 'party': None, 'attended': False},
                   {'event_id': 'e1', 'user_id': C, 'status': 'maybe', 'role': 'heal', 'party': None, 'attended': False},
@@ -39,7 +39,7 @@ DB = {
   'bank_logs': [{'id': 'b1', 'item': 'Iron Ore', 'delta': 120, 'user_id': C, 'note': 'ฝากจากฟาร์ม', 'created_at': iso(-3600)}],
   'guild_wishes': [{'id': 'w1', 'user_id': C, 'kind': 'buy', 'item': 'Wooden Sword', 'qty': 1, 'note': 'T3 ขึ้นไป', 'done': False, 'created_at': iso(-5000)},
                    {'id': 'w2', 'user_id': A, 'kind': 'buy', 'item': 'Leather Cap', 'qty': 2, 'note': '', 'done': False, 'created_at': iso(-4000)}],
-  'guild_secrets': [{'webhook': ''}],
+  'guild_secrets': [{'webhook': '', 'webhooks': {'events': 'https://discord.com/api/webhooks/1/abc', 'boss': 'https://discord.com/api/webhooks/2/def'}}],
 }
 calls = []
 

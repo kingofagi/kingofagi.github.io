@@ -79,9 +79,9 @@ export function Wishes({ d, reload, props }: TabProps) {
   const { busy, run, Msg } = useRun(reload);
   const list = d.wishes.filter((w) => (show === 'done' ? w.done : !w.done) && (show !== 'mine' || w.user_id === d.me.user_id));
   const add = () => run(async () => {
-    await tbl(sb()!.from('guild_wishes').insert({ guild_id: d.guild.id, kind: f.kind, item: f.item.trim(), qty: Math.max(1, Math.min(9999, Math.round(Number(f.qty)) || 1)), note: f.note.trim() }));
+    await tbl(sb()!.from('guild_wishes').insert({ guild_id: d.guild.id, kind: f.kind, item: f.item.trim(), qty: Math.max(1, Math.min(9999, Math.round(Number(f.qty)) || 1)), note: f.note.trim(), image: imageUrl(f.item.trim(), 128) || '' }));
     setF({ ...f, item: '', qty: '1', note: '' });
-  }, 'ลงรายการแล้ว');
+  }, 'ลงรายการแล้ว — แจ้งเข้าห้อง Discord ของกิลด์ให้อัตโนมัติ (ถ้าตั้งห้องไว้)');
   return (
     <Section eyebrow="Wishlist" title="ของที่สมาชิกต้องการ" right={
       <>

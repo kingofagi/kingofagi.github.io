@@ -4,7 +4,7 @@ import { useState } from 'react';
 import { copyText } from '@/lib/build-io.ts';
 import { checkDiscordWebhook, sendDiscord } from '@/lib/timer-sync.ts';
 import { CHARACTERS, artIcon, charArt, emblem as siteEmblem, sceneArt, type ArtIcon, type SceneId } from '@/lib/art.ts';
-import { rpc, sb, tbl, type DiscordRole } from './data.ts';
+import { ROOMS, rpc, sb, tbl, type DiscordRole, type RoomId } from './data.ts';
 import { GuildMark, Panel, Section, btnDanger, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
 
 const BUCKET = 'guild-emblems';
@@ -75,6 +75,41 @@ function EmblemEditor({ d, reload }: Pick<TabProps, 'd' | 'reload'>) {
   );
 }
 
+/** ห้อง Discord หลายห้อง: แต่ละห้องใส่ webhook ของตัวเอง · ระบบส่งจากฐานข้อมูลอัตโนมัติ (ตอนสร้างนัด/โพสต์หาตี้/ลงของที่ต้องการ) */
+function WebhooksEditor({ d, reload }: Pick<TabProps, 'd' | 'reload'>) {
+  const g = d.guild;
+  const [w, setW] = useState<Record<RoomId, string>>(() => Object.fromEntries(ROOMS.map((r) => [r.id, d.webhooks?.[r.id] ?? ''])) as Record<RoomId, string>);
+  const save = useRun(reload); const test = useRun();
+  const doSave = () => save.run(async () => {
+    for (const r of ROOMS) { const bad = w[r.id] ? checkDiscordWebhook(w[r.id]) : null; if (bad) throw new Error(`ห้อง ${r.label}: ${bad}`); }
+    const clean = Object.fromEntries(ROOMS.filter((r) => w[r.id]).map((r) => [r.id, w[r.id].trim()]));
+    await tbl(sb()!.from('guild_secrets').update({ webhooks: clean, webhook: clean.events ?? '' }).eq('guild_id', g.id));
+  }, 'บันทึกห้อง Discord แล้ว');
+  return (
+    <Section eyebrow="Discord" title="ห้องแจ้งเตือนใน Discord">
+      <Panel>
+        <p className="text-[13px] text-muted">แต่ละห้องใส่ Webhook URL ของห้องนั้น (Discord → ตั้งค่าห้อง → การเชื่อมต่อ → Webhooks → New Webhook → Copy Webhook URL) · ระบบส่งให้อัตโนมัติเมื่อมีนัด/โพสต์หาตี้/ลงของ · เห็นได้เฉพาะหัวหน้า/รอง</p>
+        <ul className="mt-4 flex flex-col gap-4">
+          {ROOMS.map((r) => (
+            <li key={r.id}>
+              <div className="flex items-baseline justify-between gap-2"><span className="text-[14px] font-semibold text-parchment-hi">{r.label}</span><span className="text-[12px] text-faint">{r.desc}</span></div>
+              <div className="mt-1 grid grid-cols-[1fr_auto] gap-2">
+                <input className={`${inp} font-mono !text-[12px]`} placeholder="https://discord.com/api/webhooks/…" value={w[r.id]} onChange={(e) => setW({ ...w, [r.id]: e.target.value.trim() })} aria-label={`Webhook ห้อง ${r.label}`} />
+                <button type="button" className={btnSecondary} disabled={test.busy || !w[r.id]} onClick={() => test.run(() => sendDiscord(w[r.id], { username: g.name.slice(0, 32), avatar_url: g.emblem || undefined, embeds: [{ color: 0xff2d55, title: `✅ ทดสอบห้อง: ${r.label}`, description: `${r.desc}\nข้อความจากกิลด์ ${g.name} — THE PORTAL TOOLKIT` }] }), `ส่งทดสอบห้อง ${r.label} แล้ว`)}>ทดสอบ</button>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-4 flex flex-wrap items-center gap-2">
+          <button type="button" className={btnPrimary} disabled={save.busy} onClick={doSave}>บันทึกห้อง Discord</button>
+          <save.Msg /><test.Msg />
+        </div>
+        <p className="mt-3 text-[12px] text-faint">ห้องนัดที่ว่าง (หาตี้ตีบอส/อะบิส) จะส่งเข้าห้องประกาศแทน · ห้องแลกของว่าง = ใช้ห้องหาของ · ห้องหาของ/ขายว่าง = ไม่แจ้ง</p>
+      </Panel>
+    </Section>
+  );
+}
+
 function RolesEditor({ d, reload }: Pick<TabProps, 'd' | 'reload'>) {
   const [rows, setRows] = useState<DiscordRole[]>(() => (d.guild.discord_roles?.length ? d.guild.discord_roles : [{ id: '', name: '' }]));
   const { busy, run, Msg } = useRun(reload);
@@ -112,8 +147,7 @@ function RolesEditor({ d, reload }: Pick<TabProps, 'd' | 'reload'>) {
 export function Settings({ d, reload, onLeft }: TabProps & { onLeft: () => void }) {
   const g = d.guild;
   const [f, setF] = useState({ name: g.name, tag: g.tag, description: g.description, discord_invite: g.discord_invite, server: g.server, dkp_attend: String(g.dkp_attend), join_open: g.join_open });
-  const [hook, setHook] = useState(d.webhook ?? '');
-  const info = useRun(reload); const inv = useRun(reload); const wh = useRun(reload); const del = useRun();
+  const info = useRun(reload); const inv = useRun(reload); const del = useRun();
   const base = (process.env.NEXT_PUBLIC_BASE_PATH || '').replace(/\/$/, '');
   const link = typeof location !== 'undefined' ? `${location.origin}${base}/guild/#join=${g.join_code}` : '';
   const saveInfo = () => info.run(async () => {
@@ -155,18 +189,7 @@ export function Settings({ d, reload, onLeft }: TabProps & { onLeft: () => void 
           </Panel>
         </Section>
 
-        <Section eyebrow="Discord" title="แจ้งเตือนเข้า Discord">
-          <Panel>
-            <p className="text-[13px] text-muted">วาง Webhook URL ของห้องประกาศ (Discord → ตั้งค่าห้อง → Integrations → Webhooks) — ใช้ตอนสร้างนัดกิจกรรม · เห็นได้เฉพาะหัวหน้า/รอง</p>
-            <input className={`${inp} mt-3 font-mono !text-[12px]`} placeholder="https://discord.com/api/webhooks/…" value={hook} onChange={(e) => setHook(e.target.value.trim())} aria-label="Discord webhook URL" />
-            <div className="mt-3 flex flex-wrap items-center gap-2">
-              <button type="button" className={btnPrimary} disabled={wh.busy} onClick={() => wh.run(async () => { const bad = checkDiscordWebhook(hook); if (bad) throw new Error(bad); await tbl(sb()!.from('guild_secrets').update({ webhook: hook }).eq('guild_id', g.id)); }, 'บันทึก webhook แล้ว')}>บันทึก webhook</button>
-              <button type="button" className={btnSecondary} disabled={wh.busy || !hook} onClick={() => wh.run(() => sendDiscord(hook, { username: g.name.slice(0, 32), content: `✅ ทดสอบแจ้งเตือนจากกิลด์ ${g.name} — THE PORTAL TOOLKIT` }), 'ส่งข้อความทดสอบแล้ว')}>ส่งข้อความทดสอบ</button>
-              {d.webhook && <button type="button" className={btnGhost} disabled={wh.busy} onClick={() => wh.run(async () => { await tbl(sb()!.from('guild_secrets').update({ webhook: '' }).eq('guild_id', g.id)); setHook(''); }, 'ลบ webhook แล้ว')}>ลบ webhook</button>}
-              <wh.Msg />
-            </div>
-          </Panel>
-        </Section>
+        <WebhooksEditor d={d} reload={reload} />
 
         <RolesEditor d={d} reload={reload} />
 

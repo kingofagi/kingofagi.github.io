@@ -58,7 +58,7 @@ create index if not exists guild_posts_g on public.guild_posts (guild_id, create
 create table if not exists public.guild_events (
   id uuid primary key default gen_random_uuid(),
   guild_id uuid not null references public.guilds on delete cascade,
-  kind text not null default 'boss' check (kind in ('boss', 'dungeon', 'raid', 'other')),
+  kind text not null default 'boss' check (kind in ('boss', 'abyss', 'dungeon', 'raid', 'other')),
   title text not null check (char_length(title) between 1 and 120),
   boss text not null default '' check (char_length(boss) <= 80),
   server text not null default '' check (char_length(server) <= 40),
@@ -157,6 +157,22 @@ exception when duplicate_object then null; end $$;
 do $$ begin
   alter table public.guild_members add constraint members_v2_chk check (char_length(discord_name) <= 80 and char_length(discord_id) <= 30 and char_length(game_uid) <= 40);
 exception when duplicate_object then null; end $$;
+-- v3: ห้อง Discord หลายห้อง (webhooks) · นัดประเภท 'abyss' · สมาชิกตั้งโพสต์หาตี้ได้ · รูปบอส/ไอเท็มสำหรับการ์ด Discord
+alter table public.guild_secrets add column if not exists webhooks jsonb not null default '{}';
+alter table public.guild_events add column if not exists image text not null default '';
+alter table public.guild_events add column if not exists announce boolean not null default true;
+alter table public.guild_wishes add column if not exists image text not null default '';
+alter table public.guild_events drop constraint if exists guild_events_kind_check;
+alter table public.guild_events add constraint guild_events_kind_check check (kind in ('boss', 'abyss', 'dungeon', 'raid', 'other'));
+do $$ begin
+  alter table public.guild_secrets add constraint secrets_webhooks_chk check (jsonb_typeof(webhooks) = 'object' and char_length(webhooks::text) <= 3000);
+exception when duplicate_object then null; end $$;
+do $$ begin
+  alter table public.guild_events add constraint events_image_chk check (image = '' or (image ~ '^https://' and char_length(image) <= 500));
+exception when duplicate_object then null; end $$;
+do $$ begin
+  alter table public.guild_wishes add constraint wishes_image_chk check (image = '' or (image ~ '^https://' and char_length(image) <= 500));
+exception when duplicate_object then null; end $$;
 do $$ begin
   alter table public.guild_events add constraint events_mentions_chk check (jsonb_typeof(mentions) = 'array' and jsonb_array_length(mentions) <= 10);
 exception when duplicate_object then null; end $$;
@@ -227,9 +243,13 @@ create policy "self update" on public.guild_members for update to authenticated 
 create policy "officer insert" on public.guild_posts for insert to authenticated with check (public.is_officer(guild_id));
 create policy "officer update" on public.guild_posts for update to authenticated using (public.is_officer(guild_id)) with check (public.is_officer(guild_id));
 create policy "officer delete" on public.guild_posts for delete to authenticated using (public.is_officer(guild_id));
-create policy "officer insert" on public.guild_events for insert to authenticated with check (public.is_officer(guild_id));
-create policy "officer update" on public.guild_events for update to authenticated using (public.is_officer(guild_id)) with check (public.is_officer(guild_id));
-create policy "officer delete" on public.guild_events for delete to authenticated using (public.is_officer(guild_id));
+-- นัด: หัวหน้า/รองสร้างได้ทุกประเภท · สมาชิกตั้ง "หาตี้" ได้ (ตีบอส/ลงอะบิส) และแก้/ลบโพสต์ของตัวเอง
+create policy "officer or lfg insert" on public.guild_events for insert to authenticated
+  with check (public.is_officer(guild_id) or (public.is_member(guild_id) and created_by = auth.uid() and kind in ('boss', 'abyss')));
+create policy "officer or owner update" on public.guild_events for update to authenticated
+  using (public.is_officer(guild_id) or (created_by = auth.uid() and public.is_member(guild_id)))
+  with check (public.is_officer(guild_id) or (created_by = auth.uid() and kind in ('boss', 'abyss')));
+create policy "officer or owner delete" on public.guild_events for delete to authenticated using (public.is_officer(guild_id) or (created_by = auth.uid() and public.is_member(guild_id)));
 -- รายการของที่ต้องการ: สมาชิกลงของตัวเอง · แก้/ลบของตัวเอง หรือหัวหน้า/รองแก้ได้ทุกอัน
 create policy "self insert" on public.guild_wishes for insert to authenticated with check (user_id = auth.uid() and public.is_member(guild_id));
 create policy "self or officer update" on public.guild_wishes for update to authenticated
@@ -243,14 +263,14 @@ grant select on public.guilds, public.guild_members, public.guild_posts, public.
   public.loot_logs, public.point_logs, public.bank_items, public.bank_logs, public.guild_wishes, public.guild_secrets to authenticated;
 grant update (name, tag, description, discord_invite, server, join_open, dkp_attend, emblem, discord_roles) on public.guilds to authenticated;
 grant update (name, job, race, level, build_name, build_code, note, game_uid) on public.guild_members to authenticated;
-grant update (webhook) on public.guild_secrets to authenticated;
+grant update (webhook, webhooks) on public.guild_secrets to authenticated;
 grant insert (guild_id, kind, title, body, pinned) on public.guild_posts to authenticated;
 grant update (kind, title, body, pinned) on public.guild_posts to authenticated;
 grant delete on public.guild_posts to authenticated;
-grant insert (guild_id, kind, title, boss, server, starts_at, note, points, mentions) on public.guild_events to authenticated;
-grant update (kind, title, boss, server, starts_at, note, points, mentions) on public.guild_events to authenticated;
+grant insert (guild_id, kind, title, boss, server, starts_at, note, points, mentions, image, announce) on public.guild_events to authenticated;
+grant update (kind, title, boss, server, starts_at, note, points, mentions, image) on public.guild_events to authenticated;
 grant delete on public.guild_events to authenticated;
-grant insert (guild_id, kind, item, qty, note) on public.guild_wishes to authenticated;
+grant insert (guild_id, kind, item, qty, note, image) on public.guild_wishes to authenticated;
 grant update (kind, item, qty, note, done) on public.guild_wishes to authenticated;
 grant delete on public.guild_wishes to authenticated;
 
@@ -459,3 +479,121 @@ create policy "guild emblem select" on storage.objects for select to authenticat
 create policy "guild emblem insert" on storage.objects for insert to authenticated with check (bucket_id = 'guild-emblems' and public.is_officer_path(name));
 create policy "guild emblem update" on storage.objects for update to authenticated using (bucket_id = 'guild-emblems' and public.is_officer_path(name)) with check (bucket_id = 'guild-emblems' and public.is_officer_path(name));
 create policy "guild emblem delete" on storage.objects for delete to authenticated using (bucket_id = 'guild-emblems' and public.is_officer_path(name));
+
+-- ---------------------------------------------------------------- แจ้งเข้า Discord จากฐานข้อมูล (pg_net) — URL webhook ไม่ออกไปถึงเครื่องสมาชิก
+-- ห้อง (guild_secrets.webhooks): events = ประกาศ/นัดทั่วไป · boss = หาตี้ตีบอส · abyss = หาตี้ลงอะบิส · buy = หาของ · sell = ขายไอเท็ม · trade = แลกของ
+-- ห้องไหนว่าง → ใช้ห้อง events → ใช้ webhook เดิม (v1)
+create extension if not exists pg_net;
+
+create or replace function public.guild_hook(g uuid, room text) returns text
+language sql stable security definer set search_path = public as $$
+  select nullif(coalesce(nullif(s.webhooks->>room, ''), nullif(s.webhooks->>'events', ''), nullif(s.webhook, '')), '')
+  from public.guild_secrets s where s.guild_id = g
+$$;
+revoke execute on function public.guild_hook(uuid, text) from public, anon, authenticated;
+
+create or replace function public.discord_post(url text, payload jsonb) returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if url is null or url !~ '^https://(discord|discordapp)\.com/api/webhooks/[0-9]+/[A-Za-z0-9_-]+$' then return; end if;
+  perform net.http_post(url := url, body := payload, headers := '{"Content-Type": "application/json"}'::jsonb);
+exception when others then null; -- การแจ้งเตือนล้มต้องไม่ทำให้การบันทึกล้ม
+end $$;
+revoke execute on function public.discord_post(text, jsonb) from public, anon, authenticated;
+
+-- สมาชิกที่ไม่ใช่หัวหน้า/รอง: ล้างค่าที่เป็นสิทธิ์หัวหน้า (แต้มเข้าร่วม · แท็ก role)
+create or replace function public.events_guard() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  if not public.is_officer(new.guild_id) then new.points := null; new.mentions := '[]'; end if;
+  return new;
+end $$;
+drop trigger if exists events_guard on public.guild_events;
+create trigger events_guard before insert or update on public.guild_events for each row execute function public.events_guard();
+
+create or replace function public.event_payload(e public.guild_events) returns jsonb
+language plpgsql stable security definer set search_path = public as $$
+declare g public.guilds; m public.guild_members; unix bigint := extract(epoch from e.starts_at)::bigint;
+  kind_th text := case e.kind when 'boss' then 'ตีบอส' when 'abyss' then 'ลงอะบิส' when 'dungeon' then 'ลงดันเจี้ยน' when 'raid' then 'เรด' else 'กิจกรรม' end;
+  lfg boolean; roles jsonb; tag text; fields jsonb;
+begin
+  select * into g from public.guilds where id = e.guild_id;
+  select * into m from public.guild_members where guild_id = e.guild_id and user_id = e.created_by;
+  lfg := e.kind in ('boss', 'abyss') and coalesce(m.role, 'member') = 'member';
+  roles := coalesce((select jsonb_agg(x) from jsonb_array_elements_text(e.mentions) x where x ~ '^[0-9]{15,22}$'), '[]');
+  tag := concat_ws(' ', case when e.mentions ? 'everyone' then '@everyone' when e.mentions ? 'here' then '@here' end,
+    (select string_agg('<@&' || x || '>', ' ') from jsonb_array_elements_text(roles) x));
+  fields := jsonb_build_array(jsonb_build_object('name', '🕒 เวลา', 'value', format('<t:%s:F>' || chr(10) || '(<t:%s:R>)', unix, unix), 'inline', true));
+  if e.boss <> '' then fields := fields || jsonb_build_object('name', case when e.kind = 'abyss' then '🌀 อะบิส / ชั้น' else '👹 บอส / ดันเจี้ยน' end, 'value', left(e.boss, 100), 'inline', true); end if;
+  if e.server <> '' then fields := fields || jsonb_build_object('name', '🌐 เซิร์ฟ', 'value', left(e.server, 100), 'inline', true); end if;
+  if m.name is not null then fields := fields || jsonb_build_object('name', '👤 ' || case when lfg then 'คนหาตี้' else 'ผู้นัด' end, 'value', left(m.name || coalesce(nullif(' (' || m.discord_name || ')', ' ()'), ''), 100), 'inline', true); end if;
+  return jsonb_strip_nulls(jsonb_build_object(
+    'username', left(g.name, 32), 'avatar_url', nullif(g.emblem, ''),
+    'content', nullif(tag, ''),
+    'allowed_mentions', jsonb_build_object('parse', case when e.mentions ? 'everyone' or e.mentions ? 'here' then '["everyone"]'::jsonb else '[]'::jsonb end, 'roles', roles),
+    'embeds', jsonb_build_array(jsonb_strip_nulls(jsonb_build_object(
+      'color', case e.kind when 'boss' then 16723285 when 'abyss' then 9055202 else 16777215 end,
+      'author', jsonb_strip_nulls(jsonb_build_object('name', left(g.name || case when g.tag <> '' then ' [' || g.tag || ']' else '' end, 250), 'icon_url', nullif(g.emblem, ''))),
+      'title', left(case when lfg then '🔎 หาตี้' || kind_th else '📅 นัด' || kind_th end || ' · ' || e.title, 250),
+      'description', nullif(left(case when e.note <> '' then '📢 ' || e.note else '' end, 3900), ''),
+      'fields', fields,
+      'thumbnail', case when e.image <> '' then jsonb_build_object('url', e.image) end,
+      'footer', jsonb_build_object('text', 'ตอบรับ ไป / อาจไป / ไม่ว่าง ที่หน้า "จัดการกิลด์" · THE PORTAL TOOLKIT')
+    )))
+  ));
+end $$;
+revoke execute on function public.event_payload(public.guild_events) from public, anon, authenticated;
+
+create or replace function public.events_notify() returns trigger
+language plpgsql security definer set search_path = public as $$
+begin
+  if new.announce then
+    perform public.discord_post(public.guild_hook(new.guild_id, case new.kind when 'boss' then 'boss' when 'abyss' then 'abyss' else 'events' end), public.event_payload(new));
+  end if;
+  return null;
+end $$;
+drop trigger if exists events_notify on public.guild_events;
+create trigger events_notify after insert on public.guild_events for each row execute function public.events_notify();
+
+-- ส่งประกาศนัดซ้ำ (หัวหน้า/รอง หรือเจ้าของโพสต์หาตี้)
+create or replace function public.announce_event(e uuid) returns void
+language plpgsql security definer set search_path = public as $$
+declare r public.guild_events;
+begin
+  select * into r from public.guild_events where id = e;
+  if r.id is null or not (public.is_officer(r.guild_id) or (r.created_by = auth.uid() and public.is_member(r.guild_id))) then raise exception 'ไม่มีสิทธิ์ส่งประกาศนัดนี้'; end if;
+  if public.guild_hook(r.guild_id, case r.kind when 'boss' then 'boss' when 'abyss' then 'abyss' else 'events' end) is null then raise exception 'กิลด์ยังไม่ได้ตั้งห้อง Discord'; end if;
+  perform public.discord_post(public.guild_hook(r.guild_id, case r.kind when 'boss' then 'boss' when 'abyss' then 'abyss' else 'events' end), public.event_payload(r));
+end $$;
+
+-- ของที่ต้องการ: ลงรายการแล้วแจ้งห้อง หาของ / ขายไอเท็ม / แลกของ อัตโนมัติ
+create or replace function public.wishes_notify() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare g public.guilds; m public.guild_members;
+  room text := case new.kind when 'sell' then 'sell' when 'trade' then 'trade' else 'buy' end;
+  head text := case new.kind when 'sell' then '💰 ขายไอเท็ม' when 'trade' then '🔁 แลกของ' else '🔎 หาของ' end;
+  url text;
+begin
+  select * into g from public.guilds where id = new.guild_id;
+  select * into m from public.guild_members where guild_id = new.guild_id and user_id = new.user_id;
+  url := coalesce((select nullif(webhooks->>room, '') from public.guild_secrets where guild_id = new.guild_id), case when room = 'trade' then public.guild_hook(new.guild_id, 'buy') end);
+  if url is null then return null; end if; -- ห้องของที่ต้องการไม่ใช้ห้องประกาศแทน (กันห้องประกาศรก)
+  perform public.discord_post(url, jsonb_strip_nulls(jsonb_build_object(
+    'username', left(g.name, 32), 'avatar_url', nullif(g.emblem, ''), 'allowed_mentions', jsonb_build_object('parse', '[]'::jsonb),
+    'embeds', jsonb_build_array(jsonb_strip_nulls(jsonb_build_object(
+      'color', case new.kind when 'sell' then 16766720 when 'trade' then 5814783 else 16723285 end,
+      'author', jsonb_strip_nulls(jsonb_build_object('name', left(g.name, 250), 'icon_url', nullif(g.emblem, ''))),
+      'title', left(head || ' · ' || new.item || ' ×' || new.qty, 250),
+      'description', nullif(left(new.note, 1000), ''),
+      'fields', jsonb_build_array(jsonb_build_object('name', '👤 ติดต่อ', 'value', left(coalesce(m.name, '?') || coalesce(nullif(' · Discord ' || m.discord_name, ' · Discord '), '') || coalesce(nullif(' (@' || m.discord || ')', ' (@)'), ''), 200), 'inline', false)),
+      'thumbnail', case when new.image <> '' then jsonb_build_object('url', new.image) end,
+      'footer', jsonb_build_object('text', 'ลงรายการที่หน้า "จัดการกิลด์" · THE PORTAL TOOLKIT')
+    )))
+  )));
+  return null;
+end $$;
+drop trigger if exists wishes_notify on public.guild_wishes;
+create trigger wishes_notify after insert on public.guild_wishes for each row execute function public.wishes_notify();
+
+revoke execute on function public.announce_event(uuid) from public, anon;
+grant execute on function public.announce_event(uuid) to authenticated;
