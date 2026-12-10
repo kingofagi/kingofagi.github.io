@@ -89,3 +89,24 @@ export function Stat({ label, value, sub }: { label: string; value: ReactNode; s
 export function ItemList({ id, names }: { id: string; names: string[] }) {
   return <datalist id={id}>{names.map((n) => <option key={n} value={n} />)}</datalist>;
 }
+
+/** รูปโปรไฟล์กิลด์ (ไม่มีรูป = ตัวย่อบนพื้นขาว) */
+export function GuildMark({ g, size = 64 }: { g: Pick<GuildData['guild'], 'emblem' | 'tag' | 'name'>; size?: number }) {
+  const [bad, setBad] = useState(false);
+  if (g.emblem && !bad)
+    // eslint-disable-next-line @next/next/no-img-element
+    return <img src={g.emblem} alt="" width={size} height={size} onError={() => setBad(true)} className="shrink-0 bg-panel object-cover" style={{ width: size, height: size }} />;
+  return <span className="flex shrink-0 items-center justify-center bg-parchment-hi font-display font-extrabold tracking-tight text-black" style={{ width: size, height: size, fontSize: size * 0.27 }} lang="en">{(g.tag || g.name).slice(0, 4).toUpperCase()}</span>;
+}
+
+/** ปุ่มคัดลอกค่าเล็กๆ (เช่น Discord ID / UserID) */
+export function CopyBtn({ value, label }: { value: string; label: string }) {
+  const [ok, setOk] = useState(false);
+  if (!value) return null;
+  return (
+    <button type="button" title={`คัดลอก ${label}`} aria-label={`คัดลอก ${label}`} className="inline-flex items-center gap-1 font-mono text-[12px] text-faint hover:text-parchment-hi"
+      onClick={async () => { try { await navigator.clipboard.writeText(value); setOk(true); setTimeout(() => setOk(false), 1200); } catch { /* ignore */ } }}>
+      {value}<span aria-hidden>{ok ? '✓' : '⧉'}</span>
+    </button>
+  );
+}

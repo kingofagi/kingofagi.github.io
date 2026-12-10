@@ -10,7 +10,7 @@ import { ROLE_TH, isOfficer, myGuilds, rpc, signInDiscord, signOut, useGuildData
 import type { BuildPageData, CombatData, PlannerData } from '@/lib/data.ts';
 import { setImageMap } from '../ItemIcon.tsx';
 import { Tabs, useHashTab } from '../Tabs.tsx';
-import { Panel, btnGhost, btnPrimary, btnSecondary, inp, useRun } from './parts.tsx';
+import { GuildMark, Panel, btnGhost, btnPrimary, btnSecondary, inp, useRun } from './parts.tsx';
 import { Overview } from './Overview.tsx';
 import { Members } from './Members.tsx';
 import { Events } from './Events.tsx';
@@ -150,7 +150,7 @@ function GuildView({ uid, gid, mine, onSwitch, onNew, onLeft, props }: { uid: st
     <div className="flex flex-col gap-6">
       <header className="flex flex-wrap items-center gap-x-6 gap-y-4 border-b border-bronze-dim pb-5">
         <div className="flex min-w-0 flex-1 basis-full items-center gap-4 sm:basis-auto">
-          <span className="flex size-14 shrink-0 items-center justify-center bg-parchment-hi font-display text-[17px] font-extrabold tracking-tight text-black sm:size-16" lang="en">{(d.guild.tag || d.guild.name).slice(0, 4).toUpperCase()}</span>
+          <GuildMark g={d.guild} size={64} />
           <div className="min-w-0">
             <p className="eyebrow flex items-center gap-2 text-faint" lang="en"><span aria-hidden className="h-3 w-[3px] bg-signal" />Guild{d.guild.server ? ` · ${d.guild.server}` : ''}</p>
             <h1 className="truncate font-display text-[28px] leading-tight font-bold tracking-tight text-parchment-hi sm:text-[36px]">{d.guild.name}</h1>

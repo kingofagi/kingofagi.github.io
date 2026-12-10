@@ -141,6 +141,26 @@ create table if not exists public.guild_wishes (
 );
 create index if not exists guild_wishes_g on public.guild_wishes (guild_id, created_at desc);
 
+-- ---------------------------------------------------------------- ส่วนเพิ่ม v2 (รูปกิลด์ · ชื่อ/ID Discord + ID ในเกม · แท็ก role Discord)
+alter table public.guilds add column if not exists emblem text not null default '';
+alter table public.guilds add column if not exists discord_roles jsonb not null default '[]';
+alter table public.guild_members add column if not exists discord_name text not null default '';
+alter table public.guild_members add column if not exists discord_id text not null default '';
+alter table public.guild_members add column if not exists game_uid text not null default '';
+alter table public.guild_events add column if not exists mentions jsonb not null default '[]';
+do $$ begin
+  alter table public.guilds add constraint guilds_emblem_chk check (emblem = '' or (emblem ~ '^https://' and char_length(emblem) <= 500));
+exception when duplicate_object then null; end $$;
+do $$ begin
+  alter table public.guilds add constraint guilds_roles_chk check (jsonb_typeof(discord_roles) = 'array' and jsonb_array_length(discord_roles) <= 25 and char_length(discord_roles::text) <= 4000);
+exception when duplicate_object then null; end $$;
+do $$ begin
+  alter table public.guild_members add constraint members_v2_chk check (char_length(discord_name) <= 80 and char_length(discord_id) <= 30 and char_length(game_uid) <= 40);
+exception when duplicate_object then null; end $$;
+do $$ begin
+  alter table public.guild_events add constraint events_mentions_chk check (jsonb_typeof(mentions) = 'array' and jsonb_array_length(mentions) <= 10);
+exception when duplicate_object then null; end $$;
+
 -- ---------------------------------------------------------------- ตัวช่วยตรวจสิทธิ์
 create or replace function public.guild_role(g uuid) returns text
 language sql stable security definer set search_path = public as $$
@@ -156,7 +176,9 @@ create or replace function public.my_discord() returns jsonb
 language sql stable security definer set search_path = public, auth as $$
   select jsonb_build_object(
     'name', left(coalesce(m->'custom_claims'->>'global_name', m->>'full_name', m->>'name', m->>'user_name', 'ผู้เล่น'), 40),
-    'discord', left(coalesce(m->>'name', m->>'user_name', m->>'full_name', ''), 80),
+    'discord_name', left(coalesce(m->'custom_claims'->>'global_name', m->>'full_name', m->>'name', ''), 80),
+    'discord', left(regexp_replace(coalesce(m->>'name', m->>'user_name', m->>'full_name', ''), '#0$', ''), 80),
+    'discord_id', left(coalesce(m->>'provider_id', m->>'sub', ''), 30),
     'avatar', left(coalesce(m->>'avatar_url', m->>'picture', ''), 400))
   from (select raw_user_meta_data as m from auth.users where id = auth.uid()) u
 $$;
@@ -219,14 +241,14 @@ revoke all on public.guilds, public.guild_members, public.guild_secrets, public.
   public.loot_logs, public.point_logs, public.bank_items, public.bank_logs, public.guild_wishes from anon, authenticated;
 grant select on public.guilds, public.guild_members, public.guild_posts, public.guild_events, public.event_rsvps,
   public.loot_logs, public.point_logs, public.bank_items, public.bank_logs, public.guild_wishes, public.guild_secrets to authenticated;
-grant update (name, tag, description, discord_invite, server, join_open, dkp_attend) on public.guilds to authenticated;
-grant update (name, job, race, level, build_name, build_code, note) on public.guild_members to authenticated;
+grant update (name, tag, description, discord_invite, server, join_open, dkp_attend, emblem, discord_roles) on public.guilds to authenticated;
+grant update (name, job, race, level, build_name, build_code, note, game_uid) on public.guild_members to authenticated;
 grant update (webhook) on public.guild_secrets to authenticated;
 grant insert (guild_id, kind, title, body, pinned) on public.guild_posts to authenticated;
 grant update (kind, title, body, pinned) on public.guild_posts to authenticated;
 grant delete on public.guild_posts to authenticated;
-grant insert (guild_id, kind, title, boss, server, starts_at, note, points) on public.guild_events to authenticated;
-grant update (kind, title, boss, server, starts_at, note, points) on public.guild_events to authenticated;
+grant insert (guild_id, kind, title, boss, server, starts_at, note, points, mentions) on public.guild_events to authenticated;
+grant update (kind, title, boss, server, starts_at, note, points, mentions) on public.guild_events to authenticated;
 grant delete on public.guild_events to authenticated;
 grant insert (guild_id, kind, item, qty, note) on public.guild_wishes to authenticated;
 grant update (kind, item, qty, note, done) on public.guild_wishes to authenticated;
@@ -241,7 +263,7 @@ begin
   if (select count(*) from guild_members where user_id = auth.uid() and role = 'leader') >= 3 then raise exception 'เป็นหัวหน้าได้สูงสุด 3 กิลด์'; end if;
   d := my_discord();
   insert into guilds (name, tag, server, created_by) values (trim(p_name), trim(coalesce(p_tag, '')), trim(coalesce(p_server, '')), auth.uid()) returning id into g;
-  insert into guild_members (guild_id, user_id, role, name, discord, avatar) values (g, auth.uid(), 'leader', d->>'name', d->>'discord', d->>'avatar');
+  insert into guild_members (guild_id, user_id, role, name, discord, avatar, discord_name, discord_id) values (g, auth.uid(), 'leader', d->>'name', d->>'discord', d->>'avatar', d->>'discord_name', d->>'discord_id');
   insert into guild_secrets (guild_id) values (g);
   return g;
 end $$;
@@ -255,7 +277,7 @@ begin
   if g is null then raise exception 'ไม่พบกิลด์ หรือกิลด์ปิดรับสมาชิกอยู่'; end if;
   if (select count(*) from guild_members where guild_id = g) >= 200 then raise exception 'กิลด์เต็มแล้ว (200 คน)'; end if;
   d := my_discord();
-  insert into guild_members (guild_id, user_id, role, name, discord, avatar) values (g, auth.uid(), 'member', d->>'name', d->>'discord', d->>'avatar')
+  insert into guild_members (guild_id, user_id, role, name, discord, avatar, discord_name, discord_id) values (g, auth.uid(), 'member', d->>'name', d->>'discord', d->>'avatar', d->>'discord_name', d->>'discord_id')
   on conflict (guild_id, user_id) do nothing;
   return g;
 end $$;
@@ -265,7 +287,7 @@ create or replace function public.touch_guild(g uuid) returns void
 language plpgsql security definer set search_path = public as $$
 declare d jsonb := my_discord();
 begin
-  update guild_members set last_active = now(), discord = d->>'discord', avatar = d->>'avatar' where guild_id = g and user_id = auth.uid();
+  update guild_members set last_active = now(), discord = d->>'discord', avatar = d->>'avatar', discord_name = d->>'discord_name', discord_id = d->>'discord_id' where guild_id = g and user_id = auth.uid();
 end $$;
 
 create or replace function public.leave_guild(g uuid) returns void
@@ -415,3 +437,25 @@ grant execute on function public.create_guild(text, text, text), public.join_gui
   public.set_member_role(uuid, uuid, text), public.kick_member(uuid, uuid), public.regen_join_code(uuid), public.rsvp(uuid, text, text),
   public.set_party(uuid, uuid, smallint), public.set_attendance(uuid, uuid[]), public.award_loot(uuid, text, uuid, text, int, uuid, text),
   public.undo_loot(uuid), public.adjust_points(uuid, uuid, int, text), public.bank_move(uuid, text, int, text) to authenticated;
+
+-- ---------------------------------------------------------------- รูปโปรไฟล์กิลด์ (Supabase Storage, bucket สาธารณะ 'guild-emblems')
+-- ไฟล์อยู่ที่ <guild_id>/<ชื่อไฟล์> · อัปโหลด/ลบได้เฉพาะหัวหน้า/รองของกิลด์นั้น · ใครก็เปิดดูรูปได้ (เป็นรูปโปรไฟล์)
+create or replace function public.is_officer_path(p text) returns boolean
+language plpgsql stable security definer set search_path = public as $$
+begin
+  return public.is_officer(split_part(p, '/', 1)::uuid);
+exception when others then return false;
+end $$;
+
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('guild-emblems', 'guild-emblems', true, 524288, array['image/webp', 'image/png', 'image/jpeg'])
+on conflict (id) do update set public = true, file_size_limit = 524288, allowed_mime_types = array['image/webp', 'image/png', 'image/jpeg'];
+
+drop policy if exists "guild emblem insert" on storage.objects;
+drop policy if exists "guild emblem update" on storage.objects;
+drop policy if exists "guild emblem delete" on storage.objects;
+drop policy if exists "guild emblem select" on storage.objects;
+create policy "guild emblem select" on storage.objects for select to authenticated using (bucket_id = 'guild-emblems' and public.is_officer_path(name));
+create policy "guild emblem insert" on storage.objects for insert to authenticated with check (bucket_id = 'guild-emblems' and public.is_officer_path(name));
+create policy "guild emblem update" on storage.objects for update to authenticated using (bucket_id = 'guild-emblems' and public.is_officer_path(name)) with check (bucket_id = 'guild-emblems' and public.is_officer_path(name));
+create policy "guild emblem delete" on storage.objects for delete to authenticated using (bucket_id = 'guild-emblems' and public.is_officer_path(name));

@@ -116,7 +116,7 @@ export function checkDiscordWebhook(url: string): string | null {
   if (!url) return null;
   return DISCORD_WEBHOOK_RE.test(url.trim()) ? null : 'URL webhook ไม่ถูกต้อง — ต้องขึ้นต้นด้วย https://discord.com/api/webhooks/ ตามด้วยเลข/โทเคน (คัดลอกจาก Discord → ตั้งค่าห้อง → Integrations → Webhooks → Copy Webhook URL)';
 }
-export interface DiscordPayload { content?: string; username?: string; embeds?: unknown[] }
+export interface DiscordPayload { content?: string; username?: string; embeds?: unknown[]; avatar_url?: string; allowed_mentions?: { parse?: ('everyone' | 'roles' | 'users')[]; roles?: string[] } }
 /**
  * ข้อความแจ้งเตือนบอส (รูปแบบที่ user กำหนด 2026-12-07 — ข้อความธรรมดา 3 บรรทัด)
  * msLeft = เวลาที่เหลือก่อนเกิด (ms) · ปัดขึ้นเป็นนาที (เหลือ 2:10 = "3 นาที") · ≤ 0 = เกิดแล้ว
@@ -136,7 +136,7 @@ export async function sendDiscord(webhook: string, msg: string | DiscordPayload)
   const to = setTimeout(() => ctl.abort(), 10_000);
   let res: Response;
   try {
-    res = await fetch(webhook.trim(), { method: 'POST', signal: ctl.signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...(typeof msg === 'string' ? { content: msg.slice(0, 1900) } : msg), allowed_mentions: { parse: [] } }) });
+    res = await fetch(webhook.trim(), { method: 'POST', signal: ctl.signal, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...(typeof msg === 'string' ? { content: msg.slice(0, 1900) } : msg), allowed_mentions: (typeof msg !== 'string' && msg.allowed_mentions) || { parse: [] } }) });
   } catch (e) {
     throw new Error((e as Error).name === 'AbortError' ? 'Discord ไม่ตอบภายใน 10 วิ (เน็ตช้า/หลุด)' : 'ต่อ Discord ไม่ได้ (เน็ตหลุด หรือส่วนขยายบล็อกโฆษณาบล็อกไว้)');
   } finally { clearTimeout(to); }

@@ -5,11 +5,12 @@ import type { Session } from '@supabase/supabase-js';
 import { sb, errText } from './supabase.ts';
 
 export type Role = 'leader' | 'officer' | 'member';
-export interface Guild { id: string; name: string; tag: string; description: string; discord_invite: string; server: string; join_code: string; join_open: boolean; dkp_attend: number; created_at: string }
-export interface Member { guild_id: string; user_id: string; role: Role; name: string; discord: string; avatar: string; job: string; race: string; level: number; build_name: string; build_code: string; note: string; joined_at: string; last_active: string }
+export interface DiscordRole { id: string; name: string }
+export interface Guild { id: string; emblem: string; discord_roles: DiscordRole[]; name: string; tag: string; description: string; discord_invite: string; server: string; join_code: string; join_open: boolean; dkp_attend: number; created_at: string }
+export interface Member { guild_id: string; user_id: string; role: Role; name: string; discord: string; discord_name: string; discord_id: string; game_uid: string; avatar: string; job: string; race: string; level: number; build_name: string; build_code: string; note: string; joined_at: string; last_active: string }
 export interface Post { id: string; guild_id: string; author: string | null; kind: 'news' | 'rule'; title: string; body: string; pinned: boolean; created_at: string }
 export type EventKind = 'boss' | 'dungeon' | 'raid' | 'other';
-export interface GEvent { id: string; guild_id: string; kind: EventKind; title: string; boss: string; server: string; starts_at: string; note: string; points: number | null; closed: boolean; created_by: string | null; created_at: string }
+export interface GEvent { id: string; guild_id: string; kind: EventKind; title: string; boss: string; server: string; starts_at: string; note: string; points: number | null; mentions: string[]; closed: boolean; created_by: string | null; created_at: string }
 export type PartyRole = 'tank' | 'dps' | 'heal' | 'support';
 export interface Rsvp { event_id: string; user_id: string; status: 'yes' | 'maybe' | 'no'; role: PartyRole; party: number | null; attended: boolean }
 export type LootMethod = 'dkp' | 'roll' | 'queue' | 'assign';

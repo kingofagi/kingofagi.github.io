@@ -16,18 +16,23 @@ function EventForm({ d, reload, props, init, onDone }: TabProps & { init?: GEven
     at: toLocalInput(init ? new Date(init.starts_at) : new Date(Math.ceil(Date.now() / 1800_000) * 1800_000 + 3600_000)),
     points: init?.points == null ? '' : String(init.points), note: init?.note ?? '',
   });
+  const roles = d.guild.discord_roles ?? [];
+  const [mentions, setMentions] = useState<string[]>(init?.mentions ?? []);
+  const toggle = (id: string) => setMentions(mentions.includes(id) ? mentions.filter((x) => x !== id) : [...mentions, id].slice(0, 10));
   const [notify, setNotify] = useState(!init && !!d.webhook);
   const { busy, run, Msg } = useRun(reload);
   const submit = () => run(async () => {
     const at = new Date(f.at);
     if (Number.isNaN(at.getTime())) throw new Error('เวลาไม่ถูกต้อง');
-    const row = { kind: f.kind, title: (f.title.trim() || (f.boss ? `${EKIND_TH[f.kind]} ${f.boss}` : EKIND_TH[f.kind])).slice(0, 120), boss: f.boss.trim(), server: f.server.trim(), starts_at: at.toISOString(), note: f.note.trim(), points: f.points === '' ? null : Math.max(0, Math.min(1000, Math.round(Number(f.points)))) };
+    const row = { kind: f.kind, title: (f.title.trim() || (f.boss ? `${EKIND_TH[f.kind]} ${f.boss}` : EKIND_TH[f.kind])).slice(0, 120), boss: f.boss.trim(), server: f.server.trim(), starts_at: at.toISOString(), note: f.note.trim(), mentions, points: f.points === '' ? null : Math.max(0, Math.min(1000, Math.round(Number(f.points)))) };
     if (init) await tbl(sb()!.from('guild_events').update(row).eq('id', init.id));
     else await tbl(sb()!.from('guild_events').insert({ ...row, guild_id: d.guild.id }));
     if (notify && d.webhook) {
       const unix = Math.floor(at.getTime() / 1000);
-      const content = `📅 **${d.guild.name}** นัด${EKIND_TH[row.kind]}: ${row.title}\n🕒 <t:${unix}:F> (<t:${unix}:R>)${row.server ? `\n🌐 เซิร์ฟ ${row.server}` : ''}${row.note ? `\n📝 ${row.note}` : ''}\nตอบรับที่หน้า "จัดการกิลด์" บนเว็บ THE PORTAL TOOLKIT`;
-      try { await sendDiscord(d.webhook, { username: d.guild.name.slice(0, 32), content }); } catch (e) { throw new Error(`บันทึกนัดแล้ว แต่ส่ง Discord ไม่สำเร็จ: ${(e as Error).message}`); }
+      const roleIds = mentions.filter((m) => /^\d+$/.test(m));
+      const tag = [...(mentions.includes('everyone') ? ['@everyone'] : mentions.includes('here') ? ['@here'] : []), ...roleIds.map((id) => `<@&${id}>`)].join(' ');
+      const content = `${tag ? `${tag}\n` : ''}📅 **${d.guild.name}** นัด${EKIND_TH[row.kind]}: ${row.title}${row.boss ? ` (${row.boss})` : ''}\n🕒 <t:${unix}:F> (<t:${unix}:R>)${row.server ? `\n🌐 เซิร์ฟ ${row.server}` : ''}${row.note ? `\n\n📢 ${row.note}` : ''}\n\nตอบรับที่หน้า "จัดการกิลด์" บนเว็บ THE PORTAL TOOLKIT`.slice(0, 1990);
+      try { await sendDiscord(d.webhook, { username: d.guild.name.slice(0, 32), avatar_url: d.guild.emblem || undefined, content, allowed_mentions: { parse: mentions.includes('everyone') || mentions.includes('here') ? ['everyone'] : [], roles: roleIds } }); } catch (e) { throw new Error(`บันทึกนัดแล้ว แต่ส่ง Discord ไม่สำเร็จ: ${(e as Error).message}`); }
     }
     onDone();
   });
@@ -40,9 +45,19 @@ function EventForm({ d, reload, props, init, onDone }: TabProps & { init?: GEven
         <label className="text-[13px] text-muted">วันเวลา<input type="datetime-local" className={`${inp} mt-1`} value={f.at} onChange={(e) => setF({ ...f, at: e.target.value })} /></label>
         <label className="text-[13px] text-muted">เซิร์ฟ<input className={`${inp} mt-1`} maxLength={40} value={f.server} onChange={(e) => setF({ ...f, server: e.target.value })} /></label>
         <label className="text-[13px] text-muted sm:col-span-2">ชื่อนัด<input className={`${inp} mt-1`} maxLength={120} value={f.title} onChange={(e) => setF({ ...f, title: e.target.value })} placeholder="เว้นว่าง = ตั้งจากประเภท + บอส" /></label>
-        <label className="text-[13px] text-muted">แต้มเข้าร่วม<input type="number" min={0} max={1000} className={`${inp} mt-1 tabular-nums`} value={f.points} onChange={(e) => setF({ ...f, points: e.target.value })} placeholder={`ค่าเริ่มต้น ${d.guild.dkp_attend}`} /></label>
-        <label className="text-[13px] text-muted">หมายเหตุ<input className={`${inp} mt-1`} maxLength={1000} value={f.note} onChange={(e) => setF({ ...f, note: e.target.value })} /></label>
+        <label className="text-[13px] text-muted lg:col-span-2">แต้มเข้าร่วม<input type="number" min={0} max={1000} className={`${inp} mt-1 tabular-nums`} value={f.points} onChange={(e) => setF({ ...f, points: e.target.value })} placeholder={`ค่าเริ่มต้น ${d.guild.dkp_attend}`} /></label>
+        <label className="text-[13px] text-muted sm:col-span-2 lg:col-span-4">ข้อความถึงสมาชิก (เรื่องที่ต้องการบอก)<textarea className={`${inp} mt-1 min-h-24 py-2`} maxLength={1000} value={f.note} onChange={(e) => setF({ ...f, note: e.target.value })} placeholder="เช่น รวมพลหน้าประตูพอร์ทัล 5 นาทีก่อนเวลา · เตรียมยาฟื้นพลัง 20 ขวด · แทงก์ใส่ชุดกันไฟ" /><span className="mt-0.5 block text-right text-[11px] text-faint tabular-nums">{f.note.length}/1000</span></label>
       </div>
+      <fieldset className="mt-3">
+        <legend className="text-[13px] text-muted">แท็ก role ใน Discord {d.webhook ? '' : '(ใช้ได้เมื่อใส่ webhook แล้ว)'}</legend>
+        <div className="mt-1.5 flex flex-wrap gap-1.5">
+          {[{ id: 'everyone', name: 'everyone' }, { id: 'here', name: 'here' }, ...roles].map((r) => (
+            <button key={r.id} type="button" aria-pressed={mentions.includes(r.id)} onClick={() => toggle(r.id)}
+              className={`inline-flex min-h-9 items-center px-3 text-[13px] ${mentions.includes(r.id) ? 'bg-parchment-hi font-semibold text-black' : 'border border-rune text-muted hover:text-parchment-hi'}`}>@{r.name}</button>
+          ))}
+          {!roles.length && <span className="self-center text-[12px] text-faint">เพิ่ม role ของเซิร์ฟเวอร์ได้ที่ "ตั้งค่ากิลด์"</span>}
+        </div>
+      </fieldset>
       <datalist id="g-bosses">{bosses.map((b) => <option key={b.name} value={b.name}>{`Lv.${b.level}`}</option>)}</datalist>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         {d.webhook ? <label className="flex items-center gap-2 text-[14px] text-muted"><input type="checkbox" className="size-4 accent-white" checked={notify} onChange={(e) => setNotify(e.target.checked)} />แจ้งเข้า Discord</label> : <span className="text-[12px] text-faint">ใส่ webhook ในแท็บตั้งค่ากิลด์เพื่อแจ้งเข้า Discord</span>}
@@ -87,6 +102,12 @@ function EventDetail({ e, ...p }: TabProps & { e: GEvent }) {
 
   return (
     <div className="flex flex-col gap-5 border-t border-bronze-dim pt-4">
+      {(e.note || e.mentions?.length > 0) && (
+        <div className="border-l-2 border-signal bg-obsidian px-4 py-3">
+          {e.mentions?.length > 0 && <p className="mb-1 flex flex-wrap gap-1.5 text-[12px] text-faint">แท็ก: {e.mentions.map((id) => <span key={id} className="border border-rune px-1.5 text-muted">@{id === 'everyone' || id === 'here' ? id : d.guild.discord_roles?.find((r) => r.id === id)?.name ?? id}</span>)}</p>}
+          {e.note && <p className="text-[14px] whitespace-pre-wrap text-parchment-hi">{e.note}</p>}
+        </div>
+      )}
       {/* ตอบรับของฉัน */}
       {!e.closed && (
         <div className="flex flex-wrap items-center gap-2">
@@ -207,7 +228,7 @@ export function Events(p: TabProps) {
                   <span className="min-w-0 flex-1">
                     <span className="block text-[12px] text-faint">{EKIND_TH[e.kind]}{e.boss ? ` · ${e.boss}` : ''}{e.server ? ` · เซิร์ฟ ${e.server}` : ''}{e.closed ? ' · เช็คชื่อแล้ว' : ''}</span>
                     <span className="block truncate text-[18px] font-bold text-parchment-hi">{e.title}</span>
-                    <span className="block text-[13px] text-muted">ไป {rs.filter((r) => r.status === 'yes').length} · อาจไป {rs.filter((r) => r.status === 'maybe').length} · {my ? `คุณ: ${STATUS_TH[my.status]}` : 'คุณยังไม่ตอบ'}{e.note ? ` · ${e.note}` : ''}</span>
+                    <span className="block text-[13px] text-muted">ไป {rs.filter((r) => r.status === 'yes').length} · อาจไป {rs.filter((r) => r.status === 'maybe').length} · {my ? `คุณ: ${STATUS_TH[my.status]}` : 'คุณยังไม่ตอบ'}{e.note ? ` · 📢 ${e.note.split('\n')[0].slice(0, 60)}` : ''}</span>
                   </span>
                   <span aria-hidden className={`text-faint transition-transform ${isOpen ? 'rotate-90' : ''}`}>›</span>
                 </button>

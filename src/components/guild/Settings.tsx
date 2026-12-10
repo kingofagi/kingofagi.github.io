@@ -3,8 +3,111 @@
 import { useState } from 'react';
 import { copyText } from '@/lib/build-io.ts';
 import { checkDiscordWebhook, sendDiscord } from '@/lib/timer-sync.ts';
-import { rpc, sb, tbl } from './data.ts';
-import { Panel, Section, btnDanger, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
+import { CHARACTERS, artIcon, charArt, emblem as siteEmblem, sceneArt, type ArtIcon, type SceneId } from '@/lib/art.ts';
+import { rpc, sb, tbl, type DiscordRole } from './data.ts';
+import { GuildMark, Panel, Section, btnDanger, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
+
+const BUCKET = 'guild-emblems';
+const SCENES: SceneId[] = ['portal', 'camp', 'harbor', 'castle', 'treasure', 'grove'];
+const ICONS: ArtIcon[] = ['guild', 'character', 'pvp', 'dungeon', 'monster', 'trophy', 'vip', 'gems', 'class', 'skill', 'craft', 'party'];
+const abs = (u: string) => (u.startsWith('http') ? u : `${location.origin}${u}`);
+
+/** ย่อ/ครอปรูปเป็นสี่เหลี่ยมจัตุรัส 256px (webp) ก่อนอัปโหลด */
+async function squareWebp(file: File): Promise<Blob> {
+  if (!/^image\//.test(file.type)) throw new Error('เลือกไฟล์รูปภาพ (PNG / JPG / WEBP)');
+  if (file.size > 8 * 1024 * 1024) throw new Error('ไฟล์ใหญ่เกิน 8 MB');
+  const bmp = await createImageBitmap(file);
+  const S = 256, k = Math.min(bmp.width, bmp.height);
+  const cv = document.createElement('canvas'); cv.width = S; cv.height = S;
+  cv.getContext('2d')!.drawImage(bmp, (bmp.width - k) / 2, (bmp.height - k) / 2, k, k, 0, 0, S, S);
+  const b = await new Promise<Blob | null>((r) => cv.toBlob(r, 'image/webp', 0.88));
+  if (!b) throw new Error('แปลงรูปไม่สำเร็จ');
+  return b;
+}
+
+function EmblemEditor({ d, reload }: Pick<TabProps, 'd' | 'reload'>) {
+  const g = d.guild;
+  const { busy, run, Msg } = useRun(reload);
+  const ownPath = (u: string) => { const m = new RegExp(`/storage/v1/object/public/${BUCKET}/(.+)$`).exec(u); return m ? decodeURIComponent(m[1]) : null; };
+  const setEmblem = (url: string) => run(async () => {
+    const old = ownPath(g.emblem);
+    await tbl(sb()!.from('guilds').update({ emblem: url }).eq('id', g.id));
+    if (old && old !== ownPath(url)) await sb()!.storage.from(BUCKET).remove([old]); // ลบรูปเก่าที่อัปโหลดไว้ (ถ้าไม่สำเร็จก็ไม่เป็นไร)
+  }, url ? 'เปลี่ยนรูปกิลด์แล้ว' : 'เอารูปออกแล้ว');
+  const upload = (file: File) => run(async () => {
+    const blob = await squareWebp(file);
+    const path = `${g.id}/emblem-${Date.now()}.webp`;
+    const { error } = await sb()!.storage.from(BUCKET).upload(path, blob, { contentType: 'image/webp', cacheControl: '31536000', upsert: false });
+    if (error) throw new Error(/bucket|not found/i.test(error.message) ? 'ยังไม่ได้สร้างที่เก็บรูป — รันไฟล์ guild.sql เวอร์ชันล่าสุดใน Supabase อีกครั้ง' : error.message);
+    const url = sb()!.storage.from(BUCKET).getPublicUrl(path).data.publicUrl;
+    const old = ownPath(g.emblem);
+    await tbl(sb()!.from('guilds').update({ emblem: url }).eq('id', g.id));
+    if (old) await sb()!.storage.from(BUCKET).remove([old]);
+  }, 'อัปโหลดรูปกิลด์แล้ว');
+  const presets = [abs(siteEmblem(256)), ...CHARACTERS.map((c) => abs(charArt(c.id, 400))), ...SCENES.map((x) => abs(sceneArt(x))), ...ICONS.map((x) => abs(artIcon(x)))];
+  return (
+    <Section eyebrow="Emblem" title="รูปโปรไฟล์กิลด์">
+      <Panel>
+        <div className="flex flex-wrap items-center gap-5">
+          <GuildMark g={g} size={96} />
+          <div className="flex flex-col gap-2">
+            <label className={`${btnPrimary} cursor-pointer ${busy ? 'pointer-events-none opacity-40' : ''}`}>
+              อัปโหลดรูปจากเครื่อง
+              <input type="file" accept="image/png,image/jpeg,image/webp" className="sr-only" disabled={busy} onChange={(e) => { const f = e.target.files?.[0]; e.target.value = ''; if (f) upload(f); }} />
+            </label>
+            {g.emblem && <button type="button" className={btnGhost} disabled={busy} onClick={() => setEmblem('')}>เอารูปออก (ใช้ตัวย่อแทน)</button>}
+            <p className="text-[12px] text-faint">รูปจะถูกครอปเป็นสี่เหลี่ยมจัตุรัส 256×256 อัตโนมัติ</p>
+          </div>
+        </div>
+        <p className="mt-5 mb-2 text-[13px] text-muted">หรือเลือกจากภาพของเว็บ</p>
+        <div className="grid grid-cols-6 gap-1.5 sm:grid-cols-8 lg:grid-cols-10" role="group" aria-label="ภาพสำเร็จรูป">
+          {presets.map((u) => (
+            <button key={u} type="button" disabled={busy} aria-pressed={g.emblem === u} onClick={() => setEmblem(u)}
+              className={`aspect-square overflow-hidden border-2 ${g.emblem === u ? 'border-parchment-hi' : 'border-transparent opacity-80 hover:opacity-100'}`}>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img src={u} alt="" loading="lazy" className="h-full w-full bg-panel object-cover" />
+            </button>
+          ))}
+        </div>
+        <div className="mt-3"><Msg /></div>
+      </Panel>
+    </Section>
+  );
+}
+
+function RolesEditor({ d, reload }: Pick<TabProps, 'd' | 'reload'>) {
+  const [rows, setRows] = useState<DiscordRole[]>(() => (d.guild.discord_roles?.length ? d.guild.discord_roles : [{ id: '', name: '' }]));
+  const { busy, run, Msg } = useRun(reload);
+  const save = () => run(async () => {
+    const clean = rows.map((r) => ({ id: r.id.trim().replace(/[<@&>]/g, ''), name: r.name.trim().replace(/^@/, '') })).filter((r) => r.id || r.name);
+    const bad = clean.find((r) => !/^\d{17,20}$/.test(r.id) || !r.name);
+    if (bad) throw new Error(`role "${bad.name || bad.id}" ต้องมีชื่อ และ Role ID เป็นตัวเลข 17–20 หลัก`);
+    await tbl(sb()!.from('guilds').update({ discord_roles: clean.slice(0, 25) }).eq('id', d.guild.id));
+    setRows(clean.length ? clean : [{ id: '', name: '' }]);
+  }, 'บันทึก role แล้ว');
+  return (
+    <Section eyebrow="Discord roles" title="role ที่แท็กได้ตอนสร้างนัด">
+      <Panel>
+        <p className="text-[13px] text-muted">หา Role ID: Discord → ตั้งค่าผู้ใช้ → ขั้นสูง → เปิด <b className="text-parchment-hi">โหมดนักพัฒนา</b> → ตั้งค่าเซิร์ฟเวอร์ → บทบาท → คลิกขวาที่ role → <b className="text-parchment-hi">คัดลอก ID บทบาท</b></p>
+        <ul className="mt-4 flex flex-col gap-2">
+          {rows.map((r, i) => (
+            <li key={i} className="grid grid-cols-[1fr_1.3fr_auto] gap-2">
+              <input className={inp} placeholder="ชื่อ เช่น Raider" maxLength={40} value={r.name} onChange={(e) => setRows(rows.map((x, j) => (j === i ? { ...x, name: e.target.value } : x)))} aria-label="ชื่อ role" />
+              <input className={`${inp} font-mono`} placeholder="Role ID" maxLength={30} inputMode="numeric" value={r.id} onChange={(e) => setRows(rows.map((x, j) => (j === i ? { ...x, id: e.target.value } : x)))} aria-label="Role ID" />
+              <button type="button" className={btnGhost} onClick={() => setRows(rows.length > 1 ? rows.filter((_, j) => j !== i) : [{ id: '', name: '' }])} aria-label="ลบแถว">✕</button>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-3 flex flex-wrap items-center gap-2">
+          <button type="button" className={btnSecondary} disabled={rows.length >= 25} onClick={() => setRows([...rows, { id: '', name: '' }])}>เพิ่ม role</button>
+          <button type="button" className={btnPrimary} disabled={busy} onClick={save}>บันทึก role</button>
+          <Msg />
+        </div>
+        <p className="mt-3 text-[12px] text-faint">ถ้าแท็กแล้วไม่เด้งแจ้งเตือน: ตั้งค่า role นั้นใน Discord ให้เปิด &quot;อนุญาตให้ทุกคน @mention บทบาทนี้&quot;</p>
+      </Panel>
+    </Section>
+  );
+}
 
 export function Settings({ d, reload, onLeft }: TabProps & { onLeft: () => void }) {
   const g = d.guild;
@@ -19,6 +122,8 @@ export function Settings({ d, reload, onLeft }: TabProps & { onLeft: () => void 
   }, 'บันทึกข้อมูลกิลด์แล้ว');
   return (
     <div className="grid grid-cols-1 gap-10 xl:grid-cols-2">
+      <div className="flex flex-col gap-10">
+      <EmblemEditor d={d} reload={reload} />
       <Section eyebrow="Profile" title="ข้อมูลกิลด์">
         <Panel>
           <div className="grid grid-cols-1 gap-3 sm:grid-cols-[1fr_120px]">
@@ -33,6 +138,7 @@ export function Settings({ d, reload, onLeft }: TabProps & { onLeft: () => void 
           <div className="mt-4 flex flex-wrap items-center gap-3"><button type="button" className={btnPrimary} disabled={info.busy || f.name.trim().length < 2} onClick={saveInfo}>บันทึกข้อมูลกิลด์</button><info.Msg /></div>
         </Panel>
       </Section>
+      </div>
 
       <div className="flex flex-col gap-10">
         <Section eyebrow="Invite" title="เชิญสมาชิก">
@@ -61,6 +167,8 @@ export function Settings({ d, reload, onLeft }: TabProps & { onLeft: () => void 
             </div>
           </Panel>
         </Section>
+
+        <RolesEditor d={d} reload={reload} />
 
         {d.me.role === 'leader' && (
           <Section eyebrow="Danger zone" title="ลบกิลด์">

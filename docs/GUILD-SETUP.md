@@ -27,6 +27,9 @@ repo `kingofagi/kingofagi.github.io` → **Settings → Secrets and variables �
 
 ทดสอบในเครื่อง: สร้างไฟล์ `.env.local` ใส่ `NEXT_PUBLIC_SUPABASE_URL=...` และ `NEXT_PUBLIC_SUPABASE_ANON_KEY=...` แล้ว `npm run dev`
 
+## อัปเดตฐานข้อมูล (ทุกครั้งที่ guild.sql เปลี่ยน)
+เปิด SQL Editor → วาง `supabase/guild.sql` ทั้งไฟล์ → Run ซ้ำได้ ข้อมูลเดิมอยู่ครบ (v2 ธ.ค. 2026 เพิ่ม: รูปกิลด์ + ที่เก็บรูป `guild-emblems`, ชื่อ/ID Discord, UserID ในเกม, role ที่แท็กได้)
+
 ## สิทธิ์ในกิลด์
 | ทำอะไร | สมาชิก | รองหัวหน้า | หัวหน้า |
 |---|:-:|:-:|:-:|

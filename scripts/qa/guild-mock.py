@@ -16,16 +16,16 @@ session = {'access_token': jwt, 'refresh_token': 'r', 'expires_in': 36000, 'expi
 
 code = sys.argv[2] if len(sys.argv) > 2 else ''
 DB = {
-  'guilds': [{'id': G, 'name': 'Oces Prime', 'tag': 'OCES', 'description': 'กิลด์สายตีบอส เน้นสนุก\nออนไลน์ 2 ทุ่ม', 'discord_invite': 'https://discord.gg/abc', 'server': 'Asia 3', 'join_code': '3fa9c0b21e', 'join_open': True, 'dkp_attend': 10, 'created_at': iso(-9e5)}],
+  'guilds': [{'id': G, 'name': 'Oces Prime', 'tag': 'OCES', 'description': 'กิลด์สายตีบอส เน้นสนุก\nออนไลน์ 2 ทุ่ม', 'discord_invite': 'https://discord.gg/abc', 'server': 'Asia 3', 'join_code': '3fa9c0b21e', 'emblem': '', 'discord_roles': [{'id': '123456789012345678', 'name': 'Raider'}, {'id': '223456789012345678', 'name': 'Officer'}], 'join_open': True, 'dkp_attend': 10, 'created_at': iso(-9e5)}],
   'guild_members': [
-    {'guild_id': G, 'user_id': A, 'role': 'leader', 'name': 'Alice', 'discord': 'alice', 'avatar': '', 'job': 'Enchanter', 'race': 'Elf', 'level': 52, 'build_name': 'Mage AoE', 'build_code': code, 'note': 'ออน 2 ทุ่ม', 'joined_at': iso(-9e5), 'last_active': iso(-60)},
-    {'guild_id': G, 'user_id': B, 'role': 'officer', 'name': 'Bobby', 'discord': 'bob', 'avatar': '', 'job': 'Defender', 'race': 'Human', 'level': 48, 'build_name': '', 'build_code': '', 'note': '', 'joined_at': iso(-8e5), 'last_active': iso(-86400 * 2)},
-    {'guild_id': G, 'user_id': C, 'role': 'member', 'name': 'Carl', 'discord': 'carl', 'avatar': '', 'job': '', 'race': '', 'level': 30, 'build_name': '', 'build_code': '', 'note': '', 'joined_at': iso(-7e5), 'last_active': iso(-86400 * 20)},
+    {'guild_id': G, 'user_id': A, 'role': 'leader', 'name': 'Alice', 'discord': 'alice', 'discord_name': 'Alice G', 'discord_id': '111222333444555666', 'game_uid': '9876543210', 'avatar': '', 'job': 'Enchanter', 'race': 'Elf', 'level': 52, 'build_name': 'Mage AoE', 'build_code': code, 'note': 'ออน 2 ทุ่ม', 'joined_at': iso(-9e5), 'last_active': iso(-60)},
+    {'guild_id': G, 'user_id': B, 'role': 'officer', 'name': 'Bobby', 'discord': 'bob', 'discord_name': 'Bob', 'discord_id': '211222333444555666', 'game_uid': '', 'avatar': '', 'job': 'Defender', 'race': 'Human', 'level': 48, 'build_name': '', 'build_code': '', 'note': '', 'joined_at': iso(-8e5), 'last_active': iso(-86400 * 2)},
+    {'guild_id': G, 'user_id': C, 'role': 'member', 'name': 'Carl', 'discord': 'carl', 'discord_name': 'Carl', 'discord_id': '', 'game_uid': '', 'avatar': '', 'job': '', 'race': '', 'level': 30, 'build_name': '', 'build_code': '', 'note': '', 'joined_at': iso(-7e5), 'last_active': iso(-86400 * 20)},
   ],
   'guild_posts': [{'id': 'p1', 'guild_id': G, 'author': A, 'kind': 'rule', 'title': 'กฎกิลด์', 'body': 'ห้ามขายของกิลด์\nเข้าตีบอสให้ตรงเวลา', 'pinned': True, 'created_at': iso(-5e5)},
                   {'id': 'p2', 'guild_id': G, 'author': B, 'kind': 'news', 'title': 'สัปดาห์นี้ตีบอสวันเสาร์', 'body': '', 'pinned': False, 'created_at': iso(-1e5)}],
-  'guild_events': [{'id': 'e1', 'guild_id': G, 'kind': 'boss', 'title': 'ตีบอสเสาร์', 'boss': '', 'server': 'Asia 3', 'starts_at': iso(7200), 'note': 'รวมที่ประตู', 'points': None, 'closed': False, 'created_by': A, 'created_at': iso(-1000)},
-                   {'id': 'e2', 'guild_id': G, 'kind': 'dungeon', 'title': 'ลงดัน', 'boss': '', 'server': '', 'starts_at': iso(-86400 * 3), 'note': '', 'points': 15, 'closed': True, 'created_by': A, 'created_at': iso(-86400 * 4)}],
+  'guild_events': [{'id': 'e1', 'guild_id': G, 'kind': 'boss', 'title': 'ตีบอสเสาร์', 'boss': '', 'server': 'Asia 3', 'starts_at': iso(7200), 'note': 'รวมที่ประตูพอร์ทัล 5 นาทีก่อนเวลา\nเตรียมยา 20 ขวด', 'mentions': ['123456789012345678', 'here'], 'points': None, 'closed': False, 'created_by': A, 'created_at': iso(-1000)},
+                   {'id': 'e2', 'guild_id': G, 'kind': 'dungeon', 'title': 'ลงดัน', 'boss': '', 'server': '', 'starts_at': iso(-86400 * 3), 'note': '', 'mentions': [], 'points': 15, 'closed': True, 'created_by': A, 'created_at': iso(-86400 * 4)}],
   'event_rsvps': [{'event_id': 'e1', 'user_id': A, 'status': 'yes', 'role': 'dps', 'party': 1, 'attended': False},
                   {'event_id': 'e1', 'user_id': B, 'status': 'yes', 'role': 'tank', 'party': None, 'attended': False},
                   {'event_id': 'e1', 'user_id': C, 'status': 'maybe', 'role': 'heal', 'party': None, 'attended': False},
@@ -88,7 +88,10 @@ with sync_playwright() as p:
         pg.goto(BASE + '/guild/'); pg.evaluate("s => localStorage.setItem('portal-guild-auth', s)", json.dumps(session)); pg.reload(); pg.wait_for_timeout(1500)
         for t in tabs:
             pg.goto(f'{BASE}/guild/#tab={t}'); pg.reload(); pg.wait_for_timeout(1300)
+            if t == 'members':
+                pg.get_by_role('button', name=re.compile('ดูของ')).first.click(); pg.wait_for_timeout(400)
             if t == 'events':
+                pg.get_by_role('button', name='สร้างนัด').click(); pg.wait_for_timeout(300)
                 pg.get_by_role('button', name=re.compile('ตีบอสเสาร์')).click(); pg.wait_for_timeout(300)
                 pg.get_by_role('button', name='จัดปาร์ตี้').click(); pg.wait_for_timeout(300)
             if t == 'wishes':
