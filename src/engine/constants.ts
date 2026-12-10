@@ -11,7 +11,7 @@ export type StatKey = (typeof STAT_KEYS)[number];
 export const PER_POINT = {
   STR: { pAtk: 3 },
   VIT: { def: 2, hpRegen: 0.05, maxHp: 10 },
-  AGI: { atkSpdPctOfBase: 0.8, critRate: 0.5, moveSpdPctOfBase: 0.5 },
+  AGI: { atkSpdPctOfBase: 0.8, critRate: 0.5, moveSpdPctOfBase: 0.5, pierce: 0.15 },
   DEX: { castSpdPctOfBase: 2, critDmg: 0.5, critRate: 0.25 },
   INT: { mAtk: 2, mpRegen: 0.01, maxMp: 5 },
   WIS: { mAtk: 1, mdef: 1, mpRegen: 0.05 },
@@ -70,11 +70,11 @@ export const SIZES = ['Small', 'Medium', 'Large'] as const;
 export type Size = (typeof SIZES)[number];
 export const DEFAULT_TARGET_SIZE: Size = 'Medium';
 // '2H Shooter' ไม่มีในสเปก แต่มีในหน้า Weapon Rules (ตรวจ ธ.ค. 2026) จึงเพิ่มตามวิกิ
-export const WEAPON_TYPES = ['1H Blunt', '1H Dagger', '1H Staff', '1H Sword', '2H Blunt', '2H Staff', '2H Sword', '2H Shooter', 'Fist'] as const;
+export const WEAPON_TYPES = ['1H Blunt', '1H Dagger', '1H Staff', '1H Sword', '2H Blunt', '2H Staff', '2H Sword', '2H Shooter', '2H Bow', 'Fist'] as const;
 export type WeaponType = (typeof WEAPON_TYPES)[number];
 export const SIZE_TABLE: Record<WeaponType, readonly [number, number, number]> = {
   '1H Blunt': [75, 100, 75], '1H Dagger': [100, 100, 75], '1H Staff': [100, 100, 100], '1H Sword': [75, 100, 75],
-  '2H Blunt': [75, 75, 100], '2H Staff': [100, 100, 100], '2H Sword': [75, 75, 100], '2H Shooter': [100, 100, 75], Fist: [100, 100, 100],
+  '2H Blunt': [75, 75, 100], '2H Staff': [100, 100, 100], '2H Sword': [75, 75, 100], '2H Shooter': [100, 100, 75], '2H Bow': [100, 100, 75], Fist: [100, 100, 100],
 };
 // สเปกระบุแค่ Dagger/Sword แต่หน้า Weapon Rules (ธ.ค. 2026) อนุญาต Blunt, Dagger, Staff, Sword มือเดียว → ใช้ตามวิกิ
 export const DUAL_WIELD_TYPES: WeaponType[] = ['1H Blunt', '1H Dagger', '1H Staff', '1H Sword'];

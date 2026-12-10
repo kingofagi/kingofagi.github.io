@@ -1,0 +1,201 @@
+{
+ "meta": {
+  "dataset": "ammo",
+  "license": "CC BY-SA 3.0",
+  "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
+  "generatedAt": "2026-12-10T21:00:39.608Z",
+  "count": 10
+ },
+ "items": [
+  {
+   "name": "Azrael Arrows",
+   "tier": "T4",
+   "rarity": "Legendary",
+   "physDmg": 46,
+   "weapon": "Bow",
+   "buyTria": 20,
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and each restock has a 1 in 16 chance to bring 30 to 50, all year"
+    }
+   ],
+   "source": {
+    "title": "Azrael Arrows",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Arrows",
+    "fetchedAt": "2026-12-10T21:00:34.207Z"
+   }
+  },
+  {
+   "name": "Behemoth Arrows",
+   "tier": "T4",
+   "rarity": "Legendary",
+   "physDmg": 46,
+   "weapon": "Bow",
+   "buyTria": 20,
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and each restock has a 1 in 16 chance to bring 30 to 50, all year"
+    }
+   ],
+   "source": {
+    "title": "Behemoth Arrows",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Arrows",
+    "fetchedAt": "2026-12-10T21:00:34.825Z"
+   }
+  },
+  {
+   "name": "Hunting Arrows",
+   "tier": "T1",
+   "rarity": "Common",
+   "physDmg": 10,
+   "weapon": "Bow",
+   "buyTria": 2,
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and every restock brings 500, all year"
+    }
+   ],
+   "source": {
+    "title": "Hunting Arrows",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Hunting_Arrows",
+    "fetchedAt": "2026-12-10T21:00:35.438Z"
+   }
+  },
+  {
+   "name": "Leaf Arrows",
+   "tier": "T3",
+   "rarity": "Rare",
+   "physDmg": 27,
+   "weapon": "Bow",
+   "buyTria": 8,
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and each restock has a 1 in 4 chance to bring 120 to 200, all year"
+    }
+   ],
+   "source": {
+    "title": "Leaf Arrows",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Leaf_Arrows",
+    "fetchedAt": "2026-12-10T21:00:36.016Z"
+   }
+  },
+  {
+   "name": "Leviathan Arrows",
+   "tier": "T4",
+   "rarity": "Legendary",
+   "physDmg": 46,
+   "weapon": "Bow",
+   "buyTria": 20,
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and each restock has a 1 in 16 chance to bring 30 to 50, all year"
+    }
+   ],
+   "source": {
+    "title": "Leviathan Arrows",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Arrows",
+    "fetchedAt": "2026-12-10T21:00:36.612Z"
+   }
+  },
+  {
+   "name": "Pebble",
+   "tier": "T0",
+   "rarity": "Common",
+   "physDmg": 0,
+   "weapon": null,
+   "buyTria": null,
+   "sources": [
+    {
+     "source": "Stone Crusher",
+     "details": "Made at the Stone Crusher in Dewdrop Village. Each Stone you put in gives 3, and it crushes one per second. See Processing."
+    }
+   ],
+   "source": {
+    "title": "Pebble",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Pebble",
+    "fetchedAt": "2026-12-10T21:00:37.215Z"
+   }
+  },
+  {
+   "name": "Practice Arrows",
+   "tier": "T0",
+   "rarity": "Common",
+   "physDmg": 5,
+   "weapon": "Bow",
+   "buyTria": null,
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and every restock brings 999, all year"
+    }
+   ],
+   "source": {
+    "title": "Practice Arrows",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Practice_Arrows",
+    "fetchedAt": "2026-12-10T21:00:37.852Z"
+   }
+  },
+  {
+   "name": "Seraph Arrows",
+   "tier": "T4",
+   "rarity": "Legendary",
+   "physDmg": 46,
+   "weapon": "Bow",
+   "buyTria": 20,
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and each restock has a 1 in 16 chance to bring 30 to 50, all year"
+    }
+   ],
+   "source": {
+    "title": "Seraph Arrows",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Arrows",
+    "fetchedAt": "2026-12-10T21:00:38.491Z"
+   }
+  },
+  {
+   "name": "Tempered Arrows",
+   "tier": "T4",
+   "rarity": "Epic",
+   "physDmg": 38,
+   "weapon": "Bow",
+   "buyTria": 16,
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and each restock has a 1 in 8 chance to bring 60 to 100, all year"
+    }
+   ],
+   "source": {
+    "title": "Tempered Arrows",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Tempered_Arrows",
+    "fetchedAt": "2026-12-10T21:00:38.990Z"
+   }
+  },
+  {
+   "name": "Wrench Arrows",
+   "tier": "T2",
+   "rarity": "Uncommon",
+   "physDmg": 17,
+   "weapon": "Bow",
+   "buyTria": 4,
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and each restock has a 1 in 2 chance to bring 180 to 300, all year"
+    }
+   ],
+   "source": {
+    "title": "Wrench Arrows",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Wrench_Arrows",
+    "fetchedAt": "2026-12-10T21:00:39.604Z"
+   }
+  }
+ ]
+}

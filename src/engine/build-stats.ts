@@ -75,7 +75,8 @@ export interface BuildInput {
   /** Codex (ส่งต่อให้ damage calc) */
   codex?: Codex | null;
 }
-export interface BuffInput { foods: string[]; skills: Record<string, { level: number; override?: number | null }> }
+export interface BuffInput { foods: string[]; skills: Record<string, { level: number; override?: number | null }>; /** ลูกศรที่ใช้อยู่ (Ammo) — +P.ATK เมื่อถือธนู */ arrow?: string | null }
+export interface AmmoData { name: string; tier: string | null; physDmg: number; weapon: string | null; buyTria: number | null }
 export interface BuffFoodData { name: string; effect: string | null; affects: string[] }
 export interface BuffSkillData { name: string; levels: { level: number; extra: Record<string, number | string> }[] }
 
@@ -83,11 +84,13 @@ export interface BuffSkillData { name: string; levels: { level: number; extra: R
  * ความหมายของค่า "Buff"/"Stat Bonus" ของสกิลบัฟ — วิกิไม่ระบุหน่วย (ยังไม่ยืนยัน)
  * Battle Cry / Enchant Weapon = Dmg Up % (บวกเข้า Dmg Up ตัวเดียวกับของใส่ — cap 150 รวมกัน, ตามที่ผู้เล่นเห็นในเกม) · Iron Wall = DEF/MDEF +ค่า · Bless = สเตตัสหลักทุกตัว +ค่า
  */
-export const BUFF_SKILL_RULES: Record<string, { key: string; kind: 'dmgUp' | 'atk' | 'def' | 'allStats'; label: string; unit?: string }> = {
+export const BUFF_SKILL_RULES: Record<string, { key: string; key2?: string; kind: 'dmgUp' | 'atk' | 'def' | 'allStats' | 'crit'; label: string; label2?: string; unit?: string }> = {
   'Battle Cry': { key: 'Buff', kind: 'dmgUp', label: 'Dmg Up +', unit: '%' },
   'Enchant Weapon': { key: 'Buff', kind: 'dmgUp', label: 'Dmg Up +', unit: '%' },
   'Iron Wall': { key: 'Buff', kind: 'def', label: 'DEF/MDEF +' },
   Bless: { key: 'Stat Bonus', kind: 'allStats', label: 'สเตตัสหลักทุกตัว +' },
+  // Archer (1.7.32): บัฟปาร์ตี้ Crit Rate + Crit DMG
+  'Keen Eye': { key: 'Crit Rate', key2: 'Crit DMG', kind: 'crit', label: 'Crit Rate +', label2: 'Crit Dmg +' },
 };
 /** "+0.3x Atk Spd" / "+10% Crit Rate" / "+30 M.ATK" → { stat, value } */
 export function parseBuffEffect(s: string): { stat: string; value: number } | null {
@@ -98,7 +101,7 @@ export interface PassiveSkillData {
   name: string; group: string; type: string; weaponRequired: string | null;
   levels: { level: number; damagePct: number | null; extra: Record<string, number | string> }[];
 }
-export interface BuildData { items: ItemData[]; stones: StoneData[]; pets: PetData[]; mounts: MountData[]; titles: TitleData[]; skills?: PassiveSkillData[]; buffFoods?: BuffFoodData[]; buffSkills?: BuffSkillData[] }
+export interface BuildData { items: ItemData[]; stones: StoneData[]; pets: PetData[]; mounts: MountData[]; titles: TitleData[]; skills?: PassiveSkillData[]; buffFoods?: BuffFoodData[]; buffSkills?: BuffSkillData[]; ammo?: AmmoData[] }
 
 export interface PieceReport {
   slot: string; item: ItemData; upgrade: number; maxSlots: number; form: TransmuteForm | null;
@@ -245,7 +248,7 @@ export function computeBuild(b: BuildInput, d: BuildData): BuildStats {
 
   // สกิล passive (Mastery): ทำงานเมื่อถืออาวุธที่ตรง (นับทั้ง 2 มือ) · คอลัมน์ Damage = Dmg Up % (ตามที่ผู้เล่นเห็นในเกม; วิกิไม่ระบุหน่วย)
   const passives: BuildStats['passives'] = [];
-  const PASSIVE_MAP: Record<string, string> = { 'Crit DMG': 'Crit Dmg', 'Crit Rate': 'Crit Rate', 'Ignore DEF': 'Ign DEF', 'MP Regen': 'MP/s', 'HP Regen': 'HP/s' };
+  const PASSIVE_MAP: Record<string, string> = { Pierce: 'Pierce', 'Crit DMG': 'Crit Dmg', 'Crit Rate': 'Crit Rate', 'Ignore DEF': 'Ign DEF', 'MP Regen': 'MP/s', 'HP Regen': 'HP/s' };
   for (const sk of d.skills ?? []) {
     const lv = Math.min(Math.max(Math.floor(b.skillLevels?.[sk.name] ?? 0), 0), 24);
     if (!lv || sk.type !== 'Passive') continue;
@@ -293,8 +296,24 @@ export function computeBuild(b: BuildInput, d: BuildData): BuildStats {
     if (rule.kind === 'dmgUp') add({ key: 'Dmg Up', name: 'Dmg Up', value: v, asPct: false }, name);
     else if (rule.kind === 'atk') { add({ key: 'P.ATK', name: 'P.ATK', value: v, asPct: false }, name); add({ key: 'M.ATK', name: 'M.ATK', value: v, asPct: false }, name); }
     else if (rule.kind === 'def') { add({ key: 'DEF', name: 'DEF', value: v, asPct: false }, name); add({ key: 'MDEF', name: 'MDEF', value: v, asPct: false }, name); }
+    else if (rule.kind === 'crit') {
+      add(toBonus('Crit Rate', v), name);
+      const v2 = row?.extra[rule.key2 ?? ''];
+      if (typeof v2 === 'number') { add(toBonus('Crit Dmg', v2), name); buffs.push({ name: `${name} Lv.${cfg.level}`, effects: [`${rule.label}${v}`, `${rule.label2}${v2}`] }); continue; }
+    }
     else for (const k of STAT_KEYS) bonusPoints[k] += v;
     buffs.push({ name: `${name} Lv.${cfg.level}`, effects: [`${rule.label}${v}${rule.unit ?? ''}`] });
+  }
+
+  // ลูกศร: +Physical Damage ทุกการโจมตีเมื่อถืออาวุธที่ตรง (ธนู)
+  if (b.buffs?.arrow) {
+    const am = d.ammo?.find((x) => x.name === b.buffs!.arrow);
+    if (am) {
+      const ok = !am.weapon || (!!weaponType && weaponType.toLowerCase().includes(am.weapon.toLowerCase()));
+      if (ok && am.physDmg) add({ key: 'P.ATK', name: 'P.ATK', value: am.physDmg, asPct: false }, `ลูกศร ${am.name}`);
+      buffs.push({ name: am.name, effects: ok ? [`P.ATK +${am.physDmg}`] : [`ต้องถือ${am.weapon === 'Bow' ? 'ธนู' : am.weapon}`] });
+      if (!ok) warnings.push(`ใส่ ${am.name} แต่ไม่ได้ถือ${am.weapon === 'Bow' ? 'ธนู' : am.weapon} — ไม่ได้ P.ATK`);
+    }
   }
 
   if (dualWield) {

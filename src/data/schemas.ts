@@ -72,7 +72,7 @@ export const Skill = z.object({
 });
 
 export const Job = z.object({
-  name: z.enum(['Enchanter', 'Cleric', 'Defender', 'Warrior']),
+  name: z.enum(['Enchanter', 'Cleric', 'Defender', 'Warrior', 'Archer']),
   role: s.nullable(),
   primaryStat: StatName.nullable(),
   innateSkills: z.array(s),
@@ -153,6 +153,7 @@ export const Crop = z.object({
   seasons: z.array(s), sellPrice: nn, source: Source,
 });
 
+export const Ammo = z.object({ name: s.min(1), tier: s.nullable(), rarity: s.nullable(), physDmg: z.number(), weapon: s.nullable(), buyTria: z.number().nullable(), sources: z.array(Obtain), source: Source });
 export const BuffFood = z.object({ name: s.min(1), tier: s.nullable(), rarity: s.nullable(), effect: s.nullable(), affects: z.array(s), durationSec: nn, recipe: z.array(Material), sources: z.array(Obtain), source: Source });
 export const Title = z.object({ name: s.min(1), rarity: s.nullable(), condition: s, statBonus: s.nullable(), bonus: z.array(z.object({ stat: s, value: n })), source: Source });
 export const Race = z.object({ name: s.min(1), family: s.nullable(), subrace: s.nullable(), rollChance: nn, rare: z.boolean(), stats: StatBlock, source: Source });

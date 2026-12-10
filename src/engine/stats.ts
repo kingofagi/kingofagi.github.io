@@ -67,7 +67,7 @@ export function deriveStats(i: DeriveInput): DerivedStats {
       'Cast Spd': BASE.castSpd * (1 + (D * PER_POINT.DEX.castSpdPctOfBase) / 100),
       'Atk Spd': BASE.atkSpd * (1 + (A * PER_POINT.AGI.atkSpdPctOfBase) / 100),
       'Move Spd': BASE.moveSpd * (1 + (A * PER_POINT.AGI.moveSpdPctOfBase) / 100),
-      Block: 0, 'P.Block': 0, Pierce: 0, 'PvE Dmg': 0, 'PvE Resist': 0, 'PvP Dmg': 0, 'PvP Resist': 0,
+      Block: 0, 'P.Block': 0, Pierce: A * PER_POINT.AGI.pierce, 'PvE Dmg': 0, 'PvE Resist': 0, 'PvP Dmg': 0, 'PvP Resist': 0,
     } as Record<DerivedKey, number>;
   };
   // สเตตัสจากแต้มถาวรสูงสุด 99 (ของใส่ไม่ถูก cap นี้)

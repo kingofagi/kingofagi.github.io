@@ -20,9 +20,12 @@ const CATS: { key: string; label: string }[] = [
 ];
 const stepBtn = 'clip-oct-sm size-11 shrink-0 bg-rune text-lg text-parchment hover:text-gem disabled:opacity-40 focus-visible:outline-2 focus-visible:outline-gem';
 
-export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, onChange }: {
-  foods: BuffFoodRow[]; skills: BuffSkillRow[]; buffs: BuffInput; stats: BuildStats; onChange: (b: BuffInput) => void;
+export interface AmmoRow { name: string; tier: string | null; physDmg: number; weapon: string | null; buyTria: number | null }
+
+export const BuffPanel = memo(function BuffPanel({ foods, skills, ammo = [], buffs, stats, onChange }: {
+  foods: BuffFoodRow[]; skills: BuffSkillRow[]; ammo?: AmmoRow[]; buffs: BuffInput; stats: BuildStats; onChange: (b: BuffInput) => void;
 }) {
+  const holdsBow = /bow/i.test(stats.weaponType ?? '');
   const catOf = (name: string) => foods.find((f) => f.name === name)?.effect ?? '';
   const setFood = (cat: string, name: string) => {
     const rest = buffs.foods.filter((f) => catOf(f) !== cat && foods.some((x) => x.name === f));
@@ -34,11 +37,11 @@ export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, 
     onChange({ ...buffs, skills: next });
   };
   const ruleSkills = skills.filter((s) => BUFF_SKILL_RULES[s.name]);
-  const activeCount = buffs.foods.length + Object.values(buffs.skills).filter((v) => v.level > 0).length;
+  const activeCount = buffs.foods.length + Object.values(buffs.skills).filter((v) => v.level > 0).length + (buffs.arrow ? 1 : 0);
 
   return (
     <Card title="บัฟ · อาหาร + สกิล" right={activeCount > 0
-      ? <button type="button" className="min-h-11 px-3 text-xs text-muted hover:text-gem" onClick={() => onChange({ foods: [], skills: {} })}>ปิดบัฟทั้งหมด</button>
+      ? <button type="button" className="min-h-11 px-3 text-xs text-muted hover:text-gem" onClick={() => onChange({ foods: [], skills: {}, arrow: null })}>ปิดบัฟทั้งหมด</button>
       : <span className="text-xs text-faint">ยังไม่เปิดบัฟ</span>}>
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
         {CATS.map((c) => {
@@ -55,6 +58,15 @@ export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, 
           );
         })}
       </div>
+
+      {ammo.length > 0 && (holdsBow || buffs.arrow) && (
+        <label className="mt-4 flex min-w-0 flex-col gap-1 text-sm">
+          <span className="text-xs text-muted">ลูกศรที่ใช้ (ธนู)</span>
+          <IconSelect aria-label="ลูกศรที่ใช้" size={28} value={buffs.arrow ?? ''} onChange={(v) => onChange({ ...buffs, arrow: v || null })}
+            options={[{ value: '', label: '— ไม่ใส่ลูกศร —', icon: null }, ...ammo.map((a) => ({ value: a.name, label: a.name, sub: `${a.tier ?? ''} · P.ATK +${a.physDmg}${a.buyTria != null ? ` · ${a.buyTria} Tria` : ''}` }))]} />
+          {buffs.arrow && <span className={`text-[13px] ${holdsBow ? 'text-ok' : 'text-warn'}`}>{holdsBow ? `P.ATK +${ammo.find((a) => a.name === buffs.arrow)?.physDmg ?? 0} ทุกการโจมตี · ใช้ลูกศร 1 ดอกต่อนัด` : 'ยังไม่ได้ถือธนู — ลูกศรยังไม่มีผล'}</span>}
+        </label>
+      )}
 
       <div className="mt-5 flex flex-col gap-2">
         <span className="font-display text-[13px] font-bold text-bronze">สกิลบัฟ <Unconfirmed /></span>
@@ -74,7 +86,7 @@ export const BuffPanel = memo(function BuffPanel({ foods, skills, buffs, stats, 
                 <span className={`clip-oct-sm flex size-10 shrink-0 items-center justify-center ${on ? 'bg-card' : 'bg-card/50'}`}><ItemIcon name={s.name} size={30} className={on ? '' : 'opacity-60'} /></span>
                 <span className="min-w-0">
                   <span className="block font-medium break-words text-parchment-hi">{s.name}{s.job ? <span className="ml-1 text-xs font-normal text-faint">(<ItemIcon name={s.job} size={14} className="mr-0.5 align-[-0.15em]" />{s.job})</span> : null}</span>
-                  <span className="block text-xs">{rule.label}{typeof wiki === 'number' ? wiki : '?'}{rule.unit ?? ''} <span className="text-faint">ที่ Lv.{lv}</span></span>
+                  <span className="block text-xs">{rule.label}{typeof wiki === 'number' ? wiki : '?'}{rule.unit ?? ''}{rule.key2 ? ` · ${rule.label2}${s.levels.find((l) => l.level === lv)?.extra[rule.key2] ?? '?'}` : ''} <span className="text-faint">ที่ Lv.{lv}</span></span>
                 </span>
               </button>
               {on && (

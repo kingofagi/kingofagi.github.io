@@ -41,7 +41,7 @@ type BuildTab = (typeof BUILD_TABS)[number];
 
 const DUMMY: Target = { kind: 'custom', name: 'หุ่นฝึก', def: 0, mdef: 0, hp: 1_000_000, defenceElement: 'Neutral', race: null, size: 'Medium', raceResistPct: 0, physDmgTakenPct: 0, magicDmgTakenPct: 0, rangedDmgTakenPct: 0, dmgReductionBuffPct: 0, pvpResistPct: 0 };
 
-const WEAPON_TH: Record<string, string> = { Sword: 'ดาบ', Dagger: 'มีดสั้น', Blunt: 'กระบอง', Staff: 'คทา', Shooter: 'อาวุธยิง', Fist: 'หมัด' };
+const WEAPON_TH: Record<string, string> = { Sword: 'ดาบ', Dagger: 'มีดสั้น', Blunt: 'กระบอง', Staff: 'คทา', Shooter: 'หนังสติ๊ก', Bow: 'ธนู', Fist: 'หมัด' };
 
 /** "Warrior · สายดาบโล่" จากอาวุธที่ใส่จริง */
 function buildTitle(job: string, st: BuildStats, offIsShield: boolean): string {
@@ -72,7 +72,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
 
   const race = data.races.find((r) => r.name === b.race) ?? data.races[0];
   const raceStats = useMemo(() => Object.fromEntries(STAT_KEYS.map((k) => [k, race?.stats[k] ?? 0])) as Record<(typeof STAT_KEYS)[number], number>, [race]);
-  const bd = useMemo<BuildData>(() => ({ items: data.items as never, stones: combat.stones as never, pets: data.pets, mounts: data.mounts, titles: data.titles, skills: data.passiveSkills, buffFoods: data.buffFoods, buffSkills: data.buffSkills }), [data, combat.stones]);
+  const bd = useMemo<BuildData>(() => ({ items: data.items as never, stones: combat.stones as never, pets: data.pets, mounts: data.mounts, titles: data.titles, skills: data.passiveSkills, buffFoods: data.buffFoods, buffSkills: data.buffSkills, ammo: data.ammo }), [data, combat.stones]);
   const stats = useMemo(() => computeBuild({ race: raceStats, level: b.level, alloc: b.alloc, gear: b.gear, pet: b.pet, mount: b.mount || null, title: b.title || null, mountIgnoresCap: b.mountIgnoresCap, skillLevels: b.skillLevels, buffs: b.buffs, codex: b.codex }, bd), [raceStats, b.level, b.alloc, b.gear, b.pet, b.mount, b.title, b.mountIgnoresCap, b.skillLevels, b.buffs, b.codex, bd]);
   // สเตตัสแบบไม่มีบัฟ (ไว้โชว์ว่าบัฟเพิ่มอะไร) — คำนวณเพิ่มเฉพาะตอนเปิดบัฟ
   const hasBuffs = b.buffs.foods.length > 0 || Object.values(b.buffs.skills).some((v) => v.level > 0);
@@ -458,7 +458,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
 
   const buffTab = (
     <div className="flex flex-col gap-4">
-      <BuffPanel foods={data.buffFoods} skills={data.buffSkills} buffs={b.buffs} stats={stats} onChange={(v) => b.setField('buffs', v)} />
+      <BuffPanel foods={data.buffFoods} skills={data.buffSkills} ammo={data.ammo} buffs={b.buffs} stats={stats} onChange={(v) => b.setField('buffs', v)} />
       <button type="button" onClick={() => goTab('codex')} className="flex items-center justify-between gap-3 border border-bronze-dim bg-panel px-4 py-3 text-left hover:bg-panel-2">
         <span className="text-[14px] text-muted">โคเด็กซ์ (Codex) ย้ายไปแท็บ <b className="text-parchment-hi">ลงโคเด็กซ์</b> · ผ่านแล้ว <b className="text-parchment-hi tabular-nums">{codexDone}</b> ตัว</span>
         <span className="text-parchment-hi">ไปที่ ลงโคเด็กซ์ →</span>

@@ -87,11 +87,11 @@ describe('WikiClient', () => {
 describe('/data ทุกไฟล์ผ่าน schema และมีเครดิต', () => {
   const LIST: Record<string, any> = {
     monsters: S.Monster, skills: S.Skill, jobs: S.Job, equipment: S.Equipment, 'spirit-stones': S.SpiritStone, pets: S.Pet, mounts: S.Mount,
-    recipes: S.Recipe, crops: S.Crop, 'buff-foods': S.BuffFood, titles: S.Title, races: S.Race, 'skill-books': S.SkillBook, electricals: S.Electrical,
+    recipes: S.Recipe, crops: S.Crop, 'buff-foods': S.BuffFood, titles: S.Title, races: S.Race, 'skill-books': S.SkillBook, electricals: S.Electrical, ammo: S.Ammo,
   };
   const SINGLE: Record<string, any> = { weather: S.Weather, identify: S.Identify, upgrade: S.Upgrade, transmute: S.Transmute, abyss: S.Abyss, 'crop-rules': S.CropRules, 'smelting-rules': S.SmeltingRules, images: S.Images };
   const files = readdirSync('data').filter((f) => f.endsWith('.json'));
-  it('มีครบ 22 ชุด', () => expect(files.map((f) => f.replace('.json', '')).sort()).toEqual([...Object.keys(LIST), ...Object.keys(SINGLE)].sort()));
+  it('มีครบ 23 ชุด', () => expect(files.map((f) => f.replace('.json', '')).sort()).toEqual([...Object.keys(LIST), ...Object.keys(SINGLE)].sort()));
   it.each(files)('%s', (f) => {
     const name = f.replace('.json', '');
     const raw = JSON.parse(readFileSync(`data/${f}`, 'utf8'));
@@ -105,6 +105,7 @@ describe('/data ทุกไฟล์ผ่าน schema และมีเค�
     expect(count('monsters')).toBeGreaterThanOrEqual(30);
     expect(count('skills')).toBeGreaterThanOrEqual(30);
     expect(count('equipment')).toBeGreaterThanOrEqual(200);
-    expect(count('jobs')).toBe(4);
+    expect(count('jobs')).toBe(5);
+    expect(count('ammo')).toBeGreaterThanOrEqual(5);
   });
 });

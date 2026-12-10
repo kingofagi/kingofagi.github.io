@@ -69,7 +69,7 @@ describe('computeBuild', () => {
     expect(r.bonusPoints.VIT).toBe(1);
     expect(r.derived['Move Spd'].value).toBeGreaterThan(44);
     const r2 = computeBuild(base({ pet: { name: 'Snowcracker', level: 20 } }), data);
-    expect(r2.derived.Pierce.value).toBe(20);
+    expect(r2.derived.Pierce.value).toBeCloseTo(20 + r2.permanent.AGI * 0.15); // AGI ให้ Pierce 0.15 ต่อแต้ม (1.7.32)
   });
   it('ไอเท็มไม่มีในข้อมูล/ค่าเสีย ไม่พัง', () => {
     const r = computeBuild(base({ gear: { X: { item: 'Nope', upgrade: 99, shown: { a: NaN }, initialSlots: 9, stones: ['zz'] } }, pet: { name: 'nope', level: 0 } }), data);
@@ -121,5 +121,29 @@ describe('สกิล passive + ถือคู่ (แก้ตาม user 202
   it('อาวุธสองมือ + มือรอง → เตือน', () => {
     const r = computeBuild(base({ gear: { 'Main Hand': piece('Electrum Orrery'), 'Off Hand': piece(daggerItems[0].name) } }), d2);
     expect(r.warnings.some((w) => /ถือคู่ไม่ได้/.test(w))).toBe(true);
+  });
+});
+
+describe('Archer (1.7.32)', () => {
+  const ammo = loadList('ammo').filter((a: any) => a.weapon) as any;
+  const bow = { 'Main Hand': { item: 'Tempered Longbow', upgrade: 0, shown: { 'Physical Damage': 100 }, initialSlots: 0, stones: [] } };
+  it('ธนูเป็น 2H Bow · ลูกศรให้ P.ATK เมื่อถือธนูเท่านั้น', () => {
+    const d = { ...data, ammo };
+    const withArrow = computeBuild(base({ gear: bow, buffs: { foods: [], skills: {}, arrow: 'Tempered Arrows' } }), d);
+    const noArrow = computeBuild(base({ gear: bow }), d);
+    expect(withArrow.weaponType).toBe('2H Bow');
+    expect(withArrow.derived['P.ATK'].value - noArrow.derived['P.ATK'].value).toBe(38);
+    const noBow = computeBuild(base({ buffs: { foods: [], skills: {}, arrow: 'Tempered Arrows' } }), d);
+    expect(noBow.derived['P.ATK'].value).toBe(computeBuild(base(), d).derived['P.ATK'].value);
+    expect(noBow.warnings.some((w) => w.includes('Tempered Arrows'))).toBe(true);
+  });
+  it('Keen Eye ให้ Crit Rate + Crit Dmg', () => {
+    const skills = loadList('skills') as any;
+    const ke = skills.find((s: any) => s.name === 'Keen Eye');
+    const d = { ...data, buffSkills: [{ name: 'Keen Eye', levels: ke.levels }] };
+    const r = computeBuild(base({ buffs: { foods: [], skills: { 'Keen Eye': { level: 24 } } } }), d);
+    const r0 = computeBuild(base(), d);
+    expect(r.derived['Crit Rate'].value - r0.derived['Crit Rate'].value).toBeCloseTo(15);
+    expect(r.derived['Crit Dmg'].value - r0.derived['Crit Dmg'].value).toBeCloseTo(40);
   });
 });

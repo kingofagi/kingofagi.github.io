@@ -33,11 +33,13 @@ export interface WebBuild {
 const encodeBuffs = (b?: BuffInput): string[] => [
   ...(b?.foods ?? []).map((f) => `food:${f}`),
   ...Object.entries(b?.skills ?? {}).filter(([, v]) => v.level > 0).map(([k, v]) => `skill:${k}:${v.level}${v.override != null ? `:${v.override}` : ''}`),
+  ...(b?.arrow ? [`arrow:${b.arrow}`] : []),
 ].slice(0, 50);
 const decodeBuffs = (xs: string[]): BuffInput => {
   const out: BuffInput = { foods: [], skills: {} };
   for (const x of xs) {
     const f = /^food:(.+)$/.exec(x); if (f) { out.foods.push(f[1]); continue; }
+    const a = /^arrow:(.+)$/.exec(x); if (a) { out.arrow = a[1]; continue; }
     const s = /^skill:(.+?):(\d+)(?::(-?[\d.]+))?$/.exec(x); if (s) out.skills[s[1]] = { level: Math.min(24, Number(s[2])), override: s[3] != null ? Number(s[3]) : null };
   }
   out.foods = out.foods.slice(0, 3);

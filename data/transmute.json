@@ -3,13 +3,13 @@
   "dataset": "transmute",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-02T13:39:47.412Z"
+  "generatedAt": "2026-12-10T20:57:17.401Z"
  },
  "data": {
   "source": {
    "title": "Transmute",
    "url": "https://roblox-the-portal.fandom.com/wiki/Transmute",
-   "fetchedAt": "2026-12-02T13:39:47.397Z"
+   "fetchedAt": "2026-12-10T20:57:17.396Z"
   },
   "tables": [
    {
@@ -53,6 +53,11 @@
      {
       "Item": "Electrum Orrery",
       "Kind": "2H Staff",
+      "Hearts needed": "6"
+     },
+     {
+      "Item": "Tempered Longbow",
+      "Kind": "2H Bow",
       "Hearts needed": "6"
      },
      {
@@ -157,6 +162,13 @@
       "Seraph": "Seraph Staff"
      },
      {
+      "Item": "Tempered Longbow",
+      "Azrael": "Azrael Longbow",
+      "Behemoth": "Behemoth Longbow",
+      "Leviathan": "Leviathan Longbow",
+      "Seraph": "Seraph Longbow"
+     },
+     {
       "Item": "Ravencrest",
       "Azrael": "Azrael Shield",
       "Behemoth": "Behemoth Shield",
@@ -221,6 +233,11 @@
    {
     "item": "Electrum Orrery",
     "kind": "2H Staff",
+    "heartsNeeded": 6
+   },
+   {
+    "item": "Tempered Longbow",
+    "kind": "2H Bow",
     "heartsNeeded": 6
    },
    {
@@ -297,6 +314,12 @@
     "Behemoth": "Behemoth Staff",
     "Leviathan": "Leviathan Trident",
     "Seraph": "Seraph Staff"
+   },
+   "Tempered Longbow": {
+    "Azrael": "Azrael Longbow",
+    "Behemoth": "Behemoth Longbow",
+    "Leviathan": "Leviathan Longbow",
+    "Seraph": "Seraph Longbow"
    },
    "Ravencrest": {
     "Azrael": "Azrael Shield",

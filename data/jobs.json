@@ -3,10 +3,61 @@
   "dataset": "jobs",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-02T13:36:10.948Z",
-  "count": 4
+  "generatedAt": "2026-12-10T21:00:32.936Z",
+  "count": 5
  },
  "items": [
+  {
+   "name": "Archer",
+   "role": "Ranged DPS",
+   "primaryStat": "AGI",
+   "innateSkills": [
+    "Detect"
+   ],
+   "skills": [
+    {
+     "name": "Aim",
+     "type": "Active",
+     "scales": "AGI",
+     "description": "Draw and aim, then release one wind arrow that flies 80 studs straight ahead and pierces every enemy in a 10 stud wide line, striking each one once with full force. Cast from Camouflage it deals double damage. Uses 1 arrow."
+    },
+    {
+     "name": "Arrow Shower",
+     "type": "Active",
+     "scales": "AGI",
+     "description": "Shoot arrows into the sky that rain down on the aimed spot 10 times, hitting every enemy inside. Uses 5 arrows."
+    },
+    {
+     "name": "Backstep",
+     "type": "Active",
+     "scales": "AGI",
+     "description": "Leap back and shoot 3 arrows into the ground along the way. Each arrow explodes, hurting and slowing every enemy around it. Uses 3 arrows."
+    },
+    {
+     "name": "Camouflage",
+     "type": "Active",
+     "scales": "AGI",
+     "description": "Hide from monsters and enemy players so they cannot see or target you, and move slower at low levels and faster at high levels. Hitting an enemy, taking damage or casting a skill ends it."
+    },
+    {
+     "name": "Detect",
+     "type": "Active",
+     "scales": "AGI",
+     "description": "Flash a keen glance all around you and reveal every camouflaged foe nearby."
+    },
+    {
+     "name": "Keen Eye",
+     "type": "Active",
+     "scales": "AGI",
+     "description": "Sharpen the aim of you and anyone in your party close enough, raising critical rate and critical damage."
+    }
+   ],
+   "source": {
+    "title": "Archer",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Archer",
+    "fetchedAt": "2026-12-10T21:00:30.530Z"
+   }
+  },
   {
    "name": "Cleric",
    "role": "Healer",
@@ -49,7 +100,7 @@
    "source": {
     "title": "Cleric",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cleric",
-    "fetchedAt": "2026-12-02T13:36:09.813Z"
+    "fetchedAt": "2026-12-10T21:00:31.128Z"
    }
   },
   {
@@ -94,7 +145,7 @@
    "source": {
     "title": "Defender",
     "url": "https://roblox-the-portal.fandom.com/wiki/Defender",
-    "fetchedAt": "2026-12-02T13:36:10.251Z"
+    "fetchedAt": "2026-12-10T21:00:31.748Z"
    }
   },
   {
@@ -145,7 +196,7 @@
    "source": {
     "title": "Enchanter",
     "url": "https://roblox-the-portal.fandom.com/wiki/Enchanter",
-    "fetchedAt": "2026-12-02T13:36:10.258Z"
+    "fetchedAt": "2026-12-10T21:00:32.367Z"
    }
   },
   {
@@ -190,7 +241,7 @@
    "source": {
     "title": "Warrior",
     "url": "https://roblox-the-portal.fandom.com/wiki/Warrior",
-    "fetchedAt": "2026-12-02T13:36:10.943Z"
+    "fetchedAt": "2026-12-10T21:00:32.932Z"
    }
   }
  ]

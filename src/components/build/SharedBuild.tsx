@@ -47,7 +47,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
     window.addEventListener('hashchange', read);
     return () => window.removeEventListener('hashchange', read);
   }, [bd.races]);
-  const data = useMemo<BuildData>(() => ({ items: bd.items as never, stones: combat.stones as never, pets: bd.pets, mounts: bd.mounts, titles: bd.titles, skills: bd.passiveSkills, buffFoods: bd.buffFoods, buffSkills: bd.buffSkills }), [bd, combat.stones]);
+  const data = useMemo<BuildData>(() => ({ items: bd.items as never, stones: combat.stones as never, pets: bd.pets, mounts: bd.mounts, titles: bd.titles, skills: bd.passiveSkills, buffFoods: bd.buffFoods, buffSkills: bd.buffSkills, ammo: bd.ammo }), [bd, combat.stones]);
   const ok = state && 'w' in state ? state : null;
   const race = useMemo(() => (ok ? raceLookup(bd.races)(ok.w.race) : null), [ok, bd.races]);
   const st = useMemo(() => (ok ? statsOf(ok.w, race, data) : null), [ok, race, data]);

@@ -119,7 +119,7 @@ export const skills: Dataset = {
       const i = d.infobox, cats = p.categories.join('|');
       // หมวด "Equipment Skills" ในวิกิ = สกิลจากปีก (หน้า Skill เรียก Wing Skills)
       const group = /Mastery Skills/.test(cats) ? 'Mastery' : /General Skills/.test(cats) ? 'General' : /Wing|Equipment Skills/.test(cats) ? 'Wing' : 'Job';
-      const jm = /(Enchanter|Cleric|Defender|Warrior) Skills/.exec(cats);
+      const jm = /(Enchanter|Cleric|Defender|Warrior|Archer) Skills/.exec(cats);
       const prog = findTable(d, ['Level', 'Tier'], /progression/i);
       const levels = (prog?.rows ?? []).map((r) => {
         const out: any = { level: num(col(r, 'Level')), tier: col(r, 'Tier') ?? '', statRequired: null, cooldown: null, damagePct: null, mpCost: null, projectiles: null, extra: {} };
@@ -329,6 +329,23 @@ export const buffFoods: Dataset = {
         name: p.title, tier: nul(d.infobox['Tier']), rarity: nul(d.infobox['Rarity']), effect: nul(e['Effect']),
         affects: list(e['Affects']), durationSec: num(e['Duration (sec)'] ?? e['Duration']),
         recipe: materials(findTable(d, ['Material'], /recipe/i)), sources: obtain(d), source: src(p),
+      };
+    });
+  },
+};
+
+/** ลูกศร (Ammo) — ใส่เป็นลูกศรที่ใช้อยู่ → +Physical Damage เมื่อถือธนู */
+export const ammo: Dataset = {
+  name: 'ammo', kind: 'list', schema: S.Ammo,
+  async build(c, log) {
+    return (await pages(c, 'Ammos', log)).map(({ p, d }) => {
+      const dmgText = d.infobox['Physical Damage'] ?? '';
+      const m = /([+-]?[\d.]+)/.exec(dmgText);
+      const buy = /([\d,]+)\s*Tria/i.exec(d.infobox['Buy Price'] ?? '');
+      return {
+        name: p.title, tier: nul(d.infobox['Tier']), rarity: nul(d.infobox['Rarity']),
+        physDmg: m ? Number(m[1]) : 0, weapon: /bow/i.test(dmgText) ? 'Bow' : null,
+        buyTria: buy ? Number(buy[1].replace(/,/g, '')) : null, sources: obtain(d), source: src(p),
       };
     });
   },
@@ -564,4 +581,4 @@ export const images: Dataset = {
   },
 };
 
-export const ALL: Dataset[] = [skillBooks, cropRules, electricals, smeltingRules, monsters, skills, jobs, equipment, spiritStones, pets, mounts, recipes, crops, weather, identify, upgrade, transmute, buffFoods, abyss, titles, races, images];
+export const ALL: Dataset[] = [skillBooks, cropRules, electricals, smeltingRules, monsters, skills, jobs, equipment, spiritStones, pets, mounts, recipes, crops, weather, identify, upgrade, transmute, buffFoods, ammo, abyss, titles, races, images];

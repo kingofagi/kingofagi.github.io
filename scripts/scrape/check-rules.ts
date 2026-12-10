@@ -24,7 +24,7 @@ const get = async (t: string) => parsePage((await c.parse(t)).html);
   const per = findTable(d, ['Stat', 'Per point']);
   const KEYMAP: Record<string, string> = {
     'P.ATK': 'pAtk', DEF: 'def', 'HP/s': 'hpRegen', 'Max HP': 'maxHp', '% Atk Spd': 'atkSpdPctOfBase', 'Crit Rate': 'critRate',
-    '% Move Spd': 'moveSpdPctOfBase', '% Cast Spd': 'castSpdPctOfBase', 'Crit Dmg': 'critDmg', 'M.ATK': 'mAtk', 'MP/s': 'mpRegen', 'Max MP': 'maxMp', MDEF: 'mdef',
+    '% Move Spd': 'moveSpdPctOfBase', '% Cast Spd': 'castSpdPctOfBase', 'Crit Dmg': 'critDmg', 'M.ATK': 'mAtk', 'MP/s': 'mpRegen', 'Max MP': 'maxMp', MDEF: 'mdef', Pierce: 'pierce',
   };
   for (const r of per?.rows ?? []) {
     const stat = (col(r, 'Stat') ?? '').slice(0, 3) as K.StatKey;

@@ -62,13 +62,15 @@ export function getBuildData() {
   const identify = S.SingleEnvelope(S.Identify).parse(idRaw).data;
   // บัฟ: อาหาร (หมวด ATK/DEF/Speed) + สกิลบัฟ (มีค่า Buff/Stat Bonus ในตาราง)
   const buffFoods = list('buff-foods', S.BuffFood).map((f) => ({ name: f.name, effect: f.effect, affects: f.affects, durationSec: f.durationSec, source: f.source as SourceRef }));
-  const buffSkills = list('skills', S.Skill).filter((s) => s.levels.some((l) => 'Buff' in l.extra || 'Stat Bonus' in l.extra))
+  const ammo = list('ammo', S.Ammo).filter((a) => a.weapon).map((a) => ({ name: a.name, tier: a.tier, physDmg: a.physDmg, weapon: a.weapon, buyTria: a.buyTria }))
+    .sort((x, y) => y.physDmg - x.physDmg || x.name.localeCompare(y.name));
+  const buffSkills = list('skills', S.Skill).filter((s) => s.levels.some((l) => 'Buff' in l.extra || 'Stat Bonus' in l.extra) || s.name === 'Keen Eye')
     .map((s) => ({ name: s.name, job: s.job, group: s.group, scalingStat: s.scalingStat, levels: s.levels.map((l) => ({ level: l.level, extra: l.extra })), source: s.source as SourceRef }));
   // สกิลกดใช้ที่ไม่ใช่สกิลโจมตี (บัฟ/ฮีล/ซัพพอร์ต + สกิลติดตัวอาชีพ) — ให้เลือกอัปในหน้าจัดชุดตัวละคร ได้ครบทุกสกิลของสาย
   const supportSkills = list('skills', S.Skill).filter((s) => s.type === 'Active' && s.group !== 'Wing' && !isAttackSkill(s as never))
     .map((s) => ({ name: s.name, group: s.group, job: s.job, scalingStat: s.scalingStat, description: s.description, levels: s.levels.map((l) => ({ level: l.level, cooldown: l.cooldown, mpCost: l.mpCost, extra: l.extra })), source: s.source as SourceRef }));
   return {
-    items, pets, mounts, titles, races, passiveSkills, images, buffFoods, buffSkills, supportSkills,
+    items, pets, mounts, titles, races, passiveSkills, images, buffFoods, buffSkills, ammo, supportSkills,
     identify: { slots: identify.slots, stats: identify.statChance.map((x) => x.stat), valueByRarity: identify.valueByRarity, source: identify.source as SourceRef },
     titleSource: { title: 'Title', url: 'https://roblox-the-portal.fandom.com/wiki/Title', fetchedAt: '' } as SourceRef,
   };

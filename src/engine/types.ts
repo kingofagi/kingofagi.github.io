@@ -5,7 +5,7 @@ import { STAT_KEYS, SKILL, UPGRADE, MAX_CHARACTER_LEVEL } from './constants.ts';
 // Head/Bag/Wing ไม่มีในสเปก แต่เป็นช่องจริงในวิกิ (Head armor, Bag, Wing) จึงเพิ่มไว้
 export const SLOTS = ['MainHand', 'OffHand', 'UpperHead', 'MiddleHead', 'LowerHead', 'Head', 'Chest', 'Legs', 'Gloves', 'Shoes', 'Necklace', 'Bracelet', 'Bag', 'Wing', 'Pet'] as const;
 export type Slot = (typeof SLOTS)[number];
-export const JOBS = ['Enchanter', 'Cleric', 'Defender', 'Warrior'] as const;
+export const JOBS = ['Enchanter', 'Cleric', 'Defender', 'Warrior', 'Archer'] as const;
 
 const name = z.string().max(120);
 const StatPoints = z.object(Object.fromEntries(STAT_KEYS.map((k) => [k, z.number().int().min(0).max(999)])) as Record<(typeof STAT_KEYS)[number], z.ZodNumber>);

@@ -57,7 +57,7 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
   const removeAt = (i: number) => { if (picks.length <= 1) return; setPicks(picks.filter((_, j) => j !== i)); setPasted(pasted.filter((_, j) => j !== i)); };
   const fillLibrary = () => { const lib = b.library.slice(0, MAX_BUILDS - 1).map((e) => `lib:${e.id}`); setPicks(['current', ...lib]); setPasted(Array(lib.length + 1).fill('')); };
 
-  const data = useMemo<BuildData>(() => ({ items: bd.items as never, stones: combat.stones as never, pets: bd.pets, mounts: bd.mounts, titles: bd.titles, skills: bd.passiveSkills, buffFoods: bd.buffFoods, buffSkills: bd.buffSkills }), [bd, combat.stones]);
+  const data = useMemo<BuildData>(() => ({ items: bd.items as never, stones: combat.stones as never, pets: bd.pets, mounts: bd.mounts, titles: bd.titles, skills: bd.passiveSkills, buffFoods: bd.buffFoods, buffSkills: bd.buffSkills, ammo: bd.ammo }), [bd, combat.stones]);
   const options = [{ v: '', l: '— ไม่เลือก —' }, { v: 'current', l: `ตอนนี้: ${b.name}` }, ...(hashCode ? [{ v: 'hash', l: 'จากลิงก์ที่เปิดมา' }] : []), ...b.library.map((e) => ({ v: `lib:${e.id}`, l: `คลัง: ${e.name}` })), { v: 'paste', l: 'วางโค้ดเอง…' }];
 
   const builds = useMemo(() => picks.map((p, i): { w: WebBuild | null; err?: string } => {

@@ -3,7 +3,7 @@
   "dataset": "spirit-stones",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-02T13:48:09.838Z",
+  "generatedAt": "2026-12-10T20:56:44.397Z",
   "count": 27
  },
  "items": [
@@ -26,7 +26,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Anemone, 1 in 2,163.4 per drop slot"
+     "details": "Anemone, 1 in 2,183.4 per drop slot"
     },
     {
      "source": "Container",
@@ -36,7 +36,7 @@
    "source": {
     "title": "SS: Anemone",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Anemone",
-    "fetchedAt": "2026-12-02T13:48:09.603Z"
+    "fetchedAt": "2026-12-10T20:56:28.141Z"
    }
   },
   {
@@ -69,7 +69,7 @@
    "source": {
     "title": "SS: Barrel Champion",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Barrel_Champion",
-    "fetchedAt": "2026-12-02T13:48:09.634Z"
+    "fetchedAt": "2026-12-10T20:56:28.807Z"
    }
   },
   {
@@ -91,7 +91,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Bellrope, 1 in 2,063.4 per drop slot"
+     "details": "Bellrope, 1 in 2,083.4 per drop slot"
     },
     {
      "source": "Container",
@@ -101,7 +101,7 @@
    "source": {
     "title": "SS: Bellrope",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Bellrope",
-    "fetchedAt": "2026-12-02T13:48:09.643Z"
+    "fetchedAt": "2026-12-10T20:56:29.376Z"
    }
   },
   {
@@ -120,7 +120,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Brittlecap, 1 in 2,103.4 per drop slot"
+     "details": "Brittlecap, 1 in 2,123.4 per drop slot"
     },
     {
      "source": "Container",
@@ -130,7 +130,7 @@
    "source": {
     "title": "SS: Brittlecap",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Brittlecap",
-    "fetchedAt": "2026-12-02T13:48:09.652Z"
+    "fetchedAt": "2026-12-10T20:56:29.997Z"
    }
   },
   {
@@ -152,7 +152,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Buckethead Goblin, 1 in 2,000 per drop slot"
+     "details": "Buckethead Goblin, 1 in 2,003.7 per drop slot"
     },
     {
      "source": "Claw Machine",
@@ -166,7 +166,7 @@
    "source": {
     "title": "SS: Buckethead Goblin",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Buckethead_Goblin",
-    "fetchedAt": "2026-12-02T13:48:09.662Z"
+    "fetchedAt": "2026-12-10T20:56:30.685Z"
    }
   },
   {
@@ -188,7 +188,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Clinker, 1 in 2,705 per drop slot"
+     "details": "Clinker, 1 in 2,785 per drop slot"
     },
     {
      "source": "Container",
@@ -198,7 +198,7 @@
    "source": {
     "title": "SS: Clinker",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Clinker",
-    "fetchedAt": "2026-12-02T13:48:09.670Z"
+    "fetchedAt": "2026-12-10T20:56:31.152Z"
    }
   },
   {
@@ -220,7 +220,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Cog Crab, 1 in 2,315 per drop slot"
+     "details": "Cog Crab, 1 in 2,335 per drop slot"
     },
     {
      "source": "Claw Machine",
@@ -234,7 +234,7 @@
    "source": {
     "title": "SS: Cog Crab",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Cog_Crab",
-    "fetchedAt": "2026-12-02T13:48:09.683Z"
+    "fetchedAt": "2026-12-10T20:56:31.752Z"
    }
   },
   {
@@ -275,7 +275,7 @@
    "source": {
     "title": "SS: Critter Goblin",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Critter_Goblin",
-    "fetchedAt": "2026-12-02T13:48:09.693Z"
+    "fetchedAt": "2026-12-10T20:56:32.317Z"
    }
   },
   {
@@ -311,7 +311,7 @@
    "source": {
     "title": "SS: Cup Snail",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Cup_Snail",
-    "fetchedAt": "2026-12-02T13:48:09.705Z"
+    "fetchedAt": "2026-12-10T20:56:32.986Z"
    }
   },
   {
@@ -333,7 +333,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Ghostfrog, 1 in 2,523.4 per drop slot"
+     "details": "Ghostfrog, 1 in 2,543.4 per drop slot"
     },
     {
      "source": "Container",
@@ -343,7 +343,7 @@
    "source": {
     "title": "SS: Ghostfrog",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Ghostfrog",
-    "fetchedAt": "2026-12-02T13:48:09.717Z"
+    "fetchedAt": "2026-12-10T20:56:33.568Z"
    }
   },
   {
@@ -370,7 +370,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Glasscap, 1 in 2,103.4 per drop slot"
+     "details": "Glasscap, 1 in 2,123.4 per drop slot"
     },
     {
      "source": "Container",
@@ -380,7 +380,7 @@
    "source": {
     "title": "SS: Glasscap",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Glasscap",
-    "fetchedAt": "2026-12-02T13:48:09.724Z"
+    "fetchedAt": "2026-12-10T20:56:34.238Z"
    }
   },
   {
@@ -402,7 +402,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Inklash, 1 in 2,103.4 per drop slot"
+     "details": "Inklash, 1 in 2,123.4 per drop slot"
     },
     {
      "source": "Container",
@@ -412,7 +412,7 @@
    "source": {
     "title": "SS: Inklash",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Inklash",
-    "fetchedAt": "2026-12-02T13:48:09.729Z"
+    "fetchedAt": "2026-12-10T20:56:34.818Z"
    }
   },
   {
@@ -442,7 +442,7 @@
    "source": {
     "title": "SS: Junk King",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Junk_King",
-    "fetchedAt": "2026-12-02T13:48:09.738Z"
+    "fetchedAt": "2026-12-10T20:56:35.380Z"
    }
   },
   {
@@ -461,7 +461,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Kettle Beetle, 1 in 2,761.7 per drop slot"
+     "details": "Kettle Beetle, 1 in 2,781.7 per drop slot"
     },
     {
      "source": "Claw Machine",
@@ -475,7 +475,7 @@
    "source": {
     "title": "SS: Kettle Beetle",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Kettle_Beetle",
-    "fetchedAt": "2026-12-02T13:48:09.747Z"
+    "fetchedAt": "2026-12-10T20:56:35.974Z"
    }
   },
   {
@@ -497,7 +497,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Lilac, 1 in 2,163.4 per drop slot"
+     "details": "Lilac, 1 in 2,183.4 per drop slot"
     },
     {
      "source": "Container",
@@ -507,7 +507,7 @@
    "source": {
     "title": "SS: Lilac",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Lilac",
-    "fetchedAt": "2026-12-02T13:48:09.754Z"
+    "fetchedAt": "2026-12-10T20:56:36.541Z"
    }
   },
   {
@@ -526,7 +526,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Nocturne, 1 in 2,745 per drop slot"
+     "details": "Nocturne, 1 in 2,825 per drop slot"
     },
     {
      "source": "Container",
@@ -536,7 +536,7 @@
    "source": {
     "title": "SS: Nocturne",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Nocturne",
-    "fetchedAt": "2026-12-02T13:48:09.761Z"
+    "fetchedAt": "2026-12-10T20:56:37.188Z"
    }
   },
   {
@@ -558,7 +558,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Parasol, 1 in 2,745 per drop slot"
+     "details": "Parasol, 1 in 2,825 per drop slot"
     },
     {
      "source": "Container",
@@ -568,7 +568,7 @@
    "source": {
     "title": "SS: Parasol",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Parasol",
-    "fetchedAt": "2026-12-02T13:48:09.766Z"
+    "fetchedAt": "2026-12-10T20:56:37.817Z"
    }
   },
   {
@@ -593,7 +593,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Patch Hound, 1 in 2,745 per drop slot"
+     "details": "Patch Hound, 1 in 2,798.3 per drop slot"
     },
     {
      "source": "Claw Machine",
@@ -607,7 +607,7 @@
    "source": {
     "title": "SS: Patch Hound",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Patch_Hound",
-    "fetchedAt": "2026-12-02T13:48:09.773Z"
+    "fetchedAt": "2026-12-10T20:56:38.367Z"
    }
   },
   {
@@ -633,7 +633,7 @@
    "source": {
     "title": "SS: Queen Bakung",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Queen_Bakung",
-    "fetchedAt": "2026-12-02T13:48:09.781Z"
+    "fetchedAt": "2026-12-10T20:56:39.022Z"
    }
   },
   {
@@ -655,7 +655,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Rootlash, 1 in 2,103.4 per drop slot"
+     "details": "Rootlash, 1 in 2,123.4 per drop slot"
     },
     {
      "source": "Container",
@@ -665,7 +665,7 @@
    "source": {
     "title": "SS: Rootlash",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Rootlash",
-    "fetchedAt": "2026-12-02T13:48:09.786Z"
+    "fetchedAt": "2026-12-10T20:56:39.566Z"
    }
   },
   {
@@ -684,7 +684,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Sagefrog, 1 in 2,523.4 per drop slot"
+     "details": "Sagefrog, 1 in 2,543.4 per drop slot"
     },
     {
      "source": "Container",
@@ -694,7 +694,7 @@
    "source": {
     "title": "SS: Sagefrog",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Sagefrog",
-    "fetchedAt": "2026-12-02T13:48:09.791Z"
+    "fetchedAt": "2026-12-10T20:56:40.236Z"
    }
   },
   {
@@ -716,7 +716,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Scarecrow Goblin, 1 in 2,897 per drop slot"
+     "details": "Scarecrow Goblin, 1 in 2,917 per drop slot"
     },
     {
      "source": "Claw Machine",
@@ -730,7 +730,7 @@
    "source": {
     "title": "SS: Scarecrow Goblin",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Scarecrow_Goblin",
-    "fetchedAt": "2026-12-02T13:48:09.797Z"
+    "fetchedAt": "2026-12-10T20:56:40.752Z"
    }
   },
   {
@@ -756,7 +756,7 @@
    "source": {
     "title": "SS: Sir Brankal",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Sir_Brankal",
-    "fetchedAt": "2026-12-02T13:48:09.803Z"
+    "fetchedAt": "2026-12-10T20:56:41.395Z"
    }
   },
   {
@@ -775,7 +775,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Spigot, 1 in 2,063.4 per drop slot"
+     "details": "Spigot, 1 in 2,083.4 per drop slot"
     },
     {
      "source": "Container",
@@ -785,7 +785,7 @@
    "source": {
     "title": "SS: Spigot",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Spigot",
-    "fetchedAt": "2026-12-02T13:48:09.806Z"
+    "fetchedAt": "2026-12-10T20:56:42.094Z"
    }
   },
   {
@@ -804,7 +804,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Splinter, 1 in 2,705 per drop slot"
+     "details": "Splinter, 1 in 2,785 per drop slot"
     },
     {
      "source": "Container",
@@ -814,7 +814,7 @@
    "source": {
     "title": "SS: Splinter",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Splinter",
-    "fetchedAt": "2026-12-02T13:48:09.810Z"
+    "fetchedAt": "2026-12-10T20:56:42.626Z"
    }
   },
   {
@@ -836,7 +836,7 @@
    "sources": [
     {
      "source": "Drop",
-     "details": "Spore Deer, 1 in 2,000 per drop slot"
+     "details": "Spore Deer, 1 in 2,001.7 per drop slot"
     },
     {
      "source": "Claw Machine",
@@ -850,7 +850,7 @@
    "source": {
     "title": "SS: Spore Deer",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Spore_Deer",
-    "fetchedAt": "2026-12-02T13:48:09.815Z"
+    "fetchedAt": "2026-12-10T20:56:43.176Z"
    }
   },
   {
@@ -880,7 +880,7 @@
    "source": {
     "title": "SS: Tin Tortoise",
     "url": "https://roblox-the-portal.fandom.com/wiki/SS%3A_Tin_Tortoise",
-    "fetchedAt": "2026-12-02T13:48:09.818Z"
+    "fetchedAt": "2026-12-10T20:56:43.762Z"
    }
   }
  ]

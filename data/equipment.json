@@ -3,8 +3,8 @@
   "dataset": "equipment",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-02T13:41:12.269Z",
-  "count": 268
+  "generatedAt": "2026-12-10T20:56:26.924Z",
+  "count": 278
  },
  "items": [
   {
@@ -42,7 +42,7 @@
    "source": {
     "title": "Aegis Wings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Aegis_Wings",
-    "fetchedAt": "2026-12-02T13:41:10.837Z"
+    "fetchedAt": "2026-12-10T20:53:33.656Z"
    }
   },
   {
@@ -151,7 +151,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -162,7 +162,7 @@
    "source": {
     "title": "Amber Carapace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Amber_Carapace",
-    "fetchedAt": "2026-12-02T13:41:10.841Z"
+    "fetchedAt": "2026-12-10T20:53:34.370Z"
    }
   },
   {
@@ -247,7 +247,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -258,7 +258,7 @@
    "source": {
     "title": "Amber Fists",
     "url": "https://roblox-the-portal.fandom.com/wiki/Amber_Fists",
-    "fetchedAt": "2026-12-02T13:41:10.847Z"
+    "fetchedAt": "2026-12-10T20:53:34.851Z"
    }
   },
   {
@@ -349,7 +349,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -361,7 +361,7 @@
    "source": {
     "title": "Amber Mallet",
     "url": "https://roblox-the-portal.fandom.com/wiki/Amber_Mallet",
-    "fetchedAt": "2026-12-02T13:41:10.854Z"
+    "fetchedAt": "2026-12-10T20:53:35.511Z"
    }
   },
   {
@@ -435,7 +435,7 @@
     },
     {
      "source": "Drop",
-     "details": "Patch Hound, 1 in 411.8 per drop slot"
+     "details": "Patch Hound, 1 in 419.8 per drop slot"
     },
     {
      "source": "Drop",
@@ -455,7 +455,7 @@
    "source": {
     "title": "Amethyst Dirk",
     "url": "https://roblox-the-portal.fandom.com/wiki/Amethyst_Dirk",
-    "fetchedAt": "2026-12-02T13:41:10.869Z"
+    "fetchedAt": "2026-12-10T20:53:36.107Z"
    }
   },
   {
@@ -515,7 +515,7 @@
    "source": {
     "title": "Angry Pumpkin Head",
     "url": "https://roblox-the-portal.fandom.com/wiki/Angry_Pumpkin_Head",
-    "fetchedAt": "2026-12-02T13:41:10.874Z"
+    "fetchedAt": "2026-12-10T20:53:36.658Z"
    }
   },
   {
@@ -562,7 +562,7 @@
    "source": {
     "title": "Archivist Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Archivist_Hat",
-    "fetchedAt": "2026-12-02T13:41:10.879Z"
+    "fetchedAt": "2026-12-10T20:53:37.265Z"
    }
   },
   {
@@ -592,7 +592,7 @@
    "source": {
     "title": "Archivist Robe (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Archivist_Robe_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:10.882Z"
+    "fetchedAt": "2026-12-10T20:53:37.927Z"
    }
   },
   {
@@ -625,7 +625,7 @@
    "source": {
     "title": "Axe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Axe",
-    "fetchedAt": "2026-12-02T13:41:10.894Z"
+    "fetchedAt": "2026-12-10T20:53:39.069Z"
    }
   },
   {
@@ -707,7 +707,7 @@
    "source": {
     "title": "Azrael Dagger",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Dagger",
-    "fetchedAt": "2026-12-02T13:41:10.898Z"
+    "fetchedAt": "2026-12-10T20:53:39.667Z"
    }
   },
   {
@@ -781,7 +781,97 @@
    "source": {
     "title": "Azrael Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Greatsword",
-    "fetchedAt": "2026-12-02T13:41:10.903Z"
+    "fetchedAt": "2026-12-10T20:53:40.289Z"
+   }
+  },
+  {
+   "name": "Azrael Longbow",
+   "tier": "T4",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Bow",
+   "handType": "Two handed (2H)",
+   "statRequirement": {
+    "stat": "AGI",
+    "value": 47
+   },
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 92.4,
+     "max": 185,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    },
+    {
+     "stat": "Max MP",
+     "min": 78,
+     "max": 156,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "MP Regen",
+     "min": 3.6,
+     "max": 7,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "Pierce",
+     "min": 7.2,
+     "max": 14,
+     "isPercent": true,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Rate",
+     "min": 12,
+     "max": 24,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Damage",
+     "min": 48,
+     "max": 96,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Attack Speed",
+     "min": -0.05,
+     "max": -0.05,
+     "isPercent": false,
+     "type": "Fixed",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [],
+   "sources": [
+    {
+     "source": "Transmute",
+     "details": "Mad Sage turns Tempered Longbow into this with Wraith Heart x6. Full rules on Transmute."
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Bow Weapons",
+    "T4 Equipment"
+   ],
+   "source": {
+    "title": "Azrael Longbow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Longbow",
+    "fetchedAt": "2026-12-10T20:53:40.881Z"
    }
   },
   {
@@ -855,7 +945,7 @@
    "source": {
     "title": "Azrael Mace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Mace",
-    "fetchedAt": "2026-12-02T13:41:10.908Z"
+    "fetchedAt": "2026-12-10T20:53:41.491Z"
    }
   },
   {
@@ -929,7 +1019,7 @@
    "source": {
     "title": "Azrael Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Maul",
-    "fetchedAt": "2026-12-02T13:41:10.912Z"
+    "fetchedAt": "2026-12-10T20:53:42.078Z"
    }
   },
   {
@@ -1010,7 +1100,7 @@
    "source": {
     "title": "Azrael Shield",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Shield",
-    "fetchedAt": "2026-12-02T13:41:10.918Z"
+    "fetchedAt": "2026-12-10T20:53:42.664Z"
    }
   },
   {
@@ -1092,7 +1182,7 @@
    "source": {
     "title": "Azrael Staff",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Staff",
-    "fetchedAt": "2026-12-02T13:41:10.922Z"
+    "fetchedAt": "2026-12-10T20:53:43.285Z"
    }
   },
   {
@@ -1166,7 +1256,7 @@
    "source": {
     "title": "Azrael Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Sword",
-    "fetchedAt": "2026-12-02T13:41:10.927Z"
+    "fetchedAt": "2026-12-10T20:53:43.874Z"
    }
   },
   {
@@ -1248,7 +1338,7 @@
    "source": {
     "title": "Azrael Wand",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Wand",
-    "fetchedAt": "2026-12-02T13:41:10.932Z"
+    "fetchedAt": "2026-12-10T20:53:44.476Z"
    }
   },
   {
@@ -1295,7 +1385,7 @@
    "source": {
     "title": "Bakung Mask",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bakung_Mask",
-    "fetchedAt": "2026-12-02T13:41:10.937Z"
+    "fetchedAt": "2026-12-10T20:53:45.110Z"
    }
   },
   {
@@ -1342,7 +1432,7 @@
    "source": {
     "title": "Bandit Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bandit_Hat",
-    "fetchedAt": "2026-12-02T13:41:10.940Z"
+    "fetchedAt": "2026-12-10T20:53:45.684Z"
    }
   },
   {
@@ -1411,7 +1501,7 @@
     },
     {
      "source": "Drop",
-     "details": "Buckethead Goblin, 1 in 300 per drop slot"
+     "details": "Buckethead Goblin, 1 in 300.5 per drop slot"
     },
     {
      "source": "Drop",
@@ -1426,7 +1516,7 @@
    "source": {
     "title": "Barrel Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Barrel_Boots",
-    "fetchedAt": "2026-12-02T13:41:10.944Z"
+    "fetchedAt": "2026-12-10T20:53:46.253Z"
    }
   },
   {
@@ -1527,7 +1617,7 @@
     },
     {
      "source": "Drop",
-     "details": "Buckethead Goblin, 1 in 300 per drop slot"
+     "details": "Buckethead Goblin, 1 in 300.5 per drop slot"
     },
     {
      "source": "Drop",
@@ -1542,7 +1632,7 @@
    "source": {
     "title": "Barrel Plate",
     "url": "https://roblox-the-portal.fandom.com/wiki/Barrel_Plate",
-    "fetchedAt": "2026-12-02T13:41:10.951Z"
+    "fetchedAt": "2026-12-10T20:53:46.843Z"
    }
   },
   {
@@ -1589,7 +1679,7 @@
    "source": {
     "title": "Batwing Headband",
     "url": "https://roblox-the-portal.fandom.com/wiki/Batwing_Headband",
-    "fetchedAt": "2026-12-02T13:41:10.957Z"
+    "fetchedAt": "2026-12-10T20:53:47.464Z"
    }
   },
   {
@@ -1618,7 +1708,7 @@
    "source": {
     "title": "Batwing Pickaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Batwing_Pickaxe",
-    "fetchedAt": "2026-12-02T13:41:10.961Z"
+    "fetchedAt": "2026-12-10T20:53:48.124Z"
    }
   },
   {
@@ -1700,7 +1790,7 @@
    "source": {
     "title": "Behemoth Dagger",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Dagger",
-    "fetchedAt": "2026-12-02T13:41:10.968Z"
+    "fetchedAt": "2026-12-10T20:53:48.733Z"
    }
   },
   {
@@ -1774,7 +1864,97 @@
    "source": {
     "title": "Behemoth Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Greatsword",
-    "fetchedAt": "2026-12-02T13:41:10.972Z"
+    "fetchedAt": "2026-12-10T20:53:49.297Z"
+   }
+  },
+  {
+   "name": "Behemoth Longbow",
+   "tier": "T4",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Bow",
+   "handType": "Two handed (2H)",
+   "statRequirement": {
+    "stat": "AGI",
+    "value": 47
+   },
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 92.4,
+     "max": 185,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    },
+    {
+     "stat": "Max MP",
+     "min": 78,
+     "max": 156,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "MP Regen",
+     "min": 3.6,
+     "max": 7,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "Pierce",
+     "min": 7.2,
+     "max": 14,
+     "isPercent": true,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Rate",
+     "min": 12,
+     "max": 24,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Damage",
+     "min": 48,
+     "max": 96,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Attack Speed",
+     "min": -0.05,
+     "max": -0.05,
+     "isPercent": false,
+     "type": "Fixed",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [],
+   "sources": [
+    {
+     "source": "Transmute",
+     "details": "Mad Sage turns Tempered Longbow into this with Warblood Heart x6. Full rules on Transmute."
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Bow Weapons",
+    "T4 Equipment"
+   ],
+   "source": {
+    "title": "Behemoth Longbow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Longbow",
+    "fetchedAt": "2026-12-10T20:53:49.870Z"
    }
   },
   {
@@ -1848,7 +2028,7 @@
    "source": {
     "title": "Behemoth Mace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Mace",
-    "fetchedAt": "2026-12-02T13:41:10.978Z"
+    "fetchedAt": "2026-12-10T20:53:50.487Z"
    }
   },
   {
@@ -1922,7 +2102,7 @@
    "source": {
     "title": "Behemoth Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Maul",
-    "fetchedAt": "2026-12-02T13:41:10.988Z"
+    "fetchedAt": "2026-12-10T20:53:51.090Z"
    }
   },
   {
@@ -2003,7 +2183,7 @@
    "source": {
     "title": "Behemoth Shield",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Shield",
-    "fetchedAt": "2026-12-02T13:41:10.992Z"
+    "fetchedAt": "2026-12-10T20:53:51.669Z"
    }
   },
   {
@@ -2085,7 +2265,7 @@
    "source": {
     "title": "Behemoth Staff",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Staff",
-    "fetchedAt": "2026-12-02T13:41:10.996Z"
+    "fetchedAt": "2026-12-10T20:53:52.274Z"
    }
   },
   {
@@ -2159,7 +2339,7 @@
    "source": {
     "title": "Behemoth Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Sword",
-    "fetchedAt": "2026-12-02T13:41:11.003Z"
+    "fetchedAt": "2026-12-10T20:53:52.964Z"
    }
   },
   {
@@ -2241,7 +2421,7 @@
    "source": {
     "title": "Behemoth Wand",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Wand",
-    "fetchedAt": "2026-12-02T13:41:11.008Z"
+    "fetchedAt": "2026-12-10T20:53:53.515Z"
    }
   },
   {
@@ -2276,7 +2456,7 @@
    "source": {
     "title": "Bib Apron (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bib_Apron_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:11.014Z"
+    "fetchedAt": "2026-12-10T20:53:54.109Z"
    }
   },
   {
@@ -2315,7 +2495,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -2327,7 +2507,7 @@
    "source": {
     "title": "Bone Bite",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bone_Bite",
-    "fetchedAt": "2026-12-02T13:41:11.018Z"
+    "fetchedAt": "2026-12-10T20:53:54.683Z"
    }
   },
   {
@@ -2374,7 +2554,7 @@
    "source": {
     "title": "Brankal Mask",
     "url": "https://roblox-the-portal.fandom.com/wiki/Brankal_Mask",
-    "fetchedAt": "2026-12-02T13:41:11.022Z"
+    "fetchedAt": "2026-12-10T20:53:55.216Z"
    }
   },
   {
@@ -2465,7 +2645,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -2477,7 +2657,7 @@
    "source": {
     "title": "Briar Blade",
     "url": "https://roblox-the-portal.fandom.com/wiki/Briar_Blade",
-    "fetchedAt": "2026-12-02T13:41:11.028Z"
+    "fetchedAt": "2026-12-10T20:53:55.878Z"
    }
   },
   {
@@ -2586,7 +2766,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -2597,7 +2777,7 @@
    "source": {
     "title": "Briar Hauberk",
     "url": "https://roblox-the-portal.fandom.com/wiki/Briar_Hauberk",
-    "fetchedAt": "2026-12-02T13:41:11.033Z"
+    "fetchedAt": "2026-12-10T20:53:56.534Z"
    }
   },
   {
@@ -2662,7 +2842,7 @@
    "source": {
     "title": "Bronze Tribridge Trophy",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bronze_Tribridge_Trophy",
-    "fetchedAt": "2026-12-02T13:41:11.040Z"
+    "fetchedAt": "2026-12-10T20:53:57.081Z"
    }
   },
   {
@@ -2709,7 +2889,7 @@
    "source": {
     "title": "Buried Axe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Buried_Axe",
-    "fetchedAt": "2026-12-02T13:41:11.044Z"
+    "fetchedAt": "2026-12-10T20:53:57.786Z"
    }
   },
   {
@@ -2783,7 +2963,7 @@
     },
     {
      "source": "Drop",
-     "details": "Spore Deer, 1 in 300 per drop slot"
+     "details": "Spore Deer, 1 in 300.2 per drop slot"
     },
     {
      "source": "Drop",
@@ -2803,7 +2983,7 @@
    "source": {
     "title": "Caged Prism",
     "url": "https://roblox-the-portal.fandom.com/wiki/Caged_Prism",
-    "fetchedAt": "2026-12-02T13:41:11.055Z"
+    "fetchedAt": "2026-12-10T20:53:58.296Z"
    }
   },
   {
@@ -2841,7 +3021,7 @@
    "source": {
     "title": "Camp Rucksack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Camp_Rucksack",
-    "fetchedAt": "2026-12-02T13:41:11.060Z"
+    "fetchedAt": "2026-12-10T20:53:58.914Z"
    }
   },
   {
@@ -2918,7 +3098,7 @@
     },
     {
      "source": "Drop",
-     "details": "Buckethead Goblin, 1 in 300 per drop slot"
+     "details": "Buckethead Goblin, 1 in 300.5 per drop slot"
     },
     {
      "source": "Drop",
@@ -2933,7 +3113,7 @@
    "source": {
     "title": "Can Crushers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Can_Crushers",
-    "fetchedAt": "2026-12-02T13:41:11.070Z"
+    "fetchedAt": "2026-12-10T20:53:59.481Z"
    }
   },
   {
@@ -2967,7 +3147,7 @@
    "source": {
     "title": "Candlestick",
     "url": "https://roblox-the-portal.fandom.com/wiki/Candlestick",
-    "fetchedAt": "2026-12-02T13:41:11.076Z"
+    "fetchedAt": "2026-12-10T20:54:00.123Z"
    }
   },
   {
@@ -2996,7 +3176,7 @@
    "source": {
     "title": "Candy Cane Axe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Candy_Cane_Axe",
-    "fetchedAt": "2026-12-02T13:41:11.082Z"
+    "fetchedAt": "2026-12-10T20:54:00.759Z"
    }
   },
   {
@@ -3034,7 +3214,7 @@
    "source": {
     "title": "Caravan Pack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Caravan_Pack",
-    "fetchedAt": "2026-12-02T13:41:11.088Z"
+    "fetchedAt": "2026-12-10T20:54:01.265Z"
    }
   },
   {
@@ -3081,7 +3261,7 @@
    "source": {
     "title": "Cat Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cat_Hood",
-    "fetchedAt": "2026-12-02T13:41:11.091Z"
+    "fetchedAt": "2026-12-10T20:54:01.915Z"
    }
   },
   {
@@ -3110,7 +3290,7 @@
    "source": {
     "title": "Christmas Fishing Rod",
     "url": "https://roblox-the-portal.fandom.com/wiki/Christmas_Fishing_Rod",
-    "fetchedAt": "2026-12-02T13:41:11.094Z"
+    "fetchedAt": "2026-12-10T20:54:02.491Z"
    }
   },
   {
@@ -3176,7 +3356,7 @@
     },
     {
      "source": "Drop",
-     "details": "Kettle Beetle, 1 in 414.3 per drop slot"
+     "details": "Kettle Beetle, 1 in 417.3 per drop slot"
     },
     {
      "source": "Drop",
@@ -3196,7 +3376,7 @@
    "source": {
     "title": "Claymore",
     "url": "https://roblox-the-portal.fandom.com/wiki/Claymore",
-    "fetchedAt": "2026-12-02T13:41:11.099Z"
+    "fetchedAt": "2026-12-10T20:54:03.069Z"
    }
   },
   {
@@ -3226,7 +3406,7 @@
    "source": {
     "title": "Commoner Trousers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Commoner_Trousers",
-    "fetchedAt": "2026-12-02T13:41:11.105Z"
+    "fetchedAt": "2026-12-10T20:54:03.674Z"
    }
   },
   {
@@ -3256,7 +3436,7 @@
    "source": {
     "title": "Commoner Tunic",
     "url": "https://roblox-the-portal.fandom.com/wiki/Commoner_Tunic",
-    "fetchedAt": "2026-12-02T13:41:11.110Z"
+    "fetchedAt": "2026-12-10T20:54:04.280Z"
    }
   },
   {
@@ -3314,7 +3494,7 @@
    "source": {
     "title": "Copper Band",
     "url": "https://roblox-the-portal.fandom.com/wiki/Copper_Band",
-    "fetchedAt": "2026-12-02T13:41:11.117Z"
+    "fetchedAt": "2026-12-10T20:54:04.891Z"
    }
   },
   {
@@ -3352,7 +3532,7 @@
    "source": {
     "title": "Crystal Wings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Crystal_Wings",
-    "fetchedAt": "2026-12-02T13:41:11.122Z"
+    "fetchedAt": "2026-12-10T20:54:05.443Z"
    }
   },
   {
@@ -3434,7 +3614,7 @@
    "source": {
     "title": "Cyanbloom",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cyanbloom",
-    "fetchedAt": "2026-12-02T13:41:11.128Z"
+    "fetchedAt": "2026-12-10T20:54:06.063Z"
    }
   },
   {
@@ -3542,7 +3722,7 @@
    "source": {
     "title": "Damascus Blade",
     "url": "https://roblox-the-portal.fandom.com/wiki/Damascus_Blade",
-    "fetchedAt": "2026-12-02T13:41:11.134Z"
+    "fetchedAt": "2026-12-10T20:54:06.715Z"
    }
   },
   {
@@ -3658,7 +3838,7 @@
    "source": {
     "title": "Damascus Dirk",
     "url": "https://roblox-the-portal.fandom.com/wiki/Damascus_Dirk",
-    "fetchedAt": "2026-12-02T13:41:11.154Z"
+    "fetchedAt": "2026-12-10T20:54:07.295Z"
    }
   },
   {
@@ -3766,7 +3946,7 @@
    "source": {
     "title": "Damascus Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Damascus_Greatsword",
-    "fetchedAt": "2026-12-02T13:41:11.163Z"
+    "fetchedAt": "2026-12-10T20:54:07.876Z"
    }
   },
   {
@@ -3796,7 +3976,7 @@
    "source": {
     "title": "Denim Overalls (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Denim_Overalls_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:11.171Z"
+    "fetchedAt": "2026-12-10T20:54:08.517Z"
    }
   },
   {
@@ -3843,7 +4023,7 @@
    "source": {
     "title": "Detective Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Detective_Hat",
-    "fetchedAt": "2026-12-02T13:41:11.176Z"
+    "fetchedAt": "2026-12-10T20:54:09.127Z"
    }
   },
   {
@@ -3925,7 +4105,7 @@
    "source": {
     "title": "Dewdrop",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dewdrop",
-    "fetchedAt": "2026-12-02T13:41:11.180Z"
+    "fetchedAt": "2026-12-10T20:54:09.699Z"
    }
   },
   {
@@ -4002,7 +4182,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -4013,7 +4193,7 @@
    "source": {
     "title": "Dewstep Slippers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dewstep_Slippers",
-    "fetchedAt": "2026-12-02T13:41:11.185Z"
+    "fetchedAt": "2026-12-10T20:54:10.347Z"
    }
   },
   {
@@ -4087,7 +4267,7 @@
    "source": {
     "title": "Driftwood Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Driftwood_Maul",
-    "fetchedAt": "2026-12-02T13:41:11.191Z"
+    "fetchedAt": "2026-12-10T20:54:10.925Z"
    }
   },
   {
@@ -4163,7 +4343,7 @@
    "source": {
     "title": "Duskmantle Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Boots",
-    "fetchedAt": "2026-12-02T13:41:11.196Z"
+    "fetchedAt": "2026-12-10T20:54:11.543Z"
    }
   },
   {
@@ -4271,7 +4451,7 @@
    "source": {
     "title": "Duskmantle Coat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Coat",
-    "fetchedAt": "2026-12-02T13:41:11.202Z"
+    "fetchedAt": "2026-12-10T20:54:12.100Z"
    }
   },
   {
@@ -4355,7 +4535,7 @@
    "source": {
     "title": "Duskmantle Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Gloves",
-    "fetchedAt": "2026-12-02T13:41:11.209Z"
+    "fetchedAt": "2026-12-10T20:54:12.757Z"
    }
   },
   {
@@ -4463,7 +4643,7 @@
    "source": {
     "title": "Duskmantle Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Hat",
-    "fetchedAt": "2026-12-02T13:41:11.214Z"
+    "fetchedAt": "2026-12-10T20:54:13.289Z"
    }
   },
   {
@@ -4571,7 +4751,7 @@
    "source": {
     "title": "Duskmantle Skirt",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Skirt",
-    "fetchedAt": "2026-12-02T13:41:11.220Z"
+    "fetchedAt": "2026-12-10T20:54:13.909Z"
    }
   },
   {
@@ -4623,7 +4803,7 @@
     },
     {
      "source": "Drop",
-     "details": "Spore Deer, 1 in 300 per drop slot"
+     "details": "Spore Deer, 1 in 300.2 per drop slot"
     },
     {
      "source": "Drop",
@@ -4638,7 +4818,7 @@
    "source": {
     "title": "Dustwalker Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Boots",
-    "fetchedAt": "2026-12-02T13:41:11.226Z"
+    "fetchedAt": "2026-12-10T20:54:14.541Z"
    }
   },
   {
@@ -4698,7 +4878,7 @@
     },
     {
      "source": "Drop",
-     "details": "Spore Deer, 1 in 300 per drop slot"
+     "details": "Spore Deer, 1 in 300.2 per drop slot"
     },
     {
      "source": "Drop",
@@ -4713,7 +4893,7 @@
    "source": {
     "title": "Dustwalker Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Gloves",
-    "fetchedAt": "2026-12-02T13:41:11.230Z"
+    "fetchedAt": "2026-12-10T20:54:15.073Z"
    }
   },
   {
@@ -4797,7 +4977,7 @@
     },
     {
      "source": "Drop",
-     "details": "Spore Deer, 1 in 300 per drop slot"
+     "details": "Spore Deer, 1 in 300.2 per drop slot"
     },
     {
      "source": "Drop",
@@ -4812,7 +4992,7 @@
    "source": {
     "title": "Dustwalker Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Hood",
-    "fetchedAt": "2026-12-02T13:41:11.234Z"
+    "fetchedAt": "2026-12-10T20:54:15.684Z"
    }
   },
   {
@@ -4896,7 +5076,7 @@
     },
     {
      "source": "Drop",
-     "details": "Spore Deer, 1 in 300 per drop slot"
+     "details": "Spore Deer, 1 in 300.2 per drop slot"
     },
     {
      "source": "Drop",
@@ -4911,7 +5091,7 @@
    "source": {
     "title": "Dustwalker Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Pants",
-    "fetchedAt": "2026-12-02T13:41:11.240Z"
+    "fetchedAt": "2026-12-10T20:54:16.308Z"
    }
   },
   {
@@ -4995,7 +5175,7 @@
     },
     {
      "source": "Drop",
-     "details": "Spore Deer, 1 in 300 per drop slot"
+     "details": "Spore Deer, 1 in 300.2 per drop slot"
     },
     {
      "source": "Drop",
@@ -5010,7 +5190,7 @@
    "source": {
     "title": "Dustwalker Vest",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Vest",
-    "fetchedAt": "2026-12-02T13:41:11.246Z"
+    "fetchedAt": "2026-12-10T20:54:16.880Z"
    }
   },
   {
@@ -5040,7 +5220,7 @@
    "source": {
     "title": "Dwarven Dress (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dwarven_Dress_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.252Z"
+    "fetchedAt": "2026-12-10T20:54:17.500Z"
    }
   },
   {
@@ -5149,7 +5329,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -5160,7 +5340,7 @@
    "source": {
     "title": "Elder Bark Helm",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elder_Bark_Helm",
-    "fetchedAt": "2026-12-02T13:41:11.255Z"
+    "fetchedAt": "2026-12-10T20:54:18.059Z"
    }
   },
   {
@@ -5276,7 +5456,7 @@
    "source": {
     "title": "Electrum Orrery",
     "url": "https://roblox-the-portal.fandom.com/wiki/Electrum_Orrery",
-    "fetchedAt": "2026-12-02T13:41:11.260Z"
+    "fetchedAt": "2026-12-10T20:54:18.722Z"
    }
   },
   {
@@ -5392,7 +5572,7 @@
    "source": {
     "title": "Electrum Scepter",
     "url": "https://roblox-the-portal.fandom.com/wiki/Electrum_Scepter",
-    "fetchedAt": "2026-12-02T13:41:11.272Z"
+    "fetchedAt": "2026-12-10T20:54:19.396Z"
    }
   },
   {
@@ -5439,7 +5619,7 @@
    "source": {
     "title": "Elf Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Hat",
-    "fetchedAt": "2026-12-02T13:41:11.281Z"
+    "fetchedAt": "2026-12-10T20:54:19.920Z"
    }
   },
   {
@@ -5469,7 +5649,7 @@
    "source": {
     "title": "Elf Shoes (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Shoes_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:11.285Z"
+    "fetchedAt": "2026-12-10T20:54:20.543Z"
    }
   },
   {
@@ -5499,7 +5679,7 @@
    "source": {
     "title": "Elf Shorts (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Shorts_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:11.288Z"
+    "fetchedAt": "2026-12-10T20:54:21.121Z"
    }
   },
   {
@@ -5534,7 +5714,7 @@
    "source": {
     "title": "Elf Stockings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Stockings",
-    "fetchedAt": "2026-12-02T13:41:11.290Z"
+    "fetchedAt": "2026-12-10T20:54:21.699Z"
    }
   },
   {
@@ -5564,7 +5744,7 @@
    "source": {
     "title": "Elf Tunic (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Tunic_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:11.294Z"
+    "fetchedAt": "2026-12-10T20:54:22.374Z"
    }
   },
   {
@@ -5646,7 +5826,7 @@
    "source": {
     "title": "Emerald Amulet",
     "url": "https://roblox-the-portal.fandom.com/wiki/Emerald_Amulet",
-    "fetchedAt": "2026-12-02T13:41:11.298Z"
+    "fetchedAt": "2026-12-10T20:54:22.900Z"
    }
   },
   {
@@ -5688,7 +5868,7 @@
    "source": {
     "title": "Errand Pack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Errand_Pack",
-    "fetchedAt": "2026-12-02T13:41:11.305Z"
+    "fetchedAt": "2026-12-10T20:54:24.533Z"
    }
   },
   {
@@ -5726,7 +5906,7 @@
    "source": {
     "title": "Expedition Pack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Expedition_Pack",
-    "fetchedAt": "2026-12-02T13:41:11.310Z"
+    "fetchedAt": "2026-12-10T20:54:25.070Z"
    }
   },
   {
@@ -5760,7 +5940,7 @@
    "source": {
     "title": "Feather Duster",
     "url": "https://roblox-the-portal.fandom.com/wiki/Feather_Duster",
-    "fetchedAt": "2026-12-02T13:41:11.314Z"
+    "fetchedAt": "2026-12-10T20:54:25.609Z"
    }
   },
   {
@@ -5807,7 +5987,7 @@
    "source": {
     "title": "Feather Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Feather_Hat",
-    "fetchedAt": "2026-12-02T13:41:11.320Z"
+    "fetchedAt": "2026-12-10T20:54:26.289Z"
    }
   },
   {
@@ -5888,7 +6068,7 @@
     },
     {
      "source": "Drop",
-     "details": "Scarecrow Goblin, 1 in 434.5 per drop slot"
+     "details": "Scarecrow Goblin, 1 in 437.5 per drop slot"
     }
    ],
    "categories": [
@@ -5899,7 +6079,7 @@
    "source": {
     "title": "Fingerless Rags",
     "url": "https://roblox-the-portal.fandom.com/wiki/Fingerless_Rags",
-    "fetchedAt": "2026-12-02T13:41:11.323Z"
+    "fetchedAt": "2026-12-10T20:54:26.929Z"
    }
   },
   {
@@ -5932,7 +6112,7 @@
    "source": {
     "title": "Fishing Rod",
     "url": "https://roblox-the-portal.fandom.com/wiki/Fishing_Rod",
-    "fetchedAt": "2026-12-02T13:41:11.327Z"
+    "fetchedAt": "2026-12-10T20:54:27.462Z"
    }
   },
   {
@@ -5962,7 +6142,7 @@
    "source": {
     "title": "Flannel Shirt (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Flannel_Shirt_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:11.330Z"
+    "fetchedAt": "2026-12-10T20:54:28.093Z"
    }
   },
   {
@@ -6078,7 +6258,7 @@
    "source": {
     "title": "Floppsy Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Floppsy_Hood",
-    "fetchedAt": "2026-12-02T13:41:11.333Z"
+    "fetchedAt": "2026-12-10T20:54:28.674Z"
    }
   },
   {
@@ -6177,7 +6357,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -6189,7 +6369,7 @@
    "source": {
     "title": "Forest Stag",
     "url": "https://roblox-the-portal.fandom.com/wiki/Forest_Stag",
-    "fetchedAt": "2026-12-02T13:41:11.338Z"
+    "fetchedAt": "2026-12-10T20:54:29.279Z"
    }
   },
   {
@@ -6236,7 +6416,7 @@
    "source": {
     "title": "Forgemaster Cap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Forgemaster_Cap",
-    "fetchedAt": "2026-12-02T13:41:11.342Z"
+    "fetchedAt": "2026-12-10T20:54:29.891Z"
    }
   },
   {
@@ -6266,7 +6446,7 @@
    "source": {
     "title": "Forgemaster Cuirass (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Forgemaster_Cuirass_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.345Z"
+    "fetchedAt": "2026-12-10T20:54:30.491Z"
    }
   },
   {
@@ -6296,7 +6476,7 @@
    "source": {
     "title": "Forgemaster Kilt (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Forgemaster_Kilt_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.350Z"
+    "fetchedAt": "2026-12-10T20:54:31.037Z"
    }
   },
   {
@@ -6335,7 +6515,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -6347,7 +6527,7 @@
    "source": {
     "title": "Fortune Clover",
     "url": "https://roblox-the-portal.fandom.com/wiki/Fortune_Clover",
-    "fetchedAt": "2026-12-02T13:41:11.352Z"
+    "fetchedAt": "2026-12-10T20:54:31.774Z"
    }
   },
   {
@@ -6394,7 +6574,126 @@
    "source": {
     "title": "Fox Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Fox_Hood",
-    "fetchedAt": "2026-12-02T13:41:11.356Z"
+    "fetchedAt": "2026-12-10T20:54:32.329Z"
+   }
+  },
+  {
+   "name": "Gearstring",
+   "tier": "T2",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Bow",
+   "handType": "Two handed (2H)",
+   "statRequirement": {
+    "stat": "AGI",
+    "value": 27
+   },
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 34,
+     "max": 68,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    },
+    {
+     "stat": "Max MP",
+     "min": 35,
+     "max": 70,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "MP Regen",
+     "min": 2,
+     "max": 4,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "Pierce",
+     "min": 4,
+     "max": 8,
+     "isPercent": true,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Rate",
+     "min": 6,
+     "max": 12,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Damage",
+     "min": 24,
+     "max": 48,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Attack Speed",
+     "min": -0.05,
+     "max": -0.05,
+     "isPercent": false,
+     "type": "Fixed",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Scrap Metal",
+     "qty": 24
+    },
+    {
+     "item": "Rusty Gear",
+     "qty": 12
+    },
+    {
+     "item": "Junk Core",
+     "qty": 4
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Blacksmith, unlocked through Eren"
+    },
+    {
+     "source": "Drop",
+     "details": "Barrel Champion, 1 in 200 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Junk King, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Weapon Chest II."
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Bow Weapons",
+    "T2 Equipment"
+   ],
+   "source": {
+    "title": "Gearstring",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Gearstring",
+    "fetchedAt": "2026-12-10T20:54:32.914Z"
    }
   },
   {
@@ -6423,7 +6722,7 @@
    "source": {
     "title": "Glow Bat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Glow_Bat",
-    "fetchedAt": "2026-12-02T13:41:11.365Z"
+    "fetchedAt": "2026-12-10T20:54:34.110Z"
    }
   },
   {
@@ -6452,7 +6751,7 @@
    "source": {
     "title": "Glow Wisp",
     "url": "https://roblox-the-portal.fandom.com/wiki/Glow_Wisp",
-    "fetchedAt": "2026-12-02T13:41:11.369Z"
+    "fetchedAt": "2026-12-10T20:54:34.671Z"
    }
   },
   {
@@ -6563,7 +6862,7 @@
    "source": {
     "title": "Goblin Fork Stabber",
     "url": "https://roblox-the-portal.fandom.com/wiki/Goblin_Fork_Stabber",
-    "fetchedAt": "2026-12-02T13:41:11.374Z"
+    "fetchedAt": "2026-12-10T20:54:35.321Z"
    }
   },
   {
@@ -6625,7 +6924,7 @@
    "source": {
     "title": "Gold Pendant",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gold_Pendant",
-    "fetchedAt": "2026-12-02T13:41:11.380Z"
+    "fetchedAt": "2026-12-10T20:54:35.996Z"
    }
   },
   {
@@ -6690,7 +6989,7 @@
    "source": {
     "title": "Gold Tribridge Trophy",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gold_Tribridge_Trophy",
-    "fetchedAt": "2026-12-02T13:41:11.384Z"
+    "fetchedAt": "2026-12-10T20:54:36.490Z"
    }
   },
   {
@@ -6720,7 +7019,7 @@
    "source": {
     "title": "Gothic Blouse (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Blouse_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.388Z"
+    "fetchedAt": "2026-12-10T20:54:37.110Z"
    }
   },
   {
@@ -6767,7 +7066,7 @@
    "source": {
     "title": "Gothic Cavalier Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Cavalier_Hat",
-    "fetchedAt": "2026-12-02T13:41:11.391Z"
+    "fetchedAt": "2026-12-10T20:54:37.650Z"
    }
   },
   {
@@ -6806,7 +7105,7 @@
    "source": {
     "title": "Gothic Headdress",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Headdress",
-    "fetchedAt": "2026-12-02T13:41:11.393Z"
+    "fetchedAt": "2026-12-10T20:54:38.277Z"
    }
   },
   {
@@ -6836,7 +7135,7 @@
    "source": {
     "title": "Gothic Skirt (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Skirt_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.400Z"
+    "fetchedAt": "2026-12-10T20:54:38.905Z"
    }
   },
   {
@@ -6866,7 +7165,7 @@
    "source": {
     "title": "Gothic Waistcoat (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Waistcoat_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.403Z"
+    "fetchedAt": "2026-12-10T20:54:39.483Z"
    }
   },
   {
@@ -6905,7 +7204,7 @@
    "source": {
     "title": "Green Santa Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Green_Santa_Hat",
-    "fetchedAt": "2026-12-02T13:41:11.411Z"
+    "fetchedAt": "2026-12-10T20:54:40.102Z"
    }
   },
   {
@@ -6938,7 +7237,7 @@
    "source": {
     "title": "Harvest Basket",
     "url": "https://roblox-the-portal.fandom.com/wiki/Harvest_Basket",
-    "fetchedAt": "2026-12-02T13:41:11.414Z"
+    "fetchedAt": "2026-12-10T20:54:40.699Z"
    }
   },
   {
@@ -7029,7 +7328,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -7041,7 +7340,7 @@
    "source": {
     "title": "Heartwood Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Heartwood_Maul",
-    "fetchedAt": "2026-12-02T13:41:11.419Z"
+    "fetchedAt": "2026-12-10T20:54:41.262Z"
    }
   },
   {
@@ -7074,7 +7373,7 @@
    "source": {
     "title": "Hoe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Hoe",
-    "fetchedAt": "2026-12-02T13:41:11.423Z"
+    "fetchedAt": "2026-12-10T20:54:41.848Z"
    }
   },
   {
@@ -7173,7 +7472,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -7185,7 +7484,109 @@
    "source": {
     "title": "Hummingbird Bloom",
     "url": "https://roblox-the-portal.fandom.com/wiki/Hummingbird_Bloom",
-    "fetchedAt": "2026-12-02T13:41:11.426Z"
+    "fetchedAt": "2026-12-10T20:54:42.496Z"
+   }
+  },
+  {
+   "name": "Hunting Bow",
+   "tier": "T1",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Bow",
+   "handType": "Two handed (2H)",
+   "statRequirement": {
+    "stat": "AGI",
+    "value": 17
+   },
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 20,
+     "max": 40,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    },
+    {
+     "stat": "Max MP",
+     "min": 25,
+     "max": 50,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "MP Regen",
+     "min": 1,
+     "max": 2,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "Pierce",
+     "min": 3,
+     "max": 6,
+     "isPercent": true,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Rate",
+     "min": 4,
+     "max": 8,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Damage",
+     "min": 16,
+     "max": 32,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Attack Speed",
+     "min": -0.05,
+     "max": -0.05,
+     "isPercent": false,
+     "type": "Fixed",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and each restock has a 1 in 4 chance to bring 1, all year"
+    },
+    {
+     "source": "Drop",
+     "details": "Patch Hound, 1 in 419.8 per drop slot"
+    },
+    {
+     "source": "Drop",
+     "details": "Tin Tortoise, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Container",
+     "details": "Comes out of Weapon Chest."
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Bow Weapons",
+    "T1 Equipment"
+   ],
+   "source": {
+    "title": "Hunting Bow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Hunting_Bow",
+    "fetchedAt": "2026-12-10T20:54:43.063Z"
    }
   },
   {
@@ -7247,7 +7648,7 @@
    "source": {
     "title": "Iron Cuff",
     "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Cuff",
-    "fetchedAt": "2026-12-02T13:41:11.431Z"
+    "fetchedAt": "2026-12-10T20:54:43.674Z"
    }
   },
   {
@@ -7313,7 +7714,7 @@
     },
     {
      "source": "Drop",
-     "details": "Kettle Beetle, 1 in 414.3 per drop slot"
+     "details": "Kettle Beetle, 1 in 417.3 per drop slot"
     },
     {
      "source": "Drop",
@@ -7333,7 +7734,7 @@
    "source": {
     "title": "Iron Hammer",
     "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Hammer",
-    "fetchedAt": "2026-12-02T13:41:11.439Z"
+    "fetchedAt": "2026-12-10T20:54:44.340Z"
    }
   },
   {
@@ -7411,7 +7812,7 @@
    "source": {
     "title": "Iron Mace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Mace",
-    "fetchedAt": "2026-12-02T13:41:11.443Z"
+    "fetchedAt": "2026-12-10T20:54:44.945Z"
    }
   },
   {
@@ -7477,7 +7878,7 @@
     },
     {
      "source": "Drop",
-     "details": "Cog Crab, 1 in 347.3 per drop slot"
+     "details": "Cog Crab, 1 in 350.3 per drop slot"
     },
     {
      "source": "Drop",
@@ -7497,7 +7898,7 @@
    "source": {
     "title": "Iron Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Sword",
-    "fetchedAt": "2026-12-02T13:41:11.447Z"
+    "fetchedAt": "2026-12-10T20:54:45.473Z"
    }
   },
   {
@@ -7608,7 +8009,7 @@
    "source": {
     "title": "Junk Totem",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junk_Totem",
-    "fetchedAt": "2026-12-02T13:41:11.452Z"
+    "fetchedAt": "2026-12-10T20:54:46.082Z"
    }
   },
   {
@@ -7711,7 +8112,7 @@
    "source": {
     "title": "Junkblade",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junkblade",
-    "fetchedAt": "2026-12-02T13:41:11.457Z"
+    "fetchedAt": "2026-12-10T20:54:46.739Z"
    }
   },
   {
@@ -7827,7 +8228,7 @@
    "source": {
     "title": "Junker Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junker_Pants",
-    "fetchedAt": "2026-12-02T13:41:11.462Z"
+    "fetchedAt": "2026-12-10T20:54:47.282Z"
    }
   },
   {
@@ -7856,7 +8257,7 @@
    "source": {
     "title": "Junkgear Pickaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junkgear_Pickaxe",
-    "fetchedAt": "2026-12-02T13:41:11.470Z"
+    "fetchedAt": "2026-12-10T20:54:48.023Z"
    }
   },
   {
@@ -7940,11 +8341,11 @@
     },
     {
      "source": "Drop",
-     "details": "Cog Crab, 1 in 347.3 per drop slot"
+     "details": "Cog Crab, 1 in 350.3 per drop slot"
     },
     {
      "source": "Drop",
-     "details": "Kettle Beetle, 1 in 414.3 per drop slot"
+     "details": "Kettle Beetle, 1 in 417.3 per drop slot"
     },
     {
      "source": "Drop",
@@ -7959,7 +8360,7 @@
    "source": {
     "title": "Kettle Crown",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Crown",
-    "fetchedAt": "2026-12-02T13:41:11.472Z"
+    "fetchedAt": "2026-12-10T20:54:48.483Z"
    }
   },
   {
@@ -8043,11 +8444,11 @@
     },
     {
      "source": "Drop",
-     "details": "Cog Crab, 1 in 347.3 per drop slot"
+     "details": "Cog Crab, 1 in 350.3 per drop slot"
     },
     {
      "source": "Drop",
-     "details": "Kettle Beetle, 1 in 414.3 per drop slot"
+     "details": "Kettle Beetle, 1 in 417.3 per drop slot"
     },
     {
      "source": "Drop",
@@ -8062,7 +8463,7 @@
    "source": {
     "title": "Kettle Greaves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Greaves",
-    "fetchedAt": "2026-12-02T13:41:11.477Z"
+    "fetchedAt": "2026-12-10T20:54:49.047Z"
    }
   },
   {
@@ -8122,11 +8523,11 @@
     },
     {
      "source": "Drop",
-     "details": "Cog Crab, 1 in 347.3 per drop slot"
+     "details": "Cog Crab, 1 in 350.3 per drop slot"
     },
     {
      "source": "Drop",
-     "details": "Kettle Beetle, 1 in 414.3 per drop slot"
+     "details": "Kettle Beetle, 1 in 417.3 per drop slot"
     },
     {
      "source": "Drop",
@@ -8141,7 +8542,7 @@
    "source": {
     "title": "Kettle Mitts",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Mitts",
-    "fetchedAt": "2026-12-02T13:41:11.484Z"
+    "fetchedAt": "2026-12-10T20:54:49.672Z"
    }
   },
   {
@@ -8193,11 +8594,11 @@
     },
     {
      "source": "Drop",
-     "details": "Cog Crab, 1 in 347.3 per drop slot"
+     "details": "Cog Crab, 1 in 350.3 per drop slot"
     },
     {
      "source": "Drop",
-     "details": "Kettle Beetle, 1 in 414.3 per drop slot"
+     "details": "Kettle Beetle, 1 in 417.3 per drop slot"
     },
     {
      "source": "Drop",
@@ -8212,7 +8613,7 @@
    "source": {
     "title": "Kettle Stompers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Stompers",
-    "fetchedAt": "2026-12-02T13:41:11.487Z"
+    "fetchedAt": "2026-12-10T20:54:50.333Z"
    }
   },
   {
@@ -8293,7 +8694,7 @@
    "source": {
     "title": "Knotwood Round",
     "url": "https://roblox-the-portal.fandom.com/wiki/Knotwood_Round",
-    "fetchedAt": "2026-12-02T13:41:11.492Z"
+    "fetchedAt": "2026-12-10T20:54:50.926Z"
    }
   },
   {
@@ -8326,7 +8727,7 @@
    "source": {
     "title": "Lantern",
     "url": "https://roblox-the-portal.fandom.com/wiki/Lantern",
-    "fetchedAt": "2026-12-02T13:41:11.497Z"
+    "fetchedAt": "2026-12-10T20:54:51.492Z"
    }
   },
   {
@@ -8368,7 +8769,7 @@
    "source": {
     "title": "Leather Knapsack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leather_Knapsack",
-    "fetchedAt": "2026-12-02T13:41:11.501Z"
+    "fetchedAt": "2026-12-10T20:54:52.125Z"
    }
   },
   {
@@ -8442,7 +8843,7 @@
    "source": {
     "title": "Leviathan Cutlass",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Cutlass",
-    "fetchedAt": "2026-12-02T13:41:11.511Z"
+    "fetchedAt": "2026-12-10T20:54:52.709Z"
    }
   },
   {
@@ -8524,7 +8925,7 @@
    "source": {
     "title": "Leviathan Dagger",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Dagger",
-    "fetchedAt": "2026-12-02T13:41:11.517Z"
+    "fetchedAt": "2026-12-10T20:54:53.286Z"
    }
   },
   {
@@ -8598,7 +8999,7 @@
    "source": {
     "title": "Leviathan Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Greatsword",
-    "fetchedAt": "2026-12-02T13:41:11.526Z"
+    "fetchedAt": "2026-12-10T20:54:53.890Z"
    }
   },
   {
@@ -8672,7 +9073,97 @@
    "source": {
     "title": "Leviathan Hammer",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Hammer",
-    "fetchedAt": "2026-12-02T13:41:11.532Z"
+    "fetchedAt": "2026-12-10T20:54:54.552Z"
+   }
+  },
+  {
+   "name": "Leviathan Longbow",
+   "tier": "T4",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Bow",
+   "handType": "Two handed (2H)",
+   "statRequirement": {
+    "stat": "AGI",
+    "value": 47
+   },
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 92.4,
+     "max": 185,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    },
+    {
+     "stat": "Max MP",
+     "min": 78,
+     "max": 156,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "MP Regen",
+     "min": 3.6,
+     "max": 7,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "Pierce",
+     "min": 7.2,
+     "max": 14,
+     "isPercent": true,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Rate",
+     "min": 12,
+     "max": 24,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Damage",
+     "min": 48,
+     "max": 96,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Attack Speed",
+     "min": -0.05,
+     "max": -0.05,
+     "isPercent": false,
+     "type": "Fixed",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [],
+   "sources": [
+    {
+     "source": "Transmute",
+     "details": "Mad Sage turns Tempered Longbow into this with Tidal Heart x6. Full rules on Transmute."
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Bow Weapons",
+    "T4 Equipment"
+   ],
+   "source": {
+    "title": "Leviathan Longbow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Longbow",
+    "fetchedAt": "2026-12-10T20:54:55.045Z"
    }
   },
   {
@@ -8746,7 +9237,7 @@
    "source": {
     "title": "Leviathan Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Maul",
-    "fetchedAt": "2026-12-02T13:41:11.545Z"
+    "fetchedAt": "2026-12-10T20:54:55.702Z"
    }
   },
   {
@@ -8827,7 +9318,7 @@
    "source": {
     "title": "Leviathan Shield",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Shield",
-    "fetchedAt": "2026-12-02T13:41:11.559Z"
+    "fetchedAt": "2026-12-10T20:54:56.332Z"
    }
   },
   {
@@ -8909,7 +9400,7 @@
    "source": {
     "title": "Leviathan Trident",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Trident",
-    "fetchedAt": "2026-12-02T13:41:11.563Z"
+    "fetchedAt": "2026-12-10T20:54:56.972Z"
    }
   },
   {
@@ -8991,7 +9482,7 @@
    "source": {
     "title": "Leviathan Wand",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Wand",
-    "fetchedAt": "2026-12-02T13:41:11.568Z"
+    "fetchedAt": "2026-12-10T20:54:57.475Z"
    }
   },
   {
@@ -9020,7 +9511,7 @@
    "source": {
     "title": "Living Candles",
     "url": "https://roblox-the-portal.fandom.com/wiki/Living_Candles",
-    "fetchedAt": "2026-12-02T13:41:11.573Z"
+    "fetchedAt": "2026-12-10T20:54:58.122Z"
    }
   },
   {
@@ -9049,7 +9540,7 @@
    "source": {
     "title": "Milk Pail",
     "url": "https://roblox-the-portal.fandom.com/wiki/Milk_Pail",
-    "fetchedAt": "2026-12-02T13:41:11.576Z"
+    "fetchedAt": "2026-12-10T20:54:58.619Z"
    }
   },
   {
@@ -9158,7 +9649,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -9169,7 +9660,7 @@
    "source": {
     "title": "Moss Veil",
     "url": "https://roblox-the-portal.fandom.com/wiki/Moss_Veil",
-    "fetchedAt": "2026-12-02T13:41:11.580Z"
+    "fetchedAt": "2026-12-10T20:54:59.238Z"
    }
   },
   {
@@ -9243,7 +9734,7 @@
    "source": {
     "title": "Mossback",
     "url": "https://roblox-the-portal.fandom.com/wiki/Mossback",
-    "fetchedAt": "2026-12-02T13:41:11.585Z"
+    "fetchedAt": "2026-12-10T20:54:59.895Z"
    }
   },
   {
@@ -9290,7 +9781,7 @@
    "source": {
     "title": "Noble Beret",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Beret",
-    "fetchedAt": "2026-12-02T13:41:11.590Z"
+    "fetchedAt": "2026-12-10T20:55:00.507Z"
    }
   },
   {
@@ -9320,7 +9811,7 @@
    "source": {
     "title": "Noble Blouse (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Blouse_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.593Z"
+    "fetchedAt": "2026-12-10T20:55:01.127Z"
    }
   },
   {
@@ -9350,7 +9841,7 @@
    "source": {
     "title": "Noble Boots (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Boots_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.596Z"
+    "fetchedAt": "2026-12-10T20:55:01.709Z"
    }
   },
   {
@@ -9380,7 +9871,7 @@
    "source": {
     "title": "Noble Breeches (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Breeches_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.599Z"
+    "fetchedAt": "2026-12-10T20:55:02.290Z"
    }
   },
   {
@@ -9410,7 +9901,7 @@
    "source": {
     "title": "Noble Coat (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Coat_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.603Z"
+    "fetchedAt": "2026-12-10T20:55:02.920Z"
    }
   },
   {
@@ -9440,7 +9931,7 @@
    "source": {
     "title": "Noble Coat (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Coat_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.608Z"
+    "fetchedAt": "2026-12-10T20:55:03.527Z"
    }
   },
   {
@@ -9470,7 +9961,7 @@
    "source": {
     "title": "Noble Court Gloves (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Court_Gloves_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.611Z"
+    "fetchedAt": "2026-12-10T20:55:04.079Z"
    }
   },
   {
@@ -9517,7 +10008,7 @@
    "source": {
     "title": "Noble Ribbon",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Ribbon",
-    "fetchedAt": "2026-12-02T13:41:11.614Z"
+    "fetchedAt": "2026-12-10T20:55:04.744Z"
    }
   },
   {
@@ -9547,7 +10038,7 @@
    "source": {
     "title": "Noble Shoes (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Shoes_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.617Z"
+    "fetchedAt": "2026-12-10T20:55:05.286Z"
    }
   },
   {
@@ -9577,7 +10068,7 @@
    "source": {
     "title": "Noble Skirt (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Skirt_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.621Z"
+    "fetchedAt": "2026-12-10T20:55:05.880Z"
    }
   },
   {
@@ -9607,7 +10098,7 @@
    "source": {
     "title": "Noble Trousers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Trousers",
-    "fetchedAt": "2026-12-02T13:41:11.624Z"
+    "fetchedAt": "2026-12-10T20:55:06.517Z"
    }
   },
   {
@@ -9637,7 +10128,7 @@
    "source": {
     "title": "Noble Vest (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Vest_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.627Z"
+    "fetchedAt": "2026-12-10T20:55:07.114Z"
    }
   },
   {
@@ -9667,7 +10158,7 @@
    "source": {
     "title": "Noble Vestments",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Vestments",
-    "fetchedAt": "2026-12-02T13:41:11.630Z"
+    "fetchedAt": "2026-12-10T20:55:07.683Z"
    }
   },
   {
@@ -9697,7 +10188,7 @@
    "source": {
     "title": "Noble Winter Gloves (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Winter_Gloves_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.633Z"
+    "fetchedAt": "2026-12-10T20:55:08.276Z"
    }
   },
   {
@@ -9736,7 +10227,7 @@
    "source": {
     "title": "Nutcracker Mustache",
     "url": "https://roblox-the-portal.fandom.com/wiki/Nutcracker_Mustache",
-    "fetchedAt": "2026-12-02T13:41:11.637Z"
+    "fetchedAt": "2026-12-10T20:55:09.047Z"
    }
   },
   {
@@ -9783,7 +10274,7 @@
    "source": {
     "title": "Nutcracker Shako",
     "url": "https://roblox-the-portal.fandom.com/wiki/Nutcracker_Shako",
-    "fetchedAt": "2026-12-02T13:41:11.641Z"
+    "fetchedAt": "2026-12-10T20:55:09.520Z"
    }
   },
   {
@@ -9882,7 +10373,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -9893,7 +10384,7 @@
    "source": {
     "title": "Oakward",
     "url": "https://roblox-the-portal.fandom.com/wiki/Oakward",
-    "fetchedAt": "2026-12-02T13:41:11.645Z"
+    "fetchedAt": "2026-12-10T20:55:10.106Z"
    }
   },
   {
@@ -9969,7 +10460,7 @@
    "source": {
     "title": "Outrider Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Boots",
-    "fetchedAt": "2026-12-02T13:41:11.666Z"
+    "fetchedAt": "2026-12-10T20:55:12.508Z"
    }
   },
   {
@@ -10053,7 +10544,7 @@
    "source": {
     "title": "Outrider Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Gloves",
-    "fetchedAt": "2026-12-02T13:41:11.673Z"
+    "fetchedAt": "2026-12-10T20:55:13.200Z"
    }
   },
   {
@@ -10161,7 +10652,7 @@
    "source": {
     "title": "Outrider Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Hood",
-    "fetchedAt": "2026-12-02T13:41:11.683Z"
+    "fetchedAt": "2026-12-10T20:55:13.726Z"
    }
   },
   {
@@ -10269,7 +10760,7 @@
    "source": {
     "title": "Outrider Jerkin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Jerkin",
-    "fetchedAt": "2026-12-02T13:41:11.691Z"
+    "fetchedAt": "2026-12-10T20:55:14.360Z"
    }
   },
   {
@@ -10377,7 +10868,7 @@
    "source": {
     "title": "Outrider Skirt",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Skirt",
-    "fetchedAt": "2026-12-02T13:41:11.713Z"
+    "fetchedAt": "2026-12-10T20:55:14.909Z"
    }
   },
   {
@@ -10406,7 +10897,7 @@
    "source": {
     "title": "Pale Wisp",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pale_Wisp",
-    "fetchedAt": "2026-12-02T13:41:11.725Z"
+    "fetchedAt": "2026-12-10T20:55:15.502Z"
    }
   },
   {
@@ -10453,7 +10944,7 @@
    "source": {
     "title": "Patchhound Cap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Patchhound_Cap",
-    "fetchedAt": "2026-12-02T13:41:11.733Z"
+    "fetchedAt": "2026-12-10T20:55:16.126Z"
    }
   },
   {
@@ -10558,7 +11049,7 @@
     },
     {
      "source": "Drop",
-     "details": "Scarecrow Goblin, 1 in 434.5 per drop slot"
+     "details": "Scarecrow Goblin, 1 in 437.5 per drop slot"
     }
    ],
    "categories": [
@@ -10569,7 +11060,7 @@
    "source": {
     "title": "Patchwork Robe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Patchwork_Robe",
-    "fetchedAt": "2026-12-02T13:41:11.737Z"
+    "fetchedAt": "2026-12-10T20:55:16.705Z"
    }
   },
   {
@@ -10599,7 +11090,7 @@
    "source": {
     "title": "Peasant Blouse (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Blouse_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.748Z"
+    "fetchedAt": "2026-12-10T20:55:17.371Z"
    }
   },
   {
@@ -10629,7 +11120,7 @@
    "source": {
     "title": "Peasant Boots (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Boots_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.752Z"
+    "fetchedAt": "2026-12-10T20:55:18.032Z"
    }
   },
   {
@@ -10659,7 +11150,7 @@
    "source": {
     "title": "Peasant Farm Gloves (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Farm_Gloves_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.762Z"
+    "fetchedAt": "2026-12-10T20:55:18.486Z"
    }
   },
   {
@@ -10706,7 +11197,7 @@
    "source": {
     "title": "Peasant Flat Cap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Flat_Cap",
-    "fetchedAt": "2026-12-02T13:41:11.766Z"
+    "fetchedAt": "2026-12-10T20:55:19.068Z"
    }
   },
   {
@@ -10753,7 +11244,7 @@
    "source": {
     "title": "Peasant Headscarf",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Headscarf",
-    "fetchedAt": "2026-12-02T13:41:11.770Z"
+    "fetchedAt": "2026-12-10T20:55:19.679Z"
    }
   },
   {
@@ -10800,7 +11291,7 @@
    "source": {
     "title": "Peasant Kerchief",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Kerchief",
-    "fetchedAt": "2026-12-02T13:41:11.773Z"
+    "fetchedAt": "2026-12-10T20:55:20.407Z"
    }
   },
   {
@@ -10830,7 +11321,7 @@
    "source": {
     "title": "Peasant Shoes (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Shoes_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.779Z"
+    "fetchedAt": "2026-12-10T20:55:20.892Z"
    }
   },
   {
@@ -10860,7 +11351,7 @@
    "source": {
     "title": "Peasant Skirt (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Skirt_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.783Z"
+    "fetchedAt": "2026-12-10T20:55:21.550Z"
    }
   },
   {
@@ -10890,7 +11381,7 @@
    "source": {
     "title": "Peasant Smock (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Smock_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.787Z"
+    "fetchedAt": "2026-12-10T20:55:22.079Z"
    }
   },
   {
@@ -10920,7 +11411,7 @@
    "source": {
     "title": "Peasant Trousers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Trousers",
-    "fetchedAt": "2026-12-02T13:41:11.791Z"
+    "fetchedAt": "2026-12-10T20:55:22.753Z"
    }
   },
   {
@@ -10950,7 +11441,7 @@
    "source": {
     "title": "Peasant Tunic",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Tunic",
-    "fetchedAt": "2026-12-02T13:41:11.797Z"
+    "fetchedAt": "2026-12-10T20:55:23.384Z"
    }
   },
   {
@@ -10980,7 +11471,7 @@
    "source": {
     "title": "Peasant Work Gloves (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Work_Gloves_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:11.802Z"
+    "fetchedAt": "2026-12-10T20:55:23.884Z"
    }
   },
   {
@@ -11010,7 +11501,7 @@
    "source": {
     "title": "Peasant Workpants (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Workpants_(Masculine)",
-    "fetchedAt": "2026-12-02T13:41:11.807Z"
+    "fetchedAt": "2026-12-10T20:55:24.569Z"
    }
   },
   {
@@ -11105,7 +11596,7 @@
     },
     {
      "source": "Drop",
-     "details": "Scarecrow Goblin, 1 in 434.5 per drop slot"
+     "details": "Scarecrow Goblin, 1 in 437.5 per drop slot"
     },
     {
      "source": "Container",
@@ -11121,7 +11612,7 @@
    "source": {
     "title": "Peekaboo",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peekaboo",
-    "fetchedAt": "2026-12-02T13:41:11.811Z"
+    "fetchedAt": "2026-12-10T20:55:25.168Z"
    }
   },
   {
@@ -11159,7 +11650,7 @@
    "source": {
     "title": "Peppermint Wings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peppermint_Wings",
-    "fetchedAt": "2026-12-02T13:41:11.819Z"
+    "fetchedAt": "2026-12-10T20:55:25.731Z"
    }
   },
   {
@@ -11268,7 +11759,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -11279,7 +11770,7 @@
    "source": {
     "title": "Petrified Greaves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Petrified_Greaves",
-    "fetchedAt": "2026-12-02T13:41:11.825Z"
+    "fetchedAt": "2026-12-10T20:55:26.370Z"
    }
   },
   {
@@ -11312,7 +11803,7 @@
    "source": {
     "title": "Pickaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pickaxe",
-    "fetchedAt": "2026-12-02T13:41:11.830Z"
+    "fetchedAt": "2026-12-10T20:55:26.906Z"
    }
   },
   {
@@ -11364,7 +11855,7 @@
    "source": {
     "title": "Pig Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pig_Hat",
-    "fetchedAt": "2026-12-02T13:41:11.833Z"
+    "fetchedAt": "2026-12-10T20:55:27.581Z"
    }
   },
   {
@@ -11408,7 +11899,7 @@
    "source": {
     "title": "Pig Snout",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pig_Snout",
-    "fetchedAt": "2026-12-02T13:41:11.839Z"
+    "fetchedAt": "2026-12-10T20:55:28.126Z"
    }
   },
   {
@@ -11509,7 +12000,7 @@
     },
     {
      "source": "Drop",
-     "details": "Buckethead Goblin, 1 in 300 per drop slot"
+     "details": "Buckethead Goblin, 1 in 300.5 per drop slot"
     },
     {
      "source": "Drop",
@@ -11524,7 +12015,7 @@
    "source": {
     "title": "Pipe Greaves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pipe_Greaves",
-    "fetchedAt": "2026-12-02T13:41:11.843Z"
+    "fetchedAt": "2026-12-10T20:55:28.695Z"
    }
   },
   {
@@ -11571,7 +12062,7 @@
    "source": {
     "title": "Plague Mask",
     "url": "https://roblox-the-portal.fandom.com/wiki/Plague_Mask",
-    "fetchedAt": "2026-12-02T13:41:11.848Z"
+    "fetchedAt": "2026-12-10T20:55:29.333Z"
    }
   },
   {
@@ -11610,7 +12101,7 @@
    "source": {
     "title": "Plaid Santa Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Plaid_Santa_Hat",
-    "fetchedAt": "2026-12-02T13:41:11.851Z"
+    "fetchedAt": "2026-12-10T20:55:29.894Z"
    }
   },
   {
@@ -11640,7 +12131,7 @@
    "source": {
     "title": "Plaid Scarf (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Plaid_Scarf_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:11.858Z"
+    "fetchedAt": "2026-12-10T20:55:30.546Z"
    }
   },
   {
@@ -11724,11 +12215,11 @@
     },
     {
      "source": "Drop",
-     "details": "Cog Crab, 1 in 347.3 per drop slot"
+     "details": "Cog Crab, 1 in 350.3 per drop slot"
     },
     {
      "source": "Drop",
-     "details": "Kettle Beetle, 1 in 414.3 per drop slot"
+     "details": "Kettle Beetle, 1 in 417.3 per drop slot"
     },
     {
      "source": "Drop",
@@ -11743,7 +12234,7 @@
    "source": {
     "title": "Pot Armor",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pot_Armor",
-    "fetchedAt": "2026-12-02T13:41:11.861Z"
+    "fetchedAt": "2026-12-10T20:55:31.116Z"
    }
   },
   {
@@ -11816,7 +12307,7 @@
     },
     {
      "source": "Drop",
-     "details": "Scarecrow Goblin, 1 in 434.5 per drop slot"
+     "details": "Scarecrow Goblin, 1 in 437.5 per drop slot"
     }
    ],
    "categories": [
@@ -11827,7 +12318,7 @@
    "source": {
     "title": "Ragwrap Sandals",
     "url": "https://roblox-the-portal.fandom.com/wiki/Ragwrap_Sandals",
-    "fetchedAt": "2026-12-02T13:41:11.865Z"
+    "fetchedAt": "2026-12-10T20:55:31.777Z"
    }
   },
   {
@@ -11935,7 +12426,7 @@
    "source": {
     "title": "Raven Cuirass",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Cuirass",
-    "fetchedAt": "2026-12-02T13:41:11.871Z"
+    "fetchedAt": "2026-12-10T20:55:32.342Z"
    }
   },
   {
@@ -12019,7 +12510,7 @@
    "source": {
     "title": "Raven Gauntlets",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Gauntlets",
-    "fetchedAt": "2026-12-02T13:41:11.878Z"
+    "fetchedAt": "2026-12-10T20:55:33.077Z"
    }
   },
   {
@@ -12095,7 +12586,7 @@
    "source": {
     "title": "Raven Sabatons",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Sabatons",
-    "fetchedAt": "2026-12-02T13:41:11.881Z"
+    "fetchedAt": "2026-12-10T20:55:33.520Z"
    }
   },
   {
@@ -12203,7 +12694,7 @@
    "source": {
     "title": "Raven Sallet",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Sallet",
-    "fetchedAt": "2026-12-02T13:41:11.886Z"
+    "fetchedAt": "2026-12-10T20:55:34.104Z"
    }
   },
   {
@@ -12311,7 +12802,7 @@
    "source": {
     "title": "Raven Tassets",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Tassets",
-    "fetchedAt": "2026-12-02T13:41:11.896Z"
+    "fetchedAt": "2026-12-10T20:55:34.735Z"
    }
   },
   {
@@ -12426,7 +12917,7 @@
    "source": {
     "title": "Ravencrest",
     "url": "https://roblox-the-portal.fandom.com/wiki/Ravencrest",
-    "fetchedAt": "2026-12-02T13:41:11.903Z"
+    "fetchedAt": "2026-12-10T20:55:35.478Z"
    }
   },
   {
@@ -12468,7 +12959,7 @@
    "source": {
     "title": "Rolling Pin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rolling_Pin",
-    "fetchedAt": "2026-12-02T13:41:11.908Z"
+    "fetchedAt": "2026-12-10T20:55:35.965Z"
    }
   },
   {
@@ -12559,7 +13050,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -12571,7 +13062,7 @@
    "source": {
     "title": "Rootcleaver",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rootcleaver",
-    "fetchedAt": "2026-12-02T13:41:11.911Z"
+    "fetchedAt": "2026-12-10T20:55:36.517Z"
    }
   },
   {
@@ -12648,7 +13139,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -12659,7 +13150,7 @@
    "source": {
     "title": "Rootwalkers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rootwalkers",
-    "fetchedAt": "2026-12-02T13:41:11.917Z"
+    "fetchedAt": "2026-12-10T20:55:37.107Z"
    }
   },
   {
@@ -12768,7 +13259,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -12779,7 +13270,7 @@
    "source": {
     "title": "Rootweave Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rootweave_Pants",
-    "fetchedAt": "2026-12-02T13:41:11.920Z"
+    "fetchedAt": "2026-12-10T20:55:37.720Z"
    }
   },
   {
@@ -12853,7 +13344,7 @@
    "source": {
     "title": "Ruby Bangle",
     "url": "https://roblox-the-portal.fandom.com/wiki/Ruby_Bangle",
-    "fetchedAt": "2026-12-02T13:41:11.925Z"
+    "fetchedAt": "2026-12-10T20:55:38.332Z"
    }
   },
   {
@@ -12956,7 +13447,7 @@
    "source": {
     "title": "Rusty Cleaver",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rusty_Cleaver",
-    "fetchedAt": "2026-12-02T13:41:11.928Z"
+    "fetchedAt": "2026-12-10T20:55:39.032Z"
    }
   },
   {
@@ -12986,7 +13477,7 @@
    "source": {
     "title": "Santa Breeches (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Santa_Breeches_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:11.932Z"
+    "fetchedAt": "2026-12-10T20:55:39.552Z"
    }
   },
   {
@@ -13016,7 +13507,7 @@
    "source": {
     "title": "Santa Coat (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Santa_Coat_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:11.935Z"
+    "fetchedAt": "2026-12-10T20:55:40.180Z"
    }
   },
   {
@@ -13055,7 +13546,97 @@
    "source": {
     "title": "Santa Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Santa_Hat",
-    "fetchedAt": "2026-12-02T13:41:11.938Z"
+    "fetchedAt": "2026-12-10T20:55:40.750Z"
+   }
+  },
+  {
+   "name": "Sapling Bow",
+   "tier": "T0",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Bow",
+   "handType": "Two handed (2H)",
+   "statRequirement": {
+    "stat": "AGI",
+    "value": 12
+   },
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 9,
+     "max": 18,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    },
+    {
+     "stat": "Max MP",
+     "min": 15,
+     "max": 30,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "MP Regen",
+     "min": 1,
+     "max": 2,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "Pierce",
+     "min": 2,
+     "max": 4,
+     "isPercent": true,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Rate",
+     "min": 2,
+     "max": 4,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Damage",
+     "min": 10,
+     "max": 20,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Attack Speed",
+     "min": -0.03,
+     "max": -0.03,
+     "isPercent": false,
+     "type": "Fixed",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [],
+   "sources": [
+    {
+     "source": "Shop",
+     "details": "Sold by Breda, and every restock brings 1, all year"
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Bow Weapons",
+    "T0 Equipment"
+   ],
+   "source": {
+    "title": "Sapling Bow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Sapling_Bow",
+    "fetchedAt": "2026-12-10T20:55:41.372Z"
    }
   },
   {
@@ -13084,7 +13665,7 @@
    "source": {
     "title": "Scissors",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scissors",
-    "fetchedAt": "2026-12-02T13:41:11.941Z"
+    "fetchedAt": "2026-12-10T20:55:41.929Z"
    }
   },
   {
@@ -13176,7 +13757,7 @@
    "source": {
     "title": "Scrap Gauntlets",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scrap_Gauntlets",
-    "fetchedAt": "2026-12-02T13:41:11.943Z"
+    "fetchedAt": "2026-12-10T20:55:42.553Z"
    }
   },
   {
@@ -13279,7 +13860,7 @@
    "source": {
     "title": "Scrap Sledge",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scrap_Sledge",
-    "fetchedAt": "2026-12-02T13:41:11.950Z"
+    "fetchedAt": "2026-12-10T20:55:43.152Z"
    }
   },
   {
@@ -13395,7 +13976,7 @@
    "source": {
     "title": "Scrapmail",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scrapmail",
-    "fetchedAt": "2026-12-02T13:41:11.954Z"
+    "fetchedAt": "2026-12-10T20:55:43.729Z"
    }
   },
   {
@@ -13477,7 +14058,7 @@
    "source": {
     "title": "Seraph Dagger",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Dagger",
-    "fetchedAt": "2026-12-02T13:41:11.959Z"
+    "fetchedAt": "2026-12-10T20:55:44.290Z"
    }
   },
   {
@@ -13551,7 +14132,97 @@
    "source": {
     "title": "Seraph Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Greatsword",
-    "fetchedAt": "2026-12-02T13:41:11.962Z"
+    "fetchedAt": "2026-12-10T20:55:45.010Z"
+   }
+  },
+  {
+   "name": "Seraph Longbow",
+   "tier": "T4",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Bow",
+   "handType": "Two handed (2H)",
+   "statRequirement": {
+    "stat": "AGI",
+    "value": 47
+   },
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 92.4,
+     "max": 185,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    },
+    {
+     "stat": "Max MP",
+     "min": 78,
+     "max": 156,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "MP Regen",
+     "min": 3.6,
+     "max": 7,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "Pierce",
+     "min": 7.2,
+     "max": 14,
+     "isPercent": true,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Rate",
+     "min": 12,
+     "max": 24,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Damage",
+     "min": 48,
+     "max": 96,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Attack Speed",
+     "min": -0.05,
+     "max": -0.05,
+     "isPercent": false,
+     "type": "Fixed",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [],
+   "sources": [
+    {
+     "source": "Transmute",
+     "details": "Mad Sage turns Tempered Longbow into this with Sunrune Heart x6. Full rules on Transmute."
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Bow Weapons",
+    "T4 Equipment"
+   ],
+   "source": {
+    "title": "Seraph Longbow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Longbow",
+    "fetchedAt": "2026-12-10T20:55:45.576Z"
    }
   },
   {
@@ -13625,7 +14296,7 @@
    "source": {
     "title": "Seraph Mace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Mace",
-    "fetchedAt": "2026-12-02T13:41:11.968Z"
+    "fetchedAt": "2026-12-10T20:55:46.186Z"
    }
   },
   {
@@ -13699,7 +14370,7 @@
    "source": {
     "title": "Seraph Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Maul",
-    "fetchedAt": "2026-12-02T13:41:11.970Z"
+    "fetchedAt": "2026-12-10T20:55:46.730Z"
    }
   },
   {
@@ -13780,7 +14451,7 @@
    "source": {
     "title": "Seraph Shield",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Shield",
-    "fetchedAt": "2026-12-02T13:41:11.975Z"
+    "fetchedAt": "2026-12-10T20:55:47.357Z"
    }
   },
   {
@@ -13862,7 +14533,7 @@
    "source": {
     "title": "Seraph Staff",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Staff",
-    "fetchedAt": "2026-12-02T13:41:11.984Z"
+    "fetchedAt": "2026-12-10T20:55:47.933Z"
    }
   },
   {
@@ -13936,7 +14607,7 @@
    "source": {
     "title": "Seraph Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Sword",
-    "fetchedAt": "2026-12-02T13:41:11.987Z"
+    "fetchedAt": "2026-12-10T20:55:48.605Z"
    }
   },
   {
@@ -14018,7 +14689,7 @@
    "source": {
     "title": "Seraph Wand",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Wand",
-    "fetchedAt": "2026-12-02T13:41:11.995Z"
+    "fetchedAt": "2026-12-10T20:55:49.148Z"
    }
   },
   {
@@ -14078,7 +14749,7 @@
    "source": {
     "title": "Silly Pumpkin Head",
     "url": "https://roblox-the-portal.fandom.com/wiki/Silly_Pumpkin_Head",
-    "fetchedAt": "2026-12-02T13:41:12.004Z"
+    "fetchedAt": "2026-12-10T20:55:50.907Z"
    }
   },
   {
@@ -14136,7 +14807,7 @@
    "source": {
     "title": "Silver Chain",
     "url": "https://roblox-the-portal.fandom.com/wiki/Silver_Chain",
-    "fetchedAt": "2026-12-02T13:41:12.008Z"
+    "fetchedAt": "2026-12-10T20:55:51.539Z"
    }
   },
   {
@@ -14201,7 +14872,7 @@
    "source": {
     "title": "Silver Tribridge Trophy",
     "url": "https://roblox-the-portal.fandom.com/wiki/Silver_Tribridge_Trophy",
-    "fetchedAt": "2026-12-02T13:41:12.011Z"
+    "fetchedAt": "2026-12-10T20:55:52.104Z"
    }
   },
   {
@@ -14230,7 +14901,7 @@
    "source": {
     "title": "Skullbone Pickaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Skullbone_Pickaxe",
-    "fetchedAt": "2026-12-02T13:41:12.014Z"
+    "fetchedAt": "2026-12-10T20:55:52.711Z"
    }
   },
   {
@@ -14290,7 +14961,7 @@
    "source": {
     "title": "Sneaky Pumpkin Head",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sneaky_Pumpkin_Head",
-    "fetchedAt": "2026-12-02T13:41:12.016Z"
+    "fetchedAt": "2026-12-10T20:55:53.305Z"
    }
   },
   {
@@ -14329,7 +15000,7 @@
    "source": {
     "title": "Snowflake Santa Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Snowflake_Santa_Hat",
-    "fetchedAt": "2026-12-02T13:41:12.020Z"
+    "fetchedAt": "2026-12-10T20:55:53.954Z"
    }
   },
   {
@@ -14430,7 +15101,7 @@
     },
     {
      "source": "Drop",
-     "details": "Buckethead Goblin, 1 in 300 per drop slot"
+     "details": "Buckethead Goblin, 1 in 300.5 per drop slot"
     },
     {
      "source": "Drop",
@@ -14445,7 +15116,7 @@
    "source": {
     "title": "Soupbucket",
     "url": "https://roblox-the-portal.fandom.com/wiki/Soupbucket",
-    "fetchedAt": "2026-12-02T13:41:12.023Z"
+    "fetchedAt": "2026-12-10T20:55:54.525Z"
    }
   },
   {
@@ -14508,7 +15179,7 @@
    "source": {
     "title": "Spirit Glider",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spirit_Glider",
-    "fetchedAt": "2026-12-02T13:41:12.030Z"
+    "fetchedAt": "2026-12-10T20:55:55.115Z"
    }
   },
   {
@@ -14617,7 +15288,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -14628,7 +15299,7 @@
    "source": {
     "title": "Spore Vest",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spore_Vest",
-    "fetchedAt": "2026-12-02T13:41:12.034Z"
+    "fetchedAt": "2026-12-10T20:55:55.756Z"
    }
   },
   {
@@ -14733,7 +15404,7 @@
     },
     {
      "source": "Drop",
-     "details": "Scarecrow Goblin, 1 in 434.5 per drop slot"
+     "details": "Scarecrow Goblin, 1 in 437.5 per drop slot"
     }
    ],
    "categories": [
@@ -14744,7 +15415,7 @@
    "source": {
     "title": "Stitched Leggings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Stitched_Leggings",
-    "fetchedAt": "2026-12-02T13:41:12.038Z"
+    "fetchedAt": "2026-12-10T20:55:56.418Z"
    }
   },
   {
@@ -14821,7 +15492,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -14832,7 +15503,7 @@
    "source": {
     "title": "Stonebark Greaves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Stonebark_Greaves",
-    "fetchedAt": "2026-12-02T13:41:12.042Z"
+    "fetchedAt": "2026-12-10T20:55:56.960Z"
    }
   },
   {
@@ -14887,7 +15558,7 @@
    "source": {
     "title": "Straw Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Straw_Hat",
-    "fetchedAt": "2026-12-02T13:41:12.047Z"
+    "fetchedAt": "2026-12-10T20:55:57.522Z"
    }
   },
   {
@@ -14917,7 +15588,7 @@
    "source": {
     "title": "Sylvan Bodice (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sylvan_Bodice_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:12.051Z"
+    "fetchedAt": "2026-12-10T20:55:58.165Z"
    }
   },
   {
@@ -14947,7 +15618,7 @@
    "source": {
     "title": "Sylvan Skirt (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sylvan_Skirt_(Feminine)",
-    "fetchedAt": "2026-12-02T13:41:12.053Z"
+    "fetchedAt": "2026-12-10T20:55:58.741Z"
    }
   },
   {
@@ -15055,7 +15726,131 @@
    "source": {
     "title": "Tempered Hammer",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tempered_Hammer",
-    "fetchedAt": "2026-12-02T13:41:12.056Z"
+    "fetchedAt": "2026-12-10T20:55:59.432Z"
+   }
+  },
+  {
+   "name": "Tempered Longbow",
+   "tier": "T4",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Bow",
+   "handType": "Two handed (2H)",
+   "statRequirement": {
+    "stat": "AGI",
+    "value": 47
+   },
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 77,
+     "max": 154,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    },
+    {
+     "stat": "Max MP",
+     "min": 65,
+     "max": 130,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "MP Regen",
+     "min": 3,
+     "max": 6,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "Pierce",
+     "min": 6,
+     "max": 12,
+     "isPercent": true,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Rate",
+     "min": 10,
+     "max": 20,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Damage",
+     "min": 40,
+     "max": 80,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Attack Speed",
+     "min": -0.05,
+     "max": -0.05,
+     "isPercent": false,
+     "type": "Fixed",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [
+    {
+     "result": "Azrael Longbow",
+     "heart": "Wraith Heart x6"
+    },
+    {
+     "result": "Behemoth Longbow",
+     "heart": "Warblood Heart x6"
+    },
+    {
+     "result": "Leviathan Longbow",
+     "heart": "Tidal Heart x6"
+    },
+    {
+     "result": "Seraph Longbow",
+     "heart": "Sunrune Heart x6"
+    }
+   ],
+   "recipe": [
+    {
+     "item": "Iron Ingot",
+     "qty": 48
+    },
+    {
+     "item": "Steel Ingot",
+     "qty": 12
+    },
+    {
+     "item": "Folded Steel",
+     "qty": 12
+    },
+    {
+     "item": "Damascus Steel",
+     "qty": 4
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Blacksmith, unlocked through Eren"
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Bow Weapons",
+    "T4 Equipment"
+   ],
+   "source": {
+    "title": "Tempered Longbow",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Tempered_Longbow",
+    "fetchedAt": "2026-12-10T20:55:59.910Z"
    }
   },
   {
@@ -15163,7 +15958,7 @@
    "source": {
     "title": "Tempered Poleaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tempered_Poleaxe",
-    "fetchedAt": "2026-12-02T13:41:12.062Z"
+    "fetchedAt": "2026-12-10T20:56:00.785Z"
    }
   },
   {
@@ -15248,7 +16043,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -15259,7 +16054,7 @@
    "source": {
     "title": "Thorngrasp",
     "url": "https://roblox-the-portal.fandom.com/wiki/Thorngrasp",
-    "fetchedAt": "2026-12-02T13:41:12.067Z"
+    "fetchedAt": "2026-12-10T20:56:01.149Z"
    }
   },
   {
@@ -15368,7 +16163,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -15379,7 +16174,7 @@
    "source": {
     "title": "Thornguard Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Thornguard_Hood",
-    "fetchedAt": "2026-12-02T13:41:12.071Z"
+    "fetchedAt": "2026-12-10T20:56:01.763Z"
    }
   },
   {
@@ -15478,7 +16273,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -15490,7 +16285,7 @@
    "source": {
     "title": "Thornprick",
     "url": "https://roblox-the-portal.fandom.com/wiki/Thornprick",
-    "fetchedAt": "2026-12-02T13:41:12.076Z"
+    "fetchedAt": "2026-12-10T20:56:02.402Z"
    }
   },
   {
@@ -15565,7 +16360,7 @@
     },
     {
      "source": "Drop",
-     "details": "Buckethead Goblin, 1 in 300 per drop slot"
+     "details": "Buckethead Goblin, 1 in 300.5 per drop slot"
     },
     {
      "source": "Drop",
@@ -15585,7 +16380,7 @@
    "source": {
     "title": "Tin Can Smasher",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tin_Can_Smasher",
-    "fetchedAt": "2026-12-02T13:41:12.081Z"
+    "fetchedAt": "2026-12-10T20:56:02.986Z"
    }
   },
   {
@@ -15669,7 +16464,7 @@
    "source": {
     "title": "Tin Treaders",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tin_Treaders",
-    "fetchedAt": "2026-12-02T13:41:12.089Z"
+    "fetchedAt": "2026-12-10T20:56:03.535Z"
    }
   },
   {
@@ -15716,7 +16511,7 @@
    "source": {
     "title": "Tinker's Goggles",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tinker's_Goggles",
-    "fetchedAt": "2026-12-02T13:41:12.092Z"
+    "fetchedAt": "2026-12-10T20:56:04.150Z"
    }
   },
   {
@@ -15772,7 +16567,7 @@
     },
     {
      "source": "Drop",
-     "details": "Patch Hound, 1 in 411.8 per drop slot"
+     "details": "Patch Hound, 1 in 419.8 per drop slot"
     },
     {
      "source": "Drop",
@@ -15787,7 +16582,7 @@
    "source": {
     "title": "Trailblazer Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Boots",
-    "fetchedAt": "2026-12-02T13:41:12.100Z"
+    "fetchedAt": "2026-12-10T20:56:05.338Z"
    }
   },
   {
@@ -15851,7 +16646,7 @@
     },
     {
      "source": "Drop",
-     "details": "Patch Hound, 1 in 411.8 per drop slot"
+     "details": "Patch Hound, 1 in 419.8 per drop slot"
     },
     {
      "source": "Drop",
@@ -15866,7 +16661,7 @@
    "source": {
     "title": "Trailblazer Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Gloves",
-    "fetchedAt": "2026-12-02T13:41:12.104Z"
+    "fetchedAt": "2026-12-10T20:56:05.943Z"
    }
   },
   {
@@ -15954,7 +16749,7 @@
     },
     {
      "source": "Drop",
-     "details": "Patch Hound, 1 in 411.8 per drop slot"
+     "details": "Patch Hound, 1 in 419.8 per drop slot"
     },
     {
      "source": "Drop",
@@ -15969,7 +16764,7 @@
    "source": {
     "title": "Trailblazer Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Hood",
-    "fetchedAt": "2026-12-02T13:41:12.108Z"
+    "fetchedAt": "2026-12-10T20:56:06.521Z"
    }
   },
   {
@@ -16057,7 +16852,7 @@
     },
     {
      "source": "Drop",
-     "details": "Patch Hound, 1 in 411.8 per drop slot"
+     "details": "Patch Hound, 1 in 419.8 per drop slot"
     },
     {
      "source": "Drop",
@@ -16072,7 +16867,7 @@
    "source": {
     "title": "Trailblazer Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Pants",
-    "fetchedAt": "2026-12-02T13:41:12.111Z"
+    "fetchedAt": "2026-12-10T20:56:07.131Z"
    }
   },
   {
@@ -16160,7 +16955,7 @@
     },
     {
      "source": "Drop",
-     "details": "Patch Hound, 1 in 411.8 per drop slot"
+     "details": "Patch Hound, 1 in 419.8 per drop slot"
     },
     {
      "source": "Drop",
@@ -16175,7 +16970,7 @@
    "source": {
     "title": "Trailblazer Vest",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Vest",
-    "fetchedAt": "2026-12-02T13:41:12.117Z"
+    "fetchedAt": "2026-12-10T20:56:07.719Z"
    }
   },
   {
@@ -16266,7 +17061,7 @@
     },
     {
      "source": "Drop",
-     "details": "Buckethead Goblin, 1 in 300 per drop slot"
+     "details": "Buckethead Goblin, 1 in 300.5 per drop slot"
     },
     {
      "source": "Drop",
@@ -16281,7 +17076,7 @@
    "source": {
     "title": "Trashcan Lid",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trashcan_Lid",
-    "fetchedAt": "2026-12-02T13:41:12.120Z"
+    "fetchedAt": "2026-12-10T20:56:08.375Z"
    }
   },
   {
@@ -16328,7 +17123,7 @@
    "source": {
     "title": "Traveler Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Traveler_Hat",
-    "fetchedAt": "2026-12-02T13:41:12.124Z"
+    "fetchedAt": "2026-12-10T20:56:08.947Z"
    }
   },
   {
@@ -16358,7 +17153,7 @@
    "source": {
     "title": "Traveler Trousers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Traveler_Trousers",
-    "fetchedAt": "2026-12-02T13:41:12.127Z"
+    "fetchedAt": "2026-12-10T20:56:09.482Z"
    }
   },
   {
@@ -16388,7 +17183,7 @@
    "source": {
     "title": "Traveler Tunic",
     "url": "https://roblox-the-portal.fandom.com/wiki/Traveler_Tunic",
-    "fetchedAt": "2026-12-02T13:41:12.130Z"
+    "fetchedAt": "2026-12-10T20:56:10.142Z"
    }
   },
   {
@@ -16430,7 +17225,7 @@
    "source": {
     "title": "Tree Branch",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tree_Branch",
-    "fetchedAt": "2026-12-02T13:41:12.132Z"
+    "fetchedAt": "2026-12-10T20:56:10.744Z"
    }
   },
   {
@@ -16459,7 +17254,7 @@
    "source": {
     "title": "Truffle Trowel",
     "url": "https://roblox-the-portal.fandom.com/wiki/Truffle_Trowel",
-    "fetchedAt": "2026-12-02T13:41:12.136Z"
+    "fetchedAt": "2026-12-10T20:56:11.346Z"
    }
   },
   {
@@ -16514,7 +17309,7 @@
    "source": {
     "title": "Tumpeng Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tumpeng_Hat",
-    "fetchedAt": "2026-12-02T13:41:12.138Z"
+    "fetchedAt": "2026-12-10T20:56:11.957Z"
    }
   },
   {
@@ -16544,7 +17339,41 @@
    "source": {
     "title": "Tweed Cape (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tweed_Cape_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:12.140Z"
+    "fetchedAt": "2026-12-10T20:56:12.592Z"
+   }
+  },
+  {
+   "name": "Twig Slingshot",
+   "tier": "Tutorial",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Shooter",
+   "handType": "Two handed (2H)",
+   "statRequirement": null,
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 10,
+     "max": 20,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [],
+   "sources": [],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Shooter Weapons",
+    "Tutorial Equipment"
+   ],
+   "source": {
+    "title": "Twig Slingshot",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Twig_Slingshot",
+    "fetchedAt": "2026-12-10T20:56:13.143Z"
    }
   },
   {
@@ -16591,7 +17420,126 @@
    "source": {
     "title": "Vagabond Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Vagabond_Hat",
-    "fetchedAt": "2026-12-02T13:41:12.142Z"
+    "fetchedAt": "2026-12-10T20:56:13.743Z"
+   }
+  },
+  {
+   "name": "Vinecurl",
+   "tier": "T3",
+   "type": "Weapon",
+   "slot": "Main Hand",
+   "weaponType": "Bow",
+   "handType": "Two handed (2H)",
+   "statRequirement": {
+    "stat": "AGI",
+    "value": 37
+   },
+   "stats": [
+    {
+     "stat": "Physical Damage",
+     "min": 53,
+     "max": 106,
+     "isPercent": false,
+     "type": "Primary",
+     "chance": "Always"
+    },
+    {
+     "stat": "Max MP",
+     "min": 50,
+     "max": 100,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "MP Regen",
+     "min": 2,
+     "max": 4,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "40%"
+    },
+    {
+     "stat": "Pierce",
+     "min": 5,
+     "max": 10,
+     "isPercent": true,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Rate",
+     "min": 8,
+     "max": 16,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Crit Damage",
+     "min": 32,
+     "max": 64,
+     "isPercent": false,
+     "type": "Secondary",
+     "chance": "20%"
+    },
+    {
+     "stat": "Attack Speed",
+     "min": -0.05,
+     "max": -0.05,
+     "isPercent": false,
+     "type": "Fixed",
+     "chance": "Always"
+    }
+   ],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [
+    {
+     "item": "Wood",
+     "qty": 48
+    },
+    {
+     "item": "Enchanted Wood",
+     "qty": 12
+    },
+    {
+     "item": "Memory Sap",
+     "qty": 12
+    },
+    {
+     "item": "Living Bark",
+     "qty": 12
+    },
+    {
+     "item": "Fossilized Amber",
+     "qty": 4
+    }
+   ],
+   "sources": [
+    {
+     "source": "Craft",
+     "details": "Crafted at Blacksmith, unlocked through Eren"
+    },
+    {
+     "source": "Drop",
+     "details": "Queen Bakung, 1 in 100 per drop slot"
+    },
+    {
+     "source": "Lycaros Event",
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Weapons",
+    "Bow Weapons",
+    "T3 Equipment"
+   ],
+   "source": {
+    "title": "Vinecurl",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Vinecurl",
+    "fetchedAt": "2026-12-10T20:56:14.386Z"
    }
   },
   {
@@ -16676,7 +17624,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -16687,7 +17635,7 @@
    "source": {
     "title": "Vinetouch Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Vinetouch_Gloves",
-    "fetchedAt": "2026-12-02T13:41:12.146Z"
+    "fetchedAt": "2026-12-10T20:56:14.952Z"
    }
   },
   {
@@ -16796,7 +17744,7 @@
     },
     {
      "source": "Lycaros Event",
-     "details": "In the Lycaros Event prize pool, 0.45% per rolled prize."
+     "details": "In the Lycaros Event prize pool, 0.43% per rolled prize."
     }
    ],
    "categories": [
@@ -16807,7 +17755,7 @@
    "source": {
     "title": "Vineweave Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Vineweave_Pants",
-    "fetchedAt": "2026-12-02T13:41:12.152Z"
+    "fetchedAt": "2026-12-10T20:56:15.556Z"
    }
   },
   {
@@ -16892,7 +17840,7 @@
    "source": {
     "title": "Voidguard",
     "url": "https://roblox-the-portal.fandom.com/wiki/Voidguard",
-    "fetchedAt": "2026-12-02T13:41:12.157Z"
+    "fetchedAt": "2026-12-10T20:56:16.172Z"
    }
   },
   {
@@ -16966,7 +17914,7 @@
     },
     {
      "source": "Drop",
-     "details": "Spore Deer, 1 in 300 per drop slot"
+     "details": "Spore Deer, 1 in 300.2 per drop slot"
     },
     {
      "source": "Drop",
@@ -16986,7 +17934,7 @@
    "source": {
     "title": "Voidlantern",
     "url": "https://roblox-the-portal.fandom.com/wiki/Voidlantern",
-    "fetchedAt": "2026-12-02T13:41:12.161Z"
+    "fetchedAt": "2026-12-10T20:56:16.769Z"
    }
   },
   {
@@ -17016,7 +17964,7 @@
    "source": {
     "title": "Warden Legguards",
     "url": "https://roblox-the-portal.fandom.com/wiki/Warden_Legguards",
-    "fetchedAt": "2026-12-02T13:41:12.166Z"
+    "fetchedAt": "2026-12-10T20:56:17.300Z"
    }
   },
   {
@@ -17046,7 +17994,7 @@
    "source": {
     "title": "Warden Robes",
     "url": "https://roblox-the-portal.fandom.com/wiki/Warden_Robes",
-    "fetchedAt": "2026-12-02T13:41:12.169Z"
+    "fetchedAt": "2026-12-10T20:56:18.004Z"
    }
   },
   {
@@ -17084,7 +18032,7 @@
    "source": {
     "title": "Warp Wings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Warp_Wings",
-    "fetchedAt": "2026-12-02T13:41:12.171Z"
+    "fetchedAt": "2026-12-10T20:56:18.604Z"
    }
   },
   {
@@ -17117,7 +18065,7 @@
    "source": {
     "title": "Watering Can",
     "url": "https://roblox-the-portal.fandom.com/wiki/Watering_Can",
-    "fetchedAt": "2026-12-02T13:41:12.174Z"
+    "fetchedAt": "2026-12-10T20:56:19.252Z"
    }
   },
   {
@@ -17155,7 +18103,7 @@
    "source": {
     "title": "Wayfarer Pack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wayfarer_Pack",
-    "fetchedAt": "2026-12-02T13:41:12.177Z"
+    "fetchedAt": "2026-12-10T20:56:19.725Z"
    }
   },
   {
@@ -17202,7 +18150,7 @@
    "source": {
     "title": "Witch Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Witch_Hat",
-    "fetchedAt": "2026-12-02T13:41:12.206Z"
+    "fetchedAt": "2026-12-10T20:56:21.616Z"
    }
   },
   {
@@ -17256,7 +18204,7 @@
    "source": {
     "title": "Wooden Beads",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Beads",
-    "fetchedAt": "2026-12-02T13:41:12.210Z"
+    "fetchedAt": "2026-12-10T20:56:22.120Z"
    }
   },
   {
@@ -17322,7 +18270,7 @@
    "source": {
     "title": "Wooden Club",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Club",
-    "fetchedAt": "2026-12-02T13:41:12.213Z"
+    "fetchedAt": "2026-12-10T20:56:22.780Z"
    }
   },
   {
@@ -17381,7 +18329,7 @@
    "source": {
     "title": "Wooden Glider",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Glider",
-    "fetchedAt": "2026-12-02T13:41:12.219Z"
+    "fetchedAt": "2026-12-10T20:56:23.344Z"
    }
   },
   {
@@ -17463,7 +18411,7 @@
    "source": {
     "title": "Wooden Shiv",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Shiv",
-    "fetchedAt": "2026-12-02T13:41:12.223Z"
+    "fetchedAt": "2026-12-10T20:56:24.073Z"
    }
   },
   {
@@ -17545,7 +18493,7 @@
    "source": {
     "title": "Wooden Slingshot",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Slingshot",
-    "fetchedAt": "2026-12-02T13:41:12.228Z"
+    "fetchedAt": "2026-12-10T20:56:24.541Z"
    }
   },
   {
@@ -17619,7 +18567,7 @@
    "source": {
     "title": "Wooden Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Sword",
-    "fetchedAt": "2026-12-02T13:41:12.235Z"
+    "fetchedAt": "2026-12-10T20:56:25.173Z"
    }
   },
   {
@@ -17649,7 +18597,7 @@
    "source": {
     "title": "Work Boots (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Work_Boots_(Unisex)",
-    "fetchedAt": "2026-12-02T13:41:12.239Z"
+    "fetchedAt": "2026-12-10T20:56:25.749Z"
    }
   },
   {
@@ -17703,7 +18651,7 @@
    "source": {
     "title": "Woven Bracelet",
     "url": "https://roblox-the-portal.fandom.com/wiki/Woven_Bracelet",
-    "fetchedAt": "2026-12-02T13:41:12.242Z"
+    "fetchedAt": "2026-12-10T20:56:26.367Z"
    }
   },
   {
@@ -17808,7 +18756,7 @@
     },
     {
      "source": "Drop",
-     "details": "Scarecrow Goblin, 1 in 434.5 per drop slot"
+     "details": "Scarecrow Goblin, 1 in 437.5 per drop slot"
     }
    ],
    "categories": [
@@ -17819,7 +18767,7 @@
    "source": {
     "title": "X-Eyes Sack",
     "url": "https://roblox-the-portal.fandom.com/wiki/X-Eyes_Sack",
-    "fetchedAt": "2026-12-02T13:41:12.252Z"
+    "fetchedAt": "2026-12-10T20:56:26.917Z"
    }
   }
  ]
