@@ -4,7 +4,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { imageUrl, ItemIcon } from '../ItemIcon.tsx';
 import { SANS, fit, loadImg } from '../build/GearImage.tsx';
 import { WISH_TH, fmtDate, isOfficer, sb, tbl, type Wish, type WishKind } from './data.ts';
-import { Empty, ItemList, Panel, Section, Who, btnDanger, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
+import { ItemPicker } from './ItemPicker.tsx';
+import { Empty, Panel, Section, Who, btnDanger, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
 
 interface Row { item: string; qty: number; people: number }
 
@@ -92,21 +93,20 @@ export function Wishes({ d, reload, props }: TabProps) {
       <Panel className="mb-6">
         <div className="grid grid-cols-1 gap-2 sm:grid-cols-[160px_1fr_96px] lg:grid-cols-[160px_1fr_96px_1fr_auto]">
           <select className={inp} value={f.kind} onChange={(e) => setF({ ...f, kind: e.target.value as WishKind })} aria-label="ประเภท">{Object.entries(WISH_TH).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
-          <input className={inp} list="g-wish-items" maxLength={80} placeholder="ชื่อของ" value={f.item} onChange={(e) => setF({ ...f, item: e.target.value })} aria-label="ชื่อของ" />
+          <ItemPicker label="ชื่อของ" placeholder="ชื่อของ" items={props.catalog} cats={['weapon', 'armor', 'acc', 'fashion', 'tool', 'material', 'food', 'stone', 'book', 'pet', 'mount', 'device']} value={f.item} onChange={(v) => setF({ ...f, item: v })} />
           <input type="number" min={1} className={`${inp} tabular-nums`} value={f.qty} onChange={(e) => setF({ ...f, qty: e.target.value })} aria-label="จำนวน" />
           <input className={`${inp} sm:col-span-2 lg:col-span-1`} maxLength={200} placeholder="หมายเหตุ เช่น ค่าสุ่ม T3 ขึ้นไป" value={f.note} onChange={(e) => setF({ ...f, note: e.target.value })} aria-label="หมายเหตุ" />
           <button type="button" className={btnPrimary} disabled={busy || !f.item.trim()} onClick={add}>ลงรายการ</button>
         </div>
         <div className="mt-2"><Msg /></div>
-        <ItemList id="g-wish-items" names={props.itemNames} />
       </Panel>
       {!list.length ? <Empty>ยังไม่มีรายการ</Empty> : (
-        <ul className="grid grid-cols-1 gap-px bg-bronze-dim md:grid-cols-2 2xl:grid-cols-3">
+        <ul className="grid grid-cols-1 gap-2 md:grid-cols-2 2xl:grid-cols-3">
           {list.map((w) => {
             const mine = w.user_id === d.me.user_id;
             return (
-              <li key={w.id} className="flex items-start gap-3 bg-obsidian p-4">
-                <span className="flex size-12 shrink-0 items-center justify-center bg-panel-2"><ItemIcon name={w.item} size={40} /></span>
+              <li key={w.id} className="flex items-start gap-3 border border-bronze-dim bg-obsidian p-4">
+                <span className="flex size-12 shrink-0 items-center justify-center bg-panel-2"><ItemIcon name={w.item} size={40} fallback={w.item.slice(0, 1)} /></span>
                 <span className="min-w-0 flex-1">
                   <span className="block text-[12px] text-faint">{WISH_TH[w.kind]} · {fmtDate(w.created_at, false)}</span>
                   <span className="block truncate text-[16px] font-semibold text-parchment-hi">{w.item} <span className="text-muted tabular-nums">×{w.qty}</span></span>

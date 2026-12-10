@@ -159,3 +159,37 @@ export function getDataDateRange(): { newest: string; oldest: string } {
     return { newest: dates.at(-1) ?? '', oldest: dates[0] ?? '' };
   } catch { return { newest: '', oldest: '' }; }
 }
+
+/** หมวดของในเกม (ใช้ในตัวเลือกไอเท็มของหน้ากิลด์) */
+export type ItemCat = 'weapon' | 'armor' | 'acc' | 'fashion' | 'tool' | 'material' | 'food' | 'stone' | 'book' | 'pet' | 'mount' | 'device' | 'boss';
+export interface CatalogItem { n: string; c: ItemCat }
+/** รายการของทั้งหมดที่มีรูปในวิกิ พร้อมหมวด — ของหน้ากิลด์ (คลัง/แบ่งของ/ของที่ต้องการ) */
+export function getItemCatalog(): CatalogItem[] {
+  const img = getImageMap();
+  const has = (n: string) => !!(img[n] || img[`SS: ${n}`]);
+  const out = new Map<string, ItemCat>();
+  const add = (n: string | null | undefined, c: ItemCat) => { if (n && !out.has(n) && has(n)) out.set(n, c); };
+  const slotCat = (slot: string, type: string): ItemCat =>
+    type === 'Tool' || slot === 'Lantern' ? 'tool'
+      : slot === 'Main Hand' || slot === 'Off Hand' ? 'weapon'
+        : ['Head', 'Chest', 'Hands', 'Legs', 'Feet'].includes(slot) ? 'armor'
+          : ['Necklace', 'Bracelet', 'Bag'].includes(slot) ? 'acc' : 'fashion';
+  for (const e of list('equipment', S.Equipment)) add(e.name, slotCat(e.slot ?? '', e.type ?? ''));
+  for (const x of list('spirit-stones', S.SpiritStone)) add(x.name, 'stone');
+  for (const x of list('pets', S.Pet)) add(x.name, 'pet');
+  for (const x of list('mounts', S.Mount)) add(x.name, 'mount');
+  const raw = (f: string) => (JSON.parse(readFileSync(join(process.cwd(), 'data', `${f}.json`), 'utf8')).items ?? []) as Record<string, unknown>[];
+  for (const x of raw('buff-foods')) add(x.name as string, 'food');
+  for (const x of raw('crops')) add(x.name as string, 'food');
+  for (const x of raw('skill-books')) add(x.name as string, 'book');
+  for (const x of raw('electricals')) add(x.name as string, 'device');
+  for (const r of raw('recipes')) {
+    for (const m of (r.materials as { item?: string }[] | undefined) ?? []) add(m.item, 'material');
+    add(r.result as string, 'material');
+  }
+  for (const mo of raw('monsters')) {
+    if (/Boss/.test(String(mo.category))) add(mo.name as string, 'boss');
+    for (const d of (mo.drops as (string | { item?: string; name?: string })[] | undefined) ?? []) add(typeof d === 'string' ? d : d.item ?? d.name, 'material');
+  }
+  return [...out].map(([n, c]) => ({ n, c })).sort((a, b) => a.n.localeCompare(b.n));
+}

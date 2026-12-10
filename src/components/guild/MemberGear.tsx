@@ -52,9 +52,9 @@ export function MemberGear({ m, props }: { m: Member; props: GuildProps }) {
           {shown.map((c) => (
             <div key={c.id}>
               <p className="mb-1.5 text-[12px] font-semibold text-faint">{c.label}</p>
-              <ul className="grid grid-cols-1 gap-px bg-bronze-dim sm:grid-cols-2 xl:grid-cols-3">
+              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2 xl:grid-cols-3">
                 {c.items.map((x) => (
-                  <li key={x.slot} className="flex items-center gap-3 bg-obsidian p-2.5">
+                  <li key={x.slot} className="flex items-center gap-3 border border-bronze-dim bg-obsidian p-2.5">
                     <span className="flex size-11 shrink-0 items-center justify-center bg-panel-2"><ItemIcon name={x.v!.name} size={36} fallback={x.v!.name.slice(0, 1)} /></span>
                     <span className="min-w-0"><span className="block truncate text-[14px] text-parchment-hi">{x.v!.name}{x.v!.up > 0 && <b className="ml-1 text-signal">+{x.v!.up}</b>}</span><span className="block text-[12px] text-faint">{x.label}{x.v!.sub ? ` · ${x.v!.sub}` : ''}</span></span>
                   </li>

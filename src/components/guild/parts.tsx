@@ -85,10 +85,6 @@ export function Stat({ label, value, sub }: { label: string; value: ReactNode; s
   );
 }
 
-/** datalist ชื่อไอเท็มจากวิกิ (พิมพ์ชื่ออื่นเองได้) */
-export function ItemList({ id, names }: { id: string; names: string[] }) {
-  return <datalist id={id}>{names.map((n) => <option key={n} value={n} />)}</datalist>;
-}
 
 /** รูปโปรไฟล์กิลด์ (ไม่มีรูป = ตัวย่อบนพื้นขาว) */
 export function GuildMark({ g, size = 64 }: { g: Pick<GuildData['guild'], 'emblem' | 'tag' | 'name'>; size?: number }) {

@@ -3,7 +3,8 @@
 import { useState } from 'react';
 import { ItemIcon } from '../ItemIcon.tsx';
 import { fmtDate, isOfficer, rpc } from './data.ts';
-import { Empty, ItemList, Panel, Section, Who, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
+import { ItemPicker } from './ItemPicker.tsx';
+import { Empty, Panel, Section, Who, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
 
 export function Bank({ d, reload, props }: TabProps) {
   const off = isOfficer(d.me);
@@ -22,11 +23,11 @@ export function Bank({ d, reload, props }: TabProps) {
     <div className="grid grid-cols-1 gap-10 xl:grid-cols-[minmax(0,1fr)_400px]">
       <Section eyebrow="Bank" title={`ของในคลัง ${d.bank.length} รายการ`} right={<input className={`${inp} !min-h-10 !w-52`} placeholder="ค้นหาของ" value={q} onChange={(e) => setQ(e.target.value)} aria-label="ค้นหาของในคลัง" />}>
         {!items.length ? <Empty>{d.bank.length ? 'ไม่พบของที่ค้นหา' : 'คลังยังว่าง — ฝากของชิ้นแรกได้จากแผงด้านข้าง'}</Empty> : (
-          <ul className="grid grid-cols-1 gap-px bg-bronze-dim sm:grid-cols-2 2xl:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2 2xl:grid-cols-3">
             {items.map((b) => (
               <li key={b.item}>
-                <button type="button" onClick={() => setF({ ...f, item: b.item })} className="flex w-full items-center gap-3 bg-obsidian p-3 text-left hover:bg-panel" title="เลือกของนี้">
-                  <span className="flex size-12 shrink-0 items-center justify-center bg-panel-2"><ItemIcon name={b.item} size={40} /></span>
+                <button type="button" onClick={() => setF({ ...f, item: b.item })} className="flex w-full items-center gap-3 border border-bronze-dim bg-obsidian p-3 text-left hover:bg-panel" title="เลือกของนี้">
+                  <span className="flex size-12 shrink-0 items-center justify-center bg-panel-2"><ItemIcon name={b.item} size={40} fallback={b.item.slice(0, 1)} /></span>
                   <span className="min-w-0 flex-1"><span className="block truncate text-[15px] font-semibold text-parchment-hi">{b.item}</span><span className="block text-[12px] text-faint">อัปเดต {fmtDate(b.updated_at)}</span></span>
                   <span className="font-display text-[22px] font-bold text-parchment-hi tabular-nums">×{b.qty}</span>
                 </button>
@@ -39,7 +40,7 @@ export function Bank({ d, reload, props }: TabProps) {
         <Section eyebrow="Deposit / Withdraw" title="ฝาก / เบิกของ">
           <Panel>
             <div className="grid grid-cols-[1fr_96px] gap-2">
-              <input className={inp} list="g-bank-items" maxLength={80} placeholder="ชื่อของ" value={f.item} onChange={(e) => setF({ ...f, item: e.target.value })} aria-label="ชื่อของ" />
+              <ItemPicker label="ชื่อของ" placeholder="ชื่อของ" items={props.catalog} cats={['material', 'food', 'stone', 'book', 'weapon', 'armor', 'acc', 'fashion', 'tool', 'pet', 'mount', 'device']} value={f.item} onChange={(v) => setF({ ...f, item: v })} />
               <input type="number" min={1} className={`${inp} tabular-nums`} value={f.qty} onChange={(e) => setF({ ...f, qty: e.target.value })} aria-label="จำนวน" />
               <input className={`${inp} col-span-2`} maxLength={200} placeholder="หมายเหตุ เช่น ใช้คราฟต์อาวุธให้ปาร์ตี้ 1" value={f.note} onChange={(e) => setF({ ...f, note: e.target.value })} />
               <button type="button" className={btnPrimary} disabled={busy || !f.item.trim()} onClick={() => move(1)}>ฝากเข้าคลัง</button>
@@ -47,7 +48,6 @@ export function Bank({ d, reload, props }: TabProps) {
             </div>
             <div className="mt-2"><Msg /></div>
             {!off && <p className="mt-2 text-[12px] text-faint">สมาชิกฝากได้ · เบิกได้เฉพาะหัวหน้า/รองหัวหน้า</p>}
-            <ItemList id="g-bank-items" names={[...new Set([...d.bank.map((b) => b.item), ...props.itemNames])]} />
           </Panel>
         </Section>
         <Section eyebrow="History" title="ประวัติคลัง">

@@ -2,7 +2,9 @@
 /** แบ่งของ: มอบของ (แต้ม DKP / ทอยเต๋า / ตามคิว / หัวหน้ามอบ) · ตารางแต้ม + ปรับแต้ม · ประวัติของที่แจก */
 import { useMemo, useState } from 'react';
 import { LOOT_TH, attendByUser, fmtDate, isOfficer, pointsByUser, rpc, type LootMethod } from './data.ts';
-import { Empty, ItemList, Panel, Section, Who, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
+import { ItemIcon } from '../ItemIcon.tsx';
+import { ItemPicker } from './ItemPicker.tsx';
+import { Empty, Panel, Section, Who, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
 
 export function LootTab({ d, reload, props }: TabProps) {
   const off = isOfficer(d.me);
@@ -35,7 +37,7 @@ export function LootTab({ d, reload, props }: TabProps) {
           <Section eyebrow="Award" title="มอบของให้สมาชิก">
             <Panel>
               <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                <label className="text-[13px] text-muted">ของ<input className={`${inp} mt-1`} list="g-items" maxLength={80} value={f.item} onChange={(e) => setF({ ...f, item: e.target.value })} placeholder="ชื่อไอเท็ม" /></label>
+                <div className="text-[13px] text-muted">ของ<ItemPicker className="mt-1" label="ของที่จะแจก" items={props.catalog} cats={['weapon', 'armor', 'acc', 'fashion', 'tool', 'material', 'food', 'stone', 'book', 'pet', 'mount', 'device']} value={f.item} onChange={(v) => setF({ ...f, item: v })} /></div>
                 <label className="text-[13px] text-muted">จากนัด (ไม่บังคับ)<select className={`${inp} mt-1`} value={f.event} onChange={(e) => { setF({ ...f, event: e.target.value }); setRolls(null); }}>
                   <option value="">— ไม่ผูกกับนัด (ผู้มีสิทธิ์ = ทุกคน) —</option>{events.map((e) => <option key={e.id} value={e.id}>{fmtDate(e.starts_at)} · {e.title}{e.closed ? '' : ' (ยังไม่เช็คชื่อ)'}</option>)}
                 </select></label>
@@ -59,7 +61,6 @@ export function LootTab({ d, reload, props }: TabProps) {
                 <button type="button" className={btnPrimary} disabled={busy || !f.item.trim() || !f.to} onClick={award}>บันทึกการแจกของ</button>
                 <Msg />
               </div>
-              <ItemList id="g-items" names={props.itemNames} />
             </Panel>
           </Section>
         )}
@@ -70,6 +71,7 @@ export function LootTab({ d, reload, props }: TabProps) {
             <ul className="flex flex-col divide-y divide-bronze-dim border-y border-bronze-dim">
               {d.loot.slice(0, 100).map((l) => (
                 <li key={l.id} className="flex flex-wrap items-center gap-x-4 gap-y-1 py-3">
+                  <span className="flex size-11 shrink-0 items-center justify-center bg-panel-2"><ItemIcon name={l.item} size={36} fallback={l.item.slice(0, 1)} /></span>
                   <span className="min-w-0 flex-1"><span className="block truncate text-[15px] font-semibold text-parchment-hi">{l.item}</span><span className="block text-[12px] text-faint">{fmtDate(l.created_at)} · {LOOT_TH[l.method]}{l.cost ? ` · −${l.cost} แต้ม` : ''}{l.note ? ` · ${l.note}` : ''}</span></span>
                   <Who d={d} id={l.to_user} />
                   {off && <button type="button" className={btnGhost} disabled={busy} onClick={() => confirm(`ยกเลิกรายการ ${l.item}? แต้มที่หักจะคืนให้`) && run(() => rpc('undo_loot', { l: l.id }), 'ยกเลิกแล้ว')}>ยกเลิก</button>}

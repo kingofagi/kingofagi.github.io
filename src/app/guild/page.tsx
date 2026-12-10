@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { GuildApp } from '@/components/guild/GuildApp.tsx';
-import { getBuildData, getCombatData, getPlannerData } from '@/lib/data.ts';
+import { getBuildData, getCombatData, getItemCatalog, getPlannerData } from '@/lib/data.ts';
 
 export const metadata: Metadata = { title: 'จัดการกิลด์', description: 'ระบบกิลด์ The Portal: สมาชิก ยศ บิลด์ นัดตีบอส จัดปาร์ตี้ เช็คชื่อ แบ่งของด้วยแต้ม คลังกิลด์ — ล็อกอินด้วย Discord' };
 
@@ -8,7 +8,6 @@ export const metadata: Metadata = { title: 'จัดการกิลด์', 
 export default function GuildPage() {
   const build = getBuildData();
   const plan = getPlannerData();
-  const itemNames = [...new Set(build.items.map((i) => i.name))].sort();
   const jobs = [...new Set((plan.skills as { job?: string | null }[]).map((s) => s.job).filter((j): j is string => !!j))].sort();
-  return <GuildApp build={build} combat={getCombatData()} plan={plan} itemNames={itemNames} jobs={jobs} />;
+  return <GuildApp build={build} combat={getCombatData()} plan={plan} catalog={getItemCatalog()} jobs={jobs} />;
 }

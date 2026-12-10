@@ -94,6 +94,11 @@ with sync_playwright() as p:
                 pg.get_by_role('button', name='สร้างนัด').click(); pg.wait_for_timeout(300)
                 pg.get_by_role('button', name=re.compile('ตีบอสเสาร์')).click(); pg.wait_for_timeout(300)
                 pg.get_by_role('button', name='จัดปาร์ตี้').click(); pg.wait_for_timeout(300)
+            if t == 'loot':
+                pg.get_by_role('combobox', name='ของที่จะแจก').click(); pg.keyboard.type('Az'); pg.wait_for_timeout(400)
+                pg.screenshot(path=f'{OUT}-{tag}-picker.png')
+                pg.keyboard.press('Enter'); pg.wait_for_timeout(200)
+                print('picked:', pg.get_by_role('combobox', name='ของที่จะแจก').input_value())
             if t == 'wishes':
                 pg.get_by_role('button', name='สร้างรูปโพสต์ของกิลด์').click(); pg.wait_for_timeout(800)
             pg.screenshot(path=f'{OUT}-{tag}-{t}.png', full_page=True)
@@ -101,7 +106,7 @@ with sync_playwright() as p:
     pg = run(1440, 900, 'd', ['overview', 'members', 'events', 'loot', 'bank', 'wishes', 'ranking', 'settings'])
     # ฝากของ
     pg.goto(BASE + '/guild/#tab=bank'); pg.reload(); pg.wait_for_timeout(1200)
-    pg.get_by_label('ชื่อของ').fill('Iron Ore'); pg.get_by_role('button', name='ฝากเข้าคลัง').click(); pg.wait_for_timeout(800)
+    pg.get_by_role('combobox', name='ชื่อของ').fill('Iron Ore'); pg.keyboard.press('Escape'); pg.get_by_role('button', name='ฝากเข้าคลัง').click(); pg.wait_for_timeout(800)
     print('bank msg:', pg.get_by_role('status').all_inner_texts())
     run(390, 844, 'm', ['overview', 'events', 'members'])
     # ยังไม่ล็อกอิน

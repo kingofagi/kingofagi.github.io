@@ -7,7 +7,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { sceneArt } from '@/lib/art.ts';
 import { supabaseReady } from '@/lib/supabase.ts';
 import { ROLE_TH, isOfficer, myGuilds, rpc, signInDiscord, signOut, useGuildData, useSession, type MyGuild } from '@/lib/guild-api.ts';
-import type { BuildPageData, CombatData, PlannerData } from '@/lib/data.ts';
+import type { BuildPageData, CatalogItem, CombatData, PlannerData } from '@/lib/data.ts';
 import { setImageMap } from '../ItemIcon.tsx';
 import { Tabs, useHashTab } from '../Tabs.tsx';
 import { GuildMark, Panel, btnGhost, btnPrimary, btnSecondary, inp, useRun } from './parts.tsx';
@@ -20,7 +20,7 @@ import { Wishes } from './Wishes.tsx';
 import { Ranking } from './Ranking.tsx';
 import { Settings } from './Settings.tsx';
 
-export interface GuildProps { build: BuildPageData; combat: CombatData; plan: PlannerData; itemNames: string[]; jobs: string[] }
+export interface GuildProps { build: BuildPageData; combat: CombatData; plan: PlannerData; catalog: CatalogItem[]; jobs: string[] }
 const ACTIVE_KEY = 'portal-guild-active-v1';
 
 const DiscordMark = () => (

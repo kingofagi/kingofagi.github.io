@@ -1688,4 +1688,13 @@ export const EN: Record<string, string> = {
   'ให้เปิด': 'enable',
   'ไฟล์ใหญ่เกิน': 'File larger than',
   'ไม่มีของในหมวดนี้': 'No gear in this category',
+  'ของที่จะแจก': 'Item to award',
+  'พิมพ์หรือเลือกบอส': 'Type or pick a boss',
+  'สกิลบุ๊ค': 'Skill books',
+  'หมวด': 'Category',
+  'เครื่องใช้ไฟฟ้า': 'Devices',
+  'ใช้ชื่อที่พิมพ์ได้เลย': 'the typed name will be used',
+  'ไม่พบในรายการ': 'Not in the list',
+  'วัตถุดิบ/ดรอป': 'Materials/drops',
+  'อาหาร/พืช': 'Food/crops',
 };

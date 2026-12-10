@@ -2,6 +2,7 @@
 /** ดูอันดับในกิลด์: DPS จากบิลด์ (กับบอสที่เลือก) · เลเวล · แต้ม · การเข้าร่วม */
 import { useMemo, useState } from 'react';
 import { fmt } from '../ui.tsx';
+import { ItemIcon } from '../ItemIcon.tsx';
 import { attendByUser, pointsByUser } from './data.ts';
 import { Avatar, Empty, Section, inp, type TabProps } from './parts.tsx';
 import { useBosses, usePower } from './power.ts';
@@ -30,6 +31,7 @@ export function Ranking({ d, props }: TabProps) {
     <Section eyebrow="Ranking" title="อันดับในกิลด์" right={
       <>
         <select className={`${inp} !min-h-10 !w-auto`} value={metric} onChange={(e) => setMetric(e.target.value as Metric)} aria-label="จัดอันดับตาม">{Object.entries(METRIC_TH).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select>
+        {metric === 'dps' && boss && <span className="flex size-10 items-center justify-center bg-panel-2"><ItemIcon name={boss} size={32} /></span>}
         {metric === 'dps' && <select className={`${inp} !min-h-10 !w-auto max-w-56`} value={boss} onChange={(e) => setBoss(e.target.value)} aria-label="บอสเป้าหมาย">{bosses.map((b) => <option key={b.name} value={b.name}>{b.name} (Lv.{b.level})</option>)}</select>}
         <select className={`${inp} !min-h-10 !w-auto`} value={job} onChange={(e) => setJob(e.target.value)} aria-label="อาชีพ"><option value="">ทุกอาชีพ</option>{jobs.map((j) => <option key={j}>{j}</option>)}</select>
       </>

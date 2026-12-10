@@ -2,6 +2,7 @@
 /** ดูภาพรวม: ตัวเลขหลัก · กิจกรรมถัดไป · ประกาศ/กฎ (หัวหน้า/รองโพสต์ได้) */
 import { useState } from 'react';
 import { EKIND_TH, fmtDate, isOfficer, pointsByUser, sb, tbl, type Post } from './data.ts';
+import { ItemIcon } from '../ItemIcon.tsx';
 import { Empty, Panel, Section, Stat, Who, btnDanger, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
 
 export function Overview({ d, reload, go }: TabProps & { go: (t: 'events' | 'members') => void }) {
@@ -78,10 +79,13 @@ export function Overview({ d, reload, go }: TabProps & { go: (t: 'events' | 'mem
                 const yes = d.rsvps.filter((r) => r.event_id === e.id && r.status === 'yes').length;
                 const my = d.rsvps.find((r) => r.event_id === e.id && r.user_id === d.me.user_id);
                 return (
-                  <li key={e.id} className="bg-obsidian p-4">
+                  <li key={e.id} className="flex gap-3 bg-obsidian p-4">
+                    {e.boss && <span className="flex size-12 shrink-0 items-center justify-center bg-panel-2"><ItemIcon name={e.boss} size={40} fallback={e.boss.slice(0, 1)} /></span>}
+                    <div className="min-w-0">
                     <p className="text-[12px] text-faint">{EKIND_TH[e.kind]}{e.boss ? ` · ${e.boss}` : ''}</p>
                     <p className="text-[16px] font-bold text-parchment-hi">{e.title}</p>
                     <p className="mt-1 text-[13px] text-muted tabular-nums">{fmtDate(e.starts_at)} · ไป {yes} คน · {my ? (my.status === 'yes' ? 'คุณตอบไปแล้ว ✓' : my.status === 'maybe' ? 'คุณตอบว่าอาจไป' : 'คุณตอบว่าไม่ว่าง') : 'คุณยังไม่ตอบ'}</p>
+                    </div>
                   </li>
                 );
               })}

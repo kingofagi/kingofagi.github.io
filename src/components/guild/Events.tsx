@@ -5,12 +5,13 @@ import { sendDiscord } from '@/lib/timer-sync.ts';
 import { fmt } from '../ui.tsx';
 import { EKIND_TH, PROLE_TH, fmtDate, isOfficer, rpc, sb, tbl, toLocalInput, type EventKind, type GEvent, type PartyRole, type Rsvp } from './data.ts';
 import { Avatar, Empty, Panel, Section, btnDanger, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
-import { useBosses, usePower } from './power.ts';
+import { usePower } from './power.ts';
+import { ItemPicker } from './ItemPicker.tsx';
+import { ItemIcon } from '../ItemIcon.tsx';
 
 const STATUS_TH = { yes: 'ไป', maybe: 'อาจไป', no: 'ไม่ว่าง' } as const;
 
 function EventForm({ d, reload, props, init, onDone }: TabProps & { init?: GEvent; onDone: () => void }) {
-  const bosses = useBosses(props);
   const [f, setF] = useState({
     kind: (init?.kind ?? 'boss') as EventKind, title: init?.title ?? '', boss: init?.boss ?? '', server: init?.server ?? d.guild.server,
     at: toLocalInput(init ? new Date(init.starts_at) : new Date(Math.ceil(Date.now() / 1800_000) * 1800_000 + 3600_000)),
@@ -41,7 +42,7 @@ function EventForm({ d, reload, props, init, onDone }: TabProps & { init?: GEven
       <p className="mb-3 text-[16px] font-bold text-parchment-hi">{init ? 'แก้ไขนัด' : 'สร้างนัดใหม่'}</p>
       <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
         <label className="text-[13px] text-muted">ประเภท<select className={`${inp} mt-1`} value={f.kind} onChange={(e) => setF({ ...f, kind: e.target.value as EventKind })}>{Object.entries(EKIND_TH).map(([k, v]) => <option key={k} value={k}>{v}</option>)}</select></label>
-        <label className="text-[13px] text-muted">บอส / ดันเจี้ยน<input className={`${inp} mt-1`} list="g-bosses" maxLength={80} value={f.boss} onChange={(e) => setF({ ...f, boss: e.target.value })} placeholder="พิมพ์หรือเลือก" /></label>
+        <div className="text-[13px] text-muted">บอส / ดันเจี้ยน<ItemPicker className="mt-1" label="บอส" placeholder="พิมพ์หรือเลือกบอส" items={props.catalog} cats={['boss']} value={f.boss} onChange={(v) => setF({ ...f, boss: v })} /></div>
         <label className="text-[13px] text-muted">วันเวลา<input type="datetime-local" className={`${inp} mt-1`} value={f.at} onChange={(e) => setF({ ...f, at: e.target.value })} /></label>
         <label className="text-[13px] text-muted">เซิร์ฟ<input className={`${inp} mt-1`} maxLength={40} value={f.server} onChange={(e) => setF({ ...f, server: e.target.value })} /></label>
         <label className="text-[13px] text-muted sm:col-span-2">ชื่อนัด<input className={`${inp} mt-1`} maxLength={120} value={f.title} onChange={(e) => setF({ ...f, title: e.target.value })} placeholder="เว้นว่าง = ตั้งจากประเภท + บอส" /></label>
@@ -58,7 +59,6 @@ function EventForm({ d, reload, props, init, onDone }: TabProps & { init?: GEven
           {!roles.length && <span className="self-center text-[12px] text-faint">เพิ่ม role ของเซิร์ฟเวอร์ได้ที่ "ตั้งค่ากิลด์"</span>}
         </div>
       </fieldset>
-      <datalist id="g-bosses">{bosses.map((b) => <option key={b.name} value={b.name}>{`Lv.${b.level}`}</option>)}</datalist>
       <div className="mt-4 flex flex-wrap items-center gap-3">
         {d.webhook ? <label className="flex items-center gap-2 text-[14px] text-muted"><input type="checkbox" className="size-4 accent-white" checked={notify} onChange={(e) => setNotify(e.target.checked)} />แจ้งเข้า Discord</label> : <span className="text-[12px] text-faint">ใส่ webhook ในแท็บตั้งค่ากิลด์เพื่อแจ้งเข้า Discord</span>}
         <span className="ml-auto flex gap-2"><button type="button" className={btnGhost} onClick={onDone}>ยกเลิก</button><button type="button" className={btnPrimary} disabled={busy} onClick={submit}>{init ? 'บันทึกการแก้ไข' : 'สร้างนัด'}</button></span>
@@ -91,7 +91,7 @@ function EventDetail({ e, ...p }: TabProps & { e: GEvent }) {
   const Person = ({ r, right }: { r: Rsvp; right?: React.ReactNode }) => {
     const m = memberOf(r.user_id); const pw = power.get(r.user_id);
     return (
-      <li className="flex items-center gap-3 bg-obsidian px-3 py-2">
+      <li className="flex items-center gap-3 border border-bronze-dim bg-obsidian px-3 py-2">
         <Avatar m={m} size={28} />
         <span className="min-w-0 flex-1"><span className="block truncate text-[14px] text-parchment-hi">{m?.name ?? 'อดีตสมาชิก'}</span>
           <span className="block truncate text-[12px] text-faint">{PROLE_TH[r.role]}{m?.job ? ` · ${m.job}` : ''}{m ? ` · Lv.${m.level}` : ''}{pw ? ` · DPS ${fmt(pw.dps)}` : ''}</span></span>
@@ -123,7 +123,7 @@ function EventDetail({ e, ...p }: TabProps & { e: GEvent }) {
         {(['yes', 'maybe', 'no'] as const).map((s) => (
           <div key={s}>
             <p className="mb-2 text-[13px] font-semibold text-parchment-hi">{STATUS_TH[s]} <span className="font-normal text-faint">{byStatus(s).length}</span></p>
-            {byStatus(s).length ? <ul className="flex flex-col gap-px bg-bronze-dim">{byStatus(s).map((r) => <Person key={r.user_id} r={r} right={r.attended ? <span className="text-[12px] text-parchment-hi">มาจริง ✓</span> : null} />)}</ul> : <p className="text-[13px] text-faint">—</p>}
+            {byStatus(s).length ? <ul className="flex flex-col gap-1">{byStatus(s).map((r) => <Person key={r.user_id} r={r} right={r.attended ? <span className="text-[12px] text-parchment-hi">มาจริง ✓</span> : null} />)}</ul> : <p className="text-[13px] text-faint">—</p>}
           </div>
         ))}
       </div>
@@ -150,7 +150,7 @@ function EventDetail({ e, ...p }: TabProps & { e: GEvent }) {
                 <div key={i} className="border border-bronze-dim">
                   <div className="flex items-baseline justify-between bg-panel px-3 py-2"><p className="font-bold text-parchment-hi">ปาร์ตี้ {i + 1}</p><p className="text-[12px] text-faint tabular-nums">{list.length} คน{total ? ` · DPS ${fmt(total)}` : ''}</p></div>
                   <p className="px-3 py-1.5 text-[12px] text-faint">{Object.entries(roles).map(([k, v]) => `${PROLE_TH[k as PartyRole]} ${v}`).join(' · ') || 'ยังไม่มีคน'}</p>
-                  <ul className="flex flex-col gap-px bg-bronze-dim">{list.map((r) => <Person key={r.user_id} r={r} right={mode === 'party' && <button type="button" className={btnGhost} disabled={busy} onClick={() => run(() => rpc('set_party', { e: e.id, u: r.user_id, p: null }))} aria-label="เอาออกจากปาร์ตี้">✕</button>} />)}</ul>
+                  <ul className="flex flex-col gap-1">{list.map((r) => <Person key={r.user_id} r={r} right={mode === 'party' && <button type="button" className={btnGhost} disabled={busy} onClick={() => run(() => rpc('set_party', { e: e.id, u: r.user_id, p: null }))} aria-label="เอาออกจากปาร์ตี้">✕</button>} />)}</ul>
                 </div>
               );
             })}
@@ -158,7 +158,7 @@ function EventDetail({ e, ...p }: TabProps & { e: GEvent }) {
           {mode === 'party' && (
             <div className="mt-4">
               <p className="mb-2 text-[13px] font-semibold text-parchment-hi">ยังไม่ได้จัด <span className="font-normal text-faint">{unassigned.length}</span></p>
-              <ul className="grid grid-cols-1 gap-px bg-bronze-dim sm:grid-cols-2">
+              <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2">
                 {unassigned.map((r) => (
                   <Person key={r.user_id} r={r} right={
                     <select aria-label="ใส่ปาร์ตี้" className={`${inp} !min-h-9 !w-auto`} value="" disabled={busy} onChange={(x) => run(() => rpc('set_party', { e: e.id, u: r.user_id, p: Number(x.target.value) }))}>
@@ -175,9 +175,9 @@ function EventDetail({ e, ...p }: TabProps & { e: GEvent }) {
         <Panel>
           <p className="text-[14px] text-muted">ติ๊กคนที่มาจริง แล้วกดบันทึก — ได้คนละ <b className="text-parchment-hi">{pts}</b> แต้ม (บันทึกซ้ำได้ แต้มของนัดนี้คิดใหม่ทั้งหมด)</p>
           <div className="mt-3 flex gap-2"><button type="button" className={btnGhost} onClick={() => setChecked(new Set(d.members.map((m) => m.user_id)))}>เลือกทุกคน</button><button type="button" className={btnGhost} onClick={() => setChecked(new Set())}>ล้าง</button></div>
-          <ul className="mt-2 grid grid-cols-1 gap-px bg-bronze-dim sm:grid-cols-2 lg:grid-cols-3">
+          <ul className="mt-2 grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
             {d.members.map((m) => (
-              <li key={m.user_id} className="bg-obsidian">
+              <li key={m.user_id} className="border border-bronze-dim bg-obsidian">
                 <label className="flex min-h-11 cursor-pointer items-center gap-3 px-3">
                   <input type="checkbox" className="size-4 accent-white" checked={checked.has(m.user_id)} onChange={(x) => { const n = new Set(checked); if (x.target.checked) n.add(m.user_id); else n.delete(m.user_id); setChecked(n); }} />
                   <Avatar m={m} size={24} /><span className="truncate text-[14px] text-parchment-hi">{m.name}</span>
@@ -225,6 +225,7 @@ export function Events(p: TabProps) {
                     <span className="font-display text-[28px] leading-none font-bold text-parchment-hi tabular-nums">{when.getDate()}</span>
                     <span className="text-[12px] text-muted tabular-nums">{when.toLocaleTimeString('th-TH', { hour: '2-digit', minute: '2-digit' })}</span>
                   </span>
+                  {e.boss && <span className="hidden size-14 shrink-0 items-center justify-center bg-panel-2 sm:flex"><ItemIcon name={e.boss} size={48} fallback={e.boss.slice(0, 1)} /></span>}
                   <span className="min-w-0 flex-1">
                     <span className="block text-[12px] text-faint">{EKIND_TH[e.kind]}{e.boss ? ` · ${e.boss}` : ''}{e.server ? ` · เซิร์ฟ ${e.server}` : ''}{e.closed ? ' · เช็คชื่อแล้ว' : ''}</span>
                     <span className="block truncate text-[18px] font-bold text-parchment-hi">{e.title}</span>
