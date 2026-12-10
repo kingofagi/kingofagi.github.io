@@ -7,9 +7,35 @@ import { EKIND_TH, PROLE_TH, fmtDate, isOfficer, rpc, sb, tbl, toLocalInput, typ
 import { Avatar, Empty, Panel, Section, btnDanger, btnGhost, btnPrimary, btnSecondary, inp, useRun, type TabProps } from './parts.tsx';
 import { usePower } from './power.ts';
 import { ItemPicker } from './ItemPicker.tsx';
-import { ItemIcon } from '../ItemIcon.tsx';
+import { ItemIcon, imageUrl } from '../ItemIcon.tsx';
 
 const STATUS_TH = { yes: 'ไป', maybe: 'อาจไป', no: 'ไม่ว่าง' } as const;
+
+/** ส่งประกาศนัดเข้า Discord เป็นการ์ด (embed) */
+async function announce(d: TabProps['d'], row: Pick<GEvent, 'kind' | 'title' | 'boss' | 'server' | 'starts_at' | 'note'>, mentions: string[]) {
+  if (!d.webhook) throw new Error('ยังไม่ได้ใส่ webhook ในแท็บตั้งค่ากิลด์');
+  const unix = Math.floor(Date.parse(row.starts_at) / 1000);
+  const roleIds = mentions.filter((m) => /^\d+$/.test(m));
+  const tag = [...(mentions.includes('everyone') ? ['@everyone'] : mentions.includes('here') ? ['@here'] : []), ...roleIds.map((id) => `<@&${id}>`)].join(' ');
+  const base = (process.env.NEXT_PUBLIC_BASE_PATH || '').replace(/\/$/, '');
+  const bossImg = row.boss ? imageUrl(row.boss, 128) : null;
+  // แต่ละประกาศเป็นการ์ด (embed) แยกกัน มีแถบสีด้านซ้าย → อ่านง่าย ไม่ติดกันเป็นพรืด · แท็ก role ต้องอยู่ใน content ถึงจะเด้งแจ้งเตือน
+  const embed = {
+    color: 0xff2d55,
+    author: { name: `${d.guild.name}${d.guild.tag ? ` [${d.guild.tag}]` : ''}`.slice(0, 250), ...(d.guild.emblem ? { icon_url: d.guild.emblem } : {}) },
+    title: `📅 นัด${EKIND_TH[row.kind]} · ${row.title}`.slice(0, 250),
+    url: `${location.origin}${base}/guild/#tab=events`,
+    ...(row.note ? { description: `📢 ${row.note}`.slice(0, 3900) } : {}),
+    fields: [
+      { name: '🕒 เวลา', value: `<t:${unix}:F>\n(<t:${unix}:R>)`, inline: true },
+      ...(row.boss ? [{ name: '👹 บอส / ดันเจี้ยน', value: row.boss.slice(0, 100), inline: true }] : []),
+      ...(row.server ? [{ name: '🌐 เซิร์ฟ', value: row.server.slice(0, 100), inline: true }] : []),
+    ],
+    ...(bossImg ? { thumbnail: { url: bossImg } } : {}),
+    footer: { text: 'ตอบรับ ไป / อาจไป / ไม่ว่าง ที่หน้า "จัดการกิลด์" · THE PORTAL TOOLKIT' },
+  };
+  await sendDiscord(d.webhook, { username: d.guild.name.slice(0, 32), avatar_url: d.guild.emblem || undefined, content: tag || undefined, embeds: [embed], allowed_mentions: { parse: mentions.includes('everyone') || mentions.includes('here') ? ['everyone'] : [], roles: roleIds } });
+}
 
 function EventForm({ d, reload, props, init, onDone }: TabProps & { init?: GEvent; onDone: () => void }) {
   const [f, setF] = useState({
@@ -29,11 +55,7 @@ function EventForm({ d, reload, props, init, onDone }: TabProps & { init?: GEven
     if (init) await tbl(sb()!.from('guild_events').update(row).eq('id', init.id));
     else await tbl(sb()!.from('guild_events').insert({ ...row, guild_id: d.guild.id }));
     if (notify && d.webhook) {
-      const unix = Math.floor(at.getTime() / 1000);
-      const roleIds = mentions.filter((m) => /^\d+$/.test(m));
-      const tag = [...(mentions.includes('everyone') ? ['@everyone'] : mentions.includes('here') ? ['@here'] : []), ...roleIds.map((id) => `<@&${id}>`)].join(' ');
-      const content = `${tag ? `${tag}\n` : ''}📅 **${d.guild.name}** นัด${EKIND_TH[row.kind]}: ${row.title}${row.boss ? ` (${row.boss})` : ''}\n🕒 <t:${unix}:F> (<t:${unix}:R>)${row.server ? `\n🌐 เซิร์ฟ ${row.server}` : ''}${row.note ? `\n\n📢 ${row.note}` : ''}\n\nตอบรับที่หน้า "จัดการกิลด์" บนเว็บ THE PORTAL TOOLKIT`.slice(0, 1990);
-      try { await sendDiscord(d.webhook, { username: d.guild.name.slice(0, 32), avatar_url: d.guild.emblem || undefined, content, allowed_mentions: { parse: mentions.includes('everyone') || mentions.includes('here') ? ['everyone'] : [], roles: roleIds } }); } catch (e) { throw new Error(`บันทึกนัดแล้ว แต่ส่ง Discord ไม่สำเร็จ: ${(e as Error).message}`); }
+      try { await announce(d, row, mentions); } catch (e) { throw new Error(`บันทึกนัดแล้ว แต่ส่ง Discord ไม่สำเร็จ: ${(e as Error).message}`); }
     }
     onDone();
   });
@@ -133,6 +155,7 @@ function EventDetail({ e, ...p }: TabProps & { e: GEvent }) {
           <button type="button" className={mode === 'party' ? btnPrimary : btnSecondary} onClick={() => setMode(mode === 'party' ? '' : 'party')}>จัดปาร์ตี้</button>
           <button type="button" className={mode === 'check' ? btnPrimary : btnSecondary} onClick={() => setMode(mode === 'check' ? '' : 'check')}>เช็คชื่อ{e.closed ? ' (แก้ไข)' : ''}</button>
           <button type="button" className={btnGhost} onClick={() => setMode(mode === 'edit' ? '' : 'edit')}>แก้ไขนัด</button>
+          {d.webhook && <button type="button" className={btnGhost} disabled={busy} onClick={() => confirm('ส่งประกาศนัดนี้เข้า Discord อีกครั้ง?') && run(() => announce(d, e, e.mentions ?? []), 'ส่งประกาศเข้า Discord แล้ว')}>ส่งประกาศซ้ำ</button>}
           <button type="button" className={btnDanger} disabled={busy} onClick={() => confirm(`ลบนัด "${e.title}"? แต้มที่ให้จากนัดนี้จะถูกลบด้วย`) && run(() => tbl(sb()!.from('guild_events').delete().eq('id', e.id)), 'ลบนัดแล้ว')}>ลบนัด</button>
         </div>
       )}
