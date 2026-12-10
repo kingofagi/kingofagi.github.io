@@ -275,7 +275,7 @@ export function CharacterCardButton({ data, autoOpen = false }: { data: CardData
       setMsg('คัดลอกรูปแล้ว — วางในดิสคอร์ด/เฟซบุ๊กได้เลย');
     } catch { setMsg('เบราว์เซอร์นี้คัดลอกรูปไม่ได้ — ใช้ปุ่มดาวน์โหลดแทน'); }
   };
-  const seg = (on: boolean) => `min-h-9 flex-1 px-2 text-[13px] ${on ? 'bg-gem font-semibold text-black' : 'bg-panel-2 text-muted hover:text-gem'}`;
+  const seg = (on: boolean) => `min-h-9 flex-1 px-2 text-[13px] ${on ? 'is-on' : 'bg-panel-2 text-muted hover:text-gem'}`;
 
   return (
     <>

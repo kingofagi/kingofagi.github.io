@@ -71,7 +71,7 @@ export function useRun(after?: () => void | Promise<void>) {
     catch (e) { setMsg({ ok: false, text: (e as Error).message }); return false; }
     finally { setBusy(false); }
   };
-  const Msg = () => (msg ? <p role={msg.ok ? 'status' : 'alert'} className={`text-[13px] ${msg.ok ? 'text-muted' : 'text-danger'}`}>{msg.ok ? '✓ ' : ''}{msg.text}</p> : null);
+  const Msg = () => (msg ? <p role={msg.ok ? 'status' : 'alert'} className={`text-[13px] ${msg.ok ? 'text-ok' : 'text-danger'}`}>{msg.ok ? '✓ ' : '⚠ '}{msg.text}</p> : null);
   return { busy, run, Msg, setMsg };
 }
 

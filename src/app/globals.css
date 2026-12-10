@@ -23,6 +23,9 @@
   --color-ember: #f2f2f2;
   --color-card: #1c1c1e;
   --color-signal: #ff2d55;
+  /* สถานะ: ครบ/สำเร็จ · ยังต้องทำ */
+  --color-ok: #3ccf8e;
+  --color-warn: #f5b83d;
   --color-danger: #ff8a80;
   --color-danger-bg: #2a1214;
   --color-warn-bg: #2a2412;
@@ -93,3 +96,22 @@ input[type='number'] { -moz-appearance: textfield; }
 
 /* rounded (ไม่มีขนาด) ของ Tailwind = .25rem คงที่ → บังคับขอบคม */
 .rounded { border-radius: 0; }
+
+/* ---------- ภาษาภาพของสถานะ (ใช้ทั้งเว็บ) ----------
+   ทำต่อ (ปุ่มหลัก)   = พื้นขาว ตัวดำ
+   ทำได้ (ปุ่มรอง)    = กรอบขาว
+   เลือกอยู่/อยู่ตรงนี้ = พื้นเทาเข้ม ตัวขาว + ขีดแดงด้านล่าง  ← ต่างจากปุ่มหลักชัดเจน
+   ปิดใช้             = จาง + เคอร์เซอร์ห้าม */
+[role="radio"][aria-checked="true"],
+button[aria-pressed="true"],
+.is-on {
+  background-color: #222225 !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  border-color: #48484c !important;
+  box-shadow: inset 0 -2px 0 var(--color-signal) !important;
+}
+button:disabled, [aria-disabled="true"] { cursor: not-allowed; }
+/* ลิงก์ในเนื้อความ: ขีดเส้นใต้ให้รู้ว่ากดได้ */
+main :is(p, li, dd, td) a:not([class*="bg-"]):not([class*="border"]) { text-decoration: underline; text-decoration-color: #6c6c70; text-underline-offset: 3px; }
+main :is(p, li, dd, td) a:not([class*="bg-"]):not([class*="border"]):hover { text-decoration-color: currentColor; color: #fff; }

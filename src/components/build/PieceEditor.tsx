@@ -85,7 +85,7 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
                     {shownItems.map((i) => (
                       <li key={i.name}>
                         <button type="button" onClick={() => choose(i.name)}
-                          className={`w-full rounded-lg px-2 py-1.5 text-left text-sm ${piece?.item === i.name ? 'bg-gem text-[#071311]' : 'hover:bg-panel-2 '}`}>
+                          className={`w-full rounded-lg px-2 py-1.5 text-left text-sm ${piece?.item === i.name ? 'is-on' : 'hover:bg-panel-2 '}`}>
                           <span className="flex items-center gap-2"><ItemIcon name={i.name} size={28} /><span className="min-w-0"><span className="break-words">{i.name}</span> <span className="text-xs opacity-70">{i.tier}{i.type === 'Weapon' ? ` · ${weaponTypeOf(i)}` : ''}{i.statRequirement ? ` · ${i.statRequirement.stat} ${i.statRequirement.value}` : ''}</span></span></span>
                         </button>
                       </li>

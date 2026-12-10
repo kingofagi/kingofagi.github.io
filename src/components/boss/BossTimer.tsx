@@ -228,7 +228,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
               <span className="size-2.5 shrink-0 rotate-45" style={{ background: col }} aria-hidden />{c.server}
             </span>
             <span className="ml-auto flex shrink-0 items-center gap-2">
-              <span className={`clip-oct-sm px-2.5 py-1 text-xs font-semibold ${ready ? 'bg-ember text-[#1a1208]' : 'bg-gem-deep/60 text-gem-hi'}`}>{ready ? 'น่าจะเกิดแล้ว' : 'รอเกิด'}</span>
+              <span className={`clip-oct-sm px-2.5 py-1 text-xs font-semibold ${ready ? 'bg-ok text-black' : 'border border-rune text-muted'}`}>{ready ? 'น่าจะเกิดแล้ว' : 'รอเกิด'}</span>
               <button type="button" className="min-h-11 rounded-lg border border-danger/70 px-3 text-sm font-semibold text-danger hover:bg-danger-bg disabled:opacity-50" onClick={() => removeCard(c)} disabled={busy}
                 aria-label={`ลบการ์ด ${c.boss.name} ${c.server}`}>ลบการ์ด</button>
             </span>
@@ -348,7 +348,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
             </span>
           </label>
           {discordErr && <p className="mt-1 text-xs break-words text-danger">{discordErr}</p>}
-          {!discordErr && s.discord && <p className="mt-1 text-xs text-gem">เปิดใช้แล้ว — จะส่งเข้า Discord ก่อนบอสเกิด {s.minutesBefore} นาที{discordInfo ? ` · ${discordInfo}` : ''}</p>}
+          {!discordErr && s.discord && <p className="mt-1 text-xs text-ok">✓ เปิดใช้แล้ว — จะส่งเข้า Discord ก่อนบอสเกิด {s.minutesBefore} นาที{discordInfo ? ` · ${discordInfo}` : ''}</p>}
           <p className="mt-1 text-xs text-faint">แจ้งเตือนทำงานตอนหน้านี้เปิดอยู่ (สลับไปแท็บ/เกมอื่นได้ แต่ห้ามปิดแท็บ) · ถ้าใช้โหมดกิลด์ ให้ใส่ webhook แค่เครื่องเดียว ไม่งั้นจะเด้งซ้ำ · ห้ามแชร์ URL webhook ให้คนนอก</p>
           </div>
           )}

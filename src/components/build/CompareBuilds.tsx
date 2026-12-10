@@ -86,7 +86,7 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
     return (
       <tr key={label} className="border-t border-rune ">
         <th className="py-1 pr-2 text-left text-xs font-normal text-faint break-words">{icon}{label}</th>
-        {vals.map((v, j) => <td key={j} className={`text-right tabular-nums ${best != null && v === best ? 'font-bold text-gem' : ''}`}>{v == null || !Number.isFinite(v) ? '—' : f(v)}</td>)}
+        {vals.map((v, j) => <td key={j} className={`text-right tabular-nums ${best != null && v === best ? 'font-bold text-ok' : ''}`}>{v == null || !Number.isFinite(v) ? '—' : f(v)}</td>)}
       </tr>
     );
   };

@@ -229,13 +229,19 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   useEffect(() => { if (tab === 'damage') setCalcOpen(true); }, [tab]);
   const equipped = ALL_SLOTS.filter((s) => view(s.id)).length;
   const tabs: TabDef<BuildTab>[] = [
-    { id: 'gear', label: 'ใส่ของ', badge: `${equipped}/${ALL_SLOTS.length}` },
-    { id: 'char', label: 'ตั้งค่าตัวละคร', badge: pointsLeft !== 0 ? pointsLeft : '' },
+    { id: 'gear', label: 'ใส่ของ', badge: `${equipped}/${ALL_SLOTS.length}`, tone: equipped > 0 ? 'done' : 'todo' },
+    { id: 'char', label: 'ตั้งค่าตัวละคร', badge: pointsLeft > 0 ? `เหลือ ${pointsLeft}` : pointsLeft < 0 ? `เกิน ${-pointsLeft}` : '', tone: pointsLeft === 0 ? 'done' : 'todo' },
     { id: 'stats', label: 'ดูสเตตัส' },
-    { id: 'skills', label: 'อัปสกิล', badge: sp.left !== 0 ? sp.left : '' },
+    { id: 'skills', label: 'อัปสกิล', badge: sp.left > 0 ? `เหลือ ${sp.left}` : sp.left < 0 ? `เกิน ${-sp.left}` : '', tone: sp.left === 0 ? 'done' : 'todo' },
     { id: 'buff', label: 'เปิดบัฟ' },
     { id: 'damage', label: 'คำนวณดาเมจ' },
   ];
+  // ขั้นถัดไปที่ควรทำ (บอกผู้ใช้ว่าต้องทำอะไรต่อ)
+  const next: { id: BuildTab; text: string } | null =
+    equipped === 0 ? { id: 'gear', text: 'ใส่ของอย่างน้อย 1 ชิ้น — กดช่องบนกระดานแล้วเลือกของ' }
+      : pointsLeft !== 0 ? { id: 'char', text: pointsLeft > 0 ? `แจกแต้มสเตตัสอีก ${pointsLeft} แต้ม` : `แต้มสเตตัสเกิน ${-pointsLeft} แต้ม — ลดลงให้พอดี` }
+        : sp.left !== 0 ? { id: 'skills', text: sp.left > 0 ? `อัปสกิลอีก ${sp.left} แต้ม` : `แต้มสกิลเกิน ${-sp.left} แต้ม — ลดลงให้พอดี` }
+          : { id: 'damage', text: 'บิลด์พร้อมแล้ว — ดูดาเมจกับมอน/บอส' };
   // แท็บที่ต้องการพื้นที่กว้าง (ตาราง/ฟอร์มหลายคอลัมน์) → ซ่อนกระดานบนจอคอม
   const wide = tab === 'damage' || tab === 'buff';
   const pickSlot = (s: SlotDef) => { setSelected(s.id); if (tab !== 'gear') goTab('gear'); };
@@ -541,6 +547,13 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
             <Tabs label="ส่วนของบิลด์" tabs={tabs} value={tab} onChange={goTab} />
           </div>
           <div key={tab} role="tabpanel" aria-label={tabs.find((t) => t.id === tab)?.label as string} className="min-h-0 flex-1 pt-4 motion-safe:animate-[page-in_.25s_ease-out] xl:overflow-y-auto xl:pr-2 xl:pb-6">
+            {next && (
+              <div className={`mb-4 flex flex-wrap items-center gap-x-4 gap-y-2 border-l-2 px-4 py-2.5 ${next.id === tab ? 'border-warn bg-warn/10' : next.id === 'damage' ? 'border-ok bg-ok/10' : 'border-parchment-hi/60 bg-panel'}`} role="status">
+                <span className={`text-[12px] font-semibold tracking-[0.16em] ${next.id === tab ? 'text-warn' : next.id === 'damage' ? 'text-ok' : 'text-faint'}`} lang="en">{next.id === tab ? 'TO DO' : next.id === 'damage' ? 'READY' : 'NEXT'}</span>
+                <span className="min-w-0 flex-1 text-[14px] text-parchment-hi">{next.id === tab ? 'ต้องทำ: ' : next.id === 'damage' ? '' : 'ขั้นถัดไป: '}{next.text}</span>
+                {next.id !== tab && <button type="button" onClick={() => goTab(next.id)} className="inline-flex min-h-10 items-center gap-2 bg-parchment-hi px-4 text-[13px] font-semibold text-black hover:bg-[#d6d6d6]">ไปที่ {tabs.find((x) => x.id === next.id)?.label} →</button>}
+              </div>
+            )}
             {panels[tab]}
           </div>
         </div>
@@ -549,7 +562,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
       {(diff.length > 0 || toast) && (
         <div role="status" className="pointer-events-none fixed inset-x-0 bottom-[84px] z-40 flex justify-center px-3 lg:bottom-5 lg:pl-60">
           <div className="clip-oct-sm max-w-full bg-panel-2/95 px-5 py-2.5 text-center text-sm text-parchment shadow-lg motion-safe:animate-[pop-in_.3s_ease-out]">
-            {toast ? <span className="text-gem">{toast}</span> : diff.map((d) => <span key={d} className={`mx-1.5 inline-block ${/\+/.test(d) ? 'text-gem' : 'text-danger'}`}>{d}</span>)}
+            {toast ? <span className="text-ok">✓ {toast}</span> : diff.map((d) => <span key={d} className={`mx-1.5 inline-block ${/\+/.test(d) ? 'text-ok' : 'text-danger'}`}>{d}</span>)}
           </div>
         </div>
       )}

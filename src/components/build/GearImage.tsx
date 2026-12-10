@@ -422,7 +422,7 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
     } catch { setMsg('เบราว์เซอร์นี้คัดลอกรูปไม่ได้ — ใช้ปุ่มดาวน์โหลดแทน'); }
   };
   const toggle = (slot: string) => setO((x) => { const p = new Set(x.picked); if (p.has(slot)) p.delete(slot); else p.add(slot); return { ...x, picked: p }; });
-  const seg = (on: boolean) => `min-h-9 flex-1 px-2 text-[13px] ${on ? 'bg-gem font-semibold text-black' : 'bg-panel-2 text-muted hover:text-gem'}`;
+  const seg = (on: boolean) => `min-h-9 flex-1 px-2 text-[13px] ${on ? 'is-on' : 'bg-panel-2 text-muted hover:text-gem'}`;
 
   return (
     <>
@@ -460,7 +460,7 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
               <input className={inputCls} maxLength={40} value={o.title} onChange={(e) => setO({ ...o, title: e.target.value })} /></label>
             <div className="flex flex-wrap gap-1.5" data-no-translate="">
               {TXT[tl(o.lang)].titles.map((t) => (
-                <button key={t} type="button" onClick={() => setO({ ...o, title: t })} className={`min-h-8 px-2.5 text-[13px] ${o.title === t ? 'bg-gem text-black' : 'bg-panel-2 text-muted hover:text-gem'}`}>{t}</button>
+                <button key={t} type="button" onClick={() => setO({ ...o, title: t })} className={`min-h-8 px-2.5 text-[13px] ${o.title === t ? 'is-on' : 'bg-panel-2 text-muted hover:text-gem'}`}>{t}</button>
               ))}
             </div>
             <label className="text-sm"><span className="text-xs text-muted">ข้อความเพิ่ม (เช่น ชื่อในเกม / ราคา)</span>

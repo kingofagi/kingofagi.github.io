@@ -118,7 +118,7 @@ const CodexRow = memo(function CodexRow({ e, tier, onTier }: { e: CodexEntry; ti
             <button key={n} type="button" role="radio" aria-checked={on} onClick={() => onTier(e.monster, n)}
               title={step ? `ฆ่าครบ ${step[0].toLocaleString('en-US')} ตัว` : 'ยังไม่ผ่าน'}
               aria-label={step ? `${e.monster}: ฆ่าครบ ${step[0].toLocaleString('en-US')} ตัว ${pct(step[1])}` : `${e.monster}: ยังไม่ผ่าน`}
-              className={`-ml-px flex h-10 flex-1 items-center @md:w-12 @md:flex-none justify-center border text-xs tabular-nums first:ml-0 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-gem ${on ? 'z-[1] border-gem bg-gem font-semibold text-[#071311]' : n && n < tier ? 'border-gem/40 text-gem' : 'border-rune text-muted hover:border-gem/60 hover:text-gem'}`}>
+              className={`-ml-px flex h-10 flex-1 items-center @md:w-12 @md:flex-none justify-center border text-xs tabular-nums first:ml-0 focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-gem ${on ? 'z-[1] is-on' : n && n < tier ? 'border-gem/40 text-gem' : 'border-rune text-muted hover:border-gem/60 hover:text-gem'}`}>
               {step ? pct(step[1]) : '—'}
             </button>
           );

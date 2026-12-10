@@ -71,7 +71,7 @@ export function CompareArena({ builds, combat, skills, view = 'monster' }: { bui
             <div className="-mx-1 mt-2 flex gap-1.5 overflow-x-auto px-1 pb-1 [scrollbar-width:none] sm:flex-wrap sm:overflow-visible [&::-webkit-scrollbar]:hidden">
               {quick.map((m) => (
                 <button key={m.name} type="button" onClick={() => pickTarget(m.name)} title={m.name}
-                  className={`clip-oct-sm flex min-h-9 shrink-0 items-center gap-1 px-2 text-xs ${m.name === targetName ? 'bg-gem text-[#071311]' : 'bg-panel-2 text-muted hover:text-gem'}`}>
+                  className={`clip-oct-sm flex min-h-9 shrink-0 items-center gap-1 px-2 text-xs ${m.name === targetName ? 'is-on' : 'bg-panel-2 text-muted hover:text-gem'}`}>
                   <ItemIcon name={m.name} size={18} />{m.name}
                 </button>
               ))}
@@ -103,8 +103,8 @@ export function CompareArena({ builds, combat, skills, view = 'monster' }: { bui
                 <section key={i} className="clip-oct-sm flex min-w-0 flex-col gap-3 bg-panel-2/70 p-3.5" style={{ boxShadow: `inset 0 3px 0 ${BUILD_COLORS[i]}` }}>
                   <div className="flex items-center justify-between gap-2">
                     <BuildTag i={i} name={b.w.name} />
-                    {isTop ? <span className="shrink-0 bg-gem px-1.5 py-px text-[12px] font-bold text-[#071311]">แรงสุด</span>
-                      : rel != null ? <span className={`shrink-0 text-[13px] font-semibold ${rel >= 0 ? 'text-gem' : 'text-danger'}`}>{signed(rel)} เทียบบิลด์ 1</span> : null}
+                    {isTop ? <span className="shrink-0 bg-ok px-1.5 py-px text-[12px] font-bold text-black">แรงสุด</span>
+                      : rel != null ? <span className={`shrink-0 text-[13px] font-semibold ${rel >= 0 ? 'text-ok' : 'text-danger'}`}>{signed(rel)} เทียบบิลด์ 1</span> : null}
                   </div>
                   <div className="grid grid-cols-3 gap-2">
                     <Big label="DPS สูงสุด" value={fmt(best?.result.dps ?? 0)} />

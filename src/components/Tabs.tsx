@@ -5,7 +5,8 @@
  */
 import { useEffect, useId, useLayoutEffect, useRef, useState, type KeyboardEvent, type ReactNode } from 'react';
 
-export interface TabDef<T extends string> { id: T; label: ReactNode; badge?: ReactNode; icon?: ReactNode }
+/** tone: todo = ยังต้องทำ (เหลือง) · done = ครบแล้ว (เขียว ✓) */
+export interface TabDef<T extends string> { id: T; label: ReactNode; badge?: ReactNode; icon?: ReactNode; tone?: 'todo' | 'done' }
 
 const useIso = typeof window === 'undefined' ? useEffect : useLayoutEffect;
 
@@ -43,7 +44,8 @@ export function Tabs<T extends string>({ tabs, value, onChange, className = '', 
             onClick={() => onChange(t.id)}
             className={`relative flex shrink-0 items-center gap-2 whitespace-nowrap transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem ${size === 'sm' ? 'min-h-11 px-3 text-[14px]' : 'min-h-12 px-3.5 text-[15px]'} ${on ? 'font-semibold text-parchment-hi' : 'text-faint hover:text-parchment-hi'}`}>
             {t.icon}{t.label}
-            {t.badge != null && t.badge !== '' && <span className={`clip-oct-sm px-1.5 text-[12px] leading-[18px] ${on ? 'bg-gem text-[#071311]' : 'bg-panel-2 text-muted'}`}>{t.badge}</span>}
+            {t.badge != null && t.badge !== '' && <span className={`px-1.5 text-[12px] leading-[18px] tabular-nums ${t.tone === 'todo' ? 'bg-warn font-semibold text-black' : t.tone === 'done' ? 'border border-ok/60 text-ok' : on ? 'bg-parchment-hi text-black' : 'bg-panel-2 text-muted'}`}>{t.badge}</span>}
+            {t.tone === 'done' && (t.badge == null || t.badge === '') && <span aria-label="ครบแล้ว" className="text-[13px] text-ok">✓</span>}
           </button>
         );
       })}

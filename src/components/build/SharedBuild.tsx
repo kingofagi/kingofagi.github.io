@@ -271,7 +271,7 @@ export function SharedBuild({ build: bd, combat, plan }: { build: BuildPageData;
                 {gearNext.map((g) => (
                   <li key={g.slot} className="min-w-0 border-b border-rune pb-1.5 break-words">
                     <span className="text-muted">{SLOT_TH[g.slot] ?? g.slot}:</span> {g.current ?? 'ว่าง'} → <b className="text-parchment-hi">{g.next.map((x) => x.name).join(' / ')}</b> <span className="text-xs text-faint">({g.next[0].tier})</span>
-                    <span className={`block text-xs ${g.levelsAway === 0 ? 'text-gem' : 'text-faint'}`}>ต้องการ {g.stat} {g.need} — {g.levelsAway === 0 ? 'ใส่ได้แล้วตอนนี้' : `มี ${g.have} ขาด ${g.need - g.have} (~${g.levelsAway} เลเวลถ้าลง ${g.stat} อย่างเดียว)`}</span>
+                    <span className={`block text-xs ${g.levelsAway === 0 ? 'text-ok' : 'text-faint'}`}>ต้องการ {g.stat} {g.need} — {g.levelsAway === 0 ? 'ใส่ได้แล้วตอนนี้' : `มี ${g.have} ขาด ${g.need - g.have} (~${g.levelsAway} เลเวลถ้าลง ${g.stat} อย่างเดียว)`}</span>
                   </li>
                 ))}
               </ul>

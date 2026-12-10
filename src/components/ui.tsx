@@ -124,7 +124,7 @@ export function Segmented<T extends string>({ value, onChange, options }: { valu
       {options.map((o) => (
         <button
           key={o.value} type="button" role="radio" aria-checked={value === o.value} onClick={() => onChange(o.value)}
-          className={`clip-oct-sm min-h-11 flex-1 px-3 text-sm whitespace-nowrap focus-visible:outline-2 focus-visible:outline-gem ${value === o.value ? 'bg-gem font-semibold text-[#071311]' : 'text-muted hover:text-gem'}`}
+          className={`clip-oct-sm min-h-11 flex-1 px-3 text-sm whitespace-nowrap focus-visible:outline-2 focus-visible:outline-gem ${value === o.value ? '' : 'text-muted hover:text-parchment-hi'}`}
         >
           {o.label}
         </button>

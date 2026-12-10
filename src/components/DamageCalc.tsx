@@ -66,7 +66,7 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
         <div role="tablist" aria-label="ส่วนที่กรอก" className="grid grid-cols-4 border border-bronze-dim">
           {([['target', 'เป้าหมาย'], ['action', 'การโจมตี'], ['attacker', 'ผู้โจมตี'], ['options', 'ตัวเลือก']] as const).map(([k, l]) => (
             <button key={k} type="button" role="tab" aria-selected={sec === k} onClick={() => setSec(k)}
-              className={`min-h-11 text-[13px] ${sec === k ? 'bg-parchment-hi font-semibold text-black' : 'text-muted hover:text-parchment-hi'}`}>{l}</button>
+              className={`min-h-11 text-[13px] ${sec === k ? 'is-on' : 'text-muted hover:text-parchment-hi'}`}>{l}</button>
           ))}
         </div>
         {sec === 'attacker' && <Card title={t.attacker.title}>
