@@ -1,6 +1,7 @@
 'use client';
 /** แชร์/คลัง build + ตรวจอัตโนมัติ (สเปก 9) — ปุ่มคัดลอกลิงก์/บันทึกลงคลังอยู่ที่หัวหน้า (useShareActions) */
 import { useEffect, useRef, useState } from 'react';
+import { Icon } from '../shell/icons.tsx';
 import { useBuild } from '@/lib/build-store.ts';
 import { applyWeb, copyText, decodeCode, encodeState, newId, shareUrl } from '@/lib/build-io.ts';
 import type { CheckItem } from '@/engine/build-share.ts';
@@ -37,9 +38,10 @@ export function useShareActions(races: Races, flash: (m: string) => void) {
 }
 
 /** ปุ่ม "คลังบิลด์" ข้างชื่อบิลด์: เปิด/คัดลอกลิงก์/ลบบิลด์ที่บันทึกไว้ + บันทึกบิลด์นี้ */
-export function LibraryMenu({ races, flash }: { races: Races; flash: (m: string) => void }) {
+export function LibraryMenu({ races, flash, autoOpen = false }: { races: Races; flash: (m: string) => void; autoOpen?: boolean }) {
   const b = useBuild();
   const [open, setOpen] = useState(false);
+  useEffect(() => { if (autoOpen) setOpen(true); }, [autoOpen]);
   const box = useRef<HTMLDivElement>(null);
   const { saveLib } = useShareActions(races, flash);
   useEffect(() => {
@@ -59,13 +61,13 @@ export function LibraryMenu({ races, flash }: { races: Races; flash: (m: string)
       <button type="button" aria-expanded={open} aria-haspopup="true" onClick={() => setOpen(!open)} title="บิลด์ที่บันทึกไว้"
         className="clip-oct-sm flex min-h-10 items-center gap-1.5 bg-panel-2 px-3 text-sm text-parchment hover:text-gem">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden><path d="M4 5h6l2 2h8v12H4z" /></svg>
-        คลังบิลด์ <span className="text-faint">({b.library.length})</span>
+        เปิดคลังบิลด์ <span className="text-faint">({b.library.length})</span>
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden className={`transition-transform ${open ? 'rotate-180' : ''}`}><path d="m6 9 6 6 6-6" /></svg>
       </button>
       {open && (
         <div role="menu" className="absolute top-full left-0 z-40 mt-1.5 w-[min(92vw,380px)] border border-bronze-dim bg-panel p-2 shadow-2xl motion-safe:animate-[pop-in_.18s_ease-out]">
           <button type="button" onClick={() => { saveLib(); }} className="mb-1 flex min-h-10 w-full items-center gap-2 bg-gem/10 px-3 text-left text-sm font-semibold text-gem hover:bg-gem/20">
-            + บันทึก “{(b.name || 'Build').slice(0, 30)}” ลงคลัง
+            + บันทึกบิลด์ “{(b.name || 'Build').slice(0, 30)}” ลงคลัง
           </button>
           {b.library.length === 0 ? <p className="px-3 py-3 text-sm text-faint">ยังไม่มีบิลด์ที่บันทึกไว้</p> : (
             <ul className="max-h-[min(60vh,420px)] divide-y divide-rune overflow-y-auto">
@@ -79,7 +81,7 @@ export function LibraryMenu({ races, flash }: { races: Races; flash: (m: string)
                     onClick={async () => flash((await copyText(shareUrl(e.code))) ? 'คัดลอกลิงก์แล้ว' : 'คัดลอกไม่ได้')}>
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" /><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></svg>
                   </button>
-                  <button type="button" title="ลบ" aria-label={`ลบ ${e.name}`} className="flex size-10 shrink-0 items-center justify-center text-faint hover:text-danger"
+                  <button type="button" title="ลบรายการ" aria-label={`ลบรายการ ${e.name}`} className="flex size-10 shrink-0 items-center justify-center text-faint hover:text-danger"
                     onClick={() => confirm(`ลบ "${e.name}" จากคลัง?`) && b.setField('library', b.library.filter((x) => x.id !== e.id))}>✕</button>
                 </li>
               ))}
@@ -102,10 +104,10 @@ export function PasteRow({ races, flash }: { races: Races; flash: (m: string) =>
     applyWeb(r.build); setPaste(''); flash('นำเข้าแล้ว');
   };
   return (
-    <form className="flex w-full max-w-xl items-center gap-1.5" onSubmit={(e) => { e.preventDefault(); if (paste) doImport(); }}>
-      <input className={`${inputCls} min-h-10 flex-1 py-1.5 text-sm`} placeholder="วางโค้ดหรือลิงก์บิลด์ แล้วกด Enter" value={paste} onChange={(e) => setPaste(e.target.value.trim())} aria-label="โค้ดหรือลิงก์บิลด์" />
-      <GemButton type="submit" variant="secondary" size="sm" disabled={!paste}>นำเข้า</GemButton>
-      <GemButton type="button" variant="secondary" size="sm" onClick={copyCode} title="คัดลอกโค้ดบิลด์นี้">คัดลอกโค้ด</GemButton>
+    <form className="flex w-full max-w-xl flex-wrap items-center gap-1.5 sm:w-auto sm:min-w-[520px] sm:flex-1 sm:flex-nowrap" onSubmit={(e) => { e.preventDefault(); if (paste) doImport(); }}>
+      <input className={`${inputCls} min-h-10 min-w-0 flex-1 basis-56 py-1.5 text-sm`} placeholder="วางโค้ดหรือลิงก์บิลด์ แล้วกด Enter" value={paste} onChange={(e) => setPaste(e.target.value.trim())} aria-label="โค้ดหรือลิงก์บิลด์" />
+      <GemButton type="submit" variant="secondary" size="sm" className="shrink-0 whitespace-nowrap !px-4" disabled={!paste}><Icon name="import" size={18} className="mr-1.5" />นำเข้า<span className="hidden sm:inline">บิลด์</span></GemButton>
+      <GemButton type="button" variant="secondary" size="sm" className="shrink-0 whitespace-nowrap !px-4" onClick={copyCode} title="คัดลอกโค้ดบิลด์นี้ไปแชร์"><Icon name="copy" size={18} className="mr-1.5" />คัดลอกโค้ด<span className="hidden sm:inline">บิลด์</span></GemButton>
     </form>
   );
 }

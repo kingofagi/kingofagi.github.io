@@ -161,6 +161,19 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
     };
   }, [stats, b.name, b.race, b.job, b.level, b.title, b.skillLevels, imgPieces, offIsShield]);
   // ความสูงหัวหน้าเปลี่ยนได้ (ชื่อยาว/ชิปขึ้นบรรทัดใหม่) → พื้นที่ทำงานบนจอคอมสูงพอดีจอเสมอ
+  // ทางลัดจากหน้าแรก: /build/#open=library|market|card → เปิดหน้าต่างนั้นทันที (แล้วล้าง hash)
+  const [openHash, setOpenHash] = useState('');
+  useEffect(() => {
+    const read = () => {
+      const m = /^#open=(library|market|card)$/.exec(location.hash);
+      if (!m) return;
+      setOpenHash(''); setTimeout(() => setOpenHash(m[1]), 0); // เปิดซ้ำได้แม้เป็นค่าเดิม
+      try { history.replaceState(null, '', location.pathname + location.search); } catch { /* ignore */ }
+    };
+    read();
+    window.addEventListener('hashchange', read);
+    return () => window.removeEventListener('hashchange', read);
+  }, []);
   const headerRef = useRef<HTMLElement>(null);
   const [hdr, setHdr] = useState(124);
   useEffect(() => {
@@ -462,10 +475,10 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   return (
     <div className={ready ? '' : 'opacity-60'} aria-busy={!ready}>
       {/* ---------- หัวหน้า 1 แถว ---------- */}
-      <header ref={headerRef} className="mb-4 flex flex-wrap items-center gap-x-5 gap-y-3">
-        <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-3 gap-y-2">
-          <div className="flex flex-col gap-2">
-          <div className="flex flex-wrap items-center gap-2.5">
+      <header ref={headerRef} className="mb-4 flex flex-col gap-2.5">
+        {/* แถว 1: ชื่อบิลด์ + คลัง | ปุ่มทำงาน */}
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2.5">
+          <div className="flex min-w-0 flex-wrap items-center gap-2.5">
             <div className="clip-hex max-w-full bg-bronze p-[2px]">
               <div className="clip-hex bg-panel px-6 py-1.5 sm:px-8">
                 <h1 className="sr-only">{b.name || 'บิลด์ของฉัน'} — {buildTitle(b.job, stats, offIsShield)}</h1>
@@ -479,26 +492,28 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
                 </label>
               </div>
             </div>
-            <LibraryMenu races={data.races} flash={flash} />
+            <LibraryMenu races={data.races} flash={flash} autoOpen={openHash === 'library'} />
           </div>
+          <div className="flex flex-wrap items-center gap-2 xl:ml-auto">
+  <GemButton size="sm" onClick={sendToCalc}><Icon name="calc" size={18} className="mr-2" />คำนวณดาเมจ</GemButton>
+          <GearImageButton pieces={imgPieces} buildName={b.name} autoOpen={openHash === 'market'} />
+          <CharacterCardButton data={cardData} autoOpen={openHash === 'card'} />
+          <GemButton size="sm" variant="secondary" onClick={share.copyLink} title="แชร์บิลด์ (คัดลอกลิงก์)"><Icon name="share" size={18} /><span className="sr-only">แชร์บิลด์</span></GemButton>
+          <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" title="เปรียบเทียบบิลด์" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} /><span className="sr-only">เปรียบเทียบบิลด์</span></Link></span>
+          <GemButton size="sm" variant="secondary" onClick={share.saveLib} title="บันทึกบิลด์"><Icon name="save" size={18} /><span className="sr-only">บันทึกบิลด์</span></GemButton>
+          <GemButton size="sm" variant="danger" aria-label="รีเซ็ตค่าบิลด์" title="รีเซ็ตค่าบิลด์" onClick={() => confirm('ล้างบิลด์ทั้งหมด? (ของใส่ แต้ม สกิล บัฟ จะกลับเป็นค่าเริ่มต้น — บิลด์ในคลังไม่หาย)') && b.reset()}><Icon name="reset" size={18} /><span className="sr-only">ล้างบิลด์</span></GemButton>
+          </div>
+        </div>
+        {/* แถว 2: วางโค้ด/ลิงก์ | สรุปบิลด์ */}
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
           <PasteRow races={data.races} flash={flash} />
-          </div>
-          <div className="flex flex-wrap gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5">
             <Chip><ItemIcon name={b.job} size={18} />{buildTitle(b.job, stats, offIsShield)}{job?.role ? ` · ${job.role}` : ''}</Chip>
             {job?.primaryStat && <Chip>สเตตัสหลัก {job.primaryStat}</Chip>}
             <Chip>เผ่า <ItemIcon name={b.race} size={18} />{b.race}</Chip>
             <Chip>Lv.{b.level}</Chip>
             <ChecksChip checks={checks} />
           </div>
-        </div>
-        <div className="flex flex-wrap items-center gap-2">
-          <GemButton size="sm" onClick={sendToCalc}><Icon name="calc" size={18} className="mr-2" />คำนวณดาเมจ</GemButton>
-          <GearImageButton pieces={imgPieces} buildName={b.name} />
-          <CharacterCardButton data={cardData} />
-          <GemButton size="sm" variant="secondary" onClick={share.copyLink} title="คัดลอกลิงก์"><Icon name="link" size={18} /><span className="sr-only">คัดลอกลิงก์</span></GemButton>
-          <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" title="เทียบบิลด์" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} /><span className="sr-only">เทียบ</span></Link></span>
-          <GemButton size="sm" variant="secondary" onClick={share.saveLib} title="บันทึก"><Icon name="save" size={18} /><span className="sr-only">บันทึก</span></GemButton>
-          <GemButton size="sm" variant="danger" aria-label="ล้างบิลด์ทั้งหมด" title="ล้างบิลด์ทั้งหมด" onClick={() => confirm('ล้างบิลด์ทั้งหมด? (ของใส่ แต้ม สกิล บัฟ จะกลับเป็นค่าเริ่มต้น — บิลด์ในคลังไม่หาย)') && b.reset()}><Icon name="reset" size={18} /><span className="sr-only">ล้างบิลด์</span></GemButton>
         </div>
       </header>
 

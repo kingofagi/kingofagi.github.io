@@ -1,11 +1,11 @@
 /** ธีมเว็บไซต์ — ค่าสีอยู่ใน globals.css (html[data-theme=…]) · ที่นี่เก็บรายชื่อ/สีตัวอย่าง และสลับธีม */
 export const THEMES = [
   { id: 'portal', name: 'Portal', th: 'พอร์ทัล (ค่าเริ่มต้น)', sw: ['#0b0e13', '#1b232c', '#c08a52', '#3fd0bd'] },
-  { id: 'gothic', name: 'Dark Fantasy', th: 'แฟนตาซีมืด / โกธิก', sw: ['#101016', '#24131d', '#b89662', '#e46f86'] },
-  { id: 'mythic', name: 'High Fantasy', th: 'ตำนานเทพ', sw: ['#101b36', '#264675', '#d6b15e', '#73c9f2'] },
-  { id: 'isekai', name: 'Isekai', th: 'ต่างโลก (อิเซไก)', sw: ['#0b1831', '#193c65', '#8761dc', '#46ccf5'] },
-  { id: 'cozy', name: 'Cozy Fantasy', th: 'หมู่บ้านอบอุ่น', sw: ['#3e3428', '#73583e', '#d9b27c', '#a9cb8e'] },
-  { id: 'cyber', name: 'Cyberpunk', th: 'ไซเบอร์พังก์', sw: ['#090d1c', '#18213b', '#f043d6', '#00e5ff'] },
+  { id: 'gothic', name: 'Dark Fantasy', th: 'แฟนตาซีมืด / โกธิก', sw: ['#100d15', '#24171e', '#c5a16c', '#a62f49'] },
+  { id: 'mythic', name: 'High Fantasy', th: 'ตำนานเทพ', sw: ['#101d38', '#1c2d4b', '#e7c878', '#75baf5'] },
+  { id: 'isekai', name: 'Isekai', th: 'ต่างโลก (อิเซไก)', sw: ['#111c38', '#1a3155', '#e3c47e', '#68d6ff'] },
+  { id: 'cozy', name: 'Cozy Fantasy', th: 'หมู่บ้านอบอุ่น', sw: ['#29232f', '#41313b', '#f0be76', '#477b61'] },
+  { id: 'cyber', name: 'Cyberpunk', th: 'ไซเบอร์พังก์', sw: ['#0b1020', '#17182d', '#e65ccb', '#22d9e8'] },
 ] as const;
 export type ThemeId = (typeof THEMES)[number]['id'];
 export const THEME_KEY = 'portal-theme-v1';

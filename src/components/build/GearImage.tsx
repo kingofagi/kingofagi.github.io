@@ -339,7 +339,7 @@ function draw(cv: HTMLCanvasElement, items: ImgPiece[], o: Opts, icons: Map<stri
 }
 
 /** ปุ่ม + หน้าต่างสร้างรูป */
-export function GearImageButton({ pieces, buildName, className = '', compact = false }: { pieces: ImgPiece[]; buildName: string; className?: string; compact?: boolean }) {
+export function GearImageButton({ pieces, buildName, className = '', compact = false, autoOpen = false }: { pieces: ImgPiece[]; buildName: string; className?: string; compact?: boolean; autoOpen?: boolean }) {
   const dlg = useRef<HTMLDialogElement>(null);
   const cv = useRef<HTMLCanvasElement>(null);
   const siteLang = useLang((s) => s.lang);
@@ -374,6 +374,7 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
     setOpen(true); setMsg(''); dlg.current?.showModal();
   };
   const close = () => { dlg.current?.close(); setOpen(false); };
+  useEffect(() => { if (autoOpen && pieces.length) show(); }, [autoOpen]); // eslint-disable-line react-hooks/exhaustive-deps
   const fileName = `portal-${({ th: ['wtb', 'wts', 'wtt', 'lfo'], en: ['wtb', 'wts', 'wtt', 'lfo'] }[o.lang][TXT[o.lang].titles.indexOf(o.title)] ?? 'market')}-${o.style}-${new Date().toISOString().slice(0, 10)}.png`;
   const download = () => {
     try {
@@ -401,14 +402,14 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
         className={compact ? `inline-flex min-h-8 items-center gap-1.5 border border-rune px-2 text-[12px] text-muted hover:border-gem hover:text-gem disabled:opacity-40 ${className}`
           : `clip-hex inline-flex min-h-11 items-center gap-2 bg-bronze/90 px-5 text-sm font-medium text-[#1a1208] hover:brightness-110 disabled:opacity-40 ${className}`}>
         <svg width={compact ? 14 : 18} height={compact ? 14 : 18} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" aria-hidden><rect x="3" y="5" width="18" height="14" rx="1.5" /><circle cx="9" cy="10" r="1.8" /><path d="m21 16-5-5-8 8" /></svg>
-        {compact ? 'รูปตลาด' : 'รูปโพสตลาด'}
+        {compact ? 'สร้างรูปตลาด' : 'สร้างรูปโพสต์ตลาด'}
       </button>
       <dialog ref={dlg} onClose={() => setOpen(false)} onClick={(e) => { if (e.target === dlg.current) close(); }}
         className="m-auto max-h-[94dvh] w-[min(96vw,1320px)] bg-transparent p-0 text-parchment backdrop:bg-black/70">
         <div className="clip-oct flex max-h-[94dvh] flex-col gap-4 overflow-y-auto bg-panel p-4 sm:p-6 lg:flex-row">
           <div className="flex min-w-0 flex-col gap-3 lg:w-80 lg:shrink-0">
             <div className="flex items-center justify-between gap-2">
-              <h2 className="font-display text-[22px] font-bold text-parchment-hi">รูปโพสตลาด</h2>
+              <h2 className="font-display text-[22px] font-bold text-parchment-hi">สร้างรูปโพสต์ตลาด</h2>
               <button type="button" onClick={close} aria-label="ปิด" className="flex size-10 items-center justify-center text-xl text-faint hover:text-parchment">✕</button>
             </div>
             <div>
@@ -465,7 +466,7 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
               </ul>
             </div>
             <div className="flex flex-wrap gap-2">
-              <GemButton size="sm" onClick={download} disabled={busy || !o.picked.size}>ดาวน์โหลด PNG</GemButton>
+              <GemButton size="sm" onClick={download} disabled={busy || !o.picked.size}>ดาวน์โหลดรูป (PNG)</GemButton>
               <GemButton size="sm" variant="secondary" onClick={copy} disabled={busy || !o.picked.size}>คัดลอกรูป</GemButton>
             </div>
             {msg && <p role="status" className="text-sm text-gem">{msg}</p>}

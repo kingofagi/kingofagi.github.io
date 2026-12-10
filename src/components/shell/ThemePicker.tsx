@@ -60,21 +60,28 @@ export function ThemePicker({ compact = false, up = false }: { compact?: boolean
 }
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
-/** ภาพฉากของธีม (จากแม่แบบตัวละคร — ลบตัวหนังสือในภาพแล้ว) · Portal ไม่มีภาพ */
-export const THEME_SCENE: Partial<Record<ThemeId, string>> = {
-  isekai: `${BASE}/art/themes/isekai.webp`, mythic: `${BASE}/art/themes/mythic.webp`, gothic: `${BASE}/art/themes/gothic.webp`,
-  cyber: `${BASE}/art/themes/cyber.webp`, cozy: `${BASE}/art/themes/cozy.webp`,
+/** ภาพตัวละคร+ฉากของธีม (จากชุด handoff — ไม่มีตัวหนังสือในภาพ) · Portal ใช้ภาพเดิมของเว็บ
+ *  isekai = ชั่วคราว (ตัดจาก website concept) จนกว่าจะมี character concept ของธีมนี้ */
+export const THEME_PORTRAIT: Partial<Record<ThemeId, string>> = {
+  gothic: `${BASE}/art/themes/portrait-gothic.webp`, mythic: `${BASE}/art/themes/portrait-mythic.webp`, isekai: `${BASE}/art/themes/portrait-isekai.webp`,
+  cozy: `${BASE}/art/themes/portrait-cozy.webp`, cyber: `${BASE}/art/themes/portrait-cyber.webp`,
 };
+export type ToolArt = 'build' | 'compare' | 'gear' | 'farm' | 'boss' | 'tools';
+/** ภาพประกอบการ์ดเครื่องมือหน้าแรก (เฉพาะส่วนภาพ ไม่มีข้อความ) */
+export const toolArt = (t: ThemeId, tool: ToolArt) => (t === 'portal' ? null : `${BASE}/art/themes/cards/${t}-${tool}.webp`);
+/** @deprecated ใช้ THEME_PORTRAIT */
+export const THEME_SCENE = THEME_PORTRAIT;
 
 /** พื้นหลังฉากจางๆ ทั้งเว็บ ตามธีม (อยู่หลังเนื้อหา ไม่รับคลิก) */
 export function ThemeBackdrop() {
   const t = useSiteTheme();
-  const src = THEME_SCENE[t];
+  const src = THEME_PORTRAIT[t];
   if (!src) return null;
+  // ภาพตัวละครเบลอแรงเป็นบรรยากาศสีของธีม (ไม่มีตัวหนังสือ/เงาซ้อนกับตัวละครจริงบนหน้า)
   return (
     <div aria-hidden className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
-      <div className="absolute -inset-6 bg-cover bg-[center_20%] opacity-[.32] blur-[3px] motion-safe:animate-[page-in_.6s_ease-out]" style={{ backgroundImage: `url(${src})` }} />
-      <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, color-mix(in srgb, var(--color-obsidian) 55%, transparent) 0%, color-mix(in srgb, var(--color-obsidian) 82%, transparent) 45%, var(--color-obsidian) 100%)' }} />
+      <div className="absolute -inset-16 bg-cover bg-center opacity-[.38] blur-[28px] saturate-150 motion-safe:animate-[page-in_.6s_ease-out]" style={{ backgroundImage: `url(${src})` }} />
+      <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, color-mix(in srgb, var(--color-obsidian) 45%, transparent) 0%, color-mix(in srgb, var(--color-obsidian) 78%, transparent) 50%, var(--color-obsidian) 100%)' }} />
     </div>
   );
 }

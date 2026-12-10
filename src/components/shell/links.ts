@@ -5,13 +5,13 @@ export interface NavLink { href: string; label: string; short: string; icon: Ico
 
 /** เมนูหลัก (ลำดับเดียวกันทั้งแถบซ้ายและแถบล่างมือถือ) */
 export const NAV: NavLink[] = [
-  { href: '/', label: 'หน้าแรก', short: 'หน้าแรก', icon: 'home', desc: '' },
+  { href: '/', label: 'เปิดหน้าแรก', short: 'หน้าแรก', icon: 'home', desc: '' },
   { href: '/build/', label: 'จัดชุดตัวละคร', short: 'บิลด์', icon: 'build', desc: 'ใส่ของ แจกแต้ม สกิล ดาเมจ แชร์ลิงก์' },
-  { href: '/compare/', label: 'เทียบบิลด์', short: 'เทียบ', icon: 'compare', desc: `วาง ${COMPARE_MIN_BUILDS}–${COMPARE_MAX_BUILDS} บิลด์ข้างกัน เทียบ DPS/TTK สเตตัส และมอนฟาร์ม` },
-  { href: '/gear/', label: 'ตีบวก & หิน', short: 'ตีบวก', icon: 'gear', desc: 'จำลองตีบวก, Transmute, Identify, หิน' },
-  { href: '/farm/', label: 'หามอนฟาร์ม', short: 'ฟาร์ม', icon: 'farm', desc: 'มอนไหนคุ้ม EXP ที่สุดกับบิลด์นี้' },
+  { href: '/compare/', label: 'เปรียบเทียบบิลด์', short: 'เทียบ', icon: 'compare', desc: `วาง ${COMPARE_MIN_BUILDS}–${COMPARE_MAX_BUILDS} บิลด์ข้างกัน เทียบ DPS/TTK สเตตัส และมอนฟาร์ม` },
+  { href: '/gear/', label: 'ปรับแต่งอุปกรณ์', short: 'ตีบวก', icon: 'gear', desc: 'ตีบวก · Transmute · Identify · หิน Spirit' },
+  { href: '/farm/', label: 'ค้นหามอนฟาร์ม', short: 'ฟาร์ม', icon: 'farm', desc: 'มอนไหนคุ้ม EXP ที่สุดกับบิลด์นี้' },
   { href: '/boss/', label: 'จับเวลาบอส', short: 'บอส', icon: 'boss', desc: 'จับเวลามินิบอส แจ้งเตือนในเครื่อง/Discord' },
-  { href: '/tools/', label: 'เครื่องมืออื่นๆ', short: 'อื่นๆ', icon: 'tools', desc: 'ดรอป/กาชา, ความเร็ว, พืช, หลอมแร่, ไฟฟ้า' },
+  { href: '/tools/', label: 'เปิดเครื่องมือ', short: 'อื่นๆ', icon: 'tools', desc: 'ดรอป/กาชา, ความเร็ว, พืช, หลอมแร่, ไฟฟ้า' },
 ];
 
 /** หน้าปัจจุบัน (ไม่สนเครื่องหมาย / ท้าย และ basePath ถูกตัดโดย Next แล้ว) */

@@ -13,7 +13,7 @@ import { imageUrl } from '../ItemIcon.tsx';
 import { art } from './GearBoard.tsx';
 import { GemButton } from '../fantasy.tsx';
 import { inputCls } from '../ui.tsx';
-import { DISP, SANS, STYLES, TIER_COLORS, alpha, diamond, fit, loadImg, shape, type ImgPiece, type PLang, type PStyle } from './GearImage.tsx';
+import { DISP, SANS, STYLES, TIER_COLORS, alpha, diamond, fit, loadImg, roundPath, shape, type ImgPiece, type PLang, type PStyle } from './GearImage.tsx';
 
 type Ctx = CanvasRenderingContext2D;
 export interface CardStat { key: 'HP' | 'MP' | 'PATK' | 'MATK' | 'DEF' | 'MDEF' | 'CRIT' | 'ASPD'; value: string; pct: number }
@@ -29,9 +29,10 @@ const L = {
   en: { profile: 'CHARACTER PROFILE', name: 'Name', race: 'Race', job: 'Class', level: 'Level', guild: 'Guild', stats: 'STATS', gear: 'EQUIPMENT', skills: 'SKILLS', about: 'ABOUT', noGear: 'No equipment', noSkill: 'No skills learned', rarity: 'ITEM RARITY' },
 };
 const LAYOUT: Record<ThemeId, 'side' | 'center' | 'framed'> = { portal: 'side', isekai: 'side', gothic: 'side', cyber: 'side', mythic: 'center', cozy: 'framed' };
-const SCENE: Partial<Record<ThemeId, string>> = { isekai: 'themes/isekai.webp', gothic: 'themes/gothic.webp', cyber: 'themes/cyber.webp', mythic: 'themes/mythic.webp', cozy: 'themes/cozy-frame.webp' };
+/** ภาพตัวละครของธีม (ชุด handoff 10 ธ.ค. — ไม่มีตัวหนังสือ/เงาแทนตัวละคร) · Portal ใช้ตัวละครเดิมของเว็บ */
+const SCENE: Partial<Record<ThemeId, string>> = { isekai: 'themes/portrait-isekai.webp', gothic: 'themes/portrait-gothic.webp', cyber: 'themes/portrait-cyber.webp', mythic: 'themes/portrait-mythic.webp', cozy: 'themes/portrait-cozy.webp' };
 
-interface Opts { style: ThemeId; lang: PLang; guild: string; about: string; showStats: boolean; showGear: boolean; showSkills: boolean }
+interface Opts { mode: 'panels' | 'cinematic'; style: ThemeId; lang: PLang; guild: string; about: string; showStats: boolean; showGear: boolean; showSkills: boolean }
 
 function cover(c: Ctx, im: HTMLImageElement, x: number, y: number, w: number, h: number, fx = 0.5, fy = 0.3) {
   const s = Math.max(w / im.width, h / im.height), sw = w / s, sh = h / s;
@@ -78,8 +79,7 @@ function draw(cv: HTMLCanvasElement, d: CardData, o: Opts, imgs: Map<string, HTM
   /** ฉาก + ตัวละคร + ป้ายชื่อ ในกรอบ (x,y,w,h) */
   const stage = (x: number, y: number, w: number, h: number) => {
     c.save(); shape(c, st.card.shape === 'round' ? 'round' : 'oct', x, y, w, h, 18); c.clip();
-    if (scene && layout !== 'framed') { cover(c, scene, x, y, w, h, 0.5, 0.25); c.fillStyle = 'rgba(0,0,0,.28)'; c.fillRect(x, y, w, h); }
-    else if (scene && layout === 'framed') { c.drawImage(scene, x, y, w, h); }
+    if (scene) { cover(c, scene, x, y, w, h, 0.5, 0.12); }
     else {
       const g = c.createRadialGradient(x + w / 2, y + h * 0.44, 10, x + w / 2, y + h * 0.44, Math.max(w, h) * 0.7);
       g.addColorStop(0, '#11302d'); g.addColorStop(0.4, '#0d1a1d'); g.addColorStop(1, '#0b0e13'); c.fillStyle = g; c.fillRect(x, y, w, h);
@@ -88,13 +88,18 @@ function draw(cv: HTMLCanvasElement, d: CardData, o: Opts, imgs: Map<string, HTM
     }
     // ไล่มืดด้านล่างให้อ่านป้ายชื่อได้
     const fade = c.createLinearGradient(0, y + h * 0.55, 0, y + h); fade.addColorStop(0, 'rgba(0,0,0,0)'); fade.addColorStop(1, 'rgba(0,0,0,.78)'); c.fillStyle = fade; c.fillRect(x, y, w, h);
-    if (hero) {
+    if (hero && !scene) {
       const hh = h * (layout === 'framed' ? 0.8 : 0.78), hw = hh * (hero.width / hero.height);
       c.save(); c.shadowColor = alpha(st.accent.startsWith('#') ? st.accent : '#3fd0bd', 0.7); c.shadowBlur = 40;
       c.drawImage(hero, x + (w - hw) / 2, y + h - hh - (layout === 'framed' ? h * 0.1 : 120), hw, hh); c.restore();
     }
     c.restore();
-    if (layout !== 'framed') { c.strokeStyle = st.card.border ?? '#c08a52'; c.lineWidth = 2; shape(c, st.card.shape === 'round' ? 'round' : 'oct', x, y, w, h, 18); c.stroke(); }
+    c.strokeStyle = st.card.border ?? '#c08a52'; c.lineWidth = 2; shape(c, st.card.shape === 'round' ? 'round' : 'oct', x, y, w, h, 18); c.stroke();
+    if (layout === 'framed') { // กรอบรูปทองแบบแม่แบบ Cozy (วาดด้วยโค้ด)
+      c.strokeStyle = st.brand; c.lineWidth = 6; roundPath(c, x - 8, y - 8, w + 16, h + 16, 22); c.stroke();
+      c.strokeStyle = alpha('#f0be76', 0.5); c.lineWidth = 1.5; roundPath(c, x + 6, y + 6, w - 12, h - 12, 14); c.stroke();
+      diamond(c, x + w / 2, y - 8, 14, st.brand); diamond(c, x + w / 2, y + h + 8, 12, st.brand);
+    }
     // ป้ายชื่อ
     const pw = Math.min(w - 60, 640), px = x + (w - pw) / 2, py = y + h - 112;
     c.fillStyle = 'rgba(10,10,16,.82)'; shape(c, 'oct', px, py, pw, 86, 16); c.fill();
@@ -200,7 +205,38 @@ function draw(cv: HTMLCanvasElement, d: CardData, o: Opts, imgs: Map<string, HTM
     return y;
   };
 
-  if (layout === 'side') {
+  if (o.mode === 'cinematic') {
+    // โหมดเต็มภาพ: ตัวละครเป็นพระเอก ไม่มีแผงข้อมูล — ชื่อใหญ่ + ค่าหลัก 4 ตัว + แถวอุปกรณ์
+    const pw = Math.round(H * 0.72);
+    if (scene) {
+      c.save(); c.filter = 'blur(26px) saturate(1.3)'; cover(c, scene, -60, -60, W + 120, H + 120, 0.5, 0.3); c.restore();
+      c.fillStyle = 'rgba(0,0,0,.45)'; c.fillRect(0, 0, W, H);
+      c.save(); c.shadowColor = 'rgba(0,0,0,.7)'; c.shadowBlur = 40; cover(c, scene, P, 0, pw, H, 0.5, 0.1); c.restore();
+      const f = c.createLinearGradient(P + pw - 160, 0, P + pw, 0); f.addColorStop(0, 'rgba(0,0,0,0)'); f.addColorStop(1, 'rgba(0,0,0,.55)'); c.fillStyle = f; c.fillRect(P + pw - 160, 0, 160, H);
+    } else { stage(P, P, pw, H - P * 2); }
+    const tx = P + pw + 70, tw = W - tx - P;
+    c.fillStyle = st.accent; c.font = `700 22px ${sans ? SANS : DISP}`; c.fillText(fit(c, [d.race, d.job, `Lv.${d.level}`].join(' · ').toUpperCase(), tw), tx, 250);
+    c.fillStyle = st.titleColor; c.font = `700 104px ${sans ? SANS : DISP}`; c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 18;
+    c.fillText(fit(c, st.titleUpper ? d.name.toUpperCase() : d.name, tw), tx, 360); c.restore();
+    c.fillStyle = st.sub; c.font = `500 28px ${SANS}`; c.fillText(fit(c, [d.title, o.guild, d.roleTitle].filter(Boolean).join(' · '), tw), tx, 412);
+    c.fillStyle = st.brand; c.fillRect(tx, 440, 220, 4); diamond(c, tx + 232, 442, 8, st.brand);
+    const key = d.stats.filter((x) => ['HP', 'PATK', 'MATK', 'CRIT'].includes(x.key));
+    key.forEach((sv, i) => {
+      const bx = tx + i * (tw / 4);
+      c.font = `600 22px ${SANS}`; c.fillStyle = st.sub; c.fillText(STAT_TXT[o.lang][sv.key], bx, 510);
+      c.font = `700 46px ${SANS}`; c.fillStyle = STAT_COLOR[sv.key]; c.fillText(sv.value, bx, 566);
+    });
+    const g = d.gear.slice(0, 8), isz = Math.min(96, (tw - 7 * 14) / 8);
+    g.forEach((it, i) => {
+      const ix = tx + i * (isz + 14), iy = 640, tc = it.rarity ? TIER_COLORS[it.rarity] : st.brand;
+      c.fillStyle = st.iconBg; shape(c, 'oct', ix, iy, isz, isz, 12); c.fill(); c.strokeStyle = tc; c.lineWidth = 3; shape(c, 'oct', ix, iy, isz, isz, 12); c.stroke();
+      const im = imgs.get(`i:${it.name}`);
+      if (im) c.drawImage(im, ix + isz * 0.12, iy + isz * 0.12, isz * 0.76, isz * 0.76);
+      else { c.fillStyle = '#5a4330'; c.font = `700 ${Math.round(isz * 0.42)}px ${DISP}`; c.textAlign = 'center'; c.fillText(it.name.slice(0, 1), ix + isz / 2, iy + isz * 0.64); c.textAlign = 'left'; }
+    });
+    if (o.about.trim()) { c.font = `24px ${SANS}`; c.fillStyle = st.text; wrap(c, o.about, tw, 3).forEach((l, i) => c.fillText(l, tx, 820 + i * 36)); }
+    c.textAlign = 'right'; c.font = `700 20px ${sans ? SANS : DISP}`; c.fillStyle = st.brand; c.fillText('PORTAL TOOLKIT', W - P, H - P); c.textAlign = 'left';
+  } else if (layout === 'side') {
     const sx = P, sw = 980, rx = sx + sw + 28, rw = W - P - rx;
     stage(sx, P, sw, H - P * 2);
     const secs = sections(rw, 6, 2);
@@ -218,7 +254,7 @@ function draw(cv: HTMLCanvasElement, d: CardData, o: Opts, imgs: Map<string, HTM
     rarityLegend(rx + 4, H - P - 6);
   } else {
     // framed (Cozy): กรอบรูปซ้าย · ป้ายหัวขวา · แผง 2 คอลัมน์
-    const fh = H - P * 2, fw = Math.round(fh * (470 / 620)), fx = P + 10;
+    const fh = H - P * 2, fw = Math.round(fh * 0.667), fx = P + 10;
     stage(fx, P, fw, fh);
     const rx = fx + fw + 36, rw = W - P - rx, colW = (rw - 20) / 2;
     const leftS = sections(colW, 4, 1).filter((s) => s.key === 'profile' || s.key === 'stats');
@@ -234,14 +270,14 @@ function draw(cv: HTMLCanvasElement, d: CardData, o: Opts, imgs: Map<string, HTM
   st.frame(c, W, H);
 }
 
-export function CharacterCardButton({ data }: { data: CardData }) {
+export function CharacterCardButton({ data, autoOpen = false }: { data: CardData; autoOpen?: boolean }) {
   const dlg = useRef<HTMLDialogElement>(null);
   const cv = useRef<HTMLCanvasElement>(null);
   const siteLang = useLang((s) => s.lang);
   const [open, setOpen] = useState(false);
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState('');
-  const [o, setO] = useState<Opts>({ style: 'portal', lang: 'th', guild: '', about: '', showStats: true, showGear: true, showSkills: true });
+  const [o, setO] = useState<Opts>({ mode: 'panels', style: 'portal', lang: 'th', guild: '', about: '', showStats: true, showGear: true, showSkills: true });
   const imgs = useRef(new Map<string, HTMLImageElement | null>());
 
   const render = useCallback(async () => {
@@ -260,6 +296,7 @@ export function CharacterCardButton({ data }: { data: CardData }) {
 
   const show = () => { setO((x) => ({ ...x, style: getTheme(), lang: siteLang === 'en' ? 'en' : 'th' })); setOpen(true); setMsg(''); dlg.current?.showModal(); };
   const close = () => { dlg.current?.close(); setOpen(false); };
+  useEffect(() => { if (autoOpen && true) show(); }, [autoOpen]); // eslint-disable-line react-hooks/exhaustive-deps
   const fileName = `portal-profile-${o.style}-${new Date().toISOString().slice(0, 10)}.png`;
   const download = () => {
     try {
@@ -285,7 +322,7 @@ export function CharacterCardButton({ data }: { data: CardData }) {
       <button type="button" onClick={show} title="สร้างรูปการ์ดโปรไฟล์ตัวละครจากบิลด์นี้"
         className="clip-hex inline-flex min-h-11 items-center gap-2 bg-panel-2 px-5 text-sm font-medium text-parchment ring-1 ring-bronze hover:text-gem">
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" aria-hidden><rect x="3" y="4" width="18" height="16" rx="1.5" /><circle cx="9" cy="11" r="2.5" /><path d="M5.5 17c.8-2 2-3 3.5-3s2.7 1 3.5 3M14 9h5M14 12h5M14 15h3" /></svg>
-        การ์ดตัวละคร
+        สร้างการ์ดตัวละคร
       </button>
       <dialog ref={dlg} onClose={() => setOpen(false)} onClick={(e) => { if (e.target === dlg.current) close(); }}
         className="m-auto max-h-[94dvh] w-[min(96vw,1400px)] bg-transparent p-0 text-parchment backdrop:bg-black/70">
@@ -308,6 +345,11 @@ export function CharacterCardButton({ data }: { data: CardData }) {
                 ))}
               </div>
             </div>
+            <div><span className="mb-1 block text-xs text-muted">รูปแบบ</span>
+              <div className="flex gap-px">
+                <button type="button" className={seg(o.mode === 'panels')} onClick={() => setO({ ...o, mode: 'panels' })}>มีแผงข้อมูล</button>
+                <button type="button" className={seg(o.mode === 'cinematic')} onClick={() => setO({ ...o, mode: 'cinematic' })}>เต็มภาพ (cinematic)</button>
+              </div></div>
             <div><span className="mb-1 block text-xs text-muted">ภาษาในรูป</span>
               <div className="flex gap-px" data-no-translate="">
                 <button type="button" className={seg(o.lang === 'th')} onClick={() => setO({ ...o, lang: 'th' })}>ไทยล้วน</button>
@@ -325,7 +367,7 @@ export function CharacterCardButton({ data }: { data: CardData }) {
               ))}
             </fieldset>
             <div className="flex flex-wrap gap-2">
-              <GemButton size="sm" onClick={download} disabled={busy}>ดาวน์โหลด PNG</GemButton>
+              <GemButton size="sm" onClick={download} disabled={busy}>ดาวน์โหลดรูป (PNG)</GemButton>
               <GemButton size="sm" variant="secondary" onClick={copy} disabled={busy}>คัดลอกรูป</GemButton>
             </div>
             {busy && <p className="text-sm text-faint">กำลังโหลดรูป…</p>}

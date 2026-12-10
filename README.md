@@ -14,7 +14,7 @@
 - **Defender**: Body Slam ฐานดาเมจ = DEF · Whirlwind = 70% DEF + P.ATK (ตามช่อง "Damage based on" ของวิกิ) · Timber Charge = % Max HP
 - **หามอนฟาร์ม**: คะแนน = EXP ÷ HP ที่ต้องตีจริง (HP ÷ ตัวคูณดาเมจหลังธาตุ/ขนาด/ป้องกัน) — **ไม่ใช่ EXP ต่อชั่วโมง** (ไม่รวมเวลาเดิน/รอเกิด) · DEF/MDEF มอนจาก VIT×2 / WIS เป็นสมมติฐาน
 - **รูปโพสตลาด / การ์ดตัวละคร**: วาดด้วย canvas จากข้อมูลบิลด์จริง (ไม่ใช้ AI เจนข้อความ) · สีชื่อสเตตัส = ระดับค่าสุ่ม (roll %) ของสเตตัสนั้นตาม `RARITY_BANDS` ไม่ใช่ rarity ของไอเท็ม · รูปไอเท็มจากวิกิโหลดแบบ CORS — โหลดไม่ได้จะใช้ตัวอักษรแทนและยัง export ได้
-- **ธีมเว็บ** 6 แบบ (`src/lib/theme.ts`, ตัวแปรสีใน `globals.css`) · ภาพฉากธีมใน `public/art/themes/` มาจากแม่แบบที่เจ้าของโปรเจกต์ให้มา (ลบตัวหนังสือในภาพแล้ว)
+- **ธีมเว็บ** 6 แบบ (`src/lib/theme.ts`, ตัวแปรสีใน `globals.css` ตามค่าสีในเอกสาร Cinematic Handoff 10 ธ.ค.) · ภาพใน `public/art/themes/` สร้างจากชุด `PORTAL-TOOLKIT-UI-HANDOFF-CLEAN.zip` ด้วย `scripts/assets/theme-assets.py`: `portrait-<theme>.webp` = character concept (isekai ชั่วคราวตัดจาก website concept) · `cards/<theme>-<tool>.webp` = เฉพาะส่วนภาพของการ์ดเครื่องมือ (ไม่มีตัวหนังสือ) · ไม่ upscale · ภาพเหล่านี้เป็น 2D ไม่ใช่โมเดล 3D
 - **วันที่ข้อมูล**: footer = วันที่ชุดข้อมูลมอน (`monsters.json` meta) · การ์ดเครดิตแต่ละหน้า = วันที่ดึงของหน้าวิกิที่หน้านั้นใช้ จึงต่างกันได้
 
 ## สถานะ Milestone

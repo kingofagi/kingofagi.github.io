@@ -7,7 +7,7 @@ import { useRef, useState, type PointerEvent } from 'react';
 import type { BuildStats } from '@/engine/build-stats.ts';
 import { imageUrl } from '../ItemIcon.tsx';
 import { Diamond, OrnamentHeading } from '../fantasy.tsx';
-import { THEME_SCENE, useSiteTheme } from '../shell/ThemePicker.tsx';
+import { THEME_PORTRAIT, useSiteTheme } from '../shell/ThemePicker.tsx';
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 export const art = (f: string) => `${BASE}/art/${f}`;
@@ -106,7 +106,7 @@ export function GearBoard({ view, onPick, onOpen, selected, heroAlt, compact, pl
 /** ตัวละครกลาง + วงแหวนพอร์ทัล · ลากหมุนได้ ±25° */
 function Character({ filled, total, alt, compact, plaque }: { filled: number; total: number; alt?: string; compact?: boolean; plaque?: { name: string; sub: string } }) {
   const theme = useSiteTheme();
-  const scene = THEME_SCENE[theme];
+  const portrait = THEME_PORTRAIT[theme];
   const [deg, setDeg] = useState(0);
   const drag = useRef<{ x: number; d: number } | null>(null);
   const down = (e: PointerEvent) => { drag.current = { x: e.clientX, d: deg }; (e.currentTarget as Element).setPointerCapture?.(e.pointerId); };
@@ -116,9 +116,17 @@ function Character({ filled, total, alt, compact, plaque }: { filled: number; to
     <figure className={`relative m-0 flex touch-pan-y items-end justify-center overflow-hidden border-y border-bronze-dim select-none [perspective:900px] ${compact ? 'min-h-[300px]' : 'min-h-[400px] sm:min-h-[600px]'}`}
       style={{ background: 'radial-gradient(circle at 50% 44%, #11302d 0%, #0d1a1d 32%, #0b0e13 64%)' }}
       onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
-      {/* ฉากของธีม (จากแม่แบบตัวละคร) อยู่หลังวงแหวนและตัวละคร */}
-      {scene && <div aria-hidden className="absolute inset-0 bg-cover bg-[center_25%] opacity-75" style={{ backgroundImage: `url(${scene})` }} />}
-      {scene && <div aria-hidden className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(0,0,0,.25) 55%, color-mix(in srgb, var(--color-obsidian) 92%, transparent) 100%)' }} />}
+      {portrait ? (
+        <>
+          {/* ธีมที่มีภาพตัวละครจริง (2D illustration): แสดงเต็มเวที · ลากเพื่อเลื่อนมุมมองซ้าย-ขวาเล็กน้อย (ไม่ใช่โมเดล 3D) */}
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={portrait} alt={alt ?? 'ภาพตัวละครของธีม'} draggable={false} decoding="async"
+            className="absolute inset-0 h-full w-full object-cover motion-safe:transition-[object-position] motion-safe:duration-150"
+            style={{ objectPosition: `${50 + deg * 0.6}% 16%` }} />
+          <div aria-hidden className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,.05) 0%, rgba(0,0,0,0) 45%, color-mix(in srgb, var(--color-obsidian) 88%, transparent) 100%)' }} />
+        </>
+      ) : (
+        <>
       <div aria-hidden className="absolute top-[44%] left-1/2 aspect-square w-[74%] -translate-x-1/2 -translate-y-1/2 rounded-full motion-safe:animate-[portal-pulse_5s_ease-in-out_infinite]"
         style={{ background: 'radial-gradient(circle, color-mix(in srgb, var(--color-gem) 28%, transparent) 0%, color-mix(in srgb, var(--color-gem) 6%, transparent) 45%, color-mix(in srgb, var(--color-gem) 0%, transparent) 70%)', opacity: 0.7 }} />
       <div aria-hidden className="absolute top-[44%] left-1/2 aspect-square w-[82%] -translate-x-1/2 -translate-y-1/2">
@@ -134,6 +142,8 @@ function Character({ filled, total, alt, compact, plaque }: { filled: number; to
       <img src={art('hero-adventurer.webp')} alt={alt ?? 'ตัวละครนักผจญภัย ยืนเต็มตัว'} draggable={false}
         className={`relative block h-[88%] max-w-[94%] object-contain ${compact ? 'mb-7 max-h-[470px]' : 'mb-8 max-h-[440px] sm:mb-11 sm:max-h-[560px]'} ${plaque ? '!mb-16 sm:!mb-[72px]' : ''}`}
         style={{ transform: `rotateY(${deg}deg)`, filter: 'drop-shadow(0 0 24px color-mix(in srgb, var(--color-gem) 25%, transparent))' }} />
+        </>
+      )}
       {plaque && (
         <div className="pointer-events-none absolute inset-x-0 bottom-2 flex justify-center px-3 sm:bottom-3">
           <div className="clip-hex max-w-full bg-bronze p-[1.5px]">
@@ -145,7 +155,7 @@ function Character({ filled, total, alt, compact, plaque }: { filled: number; to
         </div>
       )}
       <figcaption className="absolute top-2 right-2 left-2 flex flex-wrap justify-between gap-2 text-[12px] sm:top-3 sm:right-3 sm:left-3 sm:text-[13px]">
-        <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-[#e9d6b4] sm:px-3">ลากเพื่อหมุนตัวละคร</span>
+        <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-[#e9d6b4] sm:px-3">{portrait ? 'ภาพตัวละครธีม · ลากเพื่อเลื่อนมุมมอง' : 'ลากเพื่อหมุนตัวละคร'}</span>
         <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-gem sm:px-3">ใส่แล้ว {filled} / {total} ช่อง</span>
       </figcaption>
     </figure>
