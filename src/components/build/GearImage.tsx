@@ -11,6 +11,7 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { PieceReport } from '@/engine/build-stats.ts';
 import { useLang } from '@/i18n/lang.ts';
 import { THEMES, getTheme, type ThemeId } from '@/lib/theme.ts';
+import { THEME_PORTRAIT } from '../shell/ThemePicker.tsx';
 import { imageUrl } from '../ItemIcon.tsx';
 import { ALL_SLOTS } from './GearBoard.tsx';
 import { GemButton } from '../fantasy.tsx';
@@ -43,7 +44,7 @@ const TXT = {
 };
 const statLabel = (s: string, l: PLang) => (l === 'th' ? TH_STAT[s] ?? s : s);
 
-export interface ImgPiece { slot: string; slotLabel: string; name: string; upgrade: number; rarity: string | null; stats: { stat: string; tier: string | null }[]; stones: string[] }
+export interface ImgPiece { slot: string; slotLabel: string; name: string; tier?: string | null; upgrade: number; rarity: string | null; stats: { stat: string; tier: string | null }[]; stones: string[] }
 
 /** แปลง pieces ของบิลด์ → ข้อมูลสำหรับวาดรูป (เรียงตามช่อง) */
 export function imgPiecesFrom(pieces: PieceReport[]): ImgPiece[] {
@@ -53,7 +54,7 @@ export function imgPiecesFrom(pieces: PieceReport[]): ImgPiece[] {
     const avg = rolls.length ? rolls.reduce((a, b) => a + b, 0) / rolls.length : null;
     const rarity = avg == null ? null : avg >= 80 ? 'Legendary' : avg >= 60 ? 'Epic' : avg >= 40 ? 'Rare' : avg >= 20 ? 'Uncommon' : 'Common';
     return {
-      slot: p.slot, slotLabel: ALL_SLOTS.find((s) => s.id === p.slot)?.label ?? p.slot, name: p.item.name, upgrade: p.upgrade, rarity,
+      slot: p.slot, slotLabel: ALL_SLOTS.find((s) => s.id === p.slot)?.label ?? p.slot, name: p.item.name, tier: p.item.tier ?? null, upgrade: p.upgrade, rarity,
       stats: p.stats.map((s) => ({ stat: s.stat, tier: s.rarity })), stones: p.stones.map((s) => s.name),
     };
   });
@@ -198,7 +199,9 @@ export const STYLES: Record<ThemeId, PStyle> = {
   },
 };
 
-interface Opts { style: ThemeId; layout: 'wide' | 'tall'; lang: PLang; title: string; note: string; showUpgrade: boolean; showStones: boolean; showFixed: boolean; picked: Set<string> }
+type PosterLang = PLang | 'both';
+const tl = (l: PosterLang): PLang => (l === 'en' ? 'en' : 'th');
+interface Opts { style: ThemeId; layout: 'square' | 'wide' | 'tall'; lang: PosterLang; title: string; note: string; showUpgrade: boolean; showStones: boolean; showFixed: boolean; picked: Set<string> }
 
 export const loadImg = (src: string) => new Promise<HTMLImageElement | null>((res) => {
   const im = new Image(); im.crossOrigin = 'anonymous'; im.referrerPolicy = 'no-referrer';
@@ -212,10 +215,154 @@ export function fit(c: Ctx, text: string, max: number) {
   return `${t}…`;
 }
 
+const SUB = {
+  th: ['ประกาศรับซื้อไอเท็ม', 'ประกาศขายไอเท็ม', 'ประกาศแลกเปลี่ยนไอเท็ม', 'เปิดรับข้อเสนอ'],
+  en: ['WANT TO BUY (WTB)', 'WANT TO SELL (WTS)', 'WANT TO TRADE (WTT)', 'LOOKING FOR OFFER'],
+};
+const BIG_TITLE_EN = ['WANT TO BUY', 'WANT TO SELL', 'WANT TO TRADE', 'LOOKING FOR OFFER'];
+
+/** โปสเตอร์ 1:1 (ตามภาพตัวอย่างของผู้ใช้): หัวป้ายธง + ตัวละครธีมมุมขวาบน + การ์ดไอเท็ม 2 คอลัมน์ + pill สเตตัสตามระดับ + legend + ป้ายแบรนด์ */
+function drawSquare(cv: HTMLCanvasElement, items: ImgPiece[], o: Opts, icons: Map<string, HTMLImageElement | null>) {
+  const st = STYLES[o.style] ?? STYLES.portal;
+  const L = tl(o.lang), T = TXT[L];
+  const W = 1600, P = 56, GAP = 26, S = 1;
+  const colW = (W - P * 2 - GAP) / 2;
+  const list = items.filter((i) => o.picked.has(i.slot)).map((i) => ({ ...i, stats: o.showFixed ? i.stats : i.stats.filter((x) => x.tier) }));
+  const ART = 190, PILL_H = 42, PILL_GAP = 10;
+  const cardH = (i: (typeof list)[number]) => Math.max(ART + 40, 132 + Math.ceil(i.stats.length / 2) * (PILL_H + PILL_GAP) + (o.showStones && i.stones.length ? 40 : 0) + 12);
+  const colY = [0, 0];
+  const place = list.map((i) => { const col = colY[0] <= colY[1] ? 0 : 1; const y = colY[col]; const h = cardH(i); colY[col] += h + GAP; return { i, x: P + col * (colW + GAP), y, h }; });
+  const headH = 300, footH = 200;
+  const gridH = Math.max(120, Math.max(...colY, 0) - (list.length ? GAP : 0));
+  const H = Math.max(W, P + headH + gridH + 30 + footH + P);
+  cv.width = W * S; cv.height = H * S; cv.style.aspectRatio = `${W} / ${H}`;
+  const c = cv.getContext('2d')!;
+  c.setTransform(S, 0, 0, S, 0, 0); c.textBaseline = 'alphabetic'; c.textAlign = 'left';
+  st.bg(c, W, H);
+
+  // ตัวละครธีมมุมขวาบน (จางเข้าพื้นหลัง)
+  const portrait = icons.get(`__portrait:${o.style}`);
+  if (portrait) {
+    const off = document.createElement('canvas'); const pw = W * 0.56, ph = headH + 260; off.width = pw; off.height = ph;
+    const oc = off.getContext('2d')!;
+    // ให้เห็นศีรษะถึงเอว: สูงราว 1.6 เท่าของพื้นที่ ชิดขวา
+    const sc = (ph * 1.6) / portrait.height, dw = portrait.width * sc;
+    const x0 = Math.max(pw - dw, pw * 0.25) - Math.max(0, dw - pw * 0.75) * 0.5;
+    oc.drawImage(portrait, x0, 0, dw, portrait.height * sc);
+    oc.globalCompositeOperation = 'destination-in';
+    const gx = oc.createLinearGradient(Math.max(0, x0), 0, Math.min(pw, Math.max(0, x0) + 260), 0); gx.addColorStop(0, 'rgba(0,0,0,0)'); gx.addColorStop(1, 'rgba(0,0,0,1)'); oc.fillStyle = gx; oc.fillRect(0, 0, pw, ph);
+    const gy = oc.createLinearGradient(0, 0, 0, ph); gy.addColorStop(0.55, 'rgba(0,0,0,1)'); gy.addColorStop(1, 'rgba(0,0,0,0)'); oc.fillStyle = gy; oc.fillRect(0, 0, pw, ph);
+    c.drawImage(off, W - pw, 0);
+  }
+
+  // หัว: ป้ายธง + ไอคอน
+  const bx = P + 6, by = 28, bw = 112, bh = 200;
+  c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 18;
+  c.beginPath(); c.moveTo(bx, by); c.lineTo(bx + bw, by); c.lineTo(bx + bw, by + bh); c.lineTo(bx + bw / 2, by + bh - 34); c.lineTo(bx, by + bh); c.closePath();
+  const bg = c.createLinearGradient(0, by, 0, by + bh); bg.addColorStop(0, alpha(st.accent.startsWith('#') ? st.accent : '#3fd0bd', 0.35)); bg.addColorStop(1, 'rgba(10,10,20,.92)'); c.fillStyle = bg; c.fill(); c.restore();
+  c.strokeStyle = st.brand; c.lineWidth = 3; c.stroke();
+  // รถเข็น (ซื้อ) / ป้ายราคา (ขาย) / ลูกศรสลับ (แลก) — วาดเส้น
+  const idx = TXT[L].titles.indexOf(o.title);
+  c.save(); c.translate(bx + bw / 2, by + 86); c.strokeStyle = st.brand; c.lineWidth = 6; c.lineJoin = 'round'; c.lineCap = 'round';
+  if (idx === 2) { c.beginPath(); c.moveTo(-28, -10); c.lineTo(26, -10); c.lineTo(14, -22); c.moveTo(28, 12); c.lineTo(-26, 12); c.lineTo(-14, 24); c.stroke(); }
+  else if (idx === 1) { c.beginPath(); c.moveTo(-26, -24); c.lineTo(6, -24); c.lineTo(30, 0); c.lineTo(2, 28); c.lineTo(-26, 0); c.closePath(); c.stroke(); c.beginPath(); c.arc(-10, -10, 5, 0, Math.PI * 2); c.stroke(); }
+  else { c.beginPath(); c.moveTo(-34, -24); c.lineTo(-24, -24); c.lineTo(-14, 14); c.lineTo(26, 14); c.lineTo(32, -12); c.lineTo(-20, -12); c.stroke(); c.beginPath(); c.arc(-10, 28, 5, 0, Math.PI * 2); c.arc(22, 28, 5, 0, Math.PI * 2); c.fillStyle = st.brand; c.fill(); }
+  c.restore();
+  // ชื่อหัวข้อ (ไล่สีทอง)
+  const tx = bx + bw + 34;
+  const title = o.lang === 'en' && idx >= 0 ? BIG_TITLE_EN[idx] : (o.title || T.titles[0]);
+  c.font = `700 ${o.lang === 'en' ? 84 : 104}px ${st.titleSans ? SANS : DISP}`;
+  const tg = c.createLinearGradient(0, 70, 0, 170); tg.addColorStop(0, '#fff6dc'); tg.addColorStop(0.55, '#f2cf7d'); tg.addColorStop(1, '#b8863f');
+  c.save(); c.shadowColor = 'rgba(0,0,0,.75)'; c.shadowBlur = 16; c.fillStyle = tg; c.fillText(fit(c, st.titleUpper ? title.toUpperCase() : title, W * 0.55), tx, 158); c.restore();
+  const sub = idx >= 0 ? (o.lang === 'th' ? SUB.th[idx] : SUB.en[idx]) : '';
+  if (sub) { c.font = `600 26px ${o.lang === 'th' ? SANS : DISP}`; c.fillStyle = st.text; if ('letterSpacing' in c) (c as unknown as { letterSpacing: string }).letterSpacing = o.lang === 'th' ? '2px' : '8px'; c.fillText(sub, tx + 4, 202); if ('letterSpacing' in c) (c as unknown as { letterSpacing: string }).letterSpacing = '0px'; }
+  // ช่องติดต่อ
+  if (o.note) {
+    c.font = `500 28px ${SANS}`; const nw = Math.min(W * 0.5, c.measureText(o.note).width + 110), ny = 226;
+    c.fillStyle = 'rgba(8,10,18,.78)'; roundPath(c, tx - 10, ny, nw, 56, 28); c.fill(); c.strokeStyle = st.brand; c.lineWidth = 2; roundPath(c, tx - 10, ny, nw, 56, 28); c.stroke();
+    c.strokeStyle = st.brand; c.lineWidth = 3; c.beginPath(); c.arc(tx + 26, ny + 22, 8, 0, Math.PI * 2); c.stroke(); c.beginPath(); c.arc(tx + 26, ny + 46, 14, Math.PI * 1.1, Math.PI * 1.9); c.stroke();
+    c.fillStyle = st.text; c.fillText(fit(c, o.note, nw - 90), tx + 54, ny + 38);
+  }
+
+  // การ์ดไอเท็ม
+  const top = P + headH;
+  if (!list.length) { c.fillStyle = st.faint; c.font = `28px ${SANS}`; c.fillText(T.empty, P + 8, top + 50); }
+  for (const { i, x, y, h } of place) {
+    const yy = top + y;
+    c.save(); c.shadowColor = 'rgba(0,0,0,.55)'; c.shadowBlur = 20;
+    c.fillStyle = 'rgba(14,16,30,.9)'; shape(c, st.card.shape === 'round' ? 'round' : 'oct', x, yy, colW, h, 18); c.fill(); c.restore();
+    c.strokeStyle = st.brand; c.lineWidth = 2.5; shape(c, st.card.shape === 'round' ? 'round' : 'oct', x, yy, colW, h, 18); c.stroke();
+    c.strokeStyle = alpha('#ffffff', 0.08); c.lineWidth = 1; shape(c, st.card.shape === 'round' ? 'round' : 'oct', x + 7, yy + 7, colW - 14, h - 14, 14); c.stroke();
+    for (const [cx, cy] of [[x, yy], [x + colW, yy], [x, yy + h], [x + colW, yy + h]]) diamond(c, cx, cy, 8, st.brand);
+    // ช่องภาพไอเท็ม
+    const ax = x + 20, ay = yy + 20, ah = h - 40, aw = ART;
+    const rg = c.createRadialGradient(ax + aw / 2, ay + ah / 2, 10, ax + aw / 2, ay + ah / 2, aw * 0.8); rg.addColorStop(0, alpha(st.accent.startsWith('#') ? st.accent : '#3fd0bd', 0.45)); rg.addColorStop(1, 'rgba(6,8,16,.95)');
+    c.fillStyle = rg; roundPath(c, ax, ay, aw, ah, 12); c.fill(); c.strokeStyle = alpha('#ffffff', 0.12); c.lineWidth = 1.5; roundPath(c, ax, ay, aw, ah, 12); c.stroke();
+    const im = icons.get(i.name);
+    if (im) { const sz = Math.min(aw, ah) * 0.82; c.save(); c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 18; c.drawImage(im, ax + (aw - sz) / 2, ay + (ah - sz) / 2, sz, sz); c.restore(); }
+    else { c.fillStyle = st.text; c.globalAlpha = 0.85; c.font = `700 ${Math.round(aw * 0.42)}px ${DISP}`; c.textAlign = 'center'; c.fillText(i.name.slice(0, 1), ax + aw / 2, ay + ah / 2 + aw * 0.15); c.textAlign = 'left'; c.globalAlpha = 1; }
+    // ป้ายเทียร์ + ชื่อ + ช่อง
+    const cx0 = ax + aw + 22, cw = x + colW - 20 - cx0;
+    const badge = i.tier ?? '—';
+    c.fillStyle = '#efe6d6'; c.beginPath(); for (let k = 0; k < 6; k++) { const a = Math.PI / 6 + (k * Math.PI) / 3; const px = cx0 + 30 + Math.cos(a) * 30, py = yy + 52 + Math.sin(a) * 30; if (k) c.lineTo(px, py); else c.moveTo(px, py); } c.closePath(); c.fill();
+    c.strokeStyle = st.brand; c.lineWidth = 3; c.stroke();
+    c.fillStyle = '#2a2018'; c.font = `700 24px ${DISP}`; c.textAlign = 'center'; c.fillText(badge, cx0 + 30, yy + 61); c.textAlign = 'left';
+    const up = o.showUpgrade && i.upgrade ? ` +${i.upgrade}` : '';
+    c.font = `700 36px ${DISP}`; c.fillStyle = '#f6ecd8';
+    const nm = fit(c, i.name, cw - 82 - (up ? 70 : 0)); c.fillText(nm, cx0 + 74, yy + 56);
+    if (up) { const w = c.measureText(nm).width; c.fillStyle = st.accent; c.fillText(up, cx0 + 74 + w + 6, yy + 56); }
+    const slot = o.lang === 'en' ? EN_SLOT[i.slot] ?? i.slot : o.lang === 'both' ? `${i.slotLabel} (${EN_SLOT[i.slot] ?? i.slot})` : i.slotLabel;
+    c.font = `500 23px ${SANS}`; c.fillStyle = st.sub; c.fillText(fit(c, slot, cw - 82), cx0 + 74, yy + 90);
+    c.strokeStyle = alpha('#f2cf7d', 0.45); c.lineWidth = 1.2; c.beginPath(); c.moveTo(cx0, yy + 110); c.lineTo(x + colW - 24, yy + 110); c.stroke(); diamond(c, cx0 + cw / 2, yy + 110, 5, st.brand);
+    // pill สเตตัส (สีตามระดับของสเตตัสนั้น ไม่มีตัวเลข)
+    const pw = (cw - PILL_GAP) / 2;
+    i.stats.forEach((sv, k) => {
+      const px = cx0 + (k % 2) * (pw + PILL_GAP), py = yy + 126 + Math.floor(k / 2) * (PILL_H + PILL_GAP);
+      const col = sv.tier ? TIER_COLORS[sv.tier] : st.fixed;
+      c.fillStyle = alpha(col.startsWith('#') ? col : '#ece4d4', 0.16); roundPath(c, px, py, pw, PILL_H, 10); c.fill();
+      c.strokeStyle = alpha(col.startsWith('#') ? col : '#ece4d4', 0.75); c.lineWidth = 1.6; roundPath(c, px, py, pw, PILL_H, 10); c.stroke();
+      diamond(c, px + 20, py + PILL_H / 2, 7, col);
+      c.font = `600 22px ${SANS}`; c.fillStyle = col; c.fillText(fit(c, statLabel(sv.stat, o.lang === 'th' ? 'th' : 'en'), pw - 46), px + 36, py + PILL_H / 2 + 8);
+    });
+    if (o.showStones && i.stones.length) {
+      const sy = yy + 126 + Math.ceil(i.stats.length / 2) * (PILL_H + PILL_GAP) + 26;
+      c.font = `500 20px ${SANS}`; c.fillStyle = st.sub; c.fillText(T.stones, cx0, sy); const lw = c.measureText(T.stones).width;
+      c.fillStyle = st.brand; c.fillText(fit(c, i.stones.join(' · '), cw - lw - 14), cx0 + lw + 12, sy);
+    }
+  }
+
+  // ท้าย: legend (กล่อง) + ป้ายแบรนด์
+  const fy = H - P - footH + 20, lw = W * 0.6;
+  c.fillStyle = 'rgba(10,12,24,.82)'; roundPath(c, P, fy, lw, footH - 30, 18); c.fill(); c.strokeStyle = st.brand; c.lineWidth = 2; roundPath(c, P, fy, lw, footH - 30, 18); c.stroke();
+  c.font = `500 24px ${SANS}`; c.fillStyle = st.text; c.fillText(T.legend, P + 30, fy + 48);
+  let lx = P + 30;
+  const rarName = (k: string) => (o.lang === 'th' ? TXT.th.rar[k] : k);
+  c.font = `600 22px ${SANS}`;
+  for (const k of TIERS) {
+    const label = rarName(k), w = c.measureText(label).width + 62, col = TIER_COLORS[k];
+    if (lx + w > P + lw - 20) break;
+    c.fillStyle = alpha(col, 0.16); roundPath(c, lx, fy + 76, w, 48, 24); c.fill(); c.strokeStyle = col; c.lineWidth = 2; roundPath(c, lx, fy + 76, w, 48, 24); c.stroke();
+    diamond(c, lx + 24, fy + 100, 8, col); c.fillStyle = col; c.fillText(label, lx + 40, fy + 108); lx += w + 12;
+  }
+  // ป้ายแบรนด์
+  const px0 = P + lw + 30, pw0 = W - P - px0, ph0 = footH - 30;
+  c.fillStyle = 'rgba(10,12,24,.88)'; shape(c, 'oct', px0, fy, pw0, ph0, 24); c.fill();
+  c.strokeStyle = st.brand; c.lineWidth = 3; shape(c, 'oct', px0, fy, pw0, ph0, 24); c.stroke();
+  diamond(c, px0 + pw0 / 2, fy, 12, st.accent); diamond(c, px0 + pw0 / 2, fy + ph0, 10, st.brand);
+  c.textAlign = 'center';
+  const bgr = c.createLinearGradient(0, fy + 30, 0, fy + 120); bgr.addColorStop(0, '#fff6dc'); bgr.addColorStop(1, '#c9974e');
+  c.fillStyle = bgr; c.font = `700 30px ${DISP}`; c.fillText('THE PORTAL', px0 + pw0 / 2, fy + 58);
+  c.font = `700 46px ${DISP}`; c.fillText('TOOLKIT', px0 + pw0 / 2, fy + 108);
+  c.font = `600 18px ${DISP}`; c.fillStyle = st.brand; c.fillText('BY KINGOFAGI', px0 + pw0 / 2, fy + 140);
+  c.textAlign = 'left';
+  st.frame(c, W, H);
+}
+
 /** วาดรูปลง canvas */
 function draw(cv: HTMLCanvasElement, items: ImgPiece[], o: Opts, icons: Map<string, HTMLImageElement | null>) {
+  if (o.layout === 'square') { drawSquare(cv, items, o, icons); return; }
   const st = STYLES[o.style] ?? STYLES.portal;
-  const T = TXT[o.lang];
+  const T = TXT[tl(o.lang)];
   const wide = o.layout === 'wide';
   const S = wide ? 1 : 2, W = wide ? 1920 : 1080, P = wide ? 64 : 44, GAP = wide ? 26 : 20;
   const base = wide ? { title: 70, note: 26, name: 30, slot: 20, stat: 24, rowH: 44, icon: 84, legend: 22 } : { title: 46, note: 22, name: 25, slot: 18, stat: 21, rowH: 38, icon: 64, legend: 19 };
@@ -252,7 +399,7 @@ function draw(cv: HTMLCanvasElement, items: ImgPiece[], o: Opts, icons: Map<stri
     // ขยายได้เท่าที่ชื่อสเตตัสยาวสุดยังไม่ถูกตัด
     const m = cv.getContext('2d')!; m.font = `600 ${base.stat}px ${SANS}`;
     const sw0 = (cw - 32 - (statCols - 1) * 10) / statCols;
-    const widest = Math.max(1, ...list.flatMap((i) => i.stats.map((x) => m.measureText(statLabel(x.stat, o.lang)).width)));
+    const widest = Math.max(1, ...list.flatMap((i) => i.stats.map((x) => m.measureText(statLabel(x.stat, tl(o.lang))).width)));
     m.font = `700 ${base.name}px ${SANS}`;
     const widestName = Math.max(1, ...list.map((i) => m.measureText(i.name).width));
     const kMax = Math.max(1, Math.min(1.6, (sw0 - 50) / widest, (cw - 16 - 32 - 120) / (widestName + base.icon)));
@@ -306,7 +453,7 @@ function draw(cv: HTMLCanvasElement, items: ImgPiece[], o: Opts, icons: Map<stri
     c.fillText(nm, tx, iy + F.name + 6);
     if (up) { const w = c.measureText(nm).width; c.fillStyle = st.accent; c.font = `700 ${F.name}px ${SANS}`; c.fillText(up, tx + w + 4, iy + F.name + 6); }
     c.font = `${F.slot}px ${SANS}`; c.fillStyle = st.sub;
-    c.fillText(o.lang === 'th' ? i.slotLabel : EN_SLOT[i.slot] ?? i.slot, tx, iy + F.name + 14 + F.slot + 6);
+    c.fillText(o.lang === 'en' ? EN_SLOT[i.slot] ?? i.slot : o.lang === 'both' ? `${i.slotLabel} (${EN_SLOT[i.slot] ?? i.slot})` : i.slotLabel, tx, iy + F.name + 14 + F.slot + 6);
     // สเตตัส — สีตามระดับของแต่ละตัว ไม่มีตัวเลข
     c.font = `600 ${F.stat}px ${SANS}`;
     const sw = (cw - 32 - (statCols - 1) * 10) / statCols;
@@ -316,7 +463,7 @@ function draw(cv: HTMLCanvasElement, items: ImgPiece[], o: Opts, icons: Map<stri
       c.fillStyle = s.tier ? st.statBg(color) : 'rgba(255,255,255,.05)';
       c.fillRect(sx, sy, sw, F.rowH - 8);
       diamond(c, sx + 16, sy + (F.rowH - 8) / 2, 6.5, color);
-      c.fillStyle = color; c.fillText(fit(c, statLabel(s.stat, o.lang), sw - 44), sx + 32, sy + (F.rowH - 8) / 2 + F.stat * 0.36);
+      c.fillStyle = color; c.fillText(fit(c, statLabel(s.stat, tl(o.lang)), sw - 44), sx + 32, sy + (F.rowH - 8) / 2 + F.stat * 0.36);
     });
     if (o.showStones && i.stones.length) {
       const sy = yy + headPad + Math.ceil(i.stats.length / statCols) * F.rowH + F.slot + 4;
@@ -344,7 +491,7 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
   const cv = useRef<HTMLCanvasElement>(null);
   const siteLang = useLang((s) => s.lang);
   const [open, setOpen] = useState(false);
-  const [o, setO] = useState<Opts>({ style: 'portal', layout: 'wide', lang: 'th', title: TXT.th.titles[0], note: '', showUpgrade: true, showStones: false, showFixed: false, picked: new Set() });
+  const [o, setO] = useState<Opts>({ style: 'portal', layout: 'square', lang: 'both', title: TXT.th.titles[0], note: '', showUpgrade: true, showStones: false, showFixed: false, picked: new Set() });
   const [busy, setBusy] = useState(false);
   const [msg, setMsg] = useState('');
   const icons = useRef(new Map<string, HTMLImageElement | null>());
@@ -355,27 +502,29 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
     if (!cv.current) return;
     setBusy(true);
     try {
-      const sample = o.lang === 'th' ? 'ต้องการซื้อ กขค' : 'WTB Physical';
+      const sample = o.lang === 'en' ? 'WTB Physical' : 'ต้องการซื้อ กขค WTB';
       await Promise.all(['700 70px Cinzel', '700 70px "Noto Serif Thai"', '500 24px "Noto Sans Thai"', '600 24px Inter'].map((f) => document.fonts?.load(f, sample)));
     } catch { /* ไม่รองรับ */ }
-    await Promise.all(pieces.filter((p) => !icons.current.has(p.name)).map(async (p) => { const u = imageUrl(p.name, 96); icons.current.set(p.name, u ? await loadImg(u) : null); }));
+    await Promise.all(pieces.filter((p) => !icons.current.has(p.name)).map(async (p) => { const u = imageUrl(p.name, 256); icons.current.set(p.name, u ? await loadImg(u) : null); }));
+    const pk = `__portrait:${o.style}`;
+    if (!icons.current.has(pk)) { const u = THEME_PORTRAIT[o.style]; icons.current.set(pk, u ? await loadImg(u) : null); }
     draw(cv.current, pieces, o, icons.current);
     setBusy(false);
   }, [pieces, o]);
   useEffect(() => { if (open) void render(); }, [open, render]);
 
-  const setLang = (l: PLang) => setO((x) => {
-    const from = TXT[x.lang].titles.indexOf(x.title);
-    return { ...x, lang: l, title: from >= 0 ? TXT[l].titles[from] : x.title };
+  const setLang = (l: PosterLang) => setO((x) => {
+    const from = TXT[tl(x.lang)].titles.indexOf(x.title);
+    return { ...x, lang: l, title: from >= 0 ? TXT[tl(l)].titles[from] : x.title };
   });
   const show = () => {
     // ค่าเริ่มต้น: ธีมรูป = ธีมเว็บตอนนี้ · ภาษาในรูป = ภาษาเว็บ
-    setO((x) => { const l: PLang = siteLang === 'en' ? 'en' : 'th'; const idx = TXT[x.lang].titles.indexOf(x.title); return { ...x, style: getTheme(), lang: l, title: idx >= 0 ? TXT[l].titles[idx] : x.title }; });
+    setO((x) => { const l: PosterLang = siteLang === 'en' ? 'en' : x.lang === 'en' ? 'both' : x.lang; const idx = TXT[tl(x.lang)].titles.indexOf(x.title); return { ...x, style: getTheme(), lang: l, title: idx >= 0 ? TXT[tl(l)].titles[idx] : x.title }; });
     setOpen(true); setMsg(''); dlg.current?.showModal();
   };
   const close = () => { dlg.current?.close(); setOpen(false); };
   useEffect(() => { if (autoOpen && pieces.length) show(); }, [autoOpen]); // eslint-disable-line react-hooks/exhaustive-deps
-  const fileName = `portal-${({ th: ['wtb', 'wts', 'wtt', 'lfo'], en: ['wtb', 'wts', 'wtt', 'lfo'] }[o.lang][TXT[o.lang].titles.indexOf(o.title)] ?? 'market')}-${o.style}-${new Date().toISOString().slice(0, 10)}.png`;
+  const fileName = `portal-${(['wtb', 'wts', 'wtt', 'lfo'][TXT[tl(o.lang)].titles.indexOf(o.title)] ?? 'market')}-${o.style}-${new Date().toISOString().slice(0, 10)}.png`;
   const download = () => {
     try {
       cv.current?.toBlob((b) => {
@@ -424,27 +573,27 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
                 ))}
               </div>
             </div>
-            <div className="grid grid-cols-2 gap-2">
-              <div><span className="mb-1 block text-xs text-muted">ขนาด</span>
-                <div className="flex gap-px">
-                  <button type="button" className={seg(o.layout === 'wide')} onClick={() => setO({ ...o, layout: 'wide' })}>แนวนอน 16:9</button>
-                  <button type="button" className={seg(o.layout === 'tall')} onClick={() => setO({ ...o, layout: 'tall' })}>แนวตั้ง</button>
-                </div></div>
-              <div><span className="mb-1 block text-xs text-muted">ภาษาในรูป</span>
-                <div className="flex gap-px" data-no-translate="">
-                  <button type="button" className={seg(o.lang === 'th')} onClick={() => setLang('th')}>ไทยล้วน</button>
-                  <button type="button" className={seg(o.lang === 'en')} onClick={() => setLang('en')}>English</button>
-                </div></div>
-            </div>
+            <div><span className="mb-1 block text-xs text-muted">แบบ / ขนาด</span>
+              <div className="flex gap-px">
+                <button type="button" className={seg(o.layout === 'square')} onClick={() => setO({ ...o, layout: 'square' })}>โปสเตอร์ 1:1</button>
+                <button type="button" className={seg(o.layout === 'wide')} onClick={() => setO({ ...o, layout: 'wide' })}>แนวนอน 16:9</button>
+                <button type="button" className={seg(o.layout === 'tall')} onClick={() => setO({ ...o, layout: 'tall' })}>แนวตั้ง</button>
+              </div></div>
+            <div><span className="mb-1 block text-xs text-muted">ภาษาในรูป</span>
+              <div className="flex gap-px" data-no-translate="">
+                <button type="button" className={seg(o.lang === 'both')} onClick={() => setLang('both')}>ไทย + English</button>
+                <button type="button" className={seg(o.lang === 'th')} onClick={() => setLang('th')}>ไทยล้วน</button>
+                <button type="button" className={seg(o.lang === 'en')} onClick={() => setLang('en')}>English</button>
+              </div></div>
             <label className="text-sm"><span className="text-xs text-muted">หัวข้อ</span>
               <input className={inputCls} maxLength={40} value={o.title} onChange={(e) => setO({ ...o, title: e.target.value })} /></label>
             <div className="flex flex-wrap gap-1.5" data-no-translate="">
-              {TXT[o.lang].titles.map((t) => (
+              {TXT[tl(o.lang)].titles.map((t) => (
                 <button key={t} type="button" onClick={() => setO({ ...o, title: t })} className={`min-h-8 px-2.5 text-[13px] ${o.title === t ? 'bg-gem text-[#071311]' : 'bg-panel-2 text-muted hover:text-gem'}`}>{t}</button>
               ))}
             </div>
             <label className="text-sm"><span className="text-xs text-muted">ข้อความเพิ่ม (เช่น ชื่อในเกม / ราคา)</span>
-              <input className={inputCls} maxLength={70} value={o.note} placeholder={o.lang === 'th' ? 'IGN: … · ทักแชทได้เลย' : 'IGN: … · DM me'} onChange={(e) => setO({ ...o, note: e.target.value })} /></label>
+              <input className={inputCls} maxLength={70} value={o.note} placeholder={o.lang === 'en' ? 'IGN: … · DM me' : 'IGN: … · ทักแชทได้เลย'} onChange={(e) => setO({ ...o, note: e.target.value })} /></label>
             <fieldset className="flex flex-col">
               {([['showUpgrade', 'แสดงระดับตีบวก (+)'], ['showStones', 'แสดงหิน Spirit Stone'], ['showFixed', 'แสดงสเตตัสค่าตายตัว (สีขาว)']] as const).map(([k, l]) => (
                 <label key={k} className="flex min-h-9 cursor-pointer items-center gap-2 text-sm">

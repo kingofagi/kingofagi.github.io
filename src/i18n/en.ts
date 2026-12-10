@@ -1218,6 +1218,8 @@ export const EN: Record<string, string> = {
   'ปรับแต่งอุปกรณ์': 'Upgrade gear',
   'เปิดหน้าแรก': 'Home',
   'เปิดเครื่องมือ': 'Open tools',
+  'แบบ': 'Layout',
+  'โปสเตอร์': 'Poster',
   'โบนัสรวม': 'Total bonus',
   'ล้าง': 'Clear',
   'ขั้นของ': 'milestones for',
