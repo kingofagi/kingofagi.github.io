@@ -55,7 +55,7 @@ input[type='number'] { -moz-appearance: textfield; }
 
 /* ---------- ลูกเล่น: เปลี่ยนหน้า / ค่าที่เปลี่ยน / แท็บ ---------- */
 @keyframes page-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
-@keyframes value-flash { 0% { color: var(--color-gem-hi); text-shadow: 0 0 12px rgba(63, 208, 189, .9); } 100% { text-shadow: none; } }
+@keyframes value-flash { 0% { color: var(--color-gem-hi); text-shadow: 0 0 12px color-mix(in srgb, var(--color-gem) 90%, transparent); } 100% { text-shadow: none; } }
 @keyframes pop-in { 0% { transform: scale(.85); opacity: 0; } 60% { transform: scale(1.05); opacity: 1; } 100% { transform: scale(1); } }
 @keyframes shimmer { from { background-position: -200% 0; } to { background-position: 200% 0; } }
 @utility animate-flash { animation: value-flash .9s ease-out; }
@@ -67,7 +67,7 @@ input[type='number'] { -moz-appearance: textfield; }
 /* แถบเลื่อนธีมมืด — อยู่ใน @layer base เพื่อให้คลาส [scrollbar-width:none] (แถบแท็บ/เมนู) ชนะได้
    (CSS นอก layer มีน้ำหนักมากกว่า utility ของ Tailwind ทุกตัว → เคยทำให้แถบเลื่อนโผล่ใต้แท็บบนมือถือ) */
 @layer base {
-  * { scrollbar-color: #4a3826 transparent; scrollbar-width: thin; }
+  * { scrollbar-color: var(--color-bronze-dim) transparent; scrollbar-width: thin; }
 }
 
 /* จอคอมกว้าง (1920px ขึ้นไปที่ซูม 100%) — ขยายทั้งหน้าตามสัดส่วน ไม่ให้ตัวอักษร/ปุ่มดูเล็ก
@@ -77,3 +77,49 @@ input[type='number'] { -moz-appearance: textfield; }
 @media (min-width: 1880px) { html { zoom: 1.15; --z: 1.15; } }
 @media (min-width: 2300px) { html { zoom: 1.35; --z: 1.35; } }
 @media (min-width: 2800px) { html { zoom: 1.6; --z: 1.6; } }
+
+/* ---------- ธีมเว็บไซต์ (เลือกได้ — เก็บใน localStorage 'portal-theme-v1', ใส่ data-theme ที่ <html> ก่อนวาดหน้า) ----------
+   portal = ค่าเริ่มต้น (@theme ด้านบน) · ธีมอื่นทับเฉพาะตัวแปรสี/ฟอนต์ — คลาส Tailwind ทุกตัวอ่านจากตัวแปรเหล่านี้ */
+html[data-theme='gothic'] {
+  --color-obsidian: #0d0c12; --color-night: #121018; --color-panel: #17121a; --color-panel-2: #24131d; --color-rune: #36222d;
+  --color-parchment: #f0e6d5; --color-parchment-hi: #fbf3e4; --color-muted: #ddcbbb; --color-faint: #bba899;
+  --color-bronze: #b89662; --color-bronze-hi: #d8b77e; --color-bronze-dim: #4a3226; --color-leather: #5c3a2c;
+  --color-gem: #e46f86; --color-gem-hi: #ffa6b6; --color-gem-deep: #79283c; --color-ember: #e8b98a; --color-card: #efe3d3;
+  --color-ok-bg: #301521; --color-warn-bg: #2a2013; --color-danger-bg: #2a1214;
+}
+html[data-theme='mythic'] {
+  --color-obsidian: #08101f; --color-night: #0c162c; --color-panel: #101b36; --color-panel-2: #182a4d; --color-rune: #26406a;
+  --color-parchment: #f8eac4; --color-parchment-hi: #fff6dc; --color-muted: #e6d8b4; --color-faint: #c4b894;
+  --color-bronze: #d6b15e; --color-bronze-hi: #ecca7c; --color-bronze-dim: #4a4024; --color-leather: #5d4a22;
+  --color-gem: #73c9f2; --color-gem-hi: #b4e6ff; --color-gem-deep: #264675; --color-ember: #f2c77a; --color-card: #f8eac4;
+  --color-ok-bg: #12304f; --color-warn-bg: #2c2a18; --color-danger-bg: #2c1420;
+}
+html[data-theme='isekai'] {
+  --color-obsidian: #060e1f; --color-night: #0a1630; --color-panel: #0b1831; --color-panel-2: #13284a; --color-rune: #1f3d66;
+  --color-parchment: #e7f4ff; --color-parchment-hi: #f6fbff; --color-muted: #cadff3; --color-faint: #a2bbd5;
+  --color-bronze: #9575e6; --color-bronze-hi: #b49bf4; --color-bronze-dim: #2f2a5c; --color-leather: #3d2f6e;
+  --color-gem: #46ccf5; --color-gem-hi: #9be6ff; --color-gem-deep: #193c65; --color-ember: #c4b0ff; --color-card: #e7f4ff;
+  --color-ok-bg: #0e3350; --color-warn-bg: #2a2440; --color-danger-bg: #2c1428;
+  --font-display: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
+}
+html[data-theme='cozy'] {
+  --color-obsidian: #211b14; --color-night: #2a2219; --color-panel: #33291f; --color-panel-2: #3e3428; --color-rune: #524433;
+  --color-parchment: #f5ebd8; --color-parchment-hi: #fff6e6; --color-muted: #e8d8b6; --color-faint: #cdbb97;
+  --color-bronze: #d9b27c; --color-bronze-hi: #ecc896; --color-bronze-dim: #5c4a35; --color-leather: #73583e;
+  --color-gem: #a9cb8e; --color-gem-hi: #d2e9bb; --color-gem-deep: #4f6b3f; --color-ember: #f0c27a; --color-card: #f5ebd8;
+  --color-ok-bg: #2f3a24; --color-warn-bg: #3a2e18; --color-danger-bg: #3a1c18;
+}
+html[data-theme='cyber'] {
+  --color-obsidian: #06091a; --color-night: #090d1c; --color-panel: #0e1428; --color-panel-2: #18213b; --color-rune: #26335a;
+  --color-parchment: #e6ecff; --color-parchment-hi: #f5f8ff; --color-muted: #c6cfea; --color-faint: #9faacb;
+  --color-bronze: #f043d6; --color-bronze-hi: #ff7ae6; --color-bronze-dim: #4a1c52; --color-leather: #5a2a70;
+  --color-gem: #00e5ff; --color-gem-hi: #7ff3ff; --color-gem-deep: #0a5a6e; --color-ember: #b79cff; --color-card: #e6ecff;
+  --color-ok-bg: #082c3a; --color-warn-bg: #2a2140; --color-danger-bg: #2c0f22;
+  --font-display: 'Inter', 'Noto Sans Thai', system-ui, sans-serif;
+}
+/* พื้นหลังจางๆ ประจำธีม */
+html[data-theme='gothic'] body { background-image: radial-gradient(90% 50% at 50% -10%, rgba(121, 40, 60, .28), transparent 70%); background-attachment: fixed; }
+html[data-theme='mythic'] body { background-image: radial-gradient(80% 45% at 50% -10%, rgba(214, 177, 94, .16), transparent 70%), radial-gradient(60% 40% at 100% 100%, rgba(115, 201, 242, .08), transparent 70%); background-attachment: fixed; }
+html[data-theme='isekai'] body { background-image: radial-gradient(70% 45% at 85% -5%, rgba(135, 97, 220, .22), transparent 70%), radial-gradient(60% 40% at 0% 100%, rgba(70, 204, 245, .1), transparent 70%); background-attachment: fixed; }
+html[data-theme='cozy'] body { background-image: radial-gradient(80% 50% at 50% -10%, rgba(240, 194, 122, .14), transparent 70%); background-attachment: fixed; }
+html[data-theme='cyber'] body { background-image: linear-gradient(rgba(0, 229, 255, .035) 1px, transparent 1px), linear-gradient(90deg, rgba(240, 67, 214, .03) 1px, transparent 1px); background-size: 44px 44px; background-attachment: fixed; }

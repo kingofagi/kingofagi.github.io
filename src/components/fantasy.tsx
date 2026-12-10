@@ -13,8 +13,8 @@ export function Diamond({ size = 8, color = 'var(--color-gem)', className = '' }
 export function LogoGem({ size = 28 }: { size?: number }) {
   return (
     <svg width={size} height={size} viewBox="0 0 28 28" aria-hidden className="shrink-0">
-      <path d="M14 2 L25 14 L14 26 L3 14 Z" fill="#1f7f75" stroke="#3fd0bd" strokeWidth="1.5" />
-      <path d="M14 7 L20 14 L14 21 L8 14 Z" fill="#3fd0bd" />
+      <path d="M14 2 L25 14 L14 26 L3 14 Z" className="fill-gem-deep stroke-gem" strokeWidth="1.5" />
+      <path d="M14 7 L20 14 L14 21 L8 14 Z" className="fill-gem" />
     </svg>
   );
 }

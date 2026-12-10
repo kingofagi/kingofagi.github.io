@@ -102,7 +102,7 @@ export function Toggle({ checked, onChange, label, badge }: { checked: boolean; 
   const id = useId();
   return (
     <label htmlFor={id} className="flex min-h-11 cursor-pointer items-start gap-2 py-1 text-sm text-parchment">
-      <input id={id} type="checkbox" className="mt-0.5 size-5 shrink-0 accent-[#3fd0bd]" checked={checked} onChange={(e) => onChange(e.target.checked)} />
+      <input id={id} type="checkbox" className="mt-0.5 size-5 shrink-0 accent-[var(--color-gem)]" checked={checked} onChange={(e) => onChange(e.target.checked)} />
       <span className="min-w-0">
         {label} {badge && <Unconfirmed />}
       </span>

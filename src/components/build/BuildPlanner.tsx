@@ -547,8 +547,8 @@ function SkillCard({ name, tag, level, levels, onLevel, plusBlocked, fixed, chil
         <div className="flex items-center gap-3">
           <span className="relative flex size-11 flex-none items-center justify-center">
             <svg width="44" height="44" viewBox="0 0 44 44" fill="none" aria-hidden className="absolute inset-0">
-              <circle cx="22" cy="22" r="20" stroke="#c08a52" strokeWidth="1" /><circle cx="22" cy="22" r="15" stroke="#3fd0bd" strokeWidth="1" strokeDasharray="2 3" />
-              {!icon && <path d="M15 29 29 15M26 14h4v4M17 25l2 2M14 30l2-2" stroke="#3fd0bd" strokeWidth="1.6" strokeLinecap="round" />}
+              <circle cx="22" cy="22" r="20" className="stroke-bronze" strokeWidth="1" /><circle cx="22" cy="22" r="15" className="stroke-gem" strokeWidth="1" strokeDasharray="2 3" />
+              {!icon && <path d="M15 29 29 15M26 14h4v4M17 25l2 2M14 30l2-2" className="stroke-gem" strokeWidth="1.6" strokeLinecap="round" />}
             </svg>
             {icon && <ItemIcon name={name} size={24} className="relative rounded-full" />}
           </span>

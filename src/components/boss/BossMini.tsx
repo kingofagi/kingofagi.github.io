@@ -33,6 +33,7 @@ export function useMiniWindow(onError: (msg: string) => void) {
     d.documentElement.lang = 'th';
     d.documentElement.className = document.documentElement.className;
     copyStyles(d);
+    if (document.documentElement.dataset.theme) d.documentElement.dataset.theme = document.documentElement.dataset.theme;
     d.body.className = 'm-0 min-h-full bg-obsidian text-parchment antialiased';
     d.body.innerHTML = '';
     w.addEventListener('pagehide', () => setWin(null), { once: true });
@@ -80,9 +81,9 @@ export function BossMini({ win, reports, bosses, minutesBefore, busy, onKill, se
   const soon = minutesBefore * 60_000;
 
   return createPortal(
-    <div className="flex h-full min-h-dvh flex-col bg-obsidian font-sans text-[15px]" style={{ backgroundImage: 'radial-gradient(120% 50% at 50% 0%, rgba(63,208,189,.10), transparent 60%)' }}>
+    <div className="flex h-full min-h-dvh flex-col bg-obsidian font-sans text-[15px]" style={{ backgroundImage: 'radial-gradient(120% 50% at 50% 0%, color-mix(in_srgb,var(--color-gem)_10%,transparent), transparent 60%)' }}>
       <header className="flex items-center gap-2 border-b border-bronze-dim px-3 py-2">
-        <svg width="14" height="14" viewBox="0 0 8 8" aria-hidden><path d="M4 0 8 4 4 8 0 4Z" fill="#3fd0bd" /></svg>
+        <svg width="14" height="14" viewBox="0 0 8 8" aria-hidden><path d="M4 0 8 4 4 8 0 4Z" className="fill-gem" /></svg>
         <span className="font-display text-[14px] font-bold tracking-[0.18em] text-parchment-hi" lang="en">BOSS TIMER</span>
         <span className="ml-auto font-display text-[14px] text-muted tabular-nums">{new Date(now).toLocaleTimeString('th-TH', { hour: '2-digit', minute: '2-digit', second: '2-digit' })}</span>
       </header>

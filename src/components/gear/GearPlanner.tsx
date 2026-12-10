@@ -53,7 +53,7 @@ export function GearPlanner({ build: bd, combat, plan, gear: gd }: { build: Buil
       <section className="clip-oct p-[2px]" style={{ background: 'linear-gradient(160deg, var(--color-bronze), var(--color-leather) 45%, var(--color-gem-deep))' }}>
         <div className="clip-oct bg-panel p-5">
           <p className="text-xs text-muted">DPS ตอนนี้</p>
-          <p className="font-display text-[40px] leading-tight font-bold text-gem tabular-nums drop-shadow-[0_0_14px_rgba(63,208,189,.35)]">{fmt(baseScore)}</p>
+          <p className="font-display text-[40px] leading-tight font-bold text-gem tabular-nums drop-shadow-[0_0_14px_color-mix(in_srgb,var(--color-gem)_35%,transparent)]">{fmt(baseScore)}</p>
           <p className="mt-1 text-sm text-muted">ของใส่ {Object.keys(b.gear).length} ชิ้น · คิดจาก {focusTxt || 'โจมตีปกติ'}</p>
           <label className="mt-3 block text-sm"><span className="text-xs text-muted">เป้า</span>
             <IconSelect aria-label="เป้า" className="mt-1" value={b.target} onChange={(v) => b.setField('target', v)}

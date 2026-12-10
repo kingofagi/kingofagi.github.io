@@ -88,7 +88,7 @@ export function Planner({ build: bdata, combat, plan }: { build: BuildPageData; 
         <div className="mt-1 grid grid-cols-1 gap-1 sm:grid-cols-2">
           {attackSkills.map((s) => (
             <label key={s.name} className="flex min-h-10 items-center gap-2 text-sm">
-              <input type="checkbox" className="size-5 accent-[#3fd0bd]" checked={(focusMap[s.name] ?? 0) > 0} onChange={(e) => savePs({ focus: { ...focusMap, [s.name]: e.target.checked ? 1 : 0 } })} />
+              <input type="checkbox" className="size-5 accent-[var(--color-gem)]" checked={(focusMap[s.name] ?? 0) > 0} onChange={(e) => savePs({ focus: { ...focusMap, [s.name]: e.target.checked ? 1 : 0 } })} />
               <span className="min-w-0 flex-1 break-words">{s.name} <span className="text-xs text-faint">Lv.{b.skillLevels[s.name] || s.levels.at(-1)?.level}</span></span>
               {(focusMap[s.name] ?? 0) > 0 && <input type="number" min={0.1} max={10} step={0.5} className={`${inp} w-20 shrink-0`} value={focusMap[s.name]} onChange={(e) => { const v = Number(e.target.value); if (v > 0 && v <= 10) savePs({ focus: { ...focusMap, [s.name]: v } }); }} aria-label={`น้ำหนัก ${s.name}`} />}
             </label>

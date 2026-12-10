@@ -34,14 +34,14 @@ const RARITY_FRAME: Record<string, string> = {
   Epic: 'linear-gradient(135deg,#d7b8ff,#9b6be0 40%,#4a2d6b)',
   Legendary: 'linear-gradient(135deg,#ffe49a,#e0b84a 40%,#6b5224)',
 };
-const SELECTED_FRAME = 'linear-gradient(135deg,#7ff5e4,#3fd0bd 40%,#1f7f75)';
+const SELECTED_FRAME = 'linear-gradient(135deg,var(--color-gem-hi),var(--color-gem) 40%,var(--color-gem-deep))';
 
 export interface SlotView { name: string; upgrade?: number; level?: number; rarity?: string | null; tier?: string | null; warn?: boolean }
 
 /** ไอคอนช่องว่างที่ไม่มีภาพ: เพชร + บวก */
 function EmptyGlyph() {
   return (
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#c08a52" strokeWidth="1.5" strokeLinecap="round" aria-hidden>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" className="stroke-bronze" strokeWidth="1.5" strokeLinecap="round" aria-hidden>
       <path d="M12 3 21 12 12 21 3 12Z" /><path d="M12 9v6M9 12h6" />
     </svg>
   );
@@ -52,7 +52,7 @@ function Tile({ s, v, selected, onPick, onOpen, compact }: { s: SlotDef; v: Slot
   const frame = selected ? SELECTED_FRAME : v ? RARITY_FRAME[v.rarity ?? 'Common'] ?? RARITY_FRAME.Common : '#2a333d';
   return (
     <button type="button" onClick={() => onPick(s)} onDoubleClick={onOpen ? () => onOpen(s) : undefined} aria-pressed={selected} aria-label={`${s.label}: ${v?.name ?? 'ว่าง'}`} title={`${s.label}: ${v?.name ?? 'ว่าง'}${onOpen ? ' · ดับเบิลคลิกเพื่อเปลี่ยนของ' : ''}`}
-      className={`group flex min-w-0 cursor-pointer touch-manipulation flex-col items-stretch ${compact ? 'gap-1' : 'gap-1.5'} text-left transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem motion-safe:hover:-translate-y-[3px] ${selected ? '[filter:drop-shadow(0_0_12px_rgba(63,208,189,.55))]' : 'hover:[filter:drop-shadow(0_0_10px_rgba(63,208,189,.35))]'}`}>
+      className={`group flex min-w-0 cursor-pointer touch-manipulation flex-col items-stretch ${compact ? 'gap-1' : 'gap-1.5'} text-left transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem motion-safe:hover:-translate-y-[3px] ${selected ? '[filter:drop-shadow(0_0_12px_color-mix(in_srgb,var(--color-gem)_55%,transparent))]' : 'hover:[filter:drop-shadow(0_0_10px_color-mix(in_srgb,var(--color-gem)_35%,transparent))]'}`}>
       <span className={`clip-oct relative block aspect-square p-[3px] ${v?.warn ? 'outline-2 outline-[#ff8a80]' : ''}`} style={{ background: frame }}>
         <span className={`clip-oct flex h-full w-full items-center justify-center overflow-hidden ${v || s.art ? 'bg-card' : 'bg-[#141a21]'}`}>
           {v && wiki ? (
@@ -114,20 +114,20 @@ function Character({ filled, total, alt, compact }: { filled: number; total: num
       style={{ background: 'radial-gradient(circle at 50% 44%, #11302d 0%, #0d1a1d 32%, #0b0e13 64%)' }}
       onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
       <div aria-hidden className="absolute top-[44%] left-1/2 aspect-square w-[74%] -translate-x-1/2 -translate-y-1/2 rounded-full motion-safe:animate-[portal-pulse_5s_ease-in-out_infinite]"
-        style={{ background: 'radial-gradient(circle, rgba(63,208,189,.28) 0%, rgba(63,208,189,.06) 45%, rgba(63,208,189,0) 70%)', opacity: 0.7 }} />
+        style={{ background: 'radial-gradient(circle, color-mix(in_srgb,var(--color-gem)_28%,transparent) 0%, color-mix(in_srgb,var(--color-gem)_6%,transparent) 45%, color-mix(in_srgb,var(--color-gem)_0%,transparent) 70%)', opacity: 0.7 }} />
       <div aria-hidden className="absolute top-[44%] left-1/2 aspect-square w-[82%] -translate-x-1/2 -translate-y-1/2">
         <div className="absolute inset-0 rounded-full border border-dashed border-[rgba(192,138,82,.55)] motion-safe:animate-[spin_60s_linear_infinite]" />
-        <div className="absolute inset-[7%] rounded-full border-2 border-dotted border-[rgba(63,208,189,.45)] motion-safe:animate-[spin-rev_90s_linear_infinite]" />
+        <div className="absolute inset-[7%] rounded-full border-2 border-dotted border-[color-mix(in_srgb,var(--color-gem)_45%,transparent)] motion-safe:animate-[spin-rev_90s_linear_infinite]" />
         <div className="absolute inset-[14%] rounded-full border border-[rgba(192,138,82,.35)]" />
         <span className="absolute top-[calc(50%-8px)] -left-2"><Diamond size={16} /></span>
         <span className="absolute top-[calc(50%-8px)] -right-2"><Diamond size={16} /></span>
         <span className="absolute -top-1.5 left-[calc(50%-6px)]"><Diamond size={12} color="var(--color-bronze)" /></span>
       </div>
-      <div aria-hidden className="absolute bottom-6 left-1/2 h-[34px] w-[56%] -translate-x-1/2 rounded-[50%] sm:bottom-[34px]" style={{ background: 'radial-gradient(ellipse, rgba(63,208,189,.35), rgba(63,208,189,0) 70%)' }} />
+      <div aria-hidden className="absolute bottom-6 left-1/2 h-[34px] w-[56%] -translate-x-1/2 rounded-[50%] sm:bottom-[34px]" style={{ background: 'radial-gradient(ellipse, color-mix(in_srgb,var(--color-gem)_35%,transparent), color-mix(in_srgb,var(--color-gem)_0%,transparent) 70%)' }} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={art('hero-adventurer.webp')} alt={alt ?? 'ตัวละครนักผจญภัย ยืนเต็มตัว'} draggable={false}
         className={`relative block h-[88%] max-w-[94%] object-contain ${compact ? 'mb-7 max-h-[470px]' : 'mb-8 max-h-[440px] sm:mb-11 sm:max-h-[560px]'}`}
-        style={{ transform: `rotateY(${deg}deg)`, filter: 'drop-shadow(0 0 24px rgba(63,208,189,.25))' }} />
+        style={{ transform: `rotateY(${deg}deg)`, filter: 'drop-shadow(0 0 24px color-mix(in_srgb,var(--color-gem)_25%,transparent))' }} />
       <figcaption className="absolute top-2 right-2 left-2 flex flex-wrap justify-between gap-2 text-[12px] sm:top-3 sm:right-3 sm:left-3 sm:text-[13px]">
         <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-[#e9d6b4] sm:px-3">ลากเพื่อหมุนตัวละคร</span>
         <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-gem sm:px-3">ใส่แล้ว {filled} / {total} ช่อง</span>

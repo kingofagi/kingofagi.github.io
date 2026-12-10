@@ -47,7 +47,7 @@ export function Tabs<T extends string>({ tabs, value, onChange, className = '', 
           </button>
         );
       })}
-      {bar && <span aria-hidden className="pointer-events-none absolute bottom-0 h-[2px] bg-gem shadow-[0_0_10px_rgba(63,208,189,.8)] transition-all duration-300 ease-out" style={{ left: bar.left, width: bar.width }} />}
+      {bar && <span aria-hidden className="pointer-events-none absolute bottom-0 h-[2px] bg-gem shadow-[0_0_10px_color-mix(in_srgb,var(--color-gem)_80%,transparent)] transition-all duration-300 ease-out" style={{ left: bar.left, width: bar.width }} />}
     </div>
   );
 }

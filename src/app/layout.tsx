@@ -13,6 +13,7 @@ import { t } from '@/i18n/th.ts';
 import { LangRuntime } from '@/components/LangRuntime.tsx';
 import { AppShell } from '@/components/shell/AppShell.tsx';
 import { getDataDate } from '@/lib/data.ts';
+import { THEME_BOOT } from '@/lib/theme.ts';
 
 export const metadata: Metadata = {
   title: { default: t.site.title, template: `%s · ${t.site.title}` },
@@ -27,7 +28,8 @@ export const viewport: Viewport = { width: 'device-width', initialScale: 1, them
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const fetched = getDataDate();
   return (
-    <html lang="th" className="dark">
+    <html lang="th" className="dark" suppressHydrationWarning>
+      <head><script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} /></head>
       <body className="min-h-[calc(100dvh/var(--z,1))] bg-obsidian text-[17px] leading-[1.55] text-parchment antialiased">
         <AppShell footer={
           <footer className="border-t border-bronze-dim px-4 py-5 text-[14px] text-faint sm:px-5 lg:px-7">

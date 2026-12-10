@@ -7,6 +7,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { LangToggle } from '../LangRuntime.tsx';
+import { ThemePicker } from './ThemePicker.tsx';
 import { brand } from '@/lib/brand.ts';
 import { Icon } from './icons.tsx';
 import { NAV, isActive } from './links.ts';
@@ -25,7 +26,7 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
 
       {/* ---------- แถบซ้าย (จอคอม) ---------- */}
       <aside className={`fixed inset-y-0 left-0 z-30 hidden flex-col border-r border-bronze-dim bg-night transition-[width] duration-200 lg:flex ${collapsed ? 'w-[76px]' : 'w-60'}`}
-        style={{ backgroundImage: 'radial-gradient(120% 40% at 0% 0%, rgba(63,208,189,.08), transparent 60%)' }}>
+        style={{ backgroundImage: 'radial-gradient(120% 40% at 0% 0%, color-mix(in_srgb,var(--color-gem)_8%,transparent), transparent 60%)' }}>
         <Link href="/" className="flex min-h-[76px] items-center gap-3 border-b border-bronze-dim px-4 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem" title="หน้าแรก">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={brand('logo-96.webp')} alt="" width={44} height={44} decoding="async" className="size-11 shrink-0 drop-shadow-[0_0_8px_rgba(233,90,160,0.35)]" />
@@ -38,14 +39,15 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
               <Link key={l.href} href={l.href} aria-current={on ? 'page' : undefined} title={collapsed ? l.label : undefined}
                 className={`group relative flex min-h-12 items-center gap-3 px-3 text-[15px] transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem ${collapsed ? 'justify-center' : ''} ${on ? 'text-gem' : 'text-muted hover:text-parchment-hi'}`}>
                 <span aria-hidden className={`absolute inset-0 clip-oct-sm transition-opacity ${on ? 'bg-gem/12 opacity-100' : 'bg-panel-2 opacity-0 group-hover:opacity-100'}`} />
-                {on && <span aria-hidden className="absolute top-2 bottom-2 left-0 w-[3px] bg-gem shadow-[0_0_10px_rgba(63,208,189,.8)]" />}
-                <Icon name={l.icon} className={`relative transition-transform duration-200 group-hover:scale-110 ${on ? 'drop-shadow-[0_0_6px_rgba(63,208,189,.7)]' : ''}`} />
+                {on && <span aria-hidden className="absolute top-2 bottom-2 left-0 w-[3px] bg-gem shadow-[0_0_10px_color-mix(in_srgb,var(--color-gem)_80%,transparent)]" />}
+                <Icon name={l.icon} className={`relative transition-transform duration-200 group-hover:scale-110 ${on ? 'drop-shadow-[0_0_6px_color-mix(in_srgb,var(--color-gem)_70%,transparent)]' : ''}`} />
                 {!collapsed && <span className="relative truncate">{l.label}</span>}
               </Link>
             );
           })}
         </nav>
         <div className={`flex flex-col gap-3 border-t border-bronze-dim p-3 ${collapsed ? 'items-center' : ''}`}>
+          <ThemePicker compact={collapsed} up />
           {!collapsed && <div className="flex"><LangToggle /></div>}
           <button type="button" onClick={toggle} aria-label={collapsed ? 'ขยายเมนู' : 'ย่อเมนู'} aria-expanded={!collapsed}
             className="flex min-h-11 items-center gap-2 px-2 text-sm text-faint hover:text-gem focus-visible:outline-2 focus-visible:outline-gem">
@@ -61,6 +63,7 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
           <img src={brand('logo-96.webp')} alt="" width={34} height={34} decoding="async" className="size-[34px] shrink-0" />
         </Link>
         <span className="min-w-0 flex-1 truncate font-display text-[16px] font-bold tracking-[0.1em] text-parchment-hi" lang="en">PORTAL TOOLKIT</span>
+        <ThemePicker compact />
         <LangToggle />
       </header>
 
@@ -78,8 +81,8 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
           return (
             <Link key={l.href} href={l.href} aria-current={on ? 'page' : undefined}
               className={`relative flex min-h-[64px] flex-col items-center justify-center gap-1 text-[12px] focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem ${on ? 'text-gem' : 'text-muted'}`}>
-              {on && <span aria-hidden className="absolute top-0 h-[3px] w-8 bg-gem shadow-[0_0_10px_rgba(63,208,189,.8)]" />}
-              <Icon name={l.icon} size={22} className={on ? 'drop-shadow-[0_0_6px_rgba(63,208,189,.7)]' : ''} />
+              {on && <span aria-hidden className="absolute top-0 h-[3px] w-8 bg-gem shadow-[0_0_10px_color-mix(in_srgb,var(--color-gem)_80%,transparent)]" />}
+              <Icon name={l.icon} size={22} className={on ? 'drop-shadow-[0_0_6px_color-mix(in_srgb,var(--color-gem)_70%,transparent)]' : ''} />
               <span className="leading-none">{l.short}</span>
             </Link>
           );

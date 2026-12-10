@@ -121,7 +121,7 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
                             <li key={s.stat} className="rounded-lg border border-bronze-dim p-2 ">
                               <div className="flex flex-wrap items-center justify-between gap-x-2 text-sm">
                                 <label className="flex min-h-8 items-center gap-2">
-                                  {s.type === 'Secondary' && <input type="checkbox" className="size-5 accent-[#3fd0bd]" checked={has} onChange={(e) => {
+                                  {s.type === 'Secondary' && <input type="checkbox" className="size-5 accent-[var(--color-gem)]" checked={has} onChange={(e) => {
                                     const shown = { ...piece.shown };
                                     if (e.target.checked) shown[s.stat] = round(upgradedValue(s.stat, (s.min + s.max) / 2, up)); else delete shown[s.stat];
                                     patch({ shown });
