@@ -1,6 +1,6 @@
 /** คราฟ/สุ่มของ: โอกาสได้สเตตัสที่ต้องการต่อ 1 ชิ้น และจำนวนชิ้นที่ต้องทำ
  *  สมมติฐาน: Secondary แต่ละตัวออกแยกกันตาม chance · ค่าสุ่มกระจายเท่ากันในช่วง min–max */
-import { RARITY_BANDS } from './constants.ts';
+import { RARITY_BANDS, UPGRADE } from './constants.ts';
 import { clamp } from './defence.ts';
 
 export interface CraftStat { stat: string; min: number; max: number; type: 'Primary' | 'Secondary' | 'Fixed'; chance: string }
@@ -30,3 +30,9 @@ export function craftsFor(p: number, q: number): number {
 }
 /** โอกาสได้อย่างน้อย 1 ชิ้นเมื่อทำ n ชิ้น */
 export const chanceWithin = (p: number, n: number) => 1 - Math.pow(1 - clamp(p, 0, 1), Math.max(0, n));
+
+/** โอกาสได้ช่องหิน (รู) ≥ k ตอนคราฟ/ดรอป */
+export function slotChance(k: number): number {
+  if (k <= 0) return 1;
+  return UPGRADE.dropSlotChance.filter((x) => x.slots >= k).reduce((a, x) => a + x.pct / 100, 0);
+}

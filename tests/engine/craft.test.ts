@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { craftChance, craftsFor, chanceWithin, rarityFloor, statChance, type CraftStat } from '../../src/engine/craft.ts';
+import { slotChance, craftChance, craftsFor, chanceWithin, rarityFloor, statChance, type CraftStat } from '../../src/engine/craft.ts';
 
 const stats: CraftStat[] = [
   { stat: 'Physical Damage', min: 73.2, max: 146, type: 'Primary', chance: 'Always' },
@@ -7,6 +7,7 @@ const stats: CraftStat[] = [
   { stat: 'Max MP', min: 72, max: 144, type: 'Secondary', chance: '40%' },
 ];
 describe('craft', () => {
+  it('slot chance', () => { expect(slotChance(0)).toBe(1); expect(slotChance(1)).toBeCloseTo(0.11); expect(slotChance(2)).toBeCloseTo(0.01); });
   it('rarity floors', () => { expect(rarityFloor('Common')).toBe(0); expect(rarityFloor('Epic')).toBe(60); expect(rarityFloor('Legendary')).toBe(80); });
   it('stat chance', () => {
     expect(statChance(stats[1], 'has')).toBeCloseTo(0.2);

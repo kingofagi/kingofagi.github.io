@@ -2,7 +2,7 @@
 /** คราฟ/สุ่มสเตตัส: ต้องทำกี่ชิ้นถึงมีโอกาสได้สเตตัสที่ต้องการ + ใช้ของอะไรกี่ชิ้น */
 import { useEffect, useMemo, useState } from 'react';
 import type { ToolsData } from '@/lib/data.ts';
-import { chanceOf, chanceWithin, craftChance, craftsFor, minValueAt, statChance, type CraftNeed } from '@/engine/craft.ts';
+import { slotChance, chanceOf, chanceWithin, craftChance, craftsFor, minValueAt, statChance, type CraftNeed } from '@/engine/craft.ts';
 import { breakdown } from '@/engine/gear-advisor.ts';
 import { Card, Unconfirmed, fmt } from '../ui.tsx';
 import { ItemIcon } from '../ItemIcon.tsx';
@@ -20,13 +20,13 @@ const CONF = [0.5, 0.75, 0.9, 0.99];
 const pct = (p: number) => (p >= 0.995 ? fmt(p * 100, 0) : p >= 0.1 ? fmt(p * 100, 1) : fmt(p * 100, 2)) + '%';
 const n = (x: number) => (Number.isFinite(x) ? fmt(x) : '∞');
 
-interface Saved { tier: string; item: string; needs: Record<string, CraftNeed>; conf: number; have: number }
+interface Saved { tier: string; item: string; needs: Record<string, CraftNeed>; conf: number; have: number; slots: number }
 
 export function CraftTab({ data }: { data: ToolsData }) {
   const items = data.craftables;
   const tiers = useMemo(() => [...new Set(items.map((i) => i.tier))].filter(Boolean), [items]);
   const first = items.find((i) => i.tier === 'T4' && i.recipe.length) ?? items[0];
-  const [s, setS] = useState<Saved>({ tier: first?.tier ?? '', item: first?.name ?? '', needs: {}, conf: 0.9, have: 10 });
+  const [s, setS] = useState<Saved>({ tier: first?.tier ?? '', item: first?.name ?? '', needs: {}, conf: 0.9, have: 10, slots: 0 });
   useEffect(() => { try { const v = JSON.parse(localStorage.getItem(KEY) || 'null'); if (v && typeof v === 'object' && items.some((i) => i.name === v.item)) setS((o) => ({ ...o, ...v })); } catch { /* ignore */ } }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const set = (p: Partial<Saved>) => setS((o) => { const nx = { ...o, ...p }; try { localStorage.setItem(KEY, JSON.stringify(nx)); } catch { /* ignore */ } return nx; });
 
@@ -35,9 +35,9 @@ export function CraftTab({ data }: { data: ToolsData }) {
   const rolled = (it?.stats ?? []).filter((x) => x.type !== 'Fixed' || x.max > x.min);
   const fixed = (it?.stats ?? []).filter((x) => x.type === 'Fixed' && x.max === x.min);
   const needs = s.needs;
-  const p = it ? craftChance(rolled, needs) : 0;
+  const p = it ? craftChance(rolled, needs) * slotChance(s.slots ?? 0) : 0;
   const N = craftsFor(p, s.conf);
-  const picked = rolled.filter((x) => (needs[x.stat] ?? 'any') !== 'any');
+  const picked = [...rolled.filter((x) => (needs[x.stat] ?? 'any') !== 'any'), ...((s.slots ?? 0) > 0 ? [null] : [])];
 
   // ของที่ต้องใช้ต่อ 1 ชิ้น
   const perPiece = useMemo(() => {
@@ -97,6 +97,20 @@ export function CraftTab({ data }: { data: ToolsData }) {
                 </div>
               );
             })}
+            <div className={`border-t border-rune py-3 ${(s.slots ?? 0) > 0 ? 'bg-panel-2' : ''}`} style={(s.slots ?? 0) > 0 ? { boxShadow: 'inset 2px 0 0 #ff2d55' } : undefined}>
+              <div className="flex flex-wrap items-baseline justify-between gap-x-3 px-2">
+                <span className="text-[15px] font-semibold text-parchment-hi">ช่องหิน (รู)</span>
+                <span className="text-xs text-faint tabular-nums">1 รู {fmt(slotChance(1) * 100 - slotChance(2) * 100)}% · 2 รู {fmt(slotChance(2) * 100)}% · ไม่มีรู {fmt(100 - slotChance(1) * 100)}%</span>
+              </div>
+              <div className="mt-2 grid grid-cols-3 gap-1 px-2">
+                {[{ v: 0, label: 'ไม่สน' }, { v: 1, label: '1 รูขึ้นไป' }, { v: 2, label: '2 รู' }].map((o) => (
+                  <button key={o.v} type="button" aria-pressed={(s.slots ?? 0) === o.v} onClick={() => set({ slots: o.v })} className="min-h-9 border border-bronze-dim px-2 text-[13px] text-muted hover:text-parchment-hi">
+                    {o.v > 0 && <span className="mr-1.5 inline-flex gap-0.5 align-middle">{Array.from({ length: o.v }, (_, i) => <span key={i} className="inline-block size-2 rounded-full border border-current" />)}</span>}{o.label}
+                  </button>
+                ))}
+              </div>
+              {(s.slots ?? 0) > 0 && <p className="mt-1.5 px-2 text-xs text-muted tabular-nums">โอกาสผ่านต่อชิ้น <b className="text-parchment-hi">{pct(slotChance(s.slots))}</b> · ตีบวก +5 และ +10 ได้รูเพิ่มอย่างละ 1 (สูงสุด 4)</p>}
+            </div>
             {fixed.length > 0 && <p className="border-t border-rune px-2 pt-3 text-xs text-faint">ค่าคงที่ (ได้ทุกชิ้น): {fixed.map((f) => `${f.stat} ${fmt(f.min, 2)}`).join(' · ')}</p>}
           </div>
         )}
@@ -162,7 +176,7 @@ export function CraftTab({ data }: { data: ToolsData }) {
             </>
           )}
         </Card>
-        <p className="text-xs text-faint">คิดจากโอกาสออกของแต่ละสเตตัสในวิกิ และสมมติว่าค่าสุ่มกระจายเท่ากันในช่วง (ระดับสีตามช่วง 20/40/60/80%) · สเตตัสแต่ละตัวสุ่มแยกกัน <Unconfirmed /></p>
+        <p className="text-xs text-faint">คิดจากโอกาสออกของแต่ละสเตตัสในวิกิ · รูสุ่มตอนคราฟ 1 รู 10% / 2 รู 1% (ตามวิกิ) และสมมติว่าค่าสุ่มกระจายเท่ากันในช่วง (ระดับสีตามช่วง 20/40/60/80%) · สเตตัสแต่ละตัวสุ่มแยกกัน <Unconfirmed /></p>
       </div>
     </div>
   );

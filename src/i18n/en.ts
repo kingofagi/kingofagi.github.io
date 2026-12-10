@@ -1840,4 +1840,12 @@ export const EN: Record<string, string> = {
   'ได้จาก': 'Obtained from',
   'ได้ทุกชิ้น': 'on every piece',
   'ไม่สน': 'Any',
+  'ช่องหิน': 'Stone slots',
+  'รู': 'slot',
+  'รูขึ้นไป': '+ slots',
+  'ไม่มีรู': 'no slot',
+  'รูสุ่มตอนคราฟ': 'Craft slot roll',
+  'ได้รูเพิ่มอย่างละ': 'adds one slot each',
+  'คิดจากโอกาสออกของแต่ละสเตตัสในวิกิ': 'Based on each stat appearance chance from the wiki',
+  'และสมมติว่าค่าสุ่มกระจายเท่ากันในช่วง': 'and assuming rolls are uniform across the range',
 };
