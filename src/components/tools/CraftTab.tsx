@@ -181,7 +181,7 @@ export function CraftTab({ data }: { data: ToolsData }) {
         <p className="text-xs text-faint">คิดจากโอกาสออกของแต่ละสเตตัสในวิกิ · รูสุ่มตอนคราฟ 1 รู 10% / 2 รู 1% (ตามวิกิ) และสมมติว่าค่าสุ่มกระจายเท่ากันในช่วง (ระดับสีตามช่วง 20/40/60/80%) · สเตตัสแต่ละตัวสุ่มแยกกัน <Unconfirmed /></p>
       </div>
     </div>
-    {it && <CraftBatch stats={rolled} needs={needs} slots={s.slots ?? 0} n={s.batch ?? 100} onN={(v) => set({ batch: v })} />}
+    {it && <CraftBatch item={it.name} stats={rolled} needs={needs} slots={s.slots ?? 0} n={s.batch ?? 100} onN={(v) => set({ batch: v })} />}
     </div>
   );
 }
