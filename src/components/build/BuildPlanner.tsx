@@ -9,6 +9,7 @@ import { buildChecks, diffSummary } from '@/engine/build-share.ts';
 import type { BuildStats } from '@/engine/build-stats.ts';
 import { ChecksChip, LibraryMenu, PasteRow, useShareActions } from './ShareCard.tsx';
 import { GearImageButton, imgPiecesFrom } from './GearImage.tsx';
+import { CharacterCardButton, barPct, type CardData } from './CharacterCard.tsx';
 import { attackerFromStats } from '@/engine/planner.ts';
 import { ItemIcon, imageUrl, setImageMap } from '../ItemIcon.tsx';
 import { IconSelect } from '../IconSelect.tsx';
@@ -144,6 +145,21 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const selPiece = stats.pieces.find((p) => p.slot === selDef.id);
   const offIsShield = !!b.gear['Off Hand'] && !stats.dualWield;
   const imgPieces = useMemo(() => imgPiecesFrom(stats.pieces), [stats.pieces]);
+  const plaque = { name: b.name || 'บิลด์ของฉัน', sub: `${b.race} · ${buildTitle(b.job, stats, offIsShield)} · Lv.${b.level}` };
+  const cardData: CardData = useMemo(() => {
+    const D = stats.derived;
+    return {
+      name: b.name || 'บิลด์ของฉัน', race: b.race, job: b.job, level: b.level, roleTitle: buildTitle(b.job, stats, offIsShield), title: b.title || '',
+      stats: [
+        { key: 'HP', value: fmt(D['Max HP'].value), pct: barPct(D['Max HP'].value, 3000) }, { key: 'MP', value: fmt(D['Max MP'].value), pct: barPct(D['Max MP'].value, 1500) },
+        { key: 'PATK', value: fmt(D['P.ATK'].value), pct: barPct(D['P.ATK'].value, 600) }, { key: 'MATK', value: fmt(D['M.ATK'].value), pct: barPct(D['M.ATK'].value, 600) },
+        { key: 'DEF', value: fmt(D.DEF.value), pct: barPct(D.DEF.value, 400) }, { key: 'MDEF', value: fmt(D.MDEF.value), pct: barPct(D.MDEF.value, 400) },
+        { key: 'CRIT', value: `${fmt(D['Crit Rate'].value, 1)}%`, pct: barPct(D['Crit Rate'].value, 100) }, { key: 'ASPD', value: `${fmt(D['Atk Spd'].value, 2)}x`, pct: barPct(D['Atk Spd'].value, 3) },
+      ],
+      gear: imgPieces,
+      skills: Object.entries(b.skillLevels).filter(([, lv]) => lv > 0).sort((x, y) => y[1] - x[1]).map(([name, level]) => ({ name, level })),
+    };
+  }, [stats, b.name, b.race, b.job, b.level, b.title, b.skillLevels, imgPieces, offIsShield]);
   // ความสูงหัวหน้าเปลี่ยนได้ (ชื่อยาว/ชิปขึ้นบรรทัดใหม่) → พื้นที่ทำงานบนจอคอมสูงพอดีจอเสมอ
   const headerRef = useRef<HTMLElement>(null);
   const [hdr, setHdr] = useState(124);
@@ -478,6 +494,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         <div className="flex flex-wrap items-center gap-2">
           <GemButton size="sm" onClick={sendToCalc}><Icon name="calc" size={18} className="mr-2" />คำนวณดาเมจ</GemButton>
           <GearImageButton pieces={imgPieces} buildName={b.name} />
+          <CharacterCardButton data={cardData} />
           <GemButton size="sm" variant="secondary" onClick={share.copyLink} title="คัดลอกลิงก์"><Icon name="link" size={18} /><span className="sr-only">คัดลอกลิงก์</span></GemButton>
           <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" title="เทียบบิลด์" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} /><span className="sr-only">เทียบ</span></Link></span>
           <GemButton size="sm" variant="secondary" onClick={share.saveLib} title="บันทึก"><Icon name="save" size={18} /><span className="sr-only">บันทึก</span></GemButton>
@@ -488,9 +505,10 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
       {/* ---------- พื้นที่ทำงาน: กระดาน (ซ้าย) | แท็บ (ขวา) ---------- */}
       <div style={{ ["--hdr" as string]: `${hdr}px` }} className={`flex flex-col gap-5 xl:grid xl:h-[calc(100dvh/var(--z,1)-var(--hdr,124px))] xl:min-h-[640px] xl:gap-6 ${wide ? 'xl:grid-cols-1' : 'xl:grid-cols-[minmax(380px,460px)_minmax(0,1fr)]'}`}>
         <div className={`flex min-w-0 flex-col gap-3 xl:overflow-y-auto xl:pr-1 ${wide ? 'xl:hidden' : ''}`}>
-          <div className="xl:hidden"><GearBoard view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
-          <div className="hidden xl:block"><GearBoard compact view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
+          <div className="xl:hidden"><GearBoard plaque={plaque} view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
+          <div className="hidden xl:block"><GearBoard compact plaque={plaque} view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
           <p className="text-center text-[12px] text-faint xl:hidden">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก = เปลี่ยนของ</p>
+          <h2 className="flex items-center gap-2 text-[15px] font-bold text-parchment-hi"><Diamond size={9} />ค่าสถานะ <span className="font-sans text-[12px] font-medium tracking-[.18em] text-faint" lang="en">STATS</span></h2>
           <dl className="grid grid-cols-4 gap-1.5 min-[1880px]:grid-cols-8">
             {quick.map((q) => (
               <div key={q.k} className="clip-oct-sm flex min-w-0 flex-col bg-panel px-2 py-1.5 min-[1880px]:px-1.5" title={q.k}>

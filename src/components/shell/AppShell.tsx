@@ -7,7 +7,7 @@ import { useEffect, useState, type ReactNode } from 'react';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { LangToggle } from '../LangRuntime.tsx';
-import { ThemePicker } from './ThemePicker.tsx';
+import { ThemeBackdrop, ThemePicker } from './ThemePicker.tsx';
 import { brand } from '@/lib/brand.ts';
 import { Icon } from './icons.tsx';
 import { NAV, isActive } from './links.ts';
@@ -26,7 +26,7 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
 
       {/* ---------- แถบซ้าย (จอคอม) ---------- */}
       <aside className={`fixed inset-y-0 left-0 z-30 hidden flex-col border-r border-bronze-dim bg-night transition-[width] duration-200 lg:flex ${collapsed ? 'w-[76px]' : 'w-60'}`}
-        style={{ backgroundImage: 'radial-gradient(120% 40% at 0% 0%, color-mix(in_srgb,var(--color-gem)_8%,transparent), transparent 60%)' }}>
+        style={{ backgroundImage: 'radial-gradient(120% 40% at 0% 0%, color-mix(in srgb, var(--color-gem) 8%, transparent), transparent 60%)' }}>
         <Link href="/" className="flex min-h-[76px] items-center gap-3 border-b border-bronze-dim px-4 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem" title="หน้าแรก">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={brand('logo-96.webp')} alt="" width={44} height={44} decoding="async" className="size-11 shrink-0 drop-shadow-[0_0_8px_rgba(233,90,160,0.35)]" />
@@ -67,7 +67,8 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
         <LangToggle />
       </header>
 
-      <div className={`transition-[padding] duration-200 ${collapsed ? 'lg:pl-[76px]' : 'lg:pl-60'}`}>
+      <ThemeBackdrop />
+      <div className={`relative z-[1] transition-[padding] duration-200 ${collapsed ? 'lg:pl-[76px]' : 'lg:pl-60'}`}>
         <main id="main" key={path} className="mx-auto min-h-[calc(100dvh/var(--z,1)-56px)] w-full max-w-[1920px] px-3 pt-4 pb-6 motion-safe:animate-[page-in_.35s_ease-out] sm:px-5 lg:min-h-[calc(100dvh/var(--z,1))] lg:px-7 lg:pt-6">
           {children}
         </main>

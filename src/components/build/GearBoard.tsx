@@ -7,6 +7,7 @@ import { useRef, useState, type PointerEvent } from 'react';
 import type { BuildStats } from '@/engine/build-stats.ts';
 import { imageUrl } from '../ItemIcon.tsx';
 import { Diamond, OrnamentHeading } from '../fantasy.tsx';
+import { THEME_SCENE, useSiteTheme } from '../shell/ThemePicker.tsx';
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 export const art = (f: string) => `${BASE}/art/${f}`;
@@ -74,7 +75,7 @@ function Tile({ s, v, selected, onPick, onOpen, compact }: { s: SlotDef; v: Slot
   );
 }
 
-export function GearBoard({ view, onPick, onOpen, selected, heroAlt, compact }: { view: (id: string) => SlotView | null; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void; selected: string; heroAlt?: string; compact?: boolean }) {
+export function GearBoard({ view, onPick, onOpen, selected, heroAlt, compact, plaque }: { view: (id: string) => SlotView | null; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void; selected: string; heroAlt?: string; compact?: boolean; plaque?: { name: string; sub: string } }) {
   const filled = ALL_SLOTS.filter((s) => view(s.id)).length;
   const tile = (s: SlotDef) => <Tile key={s.id} s={s} v={view(s.id)} selected={selected === s.id} onPick={onPick} onOpen={onOpen} compact={compact} />;
   if (compact) {
@@ -82,7 +83,7 @@ export function GearBoard({ view, onPick, onOpen, selected, heroAlt, compact }: 
       <section aria-label="ช่องใส่ของ" className="flex min-w-0 flex-col gap-3">
         <div className="grid grid-cols-[minmax(0,64px)_minmax(0,1fr)_minmax(0,64px)] gap-2.5">
           <div className="flex flex-col gap-2">{LEFT.map(tile)}</div>
-          <Character filled={filled} total={ALL_SLOTS.length} alt={heroAlt} compact />
+          <Character plaque={plaque} filled={filled} total={ALL_SLOTS.length} alt={heroAlt} compact />
           <div className="flex flex-col gap-2">{RIGHT.map(tile)}</div>
         </div>
         <div className="grid grid-cols-6 gap-2">{BOTTOM.map(tile)}</div>
@@ -93,7 +94,7 @@ export function GearBoard({ view, onPick, onOpen, selected, heroAlt, compact }: 
     <section aria-label="ช่องใส่ของ" className="flex min-w-0 flex-col gap-4">
       <div className="grid grid-cols-[minmax(0,72px)_minmax(0,1fr)_minmax(0,72px)] gap-2.5 sm:grid-cols-[minmax(0,108px)_minmax(0,1fr)_minmax(0,108px)] sm:gap-4">
         <div className="flex flex-col gap-2.5 sm:gap-3.5">{LEFT.map(tile)}</div>
-        <Character filled={filled} total={ALL_SLOTS.length} alt={heroAlt} />
+        <Character plaque={plaque} filled={filled} total={ALL_SLOTS.length} alt={heroAlt} />
         <div className="flex flex-col gap-2.5 sm:gap-3.5">{RIGHT.map(tile)}</div>
       </div>
       <OrnamentHeading full>สัตว์เลี้ยง · พาหนะ · แฟชั่น</OrnamentHeading>
@@ -103,7 +104,9 @@ export function GearBoard({ view, onPick, onOpen, selected, heroAlt, compact }: 
 }
 
 /** ตัวละครกลาง + วงแหวนพอร์ทัล · ลากหมุนได้ ±25° */
-function Character({ filled, total, alt, compact }: { filled: number; total: number; alt?: string; compact?: boolean }) {
+function Character({ filled, total, alt, compact, plaque }: { filled: number; total: number; alt?: string; compact?: boolean; plaque?: { name: string; sub: string } }) {
+  const theme = useSiteTheme();
+  const scene = THEME_SCENE[theme];
   const [deg, setDeg] = useState(0);
   const drag = useRef<{ x: number; d: number } | null>(null);
   const down = (e: PointerEvent) => { drag.current = { x: e.clientX, d: deg }; (e.currentTarget as Element).setPointerCapture?.(e.pointerId); };
@@ -113,8 +116,11 @@ function Character({ filled, total, alt, compact }: { filled: number; total: num
     <figure className={`relative m-0 flex touch-pan-y items-end justify-center overflow-hidden border-y border-bronze-dim select-none [perspective:900px] ${compact ? 'min-h-[300px]' : 'min-h-[400px] sm:min-h-[600px]'}`}
       style={{ background: 'radial-gradient(circle at 50% 44%, #11302d 0%, #0d1a1d 32%, #0b0e13 64%)' }}
       onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up}>
+      {/* ฉากของธีม (จากแม่แบบตัวละคร) อยู่หลังวงแหวนและตัวละคร */}
+      {scene && <div aria-hidden className="absolute inset-0 bg-cover bg-[center_25%] opacity-75" style={{ backgroundImage: `url(${scene})` }} />}
+      {scene && <div aria-hidden className="absolute inset-0" style={{ background: 'linear-gradient(180deg, rgba(0,0,0,.15) 0%, rgba(0,0,0,.25) 55%, color-mix(in srgb, var(--color-obsidian) 92%, transparent) 100%)' }} />}
       <div aria-hidden className="absolute top-[44%] left-1/2 aspect-square w-[74%] -translate-x-1/2 -translate-y-1/2 rounded-full motion-safe:animate-[portal-pulse_5s_ease-in-out_infinite]"
-        style={{ background: 'radial-gradient(circle, color-mix(in_srgb,var(--color-gem)_28%,transparent) 0%, color-mix(in_srgb,var(--color-gem)_6%,transparent) 45%, color-mix(in_srgb,var(--color-gem)_0%,transparent) 70%)', opacity: 0.7 }} />
+        style={{ background: 'radial-gradient(circle, color-mix(in srgb, var(--color-gem) 28%, transparent) 0%, color-mix(in srgb, var(--color-gem) 6%, transparent) 45%, color-mix(in srgb, var(--color-gem) 0%, transparent) 70%)', opacity: 0.7 }} />
       <div aria-hidden className="absolute top-[44%] left-1/2 aspect-square w-[82%] -translate-x-1/2 -translate-y-1/2">
         <div className="absolute inset-0 rounded-full border border-dashed border-[rgba(192,138,82,.55)] motion-safe:animate-[spin_60s_linear_infinite]" />
         <div className="absolute inset-[7%] rounded-full border-2 border-dotted border-[color-mix(in_srgb,var(--color-gem)_45%,transparent)] motion-safe:animate-[spin-rev_90s_linear_infinite]" />
@@ -123,11 +129,21 @@ function Character({ filled, total, alt, compact }: { filled: number; total: num
         <span className="absolute top-[calc(50%-8px)] -right-2"><Diamond size={16} /></span>
         <span className="absolute -top-1.5 left-[calc(50%-6px)]"><Diamond size={12} color="var(--color-bronze)" /></span>
       </div>
-      <div aria-hidden className="absolute bottom-6 left-1/2 h-[34px] w-[56%] -translate-x-1/2 rounded-[50%] sm:bottom-[34px]" style={{ background: 'radial-gradient(ellipse, color-mix(in_srgb,var(--color-gem)_35%,transparent), color-mix(in_srgb,var(--color-gem)_0%,transparent) 70%)' }} />
+      <div aria-hidden className="absolute bottom-6 left-1/2 h-[34px] w-[56%] -translate-x-1/2 rounded-[50%] sm:bottom-[34px]" style={{ background: 'radial-gradient(ellipse, color-mix(in srgb, var(--color-gem) 35%, transparent), color-mix(in srgb, var(--color-gem) 0%, transparent) 70%)' }} />
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={art('hero-adventurer.webp')} alt={alt ?? 'ตัวละครนักผจญภัย ยืนเต็มตัว'} draggable={false}
-        className={`relative block h-[88%] max-w-[94%] object-contain ${compact ? 'mb-7 max-h-[470px]' : 'mb-8 max-h-[440px] sm:mb-11 sm:max-h-[560px]'}`}
-        style={{ transform: `rotateY(${deg}deg)`, filter: 'drop-shadow(0 0 24px color-mix(in_srgb,var(--color-gem)_25%,transparent))' }} />
+        className={`relative block h-[88%] max-w-[94%] object-contain ${compact ? 'mb-7 max-h-[470px]' : 'mb-8 max-h-[440px] sm:mb-11 sm:max-h-[560px]'} ${plaque ? '!mb-16 sm:!mb-[72px]' : ''}`}
+        style={{ transform: `rotateY(${deg}deg)`, filter: 'drop-shadow(0 0 24px color-mix(in srgb, var(--color-gem) 25%, transparent))' }} />
+      {plaque && (
+        <div className="pointer-events-none absolute inset-x-0 bottom-2 flex justify-center px-3 sm:bottom-3">
+          <div className="clip-hex max-w-full bg-bronze p-[1.5px]">
+            <div className="clip-hex bg-obsidian/90 px-8 py-1.5 text-center">
+              <div className="truncate font-display text-[17px] leading-tight font-bold text-parchment-hi sm:text-[19px]">{plaque.name}</div>
+              <div className="truncate text-[12px] text-muted">{plaque.sub}</div>
+            </div>
+          </div>
+        </div>
+      )}
       <figcaption className="absolute top-2 right-2 left-2 flex flex-wrap justify-between gap-2 text-[12px] sm:top-3 sm:right-3 sm:left-3 sm:text-[13px]">
         <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-[#e9d6b4] sm:px-3">ลากเพื่อหมุนตัวละคร</span>
         <span className="clip-oct-sm bg-obsidian/85 px-2.5 py-1 text-gem sm:px-3">ใส่แล้ว {filled} / {total} ช่อง</span>

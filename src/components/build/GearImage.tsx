@@ -22,7 +22,7 @@ export const TIER_COLORS: Record<string, string> = {
 };
 const TIERS = ['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary'] as const;
 
-type PLang = 'th' | 'en';
+export type PLang = 'th' | 'en';
 const TH_STAT: Record<string, string> = {
   'Attack Speed': 'ความเร็วโจมตี', 'Block Chance': 'โอกาสบล็อก', 'Cast Speed': 'ความเร็วร่าย', 'Crit Damage': 'ดาเมจคริติคอล', 'Crit Rate': 'อัตราคริติคอล',
   'Crop Speed': 'ความเร็วปลูกพืช', 'Damage Bonus': 'โบนัสดาเมจ', 'EXP Bonus': 'โบนัสค่าประสบการณ์', 'Extra Bag Slots': 'ช่องกระเป๋าเพิ่ม', 'Glide Sink Rate': 'อัตราร่อนตก',
@@ -61,36 +61,36 @@ export function imgPiecesFrom(pieces: PieceReport[]): ImgPiece[] {
 
 /* ---------------- ฟอร์ม/ธีมรูป ---------------- */
 type Ctx = CanvasRenderingContext2D;
-interface PStyle {
+export interface PStyle {
   bg: (c: Ctx, W: number, H: number) => void;
   frame: (c: Ctx, W: number, H: number) => void;
   card: { fill: string; border: string | null; shape: 'oct' | 'round' | 'bevel'; glow?: string };
   titleSans?: boolean; titleColor: string; titleUpper?: boolean; accent: string; text: string; sub: string; faint: string;
   iconBg: string; brand: string; line: string; statBg: (color: string) => string; fixed: string;
 }
-const DISP = "'Cinzel', 'Noto Serif Thai', serif";
-const SANS = "'Inter', 'Noto Sans Thai', system-ui, sans-serif";
+export const DISP = "'Cinzel', 'Noto Serif Thai', serif";
+export const SANS = "'Inter', 'Noto Sans Thai', system-ui, sans-serif";
 
 function rng(seed: number) { let s = seed >>> 0; return () => ((s = (s * 1664525 + 1013904223) >>> 0) / 4294967296); }
-function octPath(c: Ctx, x: number, y: number, w: number, h: number, k: number) {
+export function octPath(c: Ctx, x: number, y: number, w: number, h: number, k: number) {
   c.beginPath(); c.moveTo(x + k, y); c.lineTo(x + w - k, y); c.lineTo(x + w, y + k); c.lineTo(x + w, y + h - k); c.lineTo(x + w - k, y + h); c.lineTo(x + k, y + h); c.lineTo(x, y + h - k); c.lineTo(x, y + k); c.closePath();
 }
-function bevelPath(c: Ctx, x: number, y: number, w: number, h: number, k: number) {
+export function bevelPath(c: Ctx, x: number, y: number, w: number, h: number, k: number) {
   c.beginPath(); c.moveTo(x + k, y); c.lineTo(x + w, y); c.lineTo(x + w, y + h - k); c.lineTo(x + w - k, y + h); c.lineTo(x, y + h); c.lineTo(x, y + k); c.closePath();
 }
-function roundPath(c: Ctx, x: number, y: number, w: number, h: number, r: number) { c.beginPath(); c.roundRect(x, y, w, h, r); }
-function shape(c: Ctx, s: PStyle['card']['shape'], x: number, y: number, w: number, h: number, k: number) {
+export function roundPath(c: Ctx, x: number, y: number, w: number, h: number, r: number) { c.beginPath(); c.roundRect(x, y, w, h, r); }
+export function shape(c: Ctx, s: PStyle['card']['shape'], x: number, y: number, w: number, h: number, k: number) {
   if (s === 'round') roundPath(c, x, y, w, h, k); else if (s === 'bevel') bevelPath(c, x, y, w, h, k); else octPath(c, x, y, w, h, k);
 }
-function diamond(c: Ctx, cx: number, cy: number, r: number, color: string) {
+export function diamond(c: Ctx, cx: number, cy: number, r: number, color: string) {
   c.beginPath(); c.moveTo(cx, cy - r); c.lineTo(cx + r, cy); c.lineTo(cx, cy + r); c.lineTo(cx - r, cy); c.closePath(); c.fillStyle = color; c.fill();
 }
-function glowSpot(c: Ctx, x: number, y: number, r: number, color: string) {
+export function glowSpot(c: Ctx, x: number, y: number, r: number, color: string) {
   const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, color); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(x - r, y - r, r * 2, r * 2);
 }
-const alpha = (hex: string, a: number) => { const n = parseInt(hex.slice(1), 16); return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`; };
+export const alpha = (hex: string, a: number) => { const n = parseInt(hex.slice(1), 16); return `rgba(${(n >> 16) & 255},${(n >> 8) & 255},${n & 255},${a})`; };
 
-const STYLES: Record<ThemeId, PStyle> = {
+export const STYLES: Record<ThemeId, PStyle> = {
   portal: {
     bg: (c, W, H) => { const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#121820'); g.addColorStop(1, '#0b0e13'); c.fillStyle = g; c.fillRect(0, 0, W, H); glowSpot(c, W * 0.85, 0, W * 0.4, 'rgba(63,208,189,.08)'); },
     frame: (c, W, H) => { c.strokeStyle = '#c08a52'; c.lineWidth = 2; octPath(c, 12, 12, W - 24, H - 24, 22); c.stroke(); c.strokeStyle = 'rgba(192,138,82,.35)'; c.lineWidth = 1; octPath(c, 20, 20, W - 40, H - 40, 18); c.stroke(); },
@@ -200,13 +200,13 @@ const STYLES: Record<ThemeId, PStyle> = {
 
 interface Opts { style: ThemeId; layout: 'wide' | 'tall'; lang: PLang; title: string; note: string; showUpgrade: boolean; showStones: boolean; showFixed: boolean; picked: Set<string> }
 
-const loadImg = (src: string) => new Promise<HTMLImageElement | null>((res) => {
+export const loadImg = (src: string) => new Promise<HTMLImageElement | null>((res) => {
   const im = new Image(); im.crossOrigin = 'anonymous'; im.referrerPolicy = 'no-referrer';
   const t = setTimeout(() => res(null), 6000);
   im.onload = () => { clearTimeout(t); res(im); }; im.onerror = () => { clearTimeout(t); res(null); };
   im.src = src;
 });
-function fit(c: Ctx, text: string, max: number) {
+export function fit(c: Ctx, text: string, max: number) {
   if (c.measureText(text).width <= max) return text;
   let t = text; while (t.length > 1 && c.measureText(`${t}…`).width > max) t = t.slice(0, -1);
   return `${t}…`;

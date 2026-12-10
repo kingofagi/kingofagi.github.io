@@ -58,3 +58,23 @@ export function ThemePicker({ compact = false, up = false }: { compact?: boolean
     </div>
   );
 }
+
+const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
+/** ภาพฉากของธีม (จากแม่แบบตัวละคร — ลบตัวหนังสือในภาพแล้ว) · Portal ไม่มีภาพ */
+export const THEME_SCENE: Partial<Record<ThemeId, string>> = {
+  isekai: `${BASE}/art/themes/isekai.webp`, mythic: `${BASE}/art/themes/mythic.webp`, gothic: `${BASE}/art/themes/gothic.webp`,
+  cyber: `${BASE}/art/themes/cyber.webp`, cozy: `${BASE}/art/themes/cozy.webp`,
+};
+
+/** พื้นหลังฉากจางๆ ทั้งเว็บ ตามธีม (อยู่หลังเนื้อหา ไม่รับคลิก) */
+export function ThemeBackdrop() {
+  const t = useSiteTheme();
+  const src = THEME_SCENE[t];
+  if (!src) return null;
+  return (
+    <div aria-hidden className="pointer-events-none fixed inset-0 z-0 overflow-hidden">
+      <div className="absolute -inset-6 bg-cover bg-[center_20%] opacity-[.32] blur-[3px] motion-safe:animate-[page-in_.6s_ease-out]" style={{ backgroundImage: `url(${src})` }} />
+      <div className="absolute inset-0" style={{ background: 'linear-gradient(180deg, color-mix(in srgb, var(--color-obsidian) 55%, transparent) 0%, color-mix(in srgb, var(--color-obsidian) 82%, transparent) 45%, var(--color-obsidian) 100%)' }} />
+    </div>
+  );
+}

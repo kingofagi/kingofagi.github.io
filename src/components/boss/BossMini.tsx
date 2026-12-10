@@ -81,7 +81,7 @@ export function BossMini({ win, reports, bosses, minutesBefore, busy, onKill, se
   const soon = minutesBefore * 60_000;
 
   return createPortal(
-    <div className="flex h-full min-h-dvh flex-col bg-obsidian font-sans text-[15px]" style={{ backgroundImage: 'radial-gradient(120% 50% at 50% 0%, color-mix(in_srgb,var(--color-gem)_10%,transparent), transparent 60%)' }}>
+    <div className="flex h-full min-h-dvh flex-col bg-obsidian font-sans text-[15px]" style={{ backgroundImage: 'radial-gradient(120% 50% at 50% 0%, color-mix(in srgb, var(--color-gem) 10%, transparent), transparent 60%)' }}>
       <header className="flex items-center gap-2 border-b border-bronze-dim px-3 py-2">
         <svg width="14" height="14" viewBox="0 0 8 8" aria-hidden><path d="M4 0 8 4 4 8 0 4Z" className="fill-gem" /></svg>
         <span className="font-display text-[14px] font-bold tracking-[0.18em] text-parchment-hi" lang="en">BOSS TIMER</span>
