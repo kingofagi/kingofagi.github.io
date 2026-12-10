@@ -57,7 +57,7 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
       </div>
 
       {/* ---------- แถบล่าง (มือถือ/แท็บเล็ต) ---------- */}
-      <nav aria-label="เมนูหลัก" className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-6 border-t border-bronze-dim bg-obsidian/97 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden">
+      <nav aria-label="เมนูหลัก" className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-7 border-t border-bronze-dim bg-obsidian/97 pb-[env(safe-area-inset-bottom)] backdrop-blur lg:hidden">
         {tools.map((l) => {
           const on = isActive(path, l.href);
           return (

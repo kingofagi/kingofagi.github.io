@@ -11,6 +11,7 @@ export const NAV: NavLink[] = [
   { href: '/gear/', label: 'ปรับแต่งอุปกรณ์', short: 'ตีบวก', icon: 'gear', desc: 'ตีบวก · Transmute · Identify · หิน Spirit' },
   { href: '/farm/', label: 'ค้นหามอนฟาร์ม', short: 'ฟาร์ม', icon: 'farm', desc: 'มอนไหนคุ้ม EXP ที่สุดกับบิลด์นี้' },
   { href: '/boss/', label: 'จับเวลาบอส', short: 'บอส', icon: 'boss', desc: 'จับเวลามินิบอส แจ้งเตือนในเครื่อง/Discord' },
+  { href: '/guild/', label: 'จัดการกิลด์', short: 'กิลด์', icon: 'guild', desc: 'สมาชิก นัดตีบอส จัดปาร์ตี้ แต้ม คลังกิลด์ — ล็อกอินด้วย Discord' },
   { href: '/tools/', label: 'เปิดเครื่องมือ', short: 'อื่นๆ', icon: 'tools', desc: 'ดรอป/กาชา, ความเร็ว, พืช, หลอมแร่, ไฟฟ้า' },
 ];
 

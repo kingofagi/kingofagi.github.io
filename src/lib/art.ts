@@ -39,4 +39,5 @@ export const TOOL_ART: Record<string, { char?: CharId; scene?: SceneId; icon: Ar
   '/farm/': { char: 'deer', icon: 'map' },
   '/boss/': { scene: 'castle', icon: 'monster' },
   '/tools/': { scene: 'treasure', icon: 'craft' },
+  '/guild/': { scene: 'camp', icon: 'guild' },
 };

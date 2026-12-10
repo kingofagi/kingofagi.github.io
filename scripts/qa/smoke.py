@@ -14,7 +14,7 @@ import sys, re, json
 from playwright.sync_api import sync_playwright
 
 BASE = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8765').rstrip('/')
-ROUTES = ['/', '/build/', '/compare/', '/gear/', '/farm/', '/boss/', '/tools/', '/damage/', '/planner/', '/b/']
+ROUTES = ['/', '/build/', '/compare/', '/gear/', '/farm/', '/boss/', '/guild/', '/tools/', '/damage/', '/planner/', '/b/']
 VIEWPORTS = [(360, 780), (390, 844), (768, 1024), (1024, 768), (1440, 900)]
 BAD = re.compile(r'\b(NaN|Infinity|undefined)\b')
 results, fails = [], 0

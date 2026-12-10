@@ -36,7 +36,8 @@ function SectionHead({ eyebrow, title, right }: { eyebrow: string; title: string
 }
 
 export function HomeHero() {
-  const tools = NAV.filter((l) => l.href !== '/');
+  // การ์ดกิลด์เป็นแถบกว้างปิดท้ายกริด
+  const tools = NAV.filter((l) => l.href !== '/').sort((a, b) => Number(a.href === '/guild/') - Number(b.href === '/guild/'));
   return (
     <div className="flex flex-col gap-14 lg:gap-20">
       {/* ---------- ภาพหลัก ---------- */}
@@ -74,11 +75,11 @@ export function HomeHero() {
             const a = TOOL_ART[p.href];
             const src = a?.char ? charArt(a.char) : a?.scene ? sceneArt(a.scene) : null;
             return (
-              <Link key={p.href} href={p.href} className="group flex flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem">
-                <span className="relative block aspect-[16/10] overflow-hidden bg-panel">
+              <Link key={p.href} href={p.href} className={`group flex flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem ${p.href === '/guild/' ? 'sm:col-span-2 xl:col-span-3' : ''}`}>
+                <span className={`relative block overflow-hidden bg-panel ${p.href === '/guild/' ? 'aspect-[16/10] sm:aspect-[21/7]' : 'aspect-[16/10]'}`}>
                   {src && (
                     // eslint-disable-next-line @next/next/no-img-element
-                    <img src={src} alt="" aria-hidden loading="lazy" decoding="async" className="h-full w-full object-cover object-[50%_30%] transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
+                    <img src={src} alt="" aria-hidden loading="lazy" decoding="async" className="h-full w-full object-cover object-[50%_45%] transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
                   )}
                 </span>
                 <span className="mt-4 flex items-baseline gap-3 border-t border-bronze-dim pt-4">

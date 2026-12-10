@@ -23,11 +23,15 @@ jobs:
       - run: npm test
       # repo ชื่อ <owner>.github.io = เว็บอยู่ที่ root (https://<owner>.github.io/) · repo อื่น = /<ชื่อ-repo>/
       - name: build
+        # ระบบกิลด์: ตั้งใน GitHub → Settings → Secrets and variables → Actions → Variables (anon key เป็นค่าสาธารณะ)
+        env:
+          NEXT_PUBLIC_SUPABASE_URL: ${{ vars.SUPABASE_URL }}
+          NEXT_PUBLIC_SUPABASE_ANON_KEY: ${{ vars.SUPABASE_ANON_KEY }}
         run: |
           REPO="${{ github.event.repository.name }}"
           if [[ "$REPO" == *.github.io ]]; then export NEXT_PUBLIC_BASE_PATH=""; else export NEXT_PUBLIC_BASE_PATH="/$REPO"; fi
           export NEXT_PUBLIC_SITE_ORIGIN="https://${{ github.repository_owner }}.github.io"
-          echo "base path: '$NEXT_PUBLIC_BASE_PATH' · origin: $NEXT_PUBLIC_SITE_ORIGIN"
+          echo "base path: '$NEXT_PUBLIC_BASE_PATH' · origin: $NEXT_PUBLIC_SITE_ORIGIN · guild db: ${NEXT_PUBLIC_SUPABASE_URL:-(ยังไม่ตั้ง)}"
           npm run build
       - run: touch out/.nojekyll
       - uses: actions/upload-pages-artifact@v3

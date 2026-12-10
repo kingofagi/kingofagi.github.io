@@ -10,7 +10,7 @@ function I({ children, size = 22, className = '' }: { children: ReactNode; size?
 }
 
 export type IconName = 'home' | 'build' | 'compare' | 'gear' | 'farm' | 'boss' | 'tools' | 'collapse' | 'expand' | 'share' | 'save' | 'reset' | 'calc' | 'link'
-  | 'book' | 'scroll' | 'portrait' | 'download' | 'copy' | 'trash' | 'import' | 'dice' | 'boot' | 'leaf' | 'ingot' | 'bolt' | 'pick';
+  | 'book' | 'scroll' | 'portrait' | 'download' | 'copy' | 'trash' | 'import' | 'dice' | 'boot' | 'leaf' | 'ingot' | 'bolt' | 'pick' | 'guild';
 
 export function Icon({ name, size, className }: { name: IconName; size?: number; className?: string }) {
   switch (name) {
@@ -20,6 +20,7 @@ export function Icon({ name, size, className }: { name: IconName; size?: number;
     case 'gear': return <I size={size} className={className}><path d="m14 3 7 7-3 3-7-7z" /><path d="m12.5 8.5-9 9 3 3 9-9" /><path d="M17 17l3 3" /></I>;
     case 'farm': return <I size={size} className={className}><circle cx="12" cy="12" r="8" /><circle cx="12" cy="12" r="3" /><path d="M12 2v4M12 18v4M2 12h4M18 12h4" /></I>;
     case 'boss': return <I size={size} className={className}><path d="M6 3h12M6 21h12" /><path d="M7 3c0 5 10 5 10 9s-10 4-10 9M17 3c0 5-10 5-10 9s10 4 10 9" /></I>;
+    case 'guild': return <I size={size} className={className}><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z" /><path d="M8.5 12.5l2.5 2.5 4.5-5" /></I>;
     case 'tools': return <I size={size} className={className}><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z" /></I>;
     case 'collapse': return <I size={size} className={className}><path d="m15 6-6 6 6 6" /></I>;
     case 'expand': return <I size={size} className={className}><path d="m9 6 6 6-6 6" /></I>;
