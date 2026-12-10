@@ -3,6 +3,7 @@
  * หน้าจัดชุดตัวละคร (ธีมแฟนตาซี): หัวหน้า → กระดานช่องใส่ของ + แผงไอเท็มที่เลือก/สเตตัส → SKILL TOME
  * แตะช่อง = เลือก (แผงขวาเปลี่ยน) · ปุ่ม "เปลี่ยนของ" = เปิด PieceEditor
  */
+import { SlotGlyph } from './SlotGlyph.tsx';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { buildChecks, diffSummary } from '@/engine/build-share.ts';
@@ -210,7 +211,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
     const hand = /2H|two/i.test(it.handType ?? '') ? 'สองมือ' : /1H|one/i.test(it.handType ?? '') ? 'มือเดียว' : '';
     return [it.tier, it.weaponType ? WEAPON_TH[it.weaponType] ?? it.weaponType : it.type, hand, it.statRequirement ? `ต้องการ ${it.statRequirement.stat} ${it.statRequirement.value}` : ''].filter(Boolean).join(' · ');
   })();
-  const selIcon = selView ? imageUrl(selView.name, 96) ?? (selDef.art ? art(selDef.art) : null) : selDef.art ? art(selDef.art) : null;
+  const selIcon = selView ? imageUrl(selView.name, 96) : null;
 
   const sources: Src[] = [
     ...stats.pieces.map((p) => (p.item as unknown as { source: Src }).source), ...(race ? [race.source] : []),
@@ -257,9 +258,9 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
           <>
             <div className="flex items-center gap-4">
               <span key={selView.name} className="size-[76px] flex-none bg-bronze-dim p-px motion-safe:animate-[pop-in_.35s_ease-out]">
-                <span className="clip-oct flex h-full w-full items-center justify-center bg-card">
+                <span className="flex h-full w-full items-center justify-center bg-[#1c1c1e]">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  {selIcon && <img src={selIcon} alt="" referrerPolicy="no-referrer" className="h-[86%] w-[86%] object-contain" />}
+                  {selIcon ? <img src={selIcon} alt="" referrerPolicy="no-referrer" className="h-[86%] w-[86%] object-contain" /> : <SlotGlyph slot={selDef.id} className="h-[58%] w-[58%] text-parchment" />}
                 </span>
               </span>
               <div className="flex min-w-0 flex-col gap-0.5">

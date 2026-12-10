@@ -9,6 +9,7 @@ import { imageUrl } from '../ItemIcon.tsx';
 import { Diamond, OrnamentHeading } from '../fantasy.tsx';
 import { CHARACTERS, charArt } from '@/lib/art.ts';
 import { useChar } from '@/lib/use-char.ts';
+import { SlotGlyph } from './SlotGlyph.tsx';
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? '';
 export const art = (f: string) => `${BASE}/art/${f}`;
@@ -40,38 +41,28 @@ const SELECTED_FRAME = '#ffffff';
 
 export interface SlotView { name: string; upgrade?: number; level?: number; rarity?: string | null; tier?: string | null; warn?: boolean }
 
-/** ไอคอนช่องว่างที่ไม่มีภาพ: เพชร + บวก */
-function EmptyGlyph() {
-  return (
-    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" className="stroke-bronze" strokeWidth="1.5" strokeLinecap="round" aria-hidden>
-      <path d="M12 3 21 12 12 21 3 12Z" /><path d="M12 9v6M9 12h6" />
-    </svg>
-  );
-}
-
 function Tile({ s, v, selected, onPick, onOpen, compact }: { s: SlotDef; v: SlotView | null; selected: boolean; onPick: (s: SlotDef) => void; onOpen?: (s: SlotDef) => void; compact?: boolean }) {
   const wiki = v ? imageUrl(v.name, 96) : null;
-  const frame = selected ? SELECTED_FRAME : v ? RARITY_FRAME[v.rarity ?? 'Common'] ?? RARITY_FRAME.Common : '#2c2c2e';
+  const frame = selected ? SELECTED_FRAME : v ? RARITY_FRAME[v.rarity ?? 'Common'] ?? RARITY_FRAME.Common : '#2a2a2d';
   return (
     <button type="button" onClick={() => onPick(s)} onDoubleClick={onOpen ? () => onOpen(s) : undefined} aria-pressed={selected} aria-label={`${s.label}: ${v?.name ?? 'ว่าง'}`} title={`${s.label}: ${v?.name ?? 'ว่าง'}${onOpen ? ' · ดับเบิลคลิกเพื่อเปลี่ยนของ' : ''}`}
       className={`group flex min-w-0 cursor-pointer touch-manipulation flex-col items-stretch ${compact ? 'gap-1' : 'gap-1.5'} text-left transition duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem motion-safe:hover:-translate-y-[3px]`}>
-      <span className={`clip-oct relative block aspect-square p-[3px] ${v?.warn ? 'outline-2 outline-[#ff8a80]' : ''}`} style={{ background: frame }}>
-        <span className={`clip-oct flex h-full w-full items-center justify-center overflow-hidden ${v || s.art ? 'bg-card' : 'bg-[#141414]'}`}>
+      <span className={`relative block aspect-square ${v || selected ? 'p-[2px]' : 'p-px'} ${v?.warn ? 'outline-2 outline-[#ff8a80]' : ''}`} style={{ background: frame }}>
+        <span className={`flex h-full w-full items-center justify-center overflow-hidden ${v ? 'bg-[#1c1c1e]' : 'bg-[#0e0e0f]'}`}>
           {v && wiki ? (
             // eslint-disable-next-line @next/next/no-img-element
             <img src={wiki} alt="" referrerPolicy="no-referrer" loading="lazy" className="h-[82%] w-[82%] object-contain" />
-          ) : s.art ? (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img src={art(s.art)} alt="" loading="lazy" className={`h-full w-full object-cover ${v ? '' : 'opacity-25 grayscale'}`} />
-          ) : <EmptyGlyph />}
+          ) : (
+            <SlotGlyph slot={s.id} className={`h-[58%] w-[58%] transition-colors ${v ? 'text-parchment' : selected ? 'text-parchment-hi' : 'text-[#5c5c60] group-hover:text-muted'}`} />
+          )}
         </span>
-        {v?.upgrade ? <span className="absolute top-1.5 left-2 font-display text-[14px] font-bold text-obsidian sm:text-[14px]">+{v.upgrade}</span> : null}
-        {v?.level ? <span className="absolute top-1.5 left-2 font-display text-[13px] font-bold text-obsidian">Lv.{v.level}</span> : null}
-        {v?.tier && <span className={`clip-oct-sm absolute right-1 bottom-1 bg-obsidian px-1.5 font-medium text-gem ${compact ? 'text-[11px] leading-[15px]' : 'text-[12px] leading-[18px]'}`}>{v.tier}</span>}
+        {v?.upgrade ? <span className="absolute top-1.5 left-2 font-display text-[14px] font-bold text-parchment-hi">+{v.upgrade}</span> : null}
+        {v?.level ? <span className="absolute top-1.5 left-2 font-display text-[13px] font-bold text-parchment-hi">Lv.{v.level}</span> : null}
+        {v?.tier && <span className={`absolute right-1 bottom-1 bg-obsidian px-1.5 font-medium text-gem ${compact ? 'text-[11px] leading-[15px]' : 'text-[12px] leading-[18px]'}`}>{v.tier}</span>}
         {v?.rarity === 'Legendary' && <span className="absolute top-1.5 right-1.5" title="ระดับตำนาน"><Diamond size={12} color="#ffd36a" /></span>}
       </span>
-      <span className={`truncate text-center font-display font-bold ${compact ? 'text-[12px]' : 'text-[13px]'} ${v ? 'text-bronze-hi' : 'text-bronze'}`}>{s.label}</span>
-      {!compact && <span className="-mt-1.5 truncate text-center text-[13px] text-[#e9e0cf]">{v?.name ?? 'ว่าง'}</span>}
+      <span className={`truncate text-center font-semibold ${compact ? 'text-[12px]' : 'text-[13px]'} ${v || selected ? 'text-parchment-hi' : 'text-faint'}`}>{s.label}</span>
+      {!compact && <span className={`-mt-1.5 truncate text-center text-[12px] ${v ? 'text-muted' : 'text-[#6c6c70]'}`}>{v?.name ?? 'ว่าง'}</span>}
     </button>
   );
 }
