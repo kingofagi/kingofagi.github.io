@@ -228,12 +228,12 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   useEffect(() => { if (tab === 'damage') setCalcOpen(true); }, [tab]);
   const equipped = ALL_SLOTS.filter((s) => view(s.id)).length;
   const tabs: TabDef<BuildTab>[] = [
-    { id: 'gear', label: 'ของใส่', badge: `${equipped}/${ALL_SLOTS.length}` },
-    { id: 'char', label: 'ตัวละคร', badge: pointsLeft !== 0 ? pointsLeft : '' },
-    { id: 'stats', label: 'สเตตัส' },
-    { id: 'skills', label: 'สกิล', badge: sp.left !== 0 ? sp.left : '' },
-    { id: 'buff', label: 'บัฟ' },
-    { id: 'damage', label: 'ดาเมจ' },
+    { id: 'gear', label: 'ใส่ของ', badge: `${equipped}/${ALL_SLOTS.length}` },
+    { id: 'char', label: 'ตั้งค่าตัวละคร', badge: pointsLeft !== 0 ? pointsLeft : '' },
+    { id: 'stats', label: 'ดูสเตตัส' },
+    { id: 'skills', label: 'อัปสกิล', badge: sp.left !== 0 ? sp.left : '' },
+    { id: 'buff', label: 'เปิดบัฟ' },
+    { id: 'damage', label: 'คำนวณดาเมจ' },
   ];
   // แท็บที่ต้องการพื้นที่กว้าง (ตาราง/ฟอร์มหลายคอลัมน์) → ซ่อนกระดานบนจอคอม
   const wide = tab === 'damage' || tab === 'buff';

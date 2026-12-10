@@ -1350,4 +1350,8 @@ export const EN: Record<string, string> = {
   'แฟนเมด': 'fan-made',
   'ไอคอนประจำเว็บเป็นภาพคอนเซ็ปต์ของโปรเจกต์': 'icons are project concept art',
   'ฉาก': 'scenes',
+  'ใส่ของ': 'Equip gear',
+  'ตั้งค่าตัวละคร': 'Set up character',
+  'ดูสเตตัส': 'View stats',
+  'เปิดบัฟ': 'Apply buffs',
 };
