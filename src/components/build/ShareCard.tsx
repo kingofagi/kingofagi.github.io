@@ -1,10 +1,10 @@
 'use client';
 /** แชร์/คลัง build + ตรวจอัตโนมัติ (สเปก 9) — ปุ่มคัดลอกลิงก์/บันทึกลงคลังอยู่ที่หัวหน้า (useShareActions) */
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useBuild } from '@/lib/build-store.ts';
 import { applyWeb, copyText, decodeCode, encodeState, newId, shareUrl } from '@/lib/build-io.ts';
 import type { CheckItem } from '@/engine/build-share.ts';
-import { Card, inputCls } from '../ui.tsx';
+import { inputCls } from '../ui.tsx';
 import { GemButton, WarnRow, Diamond } from '../fantasy.tsx';
 import { LeadIcon } from '../ItemIcon.tsx';
 
@@ -36,8 +36,63 @@ export function useShareActions(races: Races, flash: (m: string) => void) {
   };
 }
 
-export function ShareCard({ races, checks, flash }: { races: Races; checks: CheckItem[]; flash: (m: string) => void }) {
+/** ปุ่ม "คลังบิลด์" ข้างชื่อบิลด์: เปิด/คัดลอกลิงก์/ลบบิลด์ที่บันทึกไว้ + บันทึกบิลด์นี้ */
+export function LibraryMenu({ races, flash }: { races: Races; flash: (m: string) => void }) {
   const b = useBuild();
+  const [open, setOpen] = useState(false);
+  const box = useRef<HTMLDivElement>(null);
+  const { saveLib } = useShareActions(races, flash);
+  useEffect(() => {
+    if (!open) return;
+    const off = (e: MouseEvent) => { if (!box.current?.contains(e.target as Node)) setOpen(false); };
+    const esc = (e: KeyboardEvent) => { if (e.key === 'Escape') setOpen(false); };
+    document.addEventListener('mousedown', off); document.addEventListener('keydown', esc);
+    return () => { document.removeEventListener('mousedown', off); document.removeEventListener('keydown', esc); };
+  }, [open]);
+  const openBuild = (c: string, n: string) => {
+    const r = decodeCode(c, races);
+    if (!r.ok) { flash(`เปิดไม่ได้: ${r.error}`); return; }
+    if (confirm(`เปิด "${n}" แทนบิลด์ปัจจุบัน? (ที่ยังไม่บันทึกจะหาย)`)) { applyWeb(r.build); setOpen(false); flash(`เปิด ${n} แล้ว`); }
+  };
+  return (
+    <div ref={box} className="relative">
+      <button type="button" aria-expanded={open} aria-haspopup="true" onClick={() => setOpen(!open)} title="บิลด์ที่บันทึกไว้"
+        className="clip-oct-sm flex min-h-10 items-center gap-1.5 bg-panel-2 px-3 text-sm text-parchment hover:text-gem">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden><path d="M4 5h6l2 2h8v12H4z" /></svg>
+        คลังบิลด์ <span className="text-faint">({b.library.length})</span>
+        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" aria-hidden className={`transition-transform ${open ? 'rotate-180' : ''}`}><path d="m6 9 6 6 6-6" /></svg>
+      </button>
+      {open && (
+        <div role="menu" className="absolute top-full left-0 z-40 mt-1.5 w-[min(92vw,380px)] border border-bronze-dim bg-panel p-2 shadow-2xl motion-safe:animate-[pop-in_.18s_ease-out]">
+          <button type="button" onClick={() => { saveLib(); }} className="mb-1 flex min-h-10 w-full items-center gap-2 bg-gem/10 px-3 text-left text-sm font-semibold text-gem hover:bg-gem/20">
+            + บันทึก “{(b.name || 'Build').slice(0, 30)}” ลงคลัง
+          </button>
+          {b.library.length === 0 ? <p className="px-3 py-3 text-sm text-faint">ยังไม่มีบิลด์ที่บันทึกไว้</p> : (
+            <ul className="max-h-[min(60vh,420px)] divide-y divide-rune overflow-y-auto">
+              {b.library.map((e) => (
+                <li key={e.id} className={`flex items-center gap-1 py-1 ${e.name === b.name ? 'bg-gem/[0.05]' : ''}`}>
+                  <button type="button" role="menuitem" onClick={() => openBuild(e.code, e.name)} className="min-h-10 min-w-0 flex-1 px-2 text-left hover:text-gem">
+                    <span className="block truncate text-sm text-parchment">{e.name}</span>
+                    <span className="block text-[12px] text-faint">{new Date(e.savedAt).toLocaleString('th-TH', { dateStyle: 'short', timeStyle: 'short' })}</span>
+                  </button>
+                  <button type="button" title="คัดลอกลิงก์" aria-label={`คัดลอกลิงก์ ${e.name}`} className="flex size-10 shrink-0 items-center justify-center text-muted hover:text-gem"
+                    onClick={async () => flash((await copyText(shareUrl(e.code))) ? 'คัดลอกลิงก์แล้ว' : 'คัดลอกไม่ได้')}>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" aria-hidden><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" /><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></svg>
+                  </button>
+                  <button type="button" title="ลบ" aria-label={`ลบ ${e.name}`} className="flex size-10 shrink-0 items-center justify-center text-faint hover:text-danger"
+                    onClick={() => confirm(`ลบ "${e.name}" จากคลัง?`) && b.setField('library', b.library.filter((x) => x.id !== e.id))}>✕</button>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}
+
+/** แถววางโค้ด/ลิงก์ใต้ชื่อบิลด์ */
+export function PasteRow({ races, flash }: { races: Races; flash: (m: string) => void }) {
   const [paste, setPaste] = useState('');
   const { copyCode } = useShareActions(races, flash);
   const doImport = () => {
@@ -46,38 +101,27 @@ export function ShareCard({ races, checks, flash }: { races: Races; checks: Chec
     if (!confirm(`นำเข้า "${r.build.name}" แทนบิลด์ปัจจุบัน?${r.warnings.length ? '\n' + r.warnings.join('\n') : ''}`)) return;
     applyWeb(r.build); setPaste(''); flash('นำเข้าแล้ว');
   };
-  const open = (c: string, n: string) => {
-    const r = decodeCode(c, races);
-    if (!r.ok) { flash(`เปิดไม่ได้: ${r.error}`); return; }
-    if (confirm(`เปิด "${n}" แทนบิลด์ปัจจุบัน? (ที่ยังไม่บันทึกจะหาย)`)) { applyWeb(r.build); flash(`เปิด ${n} แล้ว`); }
-  };
-
   return (
-    <Card title="ตรวจบิลด์ · คลัง">
-      <h3 className="mb-2 font-display text-[13px] font-bold text-bronze">ตรวจอัตโนมัติ</h3>
-      {checks.length === 0 ? <p className="flex items-center gap-2 text-sm text-gem"><Diamond size={9} />ไม่พบปัญหา</p> : (
+    <form className="flex w-full max-w-xl items-center gap-1.5" onSubmit={(e) => { e.preventDefault(); if (paste) doImport(); }}>
+      <input className={`${inputCls} min-h-10 flex-1 py-1.5 text-sm`} placeholder="วางโค้ดหรือลิงก์บิลด์ แล้วกด Enter" value={paste} onChange={(e) => setPaste(e.target.value.trim())} aria-label="โค้ดหรือลิงก์บิลด์" />
+      <GemButton type="submit" variant="secondary" size="sm" disabled={!paste}>นำเข้า</GemButton>
+      <GemButton type="button" variant="secondary" size="sm" onClick={copyCode} title="คัดลอกโค้ดบิลด์นี้">คัดลอกโค้ด</GemButton>
+    </form>
+  );
+}
+
+/** ชิปผลตรวจบิลด์อัตโนมัติ (แทนแท็บคลัง·ตรวจเดิม) */
+export function ChecksChip({ checks }: { checks: CheckItem[] }) {
+  const issues = checks.filter((c) => c.level !== 'info').length;
+  if (!checks.length) return <span className="clip-oct-sm flex min-h-8 items-center gap-1.5 bg-ok-bg px-2.5 text-[13px] text-gem"><Diamond size={7} />ไม่พบปัญหา</span>;
+  return (
+    <details className="group relative">
+      <summary className={`clip-oct-sm flex min-h-8 cursor-pointer list-none items-center gap-1.5 px-2.5 text-[13px] [&::-webkit-details-marker]:hidden ${issues ? 'bg-danger-bg text-danger' : 'bg-warn-bg text-ember'}`}>
+        ⚠ ตรวจพบ {checks.length} เรื่อง
+      </summary>
+      <div className="absolute top-full left-0 z-40 mt-1.5 w-[min(92vw,440px)] border border-bronze-dim bg-panel p-3 shadow-2xl">
         <ul className="space-y-1.5">{checks.map((c) => <WarnRow key={c.text} level={c.level}><LeadIcon text={c.text} /></WarnRow>)}</ul>
-      )}
-      <label className="mt-5 block text-sm"><span className="text-xs text-muted">ชื่อบิลด์ (ใช้ตอนบันทึก/แชร์)</span>
-        <input className={inputCls} maxLength={80} value={b.name} onChange={(e) => b.setField('name', e.target.value)} /></label>
-      <div className="mt-3 flex flex-wrap gap-2">
-        <input className={`${inputCls} flex-1 basis-48`} placeholder="วางโค้ดหรือลิงก์บิลด์" value={paste} onChange={(e) => setPaste(e.target.value.trim())} aria-label="โค้ดหรือลิงก์บิลด์" />
-        <GemButton variant="secondary" size="sm" disabled={!paste} onClick={doImport}>นำเข้า</GemButton>
-        <GemButton variant="secondary" size="sm" onClick={copyCode}>คัดลอกโค้ด</GemButton>
       </div>
-      {b.library.length > 0 && (
-        <details className="mt-4"><summary className="min-h-11 cursor-pointer py-2.5 text-sm font-medium text-parchment">คลังในเครื่อง ({b.library.length})</summary>
-          <ul className="divide-y divide-rune">{b.library.map((e) => (
-            <li key={e.id} className="flex flex-wrap items-center justify-between gap-2 py-1.5 text-sm">
-              <span className="min-w-0 break-words">{e.name} <span className="text-xs text-faint">{new Date(e.savedAt).toLocaleString('th-TH', { dateStyle: 'short', timeStyle: 'short' })}</span></span>
-              <span className="flex gap-1">
-                <button type="button" className="min-h-11 px-2 text-xs text-gem hover:underline" onClick={() => open(e.code, e.name)}>เปิด</button>
-                <button type="button" className="min-h-11 px-2 text-xs text-muted hover:text-gem" onClick={async () => flash((await copyText(shareUrl(e.code))) ? 'คัดลอกลิงก์แล้ว' : 'คัดลอกไม่ได้')}>ลิงก์</button>
-                <button type="button" className="min-h-11 px-2 text-xs text-danger hover:underline" onClick={() => confirm(`ลบ "${e.name}" จากคลัง?`) && b.setField('library', b.library.filter((x) => x.id !== e.id))}>ลบ</button>
-              </span>
-            </li>))}</ul>
-        </details>
-      )}
-    </Card>
+    </details>
   );
 }

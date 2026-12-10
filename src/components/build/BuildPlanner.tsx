@@ -7,7 +7,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { buildChecks, diffSummary } from '@/engine/build-share.ts';
 import type { BuildStats } from '@/engine/build-stats.ts';
-import { ShareCard, useShareActions } from './ShareCard.tsx';
+import { ChecksChip, LibraryMenu, PasteRow, useShareActions } from './ShareCard.tsx';
+import { GearImageButton, imgPiecesFrom } from './GearImage.tsx';
 import { attackerFromStats } from '@/engine/planner.ts';
 import { ItemIcon, imageUrl, setImageMap } from '../ItemIcon.tsx';
 import { IconSelect } from '../IconSelect.tsx';
@@ -33,7 +34,7 @@ import { WikiCredit, type Src } from '../WikiCredit.tsx';
 import { Tabs, useHashTab, type TabDef } from '../Tabs.tsx';
 import { Icon } from '../shell/icons.tsx';
 
-const BUILD_TABS = ['gear', 'char', 'stats', 'skills', 'buff', 'damage', 'share'] as const;
+const BUILD_TABS = ['gear', 'char', 'stats', 'skills', 'buff', 'damage'] as const;
 type BuildTab = (typeof BUILD_TABS)[number];
 
 const DUMMY: Target = { kind: 'custom', name: 'หุ่นฝึก', def: 0, mdef: 0, hp: 1_000_000, defenceElement: 'Neutral', race: null, size: 'Medium', raceResistPct: 0, physDmgTakenPct: 0, magicDmgTakenPct: 0, rangedDmgTakenPct: 0, dmgReductionBuffPct: 0, pvpResistPct: 0 };
@@ -142,6 +143,15 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const selView = view(selDef.id);
   const selPiece = stats.pieces.find((p) => p.slot === selDef.id);
   const offIsShield = !!b.gear['Off Hand'] && !stats.dualWield;
+  const imgPieces = useMemo(() => imgPiecesFrom(stats.pieces), [stats.pieces]);
+  // ความสูงหัวหน้าเปลี่ยนได้ (ชื่อยาว/ชิปขึ้นบรรทัดใหม่) → พื้นที่ทำงานบนจอคอมสูงพอดีจอเสมอ
+  const headerRef = useRef<HTMLElement>(null);
+  const [hdr, setHdr] = useState(124);
+  useEffect(() => {
+    const el = headerRef.current; if (!el) return;
+    const ro = new ResizeObserver(() => setHdr(Math.round(el.offsetHeight + 56)));
+    ro.observe(el); return () => ro.disconnect();
+  }, []);
   const unequip = () => {
     if (selDef.id === 'Pet') b.setField('pet', null);
     else if (selDef.id === 'Mount') b.setField('mount', '');
@@ -187,7 +197,6 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
     if (typeof window !== 'undefined' && window.innerWidth < 1280) requestAnimationFrame(() => tabsRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' }));
   };
   useEffect(() => { if (tab === 'damage') setCalcOpen(true); }, [tab]);
-  const issues = checks.filter((c) => c.level !== 'info').length;
   const equipped = ALL_SLOTS.filter((s) => view(s.id)).length;
   const tabs: TabDef<BuildTab>[] = [
     { id: 'gear', label: 'ของใส่', badge: `${equipped}/${ALL_SLOTS.length}` },
@@ -196,7 +205,6 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
     { id: 'skills', label: 'สกิล', badge: sp.left !== 0 ? sp.left : '' },
     { id: 'buff', label: 'บัฟ' },
     { id: 'damage', label: 'ดาเมจ' },
-    { id: 'share', label: 'คลัง · ตรวจ', badge: issues || '' },
   ];
   // แท็บที่ต้องการพื้นที่กว้าง (ตาราง/ฟอร์มหลายคอลัมน์) → ซ่อนกระดานบนจอคอม
   const wide = tab === 'damage' || tab === 'buff';
@@ -429,24 +437,19 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
     </div>
   );
 
-  const shareTab = (
-    <div className="flex flex-col gap-5">
-      <ShareCard races={data.races} checks={checks} flash={flash} />
-      <WikiCredit sources={sources} />
-    </div>
-  );
 
   const panels: Record<BuildTab, React.ReactNode> = {
-    gear: gearTab, char: charTab, stats: <StatsSheet stats={stats} base={statsBase} race={b.race} codex={b.codex} />,
-    skills: skillsTab, buff: buffTab, damage: damageTab, share: shareTab,
+    gear: gearTab, char: charTab, stats: <><StatsSheet stats={stats} base={statsBase} race={b.race} codex={b.codex} /><div className="mt-5"><WikiCredit sources={sources} /></div></>,
+    skills: skillsTab, buff: buffTab, damage: damageTab,
   };
 
   return (
     <div className={ready ? '' : 'opacity-60'} aria-busy={!ready}>
       {/* ---------- หัวหน้า 1 แถว ---------- */}
-      <header className="mb-4 flex flex-wrap items-center gap-x-5 gap-y-3">
+      <header ref={headerRef} className="mb-4 flex flex-wrap items-center gap-x-5 gap-y-3">
         <div className="flex min-w-0 flex-1 flex-wrap items-center gap-x-3 gap-y-2">
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-col gap-2">
+          <div className="flex flex-wrap items-center gap-2.5">
             <div className="clip-hex max-w-full bg-bronze p-[2px]">
               <div className="clip-hex bg-panel px-6 py-1.5 sm:px-8">
                 <h1 className="sr-only">{b.name || 'บิลด์ของฉัน'} — {buildTitle(b.job, stats, offIsShield)}</h1>
@@ -460,16 +463,21 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
                 </label>
               </div>
             </div>
+            <LibraryMenu races={data.races} flash={flash} />
+          </div>
+          <PasteRow races={data.races} flash={flash} />
           </div>
           <div className="flex flex-wrap gap-1.5">
             <Chip><ItemIcon name={b.job} size={18} />{buildTitle(b.job, stats, offIsShield)}{job?.role ? ` · ${job.role}` : ''}</Chip>
             {job?.primaryStat && <Chip>สเตตัสหลัก {job.primaryStat}</Chip>}
             <Chip>เผ่า <ItemIcon name={b.race} size={18} />{b.race}</Chip>
             <Chip>Lv.{b.level}</Chip>
+            <ChecksChip checks={checks} />
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <GemButton size="sm" onClick={sendToCalc}><Icon name="calc" size={18} className="mr-2" />คำนวณดาเมจ</GemButton>
+          <GearImageButton pieces={imgPieces} buildName={b.name} />
           <GemButton size="sm" variant="secondary" onClick={share.copyLink} title="คัดลอกลิงก์"><Icon name="link" size={18} /><span className="sr-only">คัดลอกลิงก์</span></GemButton>
           <span className="clip-hex inline-flex bg-bronze p-px"><Link href="/compare/" title="เทียบบิลด์" className={linkSecondaryCls('sm')}><Icon name="compare" size={18} /><span className="sr-only">เทียบ</span></Link></span>
           <GemButton size="sm" variant="secondary" onClick={share.saveLib} title="บันทึก"><Icon name="save" size={18} /><span className="sr-only">บันทึก</span></GemButton>
@@ -478,7 +486,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
       </header>
 
       {/* ---------- พื้นที่ทำงาน: กระดาน (ซ้าย) | แท็บ (ขวา) ---------- */}
-      <div className={`flex flex-col gap-5 xl:grid xl:h-[calc(100dvh/var(--z,1)-124px)] xl:min-h-[640px] xl:gap-6 ${wide ? 'xl:grid-cols-1' : 'xl:grid-cols-[minmax(380px,460px)_minmax(0,1fr)]'}`}>
+      <div style={{ ["--hdr" as string]: `${hdr}px` }} className={`flex flex-col gap-5 xl:grid xl:h-[calc(100dvh/var(--z,1)-var(--hdr,124px))] xl:min-h-[640px] xl:gap-6 ${wide ? 'xl:grid-cols-1' : 'xl:grid-cols-[minmax(380px,460px)_minmax(0,1fr)]'}`}>
         <div className={`flex min-w-0 flex-col gap-3 xl:overflow-y-auto xl:pr-1 ${wide ? 'xl:hidden' : ''}`}>
           <div className="xl:hidden"><GearBoard view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
           <div className="hidden xl:block"><GearBoard compact view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>

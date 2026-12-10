@@ -16,10 +16,12 @@ import { ALL_SLOTS } from './GearBoard.tsx';
 import { Diamond } from '../fantasy.tsx';
 import { inputCls } from '../ui.tsx';
 import { CompareArena, BUILD_COLORS } from './CompareArena.tsx';
+import { GearImageButton, imgPiecesFrom } from './GearImage.tsx';
 
 const inp = inputCls;
 const KEYS: DerivedKey[] = ['M.ATK', 'P.ATK', 'Crit Rate', 'Crit Dmg', 'Dmg Up', 'Ign DEF', 'Cast Spd', 'Atk Spd', 'Max HP', 'Max MP', 'MP/s', 'DEF', 'MDEF', 'Move Spd', 'PvE Dmg', 'PvP Dmg', 'PvP Resist'];
 const LOWER_IS_BETTER = new Set(['TTK']);
+const MAX_BUILDS = 10;
 
 export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageData; combat: CombatData; plan: PlannerData }) {
   setImageMap(bd.images);
@@ -31,9 +33,22 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
     if (h) setHashCode(h);
   }, []);
   const b = useBuild();
-  const [picks, setPicks] = useState<string[]>(['current', '', '']);
-  const [pasted, setPasted] = useState<string[]>(['', '', '']);
-  useEffect(() => { if (hashCode) setPicks((p) => [p[0], 'hash', p[2]]); }, [hashCode]);
+  const [picks, setPicks] = useState<string[]>(['current', '']);
+  const [pasted, setPasted] = useState<string[]>(['', '']);
+  useEffect(() => { if (hashCode) setPicks((p) => [p[0] ?? 'current', 'hash', ...p.slice(2)]); }, [hashCode]);
+  /** ปรับจำนวนช่อง 1–MAX_BUILDS (ช่องใหม่เลือกบิลด์ในคลังที่ยังไม่ถูกเลือกให้เอง) */
+  const setCount = (n: number) => {
+    const k = Math.min(MAX_BUILDS, Math.max(1, n));
+    setPicks((p) => {
+      if (k <= p.length) return p.slice(0, k);
+      const used = new Set(p);
+      const free = b.library.map((e) => `lib:${e.id}`).filter((v) => !used.has(v));
+      return [...p, ...Array.from({ length: k - p.length }, (_, j) => free[j] ?? '')];
+    });
+    setPasted((p) => (k <= p.length ? p.slice(0, k) : [...p, ...Array(k - p.length).fill('')]));
+  };
+  const removeAt = (i: number) => { if (picks.length <= 1) return; setPicks(picks.filter((_, j) => j !== i)); setPasted(pasted.filter((_, j) => j !== i)); };
+  const fillLibrary = () => { const lib = b.library.slice(0, MAX_BUILDS - 1).map((e) => `lib:${e.id}`); setPicks(['current', ...lib]); setPasted(Array(lib.length + 1).fill('')); };
 
   const data = useMemo<BuildData>(() => ({ items: bd.items as never, stones: combat.stones as never, pets: bd.pets, mounts: bd.mounts, titles: bd.titles, skills: bd.passiveSkills, buffFoods: bd.buffFoods, buffSkills: bd.buffSkills }), [bd, combat.stones]);
   const options = [{ v: '', l: '— ไม่เลือก —' }, { v: 'current', l: `ตอนนี้: ${b.name}` }, ...(hashCode ? [{ v: 'hash', l: 'จากลิงก์ที่เปิดมา' }] : []), ...b.library.map((e) => ({ v: `lib:${e.id}`, l: `คลัง: ${e.name}` })), { v: 'paste', l: 'วางโค้ดเอง…' }];
@@ -55,6 +70,8 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
     return { w, st, perBoss };
   }), [builds, bd.races, data, bosses, plan.skills]);
   const cols = results.map((r, i) => ({ r, i })).filter((x) => x.r);
+  /** ช่องที่ i → ลำดับคอลัมน์ (ใช้สีประจำบิลด์ให้ตรงกันทุกการ์ด) · -1 = ยังไม่ได้เลือก */
+  const colOf = picks.map((_, i) => cols.findIndex((c) => c.i === i));
 
   const row = (label: string, vals: (number | null)[], f: (v: number) => string = (v) => fmt(v, 1), icon?: React.ReactNode) => {
     const nums = vals.filter((v): v is number => v != null && Number.isFinite(v));
@@ -70,26 +87,45 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
 
   return (
     <div className={`space-y-4 ${ready ? '' : 'opacity-60'}`}>
-      <Card title="เลือกบิลด์ (สูงสุด 3)">
-        <div className="grid grid-cols-1 gap-3 sm:grid-cols-3">
-          {[0, 1, 2].map((i) => (
-            <div key={i} className="min-w-0">
-              <select className={inp} value={picks[i]} onChange={(e) => setPicks(picks.map((p, j) => (j === i ? e.target.value : p)))} aria-label={`บิลด์ที่ ${i + 1}`}>
-                {options.map((o) => <option key={o.v} value={o.v}>{o.l}</option>)}
-              </select>
-              {picks[i] === 'paste' && <input className={`${inp} mt-1`} placeholder="วางโค้ด/ลิงก์" value={pasted[i]} onChange={(e) => setPasted(pasted.map((p, j) => (j === i ? e.target.value.trim() : p)))} />}
-              {builds[i].err && <p className="mt-1 text-xs text-danger">{builds[i].err}</p>}
-              {builds[i].w && <p className="mt-1 text-xs text-faint break-words"><ItemIcon name={builds[i].w!.race} size={16} className="mr-0.5 align-[-0.2em]" />{builds[i].w!.race} · <ItemIcon name={builds[i].w!.job} size={16} className="mr-0.5 align-[-0.2em]" />{builds[i].w!.job} · Lv.{builds[i].w!.level}</p>}
-            </div>
-          ))}
+      <Card title="เลือกบิลด์ที่จะเทียบ" right={
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="text-sm text-muted">จำนวน</span>
+          <div className="flex items-center">
+            <button type="button" aria-label="ลดจำนวนบิลด์" disabled={picks.length <= 1} onClick={() => setCount(picks.length - 1)} className="flex size-10 items-center justify-center border border-rune text-lg text-parchment hover:border-gem disabled:opacity-35">−</button>
+            <select aria-label="จำนวนบิลด์ที่จะเทียบ" value={picks.length} onChange={(e) => setCount(Number(e.target.value))} className="h-10 border-y border-rune bg-panel-2 px-2 text-center font-display text-[17px] font-bold text-gem">
+              {Array.from({ length: MAX_BUILDS }, (_, i) => i + 1).map((n) => <option key={n} value={n}>{n}</option>)}
+            </select>
+            <button type="button" aria-label="เพิ่มจำนวนบิลด์" disabled={picks.length >= MAX_BUILDS} onClick={() => setCount(picks.length + 1)} className="flex size-10 items-center justify-center border border-rune text-lg text-parchment hover:border-gem disabled:opacity-35">+</button>
+          </div>
+          {b.library.length > 0 && <button type="button" onClick={fillLibrary} className="min-h-10 border border-gem/60 px-3 text-sm text-gem hover:bg-gem/10">ใส่ทั้งคลัง ({Math.min(b.library.length + 1, MAX_BUILDS)})</button>}
+        </div>}>
+        <div className="grid gap-3" style={{ gridTemplateColumns: 'repeat(auto-fill, minmax(min(100%, 250px), 1fr))' }}>
+          {picks.map((pick, i) => {
+            const ci = colOf[i];
+            return (
+              <div key={i} className="clip-oct-sm min-w-0 bg-panel-2/70 p-2.5" style={{ boxShadow: `inset 3px 0 0 ${ci >= 0 ? BUILD_COLORS[ci] : 'var(--color-rune)'}` }}>
+                <div className="mb-1.5 flex items-center justify-between gap-2 pl-1">
+                  <span className="flex items-center gap-1.5 text-xs text-faint"><Diamond size={8} color={ci >= 0 ? BUILD_COLORS[ci] : 'var(--color-faint)'} />บิลด์ที่ {i + 1}</span>
+                  {picks.length > 1 && <button type="button" onClick={() => removeAt(i)} aria-label={`เอาบิลด์ที่ ${i + 1} ออก`} className="flex size-8 items-center justify-center text-faint hover:text-danger">✕</button>}
+                </div>
+                <select className={inp} value={pick} onChange={(e) => setPicks(picks.map((p, j) => (j === i ? e.target.value : p)))} aria-label={`บิลด์ที่ ${i + 1}`}>
+                  {options.map((o) => <option key={o.v} value={o.v}>{o.l}</option>)}
+                </select>
+                {pick === 'paste' && <input className={`${inp} mt-1`} placeholder="วางโค้ด/ลิงก์" value={pasted[i] ?? ''} onChange={(e) => setPasted(pasted.map((p, j) => (j === i ? e.target.value.trim() : p)))} />}
+                {builds[i]?.err && <p className="mt-1 text-xs text-danger">{builds[i].err}</p>}
+                {builds[i]?.w && <p className="mt-1 pl-1 text-xs text-faint break-words"><ItemIcon name={builds[i].w!.race} size={16} className="mr-0.5 align-[-0.2em]" />{builds[i].w!.race} · <ItemIcon name={builds[i].w!.job} size={16} className="mr-0.5 align-[-0.2em]" />{builds[i].w!.job} · Lv.{builds[i].w!.level}</p>}
+              </div>
+            );
+          })}
         </div>
       </Card>
       {cols.length > 0 && <CompareArena builds={cols.map((c) => ({ w: c.r!.w, st: c.r!.st }))} combat={combat} skills={plan.skills as SkillData[]} />}
-      {cols.length > 0 && <GearCompare builds={cols.map((c) => c.r!.w)} />}
+      {cols.length > 0 && <GearCompare builds={cols.map((c) => c.r!.w)} stats={cols.map((c) => c.r!.st)} />}
       {cols.length === 0 ? <p className="text-sm text-faint">เลือกอย่างน้อย 1 บิลด์ — บันทึกบิลด์ลงคลังได้ที่หน้าจัดชุดตัวละคร</p> : (
         <Card title="เทียบ">
-          <table className="w-full table-fixed text-sm">
-            <colgroup><col className="w-[34%]" />{cols.map((c) => <col key={c.i} />)}</colgroup>
+          <div className="overflow-x-auto">
+          <table className="w-full table-fixed text-sm" style={{ minWidth: `${180 + cols.length * 110}px` }}>
+            <colgroup><col className="w-[180px]" />{cols.map((c) => <col key={c.i} />)}</colgroup>
             <thead><tr><th />{cols.map((c, j) => <th key={c.i} className="pb-1 text-right text-xs break-words"><Diamond size={7} color={BUILD_COLORS[j]} className="mr-1 inline" />{c.r!.w.name}</th>)}</tr></thead>
             <tbody>
               <tr><th colSpan={cols.length + 1} className="pt-2 text-left text-xs font-semibold">DPS (สกิลที่ลงไว้รวมกัน) / TTK (สกิลแรงสุด)</th></tr>
@@ -100,6 +136,7 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
               {row('ปัญหาที่ตรวจพบ', cols.map((c) => c.r!.st.warnings.length), (v) => String(v))}
             </tbody>
           </table>
+          </div>
           <p className="mt-2 text-xs text-faint">ตัวหนาสีเขียว = ดีที่สุดในแถว · DPS แต่ละบิลด์คิดจากสกิลที่บิลด์นั้นลงไว้ · ยังไม่รวมบัฟ/สกิลแฝง</p>
         </Card>
       )}
@@ -118,16 +155,16 @@ function cellOf(w: WebBuild, id: string): Cell | null {
 const sig = (c: Cell | null) => (c ? `${c.name}|${c.upgrade ?? ''}|${c.level ?? ''}|${c.stones.join(',')}` : '');
 
 /** ของที่ใส่ + หิน (Spirit Stone) ของแต่ละบิลด์ แถวละช่อง — แถวที่ต่างกันมีเพชรสีเขียวนำหน้า */
-function GearCompare({ builds }: { builds: WebBuild[] }) {
+function GearCompare({ builds, stats }: { builds: WebBuild[]; stats: BuildStats[] }) {
   const rows = ALL_SLOTS.map((s) => ({ s, cells: builds.map((w) => cellOf(w, s.id)) })).filter((r) => r.cells.some(Boolean));
   const stoneCount = builds.map((w) => Object.values(w.gear).reduce((n, g) => n + (g.stones ?? []).filter(Boolean).length, 0));
   return (
     <Card title="ของที่ใส่ & หิน" right={<span className="text-xs text-faint"><Diamond size={8} color="var(--color-gem)" className="mr-1 inline" />= ช่องที่ต่างกัน</span>}>
       {rows.length === 0 ? <p className="text-sm text-faint">ยังไม่มีบิลด์ไหนใส่ของ</p> : (
         <div className="overflow-x-auto">
-          <table className="w-full min-w-[560px] table-fixed text-sm">
+          <table className="w-full table-fixed text-sm" style={{ minWidth: `${150 + builds.length * 200}px` }}>
             <colgroup><col className="w-[120px] sm:w-[150px]" />{builds.map((_, i) => <col key={i} />)}</colgroup>
-            <thead><tr><th />{builds.map((w, i) => <th key={i} className="pb-2 text-left font-display text-[15px] font-bold break-words text-parchment-hi"><Diamond size={8} color={BUILD_COLORS[i]} className="mr-1.5 inline" />{w.name}</th>)}</tr></thead>
+            <thead><tr><th />{builds.map((w, i) => <th key={i} className="pb-2 text-left align-top"><span className="block font-display text-[15px] font-bold break-words text-parchment-hi"><Diamond size={8} color={BUILD_COLORS[i]} className="mr-1.5 inline" />{w.name}</span><GearImageButton compact className="mt-1.5" pieces={imgPiecesFrom(stats[i].pieces)} buildName={w.name} /></th>)}</tr></thead>
             <tbody>
               {rows.map(({ s, cells }) => {
                 const diff = builds.length > 1 && new Set(cells.map(sig)).size > 1;

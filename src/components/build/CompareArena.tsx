@@ -22,7 +22,7 @@ export interface ArenaBuild { w: WebBuild; st: BuildStats }
 type Monster = CombatData['monsters'][number];
 
 /** สีประจำบิลด์ (คอลัมน์ 1/2/3) */
-export const BUILD_COLORS = ['var(--color-gem)', 'var(--color-bronze-hi)', '#b9a3ff'];
+export const BUILD_COLORS = ['var(--color-gem)', 'var(--color-bronze-hi)', '#b9a3ff', '#ff8fa3', '#7fc8ff', '#ffd36a', '#9be37a', '#ff9f5a', '#e58bff', '#c9d1d9'];
 const TARGET_KEY = 'portal-compare-target-v1';
 const CAT_LABEL: Record<string, string> = { Normal: 'Normal', Elite: 'Elite', MiniBoss: 'Mini Boss', Boss: 'Boss' };
 const DIFF_KEYS: DerivedKey[] = ['P.ATK', 'M.ATK', 'DEF', 'MDEF', 'Max HP', 'Crit Rate', 'Crit Dmg', 'Dmg Up', 'Ign DEF', 'Atk Spd', 'Cast Spd', 'PvE Dmg'];
