@@ -52,6 +52,9 @@ export function BossTimer({ data }: { data: BossPageData }) {
   const [s, setS] = useState<Settings>(DEF);
   const [ready, setReady] = useState(false);
   const [reports, setReports] = useState<KillReport[]>([]);
+  const [loaded, setLoaded] = useState(false);
+  /** จำนวนที่ล่าไปแล้วของการ์ดที่ถูกลบ (เก็บในเครื่องนี้) — ลบการ์ดหมดทั้งหน้า = ล้าง */
+  const [archived, setArchived] = useState(0);
   const [now, setNow] = useState(() => Date.now());
   const [err, setErr] = useState('');
   const [syncInfo, setSyncInfo] = useState('');
@@ -69,10 +72,10 @@ export function BossTimer({ data }: { data: BossPageData }) {
 
   const refresh = useCallback(async () => {
     if (!backend) return;
-    try { setReports(await backend.load()); setSyncInfo(`ซิงค์ล่าสุด ${new Date().toLocaleTimeString('th-TH')}`); setErr(''); }
+    try { setReports(await backend.load()); setLoaded(true); setSyncInfo(`ซิงค์ล่าสุด ${new Date().toLocaleTimeString('th-TH')}`); setErr(''); }
     catch (e) { setErr(`โหลดรายงานไม่ได้: ${(e as Error).message} (เน็ตหลุด? จะลองใหม่อัตโนมัติ)`); }
   }, [backend]);
-  useEffect(() => { refresh(); if (!backend) return; return backend.subscribe(refresh); }, [backend, refresh]);
+  useEffect(() => { setLoaded(false); refresh(); if (!backend) return; return backend.subscribe(refresh); }, [backend, refresh]);
 
   // นาฬิกา: ทุก 1 วิเฉพาะตอนแท็บมองเห็น
   useEffect(() => {
@@ -89,7 +92,13 @@ export function BossTimer({ data }: { data: BossPageData }) {
   const covered = new Set(cards.map((c) => c.boss.name));
   // ชื่อเซิร์ฟที่เคยกรอก (ล่าสุดก่อน) — ให้เลือกซ้ำได้ไม่ต้องพิมพ์ใหม่
   const knownServers = useMemo(() => [...new Set(cards.map((c) => c.server).filter((x) => x !== 'ไม่ระบุ'))].slice(0, 30), [cards]);
-  const totalKills = cards.reduce((n, c) => n + c.total, 0);
+  const liveKills = cards.reduce((n, c) => n + c.total, 0);
+  const tallyKey = `portal-boss-tally-v1:${s.mode === 'supabase' ? `sb:${s.guild}` : 'local'}`;
+  useEffect(() => { try { setArchived(Number(localStorage.getItem(tallyKey)) || 0); } catch { setArchived(0); } }, [tallyKey]);
+  const saveArchived = useCallback((v: number) => { setArchived(v); try { if (v > 0) localStorage.setItem(tallyKey, String(v)); else localStorage.removeItem(tallyKey); } catch { /* ignore */ } }, [tallyKey]);
+  // ไม่เหลือการ์ดเลย (โหลดเสร็จแล้ว) = ล้างผลรวมที่เก็บไว้
+  useEffect(() => { if (loaded && cards.length === 0 && archived > 0) saveArchived(0); }, [loaded, cards.length, archived, saveArchived]);
+  const totalKills = liveKills + archived;
 
   // แจ้งเตือน — เช็กทุก 5 วิ แม้แท็บอยู่เบื้องหลัง (นาฬิกาบนจอหยุดตอนซ่อนเพื่อประหยัด CPU แต่ตัวเช็กนี้ไม่หยุด)
   // ใช้ ref เก็บค่าล่าสุด จะได้ไม่ต้องสร้าง interval ใหม่ทุกวินาที
@@ -178,7 +187,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
     if (!backend || lock.current) return;
     if (!confirm(`ลบการ์ด ${c.boss.name} (${c.server}) ทั้งหมด ${c.total} รายการ?`)) return;
     lock.current = true; setBusy(true);
-    try { await backend.removeMany(c.ids); if (editKey === c.key) setEditKey(null); await refresh(); }
+    try { await backend.removeMany(c.ids); saveArchived(archived + c.total); if (editKey === c.key) setEditKey(null); await refresh(); }
     catch (e) { setErr(`ลบไม่ได้: ${(e as Error).message}`); } finally { lock.current = false; setBusy(false); }
   };
   // ลบทีละครั้ง (กดฆ่าแล้วพลาด) — อยู่ในประวัติ
@@ -294,7 +303,7 @@ export function BossTimer({ data }: { data: BossPageData }) {
       <div className="grid grid-cols-3 gap-2">
         <Stat label="รอเกิด" v={waiting.length} tone="text-gem" />
         <Stat label="เกิดแล้ว" v={spawned.length} tone="text-ember" />
-        <Stat label="ล่าแล้วรวม" v={totalKills} tone="text-parchment-hi" />
+        <Stat label="ล่าแล้วรวม" v={totalKills} tone="text-parchment-hi" hint={archived > 0 ? `รวมการ์ดที่ลบ ${archived}` : undefined} />
       </div>
       <Card title="รายงานการฆ่าบอส" right={<span className="text-xs text-faint">{s.mode === 'local' ? 'เก็บในเครื่องนี้' : `กิลด์ ${s.guild}`} · {syncInfo}</span>}>
         <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-2">
@@ -386,11 +395,12 @@ const TONE = {
   gem: { on: 'bg-gem text-[#071311]', bar: 'bg-gem', text: 'text-gem' },
   ember: { on: 'bg-ember text-[#1a1208]', bar: 'bg-ember', text: 'text-ember' },
 } as const;
-function Stat({ label, v, tone }: { label: string; v: number; tone: string }) {
+function Stat({ label, v, tone, hint }: { label: string; v: number; tone: string; hint?: string }) {
   return (
     <div className="clip-oct-sm flex flex-col items-center bg-panel px-2 py-2.5">
       <span className={`font-display text-[26px] leading-none font-bold tabular-nums ${tone}`}>{v}</span>
       <span className="mt-1 text-[12px] text-muted">{label}</span>
+      {hint && <span className="mt-0.5 text-[11px] text-faint">{hint}</span>}
     </div>
   );
 }

@@ -1889,4 +1889,5 @@ export const EN: Record<string, string> = {
   'จำนวนชิ้นที่จะคราฟ': 'Pieces to craft',
   'ตามที่ต้องทำ': 'As needed',
   'ยังไม่ได้เลือกสเตตัส': 'No stats picked yet',
+  'รวมการ์ดที่ลบ': 'incl. removed cards',
 };
