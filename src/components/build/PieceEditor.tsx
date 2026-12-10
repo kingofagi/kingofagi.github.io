@@ -1,6 +1,7 @@
 'use client';
 /** หน้าต่างแก้ช่องของ: เลือกไอเท็ม → ตีบวก, กรอกค่าที่เห็นในเกม, ช่องหิน, Identify */
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { stoneEffectText } from '@/lib/stone-text.ts';
 import type { BuildPageData, CombatData } from '@/lib/data.ts';
 import type { PieceInput } from '@/engine/build-stats.ts';
 import { petBonusesAt, stoneCategoryFor, weaponTypeOf } from '@/engine/build-stats.ts';
@@ -155,7 +156,7 @@ export function PieceEditor({ slot, data, stones, piece, pet, mount, onPiece, on
                               {Array.from({ length: shown }, (_, i) => (
                                 <IconSelect key={i} aria-label={`หินช่อง ${i + 1}`} className={i >= maxSlots ? 'border-ember' : ''} value={piece.stones[i] ?? ''}
                                   onChange={(v) => { const st = [...Array(shown)].map((_, j) => piece.stones[j] ?? ''); st[i] = v; patch({ stones: st }); }}
-                                  options={[{ value: '', label: `— ช่อง ${i + 1} ว่าง —`, icon: null }, ...stoneOpts.map((s) => ({ value: s.name, label: s.name, icon: `SS: ${s.name}` }))]} />
+                                  options={[{ value: '', label: `— ช่อง ${i + 1} ว่าง —`, icon: null }, ...stoneOpts.map((s) => ({ value: s.name, label: s.name, icon: `SS: ${s.name}`, sub: `— ${stoneEffectText(s)}` }))]} />
                               ))}
                             </div>
                           )}

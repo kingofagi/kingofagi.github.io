@@ -1,6 +1,7 @@
 'use client';
 /** หน้าเครื่องคำนวณดาเมจ (สเปก 6) */
 import { CodexEditor } from './CodexEditor.tsx';
+import { stoneEffectText } from '@/lib/stone-text.ts';
 import { codexIsEmpty, codexPctFor } from '@/engine/codex.ts';
 import { useEffect, useMemo } from 'react';
 import { jobSkills, resolveAction } from '@/lib/resolve-action.ts';
@@ -109,6 +110,7 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
                 options={[{ value: '', label: t.attacker.none, icon: null }, ...data.stones.map((st) => ({ value: st.name, label: stoneLabel(st), icon: `SS: ${st.name}`, sub: `· ${st.equipSlot ?? '-'}` }))]} /></Field>
             ))}
           </div>
+          {!s.fromBuild && <p className="mt-2 text-xs text-faint">โหมดกรอกเอง: นับเฉพาะดาเมจ vs เผ่า/ขนาด ธาตุ และ proc ของหิน — ค่าสเตตัสของหิน เช่น P.ATK ให้ใส่รวมในช่องผู้โจมตีเอง</p>}
         </Card>
 
         <Card title={t.action.title}>
@@ -237,9 +239,7 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
 }
 
 function stoneLabel(st: CombatData['stones'][number]) {
-  const e = st.vsRace ? `${st.vsRace.race} +${st.vsRace.pct}%` : st.vsSize ? `${st.vsSize.size} +${st.vsSize.pct}%` : st.grantsElement ? `ธาตุ ${st.grantsElement}`
-    : st.proc ? `Proc ${st.proc.Name ?? ''} ${st.proc.Chance ?? ''}`.trim() : st.passive.map((p) => `${p.stat} ${p.text}`).join(', ');
-  return `${st.name} — ${e || '-'}`;
+  return `${st.name} — ${stoneEffectText(st)}`;
 }
 function Stat({ label, value, big }: { label: string; value: string; big?: boolean }) {
   return (
