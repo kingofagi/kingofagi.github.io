@@ -26,5 +26,7 @@ drop policy if exists "guild update" on public.kill_reports;
 create policy "guild read" on public.kill_reports for select to anon using (guild = public.request_guild());
 create policy "guild insert" on public.kill_reports for insert to anon
   with check (guild = public.request_guild() and killed_at <= now() + interval '5 minutes' and killed_at >= now() - interval '7 days');
-create policy "guild update" on public.kill_reports for update to anon using (guild = public.request_guild()) with check (guild = public.request_guild());
+-- แก้ไขได้เฉพาะแถวของกิลด์ตัวเอง · ย้ายแถวไปกิลด์อื่นไม่ได้ · เวลาฆ่าต้องอยู่ในช่วงเดียวกับตอนรายงาน (QA BOSS-01)
+create policy "guild update" on public.kill_reports for update to anon using (guild = public.request_guild())
+  with check (guild = public.request_guild() and (deleted or (killed_at <= now() + interval '5 minutes' and killed_at >= now() - interval '7 days')));
 -- ไม่เปิด delete ให้ anon (ใช้ deleted = true แทน)

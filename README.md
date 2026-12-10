@@ -8,6 +8,15 @@
 เผยแพร่ภายใต้ [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) — ทุกรายการมี `source: { title, url, fetchedAt }` ชี้กลับหน้าต้นทาง
 และทุกหน้าเว็บที่แสดงข้อมูลวิกิต้องแสดงเครดิต + ลิงก์ต้นทาง + วันที่ดึง (ดู [ATTRIBUTION.md](ATTRIBUTION.md))
 
+## พฤติกรรมปัจจุบัน (แหล่งจริง — ข้อความใน milestone/อัปเดตเก่าด้านล่างที่ขัดกับส่วนนี้ถือว่าถูกแทนที่แล้ว)
+- **เทียบบิลด์ (`/compare/`)**: เลือกได้ 1–10 บิลด์ (`COMPARE_MAX_BUILDS` ใน `src/lib/limits.ts`) · สเตตัส/DPS **รวม** บัฟอาหาร/สกิลบัฟที่เปิดในบิลด์ และสกิลแฝง (Mastery) ที่ทำงาน — ทดสอบใน `tests/engine/qa-audit.test.ts` · DPS รวม = ทุกสกิลโจมตีที่ลงไว้รวมกัน (ไม่คิดคูลดาวน์ทับกัน) · TTK / ตีกี่ทีตาย = ใช้สกิลหลัก (DPS สูงสุด) อย่างเดียว · Codex ไม่อยู่ในโค้ดแชร์ (ผูกกับเครื่อง)
+- **Mastery**: คอลัมน์ "Damage" ในวิกิคิดเป็น **Dmg Up %** (ยังไม่ยืนยัน — วิกิไม่ระบุหน่วย) · คิดเข้าทุกหน้า (build/compare/planner/gear/damage) ผ่าน `computeBuild` ตัวเดียวกัน
+- **Defender**: Body Slam ฐานดาเมจ = DEF · Whirlwind = 70% DEF + P.ATK (ตามช่อง "Damage based on" ของวิกิ) · Timber Charge = % Max HP
+- **หามอนฟาร์ม**: คะแนน = EXP ÷ HP ที่ต้องตีจริง (HP ÷ ตัวคูณดาเมจหลังธาตุ/ขนาด/ป้องกัน) — **ไม่ใช่ EXP ต่อชั่วโมง** (ไม่รวมเวลาเดิน/รอเกิด) · DEF/MDEF มอนจาก VIT×2 / WIS เป็นสมมติฐาน
+- **รูปโพสตลาด / การ์ดตัวละคร**: วาดด้วย canvas จากข้อมูลบิลด์จริง (ไม่ใช้ AI เจนข้อความ) · สีชื่อสเตตัส = ระดับค่าสุ่ม (roll %) ของสเตตัสนั้นตาม `RARITY_BANDS` ไม่ใช่ rarity ของไอเท็ม · รูปไอเท็มจากวิกิโหลดแบบ CORS — โหลดไม่ได้จะใช้ตัวอักษรแทนและยัง export ได้
+- **ธีมเว็บ** 6 แบบ (`src/lib/theme.ts`, ตัวแปรสีใน `globals.css`) · ภาพฉากธีมใน `public/art/themes/` มาจากแม่แบบที่เจ้าของโปรเจกต์ให้มา (ลบตัวหนังสือในภาพแล้ว)
+- **วันที่ข้อมูล**: footer = วันที่ชุดข้อมูลมอน (`monsters.json` meta) · การ์ดเครดิตแต่ละหน้า = วันที่ดึงของหน้าวิกิที่หน้านั้นใช้ จึงต่างกันได้
+
 ## สถานะ Milestone
 | | งาน | สถานะ |
 |---|---|---|
@@ -18,7 +27,7 @@
 | (M6/M7 บางส่วน) | หน้าช่องใส่ของ + Stat sheet + ดาเมจทุกสกิล + เทียบดาเมจในเกม (`/build/`) | ✅ เวอร์ชันแรก |
 | M5 | Stat/Skill Planner + optimizer (`/planner/`) | ✅ เสร็จ |
 | M6 | Gear Planner: ชุดของ, จำลองตีบวก, Transmute, Identify/Spirit Stone Advisor (`/gear/`) | ✅ เสร็จ |
-| M7 | Build Planner แบบ PoB: share code/ลิงก์ (`/b/#code`), คลัง build, เทียบ 3 build (`/compare/`), ตรวจอัตโนมัติ, แสดงส่วนต่าง | ✅ เสร็จ |
+| M7 | Build Planner แบบ PoB: share code/ลิงก์ (`/b/#code`), คลัง build, เทียบ 1–10 build (`/compare/`), ตรวจอัตโนมัติ, แสดงส่วนต่าง | ✅ เสร็จ |
 | M8 | เครื่องคำนวณเสริม (`/tools/`) + Discord bot (`bot/`) | ✅ เสร็จ — bot ยังไม่ได้ทดสอบกับ Discord จริง |
 
 ## คำสั่ง
@@ -64,7 +73,7 @@ crops (9) · buff-foods (23) · titles (148) · races (12) · skill-books (104) 
 - DEF/MDEF ของมอน = VIT×2 / WIS×1 (สูตรเดียวกับผู้เล่น; MDEF ตรงกับสเปกข้อ 12.2) — วิกิไม่มี DEF ของมอนโดยตรง
 - เวลาชาร์จ cast bar: ยังไม่รู้สูตรจาก Cast Spd → ให้ผู้ใช้กรอกเอง · รอบโจมตีปกติ = 1 ÷ Atk Spd
 - MP ระหว่างสู้ = (MP/s + 0.2% Max MP) × 0.5 ต่อ tick
-- Timber Charge คิดจาก % Max HP แทน ATK · ค่า Damage ของสกิล Mastery (passive) ยังไม่นำมาคิด (รอ M5/M7)
+- Timber Charge คิดจาก % Max HP แทน ATK · ~~ค่า Damage ของสกิล Mastery ยังไม่นำมาคิด~~ → คิดแล้วเป็น Dmg Up %
 
 ## M8 — เครื่องคำนวณเสริม + Discord bot
 - `/tools/`: ดรอป/กาชา (โอกาสต่อการฆ่าจากช่องดรอปจริง + negative binomial + แปลงเงินตามเรทที่กรอก), ความเร็วเดิน (อาหาร/อากาศ/พาหนะ, cap 32),
@@ -86,7 +95,7 @@ crops (9) · buff-foods (23) · titles (148) · races (12) · skill-books (104) 
 - เว็บมืดอย่างเดียว (`<html class="dark">`, `color-scheme: dark`) · ฟอนต์โหลดจาก Google Fonts ตอน build ผ่าน `next/font` (ต้องต่อเน็ตตอน build)
 
 ## แก้ตามที่ผู้ใช้ขอ (2026-12-03)
-1. **สกิล passive** — การ์ด "สกิล passive" ในหน้า Build (Mastery 5 ตัว) นับเข้าสเตต: Crit DMG/Rate, Ign DEF, MP Regen, และ Damage (คิดเป็น P.ATK/M.ATK ค่าคงที่ — วิกิไม่ระบุหน่วย, ยังไม่ยืนยัน) · Mastery ทำงานเมื่อถืออาวุธที่ตรง (นับทั้ง 2 มือ)
+1. **สกิล passive** — การ์ด "สกิล passive" ในหน้า Build (Mastery 5 ตัว) นับเข้าสเตต: Crit DMG/Rate, Ign DEF, MP Regen, และ Damage (~~คิดเป็น P.ATK/M.ATK ค่าคงที่~~ → ตอนนี้คิดเป็น Dmg Up % — ดู "พฤติกรรมปัจจุบัน") · Mastery ทำงานเมื่อถืออาวุธที่ตรง (นับทั้ง 2 มือ)
 2. **มือรองใส่อาวุธมือเดียวได้ (dual wield)** — ตามหน้า Weapon Rules: Blunt/Dagger/Staff/Sword มือเดียว, ค่าอาวุธ 2 ชิ้นเฉลี่ย, ดาเมจ ×0.8 ทุก hit, โจมตีปกติ 2 ครั้ง, ขนาดเฉลี่ย, ธาตุต่างกันถือคู่ไม่ได้ (สเปกเดิมระบุแค่ Dagger/Sword — ใช้ตามวิกิ)
 3. **Boss Timer แก้เวลา = เวลาที่เหลือตอนนี้** (นาที:วินาที) และฟอร์มรายงานกรอก "เหลือเวลาเกิดอีก" ได้
 4. **Boss Timer จับเฉพาะมินิบอส** (Junk King, Queen Bakung, Sir Brankal, Tin Tortoise)
@@ -110,7 +119,7 @@ crops (9) · buff-foods (23) · titles (148) · races (12) · skill-books (104) 
 - Marginal value: +แต้มถัดไปในแต่ละสเตตได้ดาเมจเพิ่มกี่ % (เฉลี่ยจาก +3 แต้ม ลดผลปัดเศษ)
 - Optimizer greedy เคารพ cap 99 และสเตตขั้นต่ำจากสกิลเป้าหมาย (เลเวล × 3) · ไม่รับประกันค่าดีที่สุดแบบ global
 - แผนรายเลเวล: เติมสเตตที่ล็อกก่อน แล้ว greedy · หนังสือแต่ละ Tier + แหล่งดรอป/ร้านจาก skill-books.json · ลำดับอ่านหนังสือที่คุ้มสุด
-- ยังไม่รวมผลของสกิล passive (Mastery), บัฟ และอาหาร
+- ~~ยังไม่รวมผลของสกิล passive (Mastery), บัฟ และอาหาร~~ → ตอนนี้รวมแล้ว (ใช้ `computeBuild` ร่วมกับหน้า build — ดู "พฤติกรรมปัจจุบัน")
 
 ## M4 — Boss Timer แบบกิลด์ (Supabase)
 1. สร้างโปรเจกต์ที่ supabase.com (ฟรี) → SQL Editor → รัน `supabase/schema.sql`

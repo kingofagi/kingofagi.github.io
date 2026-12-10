@@ -1,10 +1,10 @@
 /** ประเมิน WebBuild: สเตตัส + DPS กับเป้า (ใช้ในหน้า /b/ และ /compare/) */
-import { computeBuild, type BuildData, type BuildStats } from '@/engine/build-stats.ts';
-import { attackerFromStats } from '@/engine/planner.ts';
-import { evaluate, isAttackSkill, type CombatResult, type SkillData, type Target } from '@/engine/combat.ts';
-import type { WebBuild } from '@/engine/build-share.ts';
-import { STAT_KEYS } from '@/engine/constants.ts';
-import type { StatBlock } from '@/engine/stats.ts';
+import { computeBuild, type BuildData, type BuildStats } from '../engine/build-stats.ts';
+import { attackerFromStats } from '../engine/planner.ts';
+import { evaluate, isAttackSkill, type CombatResult, type SkillData, type Target } from '../engine/combat.ts';
+import type { WebBuild } from '../engine/build-share.ts';
+import { STAT_KEYS } from '../engine/constants.ts';
+import type { StatBlock } from '../engine/stats.ts';
 
 export function statsOf(w: WebBuild, race: StatBlock | null, data: BuildData): BuildStats {
   const r = race ?? (Object.fromEntries(STAT_KEYS.map((k) => [k, 0])) as StatBlock);

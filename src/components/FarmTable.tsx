@@ -84,9 +84,9 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
       <div className="flex min-w-0 flex-col gap-4">
       {/* 3 อันดับแรก */}
       {ranked.length > 0 && (
-        <ol className="grid grid-cols-1 gap-3 sm:grid-cols-3">
+        <ol className="grid grid-cols-[repeat(auto-fit,minmax(min(100%,240px),1fr))] gap-3">
           {ranked.slice(0, 3).map((r, i) => (
-            <li key={r.monster.name} className="clip-oct p-[2px] motion-safe:animate-[page-in_.4s_ease-out_both]" style={{ background: `linear-gradient(150deg, ${MEDAL[i]}, #4a3826 55%)`, animationDelay: `${i * 70}ms` }}>
+            <li key={r.monster.name} className="clip-oct min-w-0 p-[2px] motion-safe:animate-[page-in_.4s_ease-out_both]" style={{ background: `linear-gradient(150deg, ${MEDAL[i]}, #4a3826 55%)`, animationDelay: `${i * 70}ms` }}>
               <div className="clip-oct flex h-full items-center gap-3 bg-panel p-4">
                 <span className="relative flex size-12 shrink-0 items-center justify-center">
                   <ItemIcon name={r.monster.name} size={44} />
@@ -96,7 +96,7 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
                   <p className="font-display text-[16px] leading-tight font-bold break-words text-parchment-hi">{r.monster.name}</p>
                   <p className="truncate text-xs text-muted">Lv.{r.monster.level ?? '?'} · {r.monster.zone ?? '—'} · {timeLabel(r.monster.active)}</p>
                 </div>
-                <div className="text-right">
+                <div className="shrink-0 text-right">
                   <p className="font-display text-[20px] leading-none font-bold text-gem tabular-nums">{r.expPerEffHp == null ? t.farm.immune : fmt(r.expPerEffHp * 1000, 2)}</p>
                   <p className="mt-1 text-[11px] text-faint">EXP / 1k HP</p>
                 </div>

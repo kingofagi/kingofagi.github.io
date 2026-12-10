@@ -12,7 +12,7 @@ import './globals.css';
 import { t } from '@/i18n/th.ts';
 import { LangRuntime } from '@/components/LangRuntime.tsx';
 import { AppShell } from '@/components/shell/AppShell.tsx';
-import { getDataDate } from '@/lib/data.ts';
+import { getDataDateRange } from '@/lib/data.ts';
 import { THEME_BOOT } from '@/lib/theme.ts';
 
 export const metadata: Metadata = {
@@ -26,7 +26,8 @@ export const metadata: Metadata = {
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#0b0e13', colorScheme: 'dark' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
-  const fetched = getDataDate();
+  const { newest, oldest } = getDataDateRange();
+  const d = (x: string) => new Date(x).toLocaleDateString('th-TH', { dateStyle: 'medium' });
   return (
     <html lang="th" className="dark" suppressHydrationWarning>
       <head><script dangerouslySetInnerHTML={{ __html: THEME_BOOT }} /></head>
@@ -37,7 +38,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
               ข้อมูลเกมจาก <a className="text-[#e9d6b4] hover:text-gem" href="https://roblox-the-portal.fandom.com" target="_blank" rel="noopener noreferrer">The Portal Wiki</a>
               {' '}— สัญญาอนุญาต <a className="text-[#e9d6b4] hover:text-gem" href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer license">CC BY-SA 3.0</a>
               {' '}· เว็บนี้เป็นเครื่องมือแฟน ไม่เกี่ยวข้องกับผู้พัฒนาเกมหรือ Roblox
-              {fetched && <> · ดึงข้อมูลล่าสุด {new Date(fetched).toLocaleDateString('th-TH', { dateStyle: 'medium' })}</>}
+              {newest && <> · ชุดข้อมูลวิกิ: ล่าสุด {d(newest)}{oldest && d(oldest) !== d(newest) ? <> (บางชุดดึงเมื่อ {d(oldest)} — วันที่ของแต่ละหน้าอยู่ในการ์ดเครดิตของหน้านั้น)</> : null}</>}
               {' '}· ไม่อ่านหรือแก้ไคลเอนต์เกม · ภาพไอเท็มโหลดตรงจากวิกิ เป็นลิขสิทธิ์ของผู้พัฒนาเกม
             </p>
           </footer>

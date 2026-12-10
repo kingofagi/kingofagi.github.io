@@ -168,7 +168,8 @@ function draw(cv: HTMLCanvasElement, d: CardData, o: Opts, imgs: Map<string, HTM
     lines.forEach((l, i) => c.fillText(l, x + 22, y + 92 + i * 32));
   };
   const rarityLegend = (x: number, y: number) => {
-    c.font = `600 17px ${SANS}`; let lx = x;
+    c.font = `500 16px ${SANS}`; c.fillStyle = st.faint; const lab = o.lang === 'th' ? 'กรอบอุปกรณ์ = ค่าสุ่มเฉลี่ย:' : 'Gear frame = avg roll:'; c.fillText(lab, x, y);
+    c.font = `600 17px ${SANS}`; let lx = x + c.measureText(lab).width + 14;
     const name: Record<string, string> = o.lang === 'th' ? { Common: 'ทั่วไป', Uncommon: 'ไม่ธรรมดา', Rare: 'หายาก', Epic: 'มหากาพย์', Legendary: 'ตำนาน' } : {};
     for (const k of ['Common', 'Uncommon', 'Rare', 'Epic', 'Legendary']) { const t = name[k] ?? k; diamond(c, lx + 7, y - 6, 6, TIER_COLORS[k]); c.fillStyle = TIER_COLORS[k]; c.fillText(t, lx + 18, y); lx += c.measureText(t).width + 34; }
   };
@@ -259,7 +260,7 @@ export function CharacterCardButton({ data }: { data: CardData }) {
 
   const show = () => { setO((x) => ({ ...x, style: getTheme(), lang: siteLang === 'en' ? 'en' : 'th' })); setOpen(true); setMsg(''); dlg.current?.showModal(); };
   const close = () => { dlg.current?.close(); setOpen(false); };
-  const fileName = `${(data.name || 'character').replace(/[\\/:*?"<>|]+/g, '').slice(0, 40) || 'character'}-profile-${o.style}.png`;
+  const fileName = `portal-profile-${o.style}-${new Date().toISOString().slice(0, 10)}.png`;
   const download = () => {
     try {
       cv.current?.toBlob((b) => {

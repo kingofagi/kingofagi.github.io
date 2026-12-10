@@ -281,7 +281,8 @@ function draw(cv: HTMLCanvasElement, items: ImgPiece[], o: Opts, icons: Map<stri
   // การ์ด
   for (const { i, x, y, h } of place) {
     const yy = gridTop + y;
-    const tc = i.rarity ? TIER_COLORS[i.rarity] : st.brand;
+    // MARKET-03: สีระดับใช้กับ "สเตตัส" เท่านั้น — กรอบการ์ด/ไอคอนใช้สีธีม ไม่ให้สับสนกับ rarity ของไอเท็ม
+    const tc = st.brand;
     const k = 16;
     c.save();
     if (st.card.glow) { c.shadowColor = st.card.glow; c.shadowBlur = 16; }
@@ -373,7 +374,7 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
     setOpen(true); setMsg(''); dlg.current?.showModal();
   };
   const close = () => { dlg.current?.close(); setOpen(false); };
-  const fileName = `${(buildName || 'gear').replace(/[\\/:*?"<>|]+/g, '').slice(0, 40) || 'gear'}-${o.style}.png`;
+  const fileName = `portal-${({ th: ['wtb', 'wts', 'wtt', 'lfo'], en: ['wtb', 'wts', 'wtt', 'lfo'] }[o.lang][TXT[o.lang].titles.indexOf(o.title)] ?? 'market')}-${o.style}-${new Date().toISOString().slice(0, 10)}.png`;
   const download = () => {
     try {
       cv.current?.toBlob((b) => {
@@ -457,7 +458,7 @@ export function GearImageButton({ pieces, buildName, className = '', compact = f
                 {pieces.map((p) => (
                   <li key={p.slot}><label className="flex min-h-9 cursor-pointer items-center gap-2 px-2 text-sm hover:bg-panel-2">
                     <input type="checkbox" checked={o.picked.has(p.slot)} onChange={() => toggle(p.slot)} className="size-4 accent-[var(--color-gem)]" />
-                    <span className="min-w-0 flex-1 truncate" style={{ color: p.rarity ? TIER_COLORS[p.rarity] : undefined }}>{p.name}</span>
+                    <span className="min-w-0 flex-1 truncate">{p.name}</span>
                     <span className="shrink-0 text-[12px] text-faint">{p.slotLabel}</span>
                   </label></li>
                 ))}

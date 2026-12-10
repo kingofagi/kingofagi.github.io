@@ -1,3 +1,4 @@
+import { COMPARE_MAX_BUILDS, COMPARE_MIN_BUILDS } from '../../lib/limits.ts';
 import type { IconName } from './icons.tsx';
 
 export interface NavLink { href: string; label: string; short: string; icon: IconName; desc: string }
@@ -6,7 +7,7 @@ export interface NavLink { href: string; label: string; short: string; icon: Ico
 export const NAV: NavLink[] = [
   { href: '/', label: 'หน้าแรก', short: 'หน้าแรก', icon: 'home', desc: '' },
   { href: '/build/', label: 'จัดชุดตัวละคร', short: 'บิลด์', icon: 'build', desc: 'ใส่ของ แจกแต้ม สกิล ดาเมจ แชร์ลิงก์' },
-  { href: '/compare/', label: 'เทียบบิลด์', short: 'เทียบ', icon: 'compare', desc: 'วาง 2–3 บิลด์ข้างกัน เทียบ DPS/TTK' },
+  { href: '/compare/', label: 'เทียบบิลด์', short: 'เทียบ', icon: 'compare', desc: `วาง ${COMPARE_MIN_BUILDS}–${COMPARE_MAX_BUILDS} บิลด์ข้างกัน เทียบ DPS/TTK สเตตัส และมอนฟาร์ม` },
   { href: '/gear/', label: 'ตีบวก & หิน', short: 'ตีบวก', icon: 'gear', desc: 'จำลองตีบวก, Transmute, Identify, หิน' },
   { href: '/farm/', label: 'หามอนฟาร์ม', short: 'ฟาร์ม', icon: 'farm', desc: 'มอนไหนคุ้ม EXP ที่สุดกับบิลด์นี้' },
   { href: '/boss/', label: 'จับเวลาบอส', short: 'บอส', icon: 'boss', desc: 'จับเวลามินิบอส แจ้งเตือนในเครื่อง/Discord' },

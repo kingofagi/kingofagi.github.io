@@ -1,7 +1,7 @@
 /**
  * โหลด /data ตอน build (ฝั่ง server เท่านั้น) + validate ด้วย zod แล้วตัดให้เหลือเฉพาะฟิลด์ที่หน้าเว็บใช้ (ลดขนาด JS ที่ส่งไปมือถือ)
  */
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import type { z } from 'zod';
 import * as S from '@/data/schemas.ts';
@@ -149,4 +149,13 @@ export type ToolsData = ReturnType<typeof getToolsData>;
 /** วันที่ดึงข้อมูลวิกิล่าสุด (จาก meta ของ monsters.json) — ใช้ในเครดิต footer */
 export function getDataDate(): string {
   try { return JSON.parse(readFileSync(join(process.cwd(), 'data', 'monsters.json'), 'utf8')).meta.generatedAt as string; } catch { return ''; }
+}
+/** ช่วงวันที่ของชุดข้อมูลทั้งหมดใน /data (meta.generatedAt) — ใช้ใน footer ให้ตรงความจริง ไม่อ้างว่าอัปเดตทุกชุดพร้อมกัน */
+export function getDataDateRange(): { newest: string; oldest: string } {
+  try {
+    const dates = readdirSync(join(process.cwd(), 'data')).filter((f) => f.endsWith('.json')).map((f) => {
+      try { return JSON.parse(readFileSync(join(process.cwd(), 'data', f), 'utf8'))?.meta?.generatedAt as string | undefined; } catch { return undefined; }
+    }).filter((d): d is string => !!d && !Number.isNaN(Date.parse(d))).sort();
+    return { newest: dates.at(-1) ?? '', oldest: dates[0] ?? '' };
+  } catch { return { newest: '', oldest: '' }; }
 }

@@ -1,5 +1,5 @@
 'use client';
-/** /compare/: เทียบ 2–3 build ข้างกัน (สเตตัส, DPS ต่อบอส, TTK) — สเปก 9 */
+/** /compare/: เทียบ 1–10 build ข้างกัน (สเตตัส, DPS ต่อบอส, TTK, ทดสอบกับมอน, มอนฟาร์ม) */
 import { useEffect, useMemo, useState } from 'react';
 import type { BuildPageData, CombatData, PlannerData } from '@/lib/data.ts';
 import { useBuild } from '@/lib/build-store.ts';
@@ -16,12 +16,13 @@ import { ALL_SLOTS } from './GearBoard.tsx';
 import { Diamond } from '../fantasy.tsx';
 import { inputCls } from '../ui.tsx';
 import { CompareArena, BUILD_COLORS } from './CompareArena.tsx';
+import { COMPARE_MAX_BUILDS } from '@/lib/limits.ts';
 import { GearImageButton, imgPiecesFrom } from './GearImage.tsx';
 
 const inp = inputCls;
 const KEYS: DerivedKey[] = ['M.ATK', 'P.ATK', 'Crit Rate', 'Crit Dmg', 'Dmg Up', 'Ign DEF', 'Cast Spd', 'Atk Spd', 'Max HP', 'Max MP', 'MP/s', 'DEF', 'MDEF', 'Move Spd', 'PvE Dmg', 'PvP Dmg', 'PvP Resist'];
 const LOWER_IS_BETTER = new Set(['TTK']);
-const MAX_BUILDS = 10;
+const MAX_BUILDS = COMPARE_MAX_BUILDS;
 
 export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageData; combat: CombatData; plan: PlannerData }) {
   setImageMap(bd.images);
@@ -137,7 +138,7 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
             </tbody>
           </table>
           </div>
-          <p className="mt-2 text-xs text-faint">ตัวหนาสีเขียว = ดีที่สุดในแถว · DPS แต่ละบิลด์คิดจากสกิลที่บิลด์นั้นลงไว้ · ยังไม่รวมบัฟ/สกิลแฝง</p>
+          <p className="mt-2 text-xs text-faint">ตัวหนาสีเขียว = ดีที่สุดในแถว (TTK ยิ่งน้อยยิ่งดี) · DPS = สกิลโจมตีที่บิลด์นั้นลงไว้รวมกัน · TTK = ใช้สกิลแรงสุดอย่างเดียว · รวมบัฟที่เปิดในบิลด์และสกิลแฝง (Mastery) แล้ว · ไม่รวม Codex</p>
         </Card>
       )}
       <WikiCredit sources={bosses.map((m) => m.source)} />
