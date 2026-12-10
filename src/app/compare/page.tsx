@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: 'เทียบบิลด์' };
 export default function ComparePage() {
   return (
     <div>
-      <PageHeader icon="compare" title="เทียบบิลด์" desc="เลือก 2–3 บิลด์จากคลัง วางข้างกัน เทียบ DPS ต่อบอส TTK และสเตตัส" />
+      <PageHeader icon="compare" title="เทียบบิลด์" desc="เลือก 2–3 บิลด์จากคลัง วางข้างกัน เทสดาเมจกับมอนที่เลือก ดูมอนแนะนำให้ฟาร์ม เทียบ DPS ต่อบอส และสเตตัส" />
       <CompareBuilds build={getBuildData()} combat={getCombatData()} plan={getPlannerData()} />
     </div>
   );

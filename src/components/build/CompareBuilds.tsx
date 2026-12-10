@@ -15,6 +15,7 @@ import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
 import { ALL_SLOTS } from './GearBoard.tsx';
 import { Diamond } from '../fantasy.tsx';
 import { inputCls } from '../ui.tsx';
+import { CompareArena, BUILD_COLORS } from './CompareArena.tsx';
 
 const inp = inputCls;
 const KEYS: DerivedKey[] = ['M.ATK', 'P.ATK', 'Crit Rate', 'Crit Dmg', 'Dmg Up', 'Ign DEF', 'Cast Spd', 'Atk Spd', 'Max HP', 'Max MP', 'MP/s', 'DEF', 'MDEF', 'Move Spd', 'PvE Dmg', 'PvP Dmg', 'PvP Resist'];
@@ -83,12 +84,13 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
           ))}
         </div>
       </Card>
+      {cols.length > 0 && <CompareArena builds={cols.map((c) => ({ w: c.r!.w, st: c.r!.st }))} combat={combat} skills={plan.skills as SkillData[]} />}
       {cols.length > 0 && <GearCompare builds={cols.map((c) => c.r!.w)} />}
       {cols.length === 0 ? <p className="text-sm text-faint">เลือกอย่างน้อย 1 บิลด์ — บันทึกบิลด์ลงคลังได้ที่หน้าจัดชุดตัวละคร</p> : (
         <Card title="เทียบ">
           <table className="w-full table-fixed text-sm">
             <colgroup><col className="w-[34%]" />{cols.map((c) => <col key={c.i} />)}</colgroup>
-            <thead><tr><th />{cols.map((c) => <th key={c.i} className="pb-1 text-right text-xs break-words">{c.r!.w.name}</th>)}</tr></thead>
+            <thead><tr><th />{cols.map((c, j) => <th key={c.i} className="pb-1 text-right text-xs break-words"><Diamond size={7} color={BUILD_COLORS[j]} className="mr-1 inline" />{c.r!.w.name}</th>)}</tr></thead>
             <tbody>
               <tr><th colSpan={cols.length + 1} className="pt-2 text-left text-xs font-semibold">DPS (สกิลที่ลงไว้รวมกัน) / TTK (สกิลแรงสุด)</th></tr>
               {bosses.map((m, k) => row(`${m.name}`, cols.map((c) => c.r!.perBoss[k].total), (v) => fmt(v), <ItemIcon name={m.name} size={20} className="mr-1 align-middle" />))}
@@ -125,7 +127,7 @@ function GearCompare({ builds }: { builds: WebBuild[] }) {
         <div className="overflow-x-auto">
           <table className="w-full min-w-[560px] table-fixed text-sm">
             <colgroup><col className="w-[120px] sm:w-[150px]" />{builds.map((_, i) => <col key={i} />)}</colgroup>
-            <thead><tr><th />{builds.map((w, i) => <th key={i} className="pb-2 text-left font-display text-[15px] font-bold break-words text-parchment-hi">{w.name}</th>)}</tr></thead>
+            <thead><tr><th />{builds.map((w, i) => <th key={i} className="pb-2 text-left font-display text-[15px] font-bold break-words text-parchment-hi"><Diamond size={8} color={BUILD_COLORS[i]} className="mr-1.5 inline" />{w.name}</th>)}</tr></thead>
             <tbody>
               {rows.map(({ s, cells }) => {
                 const diff = builds.length > 1 && new Set(cells.map(sig)).size > 1;
