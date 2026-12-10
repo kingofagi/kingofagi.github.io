@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   title: { default: t.site.title, template: `%s · ${t.site.title}` },
   description: t.site.tagline,
   // รูปแชร์ลิงก์ (app/opengraph-image.jpg) ต้องเป็น URL เต็ม — Next ต่อ basePath ให้เอง
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_ORIGIN || 'https://rattanan123.github.io'),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_ORIGIN || 'https://kingofagi.github.io'),
   openGraph: { title: t.site.title, description: t.site.tagline, siteName: t.site.title, type: 'website' },
   twitter: { card: 'summary_large_image' },
 };

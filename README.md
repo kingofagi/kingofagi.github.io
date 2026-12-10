@@ -43,7 +43,7 @@ npm run dev                    # เปิดเว็บโหมดพัฒ�
 npm run build                  # สร้างเว็บ static ไว้ที่ out/ (deploy Vercel/GitHub Pages ได้)
 npm run start                  # เปิด out/ ที่ http://localhost:3000 (ต้องมี Python)
 ```
-> GitHub Pages ใต้ชื่อ repo: ตั้ง `NEXT_PUBLIC_BASE_PATH=/ชื่อ-repo` ตอน build
+> เว็บจริง: https://kingofagi.github.io/ (repo `kingofagi/kingofagi.github.io` → อยู่ที่ root ไม่มี base path) · ถ้า deploy ใน repo ชื่ออื่น workflow จะตั้ง `NEXT_PUBLIC_BASE_PATH=/ชื่อ-repo` ให้เอง
 
 ## โครงสร้าง
 ```

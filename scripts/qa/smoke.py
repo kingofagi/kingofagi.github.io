@@ -1,7 +1,7 @@
 """E2E smoke test (QA-01 / ROUTE-01 / UI-02) — รันกับ static export ที่ build ด้วย base path จริง
 
-    NEXT_PUBLIC_BASE_PATH=/theportal-toolkit npm run build
-    mkdir -p /tmp/site && rm -rf /tmp/site/theportal-toolkit && cp -r out /tmp/site/theportal-toolkit
+    npm run build   (เว็บจริงอยู่ที่ root: kingofagi.github.io)
+    rm -rf /tmp/site && cp -r out /tmp/site
     (cd /tmp/site && python3 -m http.server 8765 &)
     pip install playwright && playwright install chromium
     python3 scripts/qa/smoke.py [base_url]
@@ -13,7 +13,7 @@
 import sys, re, json
 from playwright.sync_api import sync_playwright
 
-BASE = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8765/theportal-toolkit').rstrip('/')
+BASE = (sys.argv[1] if len(sys.argv) > 1 else 'http://localhost:8765').rstrip('/')
 ROUTES = ['/', '/build/', '/compare/', '/gear/', '/farm/', '/boss/', '/tools/', '/damage/', '/planner/', '/b/']
 VIEWPORTS = [(360, 780), (390, 844), (768, 1024), (1024, 768), (1440, 900)]
 BAD = re.compile(r'\b(NaN|Infinity|undefined)\b')
