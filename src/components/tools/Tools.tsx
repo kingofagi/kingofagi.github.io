@@ -9,9 +9,10 @@ import { WikiCredit } from '../WikiCredit.tsx';
 import { Tabs, useHashTab } from '../Tabs.tsx';
 import { ItemIcon, setImageMap } from '../ItemIcon.tsx';
 import { IconSelect } from '../IconSelect.tsx';
+import { CraftTab } from './CraftTab.tsx';
 
 const inp = 'min-h-10 w-full min-w-0 rounded-lg border border-bronze-dim bg-panel px-2.5 text-sm ';
-type Tab = 'drop' | 'speed' | 'crop' | 'smelt' | 'power' | 'mining';
+type Tab = 'craft' | 'drop' | 'speed' | 'crop' | 'smelt' | 'power' | 'mining';
 const KEY = 'portal-tools-v1';
 
 /** state ต่อแท็บเก็บใน localStorage (ค่าเสีย = ค่าเริ่มต้น) */
@@ -24,13 +25,14 @@ function useSaved<T extends object>(name: string, init: T): [T, (p: Partial<T>) 
 
 export function Tools({ data }: { data: ToolsData }) {
   setImageMap(data.images);
-  const [tab, setTab] = useHashTab<Tab>(['drop', 'speed', 'crop', 'smelt', 'power', 'mining'], 'drop');
+  const [tab, setTab] = useHashTab<Tab>(['craft', 'drop', 'speed', 'crop', 'smelt', 'power', 'mining'], 'craft');
   return (
     <div className="flex flex-col gap-4">
       <Tabs label="เครื่องมือ" value={tab} onChange={setTab} tabs={[
-        { id: 'drop', label: 'ดรอป/กาชา' }, { id: 'speed', label: 'ความเร็วเดิน' }, { id: 'crop', label: 'ฟาร์มพืช' },
+        { id: 'craft', label: 'คราฟของ' }, { id: 'drop', label: 'ดรอป/กาชา' }, { id: 'speed', label: 'ความเร็วเดิน' }, { id: 'crop', label: 'ฟาร์มพืช' },
         { id: 'smelt', label: 'หลอมแร่' }, { id: 'power', label: 'ไฟฟ้า' }, { id: 'mining', label: 'ขุดแร่' }]} />
       <div key={tab} className="motion-safe:animate-[page-in_.25s_ease-out]">
+      {tab === 'craft' && <CraftTab data={data} />}
       {tab === 'drop' && <DropTab data={data} />}
       {tab === 'speed' && <SpeedTab data={data} />}
       {tab === 'crop' && <CropTab data={data} />}

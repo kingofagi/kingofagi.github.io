@@ -138,7 +138,20 @@ export function getToolsData() {
   const recipes = list('recipes', S.Recipe).filter((r) => r.station === 'Smelting').map((r) => ({ station: r.station, result: r.result, materials: r.materials, makes: r.makes, time: r.time }));
   const electricals = list('electricals', S.Electrical).map((e) => ({ name: e.name, kind: e.kind, watts: e.watts, storageWh: e.storageWh, maxPerPlot: e.maxPerPlot, func: e.func, source: e.source as SourceRef }));
   const buffFoods = list('buff-foods', S.BuffFood).map((b) => ({ name: b.name, affects: b.affects, durationSec: b.durationSec }));
+  const TIER_ORDER = ['T0', 'T1', 'T2', 'T3', 'T4', 'T5', 'T6'];
+  const allEq = list('equipment', S.Equipment);
+  const recipeOf = new Map(allEq.map((e) => [e.name, e.recipe.map((m) => ({ item: m.item, qty: m.qty ?? 1 }))]));
+  const fromBase = new Map<string, { base: string; heart: string; qty: number; baseRecipe: { item: string; qty: number }[] }>();
+  for (const e of allEq) for (const t of e.transmute ?? []) {
+    const m = /^(.*?)\s*x\s*(\d+)$/i.exec(t.heart ?? '');
+    if (t.result) fromBase.set(t.result, { base: e.name, heart: m ? m[1] : (t.heart ?? ''), qty: m ? Number(m[2]) : 1, baseRecipe: recipeOf.get(e.name) ?? [] });
+  }
+  const craftables = allEq
+    .filter((e) => e.stats.some((x) => x.type !== 'Fixed' && x.max > x.min))
+    .map((e) => ({ name: e.name, tier: e.tier ?? '', slot: e.slot ?? '', stats: e.stats.map((x) => ({ stat: x.stat, min: x.min, max: x.max, type: x.type as 'Primary' | 'Secondary' | 'Fixed', chance: x.chance })), recipe: e.recipe.map((m) => ({ item: m.item, qty: m.qty ?? 1 })), via: [...new Set(e.sources.map((x) => x.source))].slice(0, 3), transmuteFrom: fromBase.get(e.name) ?? null, source: e.source as SourceRef }))
+    .sort((a, b) => TIER_ORDER.indexOf(b.tier) - TIER_ORDER.indexOf(a.tier) || a.slot.localeCompare(b.slot) || a.name.localeCompare(b.name));
   return {
+    craftables,
     images: getImageMap(), monsters, crops, cropRules: { weights: cr.weights, mutations: cr.mutations, source: cr.source as SourceRef },
     smelting: { crucibles: sm.crucibles, fuelTankHours: sm.fuelTankHours, noBlowerMult: sm.noBlowerMult, fuels: sm.fuels, source: sm.source as SourceRef }, recipes,
     electricals, buffFoods, weather: [...w.normal, ...w.special.map((x) => ({ name: x.name, effects: x.effects }))], weatherSource: w.source as SourceRef,
