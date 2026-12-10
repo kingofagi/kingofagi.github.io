@@ -1695,6 +1695,4 @@ export const EN: Record<string, string> = {
   'เครื่องใช้ไฟฟ้า': 'Devices',
   'ใช้ชื่อที่พิมพ์ได้เลย': 'the typed name will be used',
   'ไม่พบในรายการ': 'Not in the list',
-  'วัตถุดิบ/ดรอป': 'Materials/drops',
-  'อาหาร/พืช': 'Food/crops',
 };
