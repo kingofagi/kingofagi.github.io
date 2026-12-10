@@ -174,11 +174,11 @@ function PowerTab({ data }: { data: ToolsData }) {
   const r = powerBalance({ devices: devs, counts: s.counts, dayHours: s.dayHours, nightHours: 12 - s.dayHours, solarEfficiency: s.eff / 100, genRpm: s.rpm, useHours: s.useHours });
   return (
     <Card title="ไฟฟ้า (ต่อ 1 วันเกม ≈ 12 ชม.จริง)">
-      <ul className="space-y-2">{devs.map((d) => (
-        <li key={d.name} className="flex flex-wrap items-center gap-2 text-sm">
+      <ul className="grid gap-2 sm:grid-cols-2 xl:grid-cols-3">{devs.map((d) => (
+        <li key={d.name} className="flex flex-wrap items-center gap-2 border border-bronze-dim bg-obsidian p-2.5 text-sm">
           <span className="flex min-w-40 flex-1 items-center gap-2"><ItemIcon name={d.name} size={24} /><span className="break-words">{d.name} <span className="text-xs text-faint">{d.kind === 'store' ? `${d.storageWh} Wh` : `${d.watts} W`} · สูงสุด {d.maxPerPlot ?? '?'}/แปลง</span></span></span>
-          <input type="number" min={0} max={d.maxPerPlot ?? 99} className={`${inp} w-20`} value={s.counts[d.name] ?? 0} onChange={(e) => { const v = Math.max(0, Math.min(d.maxPerPlot ?? 99, Math.floor(Number(e.target.value) || 0))); set({ counts: { ...s.counts, [d.name]: v } }); }} aria-label={`จำนวน ${d.name}`} />
-          {d.kind === 'consume' && <label className="flex items-center gap-1 text-xs">เปิด <input type="number" min={0} max={12} className={`${inp} w-16`} value={s.useHours[d.name] ?? 0} onChange={(e) => set({ useHours: { ...s.useHours, [d.name]: Math.max(0, Math.min(12, Number(e.target.value) || 0)) } })} aria-label={`ชั่วโมงเปิด ${d.name}`} /> ชม.</label>}
+          <input type="number" min={0} max={d.maxPerPlot ?? 99} className={`${inp} !w-20`} value={s.counts[d.name] ?? 0} onChange={(e) => { const v = Math.max(0, Math.min(d.maxPerPlot ?? 99, Math.floor(Number(e.target.value) || 0))); set({ counts: { ...s.counts, [d.name]: v } }); }} aria-label={`จำนวน ${d.name}`} />
+          {d.kind === 'consume' && <label className="flex items-center gap-1 text-xs">เปิด <input type="number" min={0} max={12} className={`${inp} !w-16`} value={s.useHours[d.name] ?? 0} onChange={(e) => set({ useHours: { ...s.useHours, [d.name]: Math.max(0, Math.min(12, Number(e.target.value) || 0)) } })} aria-label={`ชั่วโมงเปิด ${d.name}`} /> ชม.</label>}
         </li>))}</ul>
       <div className="mt-3 grid grid-cols-3 gap-3">
         <NumberField label={<>Solar ได้กี่ % (เมฆ) <Unconfirmed /></>} value={s.eff} onChange={(v) => set({ eff: v })} min={0} max={100} />

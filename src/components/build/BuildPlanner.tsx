@@ -520,7 +520,8 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
 
       {/* ---------- พื้นที่ทำงาน: กระดาน (ซ้าย) | แท็บ (ขวา) ---------- */}
       <div style={{ ["--hdr" as string]: `${hdr}px` }} className={`flex flex-col gap-5 xl:grid xl:h-[calc(100dvh/var(--z,1)-var(--hdr,124px))] xl:min-h-[640px] xl:gap-6 ${wide ? 'xl:grid-cols-1' : 'xl:grid-cols-[minmax(380px,460px)_minmax(0,1fr)]'}`}>
-        <div className={`flex min-w-0 flex-col gap-3 xl:overflow-y-auto xl:pr-1 ${wide ? 'xl:hidden' : ''}`}>
+        {/* จอเล็ก: กระดานของ + ค่าสถานะ แสดงเฉพาะแท็บ "ใส่ของ" (แท็บอื่นไม่ต้องเลื่อนผ่านกระดาน) */}
+        <div className={`flex min-w-0 flex-col gap-3 xl:overflow-y-auto xl:pr-1 ${wide ? 'xl:hidden' : ''} ${tab !== 'gear' ? 'max-xl:hidden' : ''}`}>
           <div className="xl:hidden"><GearBoard plaque={plaque} view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
           <div className="hidden xl:block"><GearBoard compact plaque={plaque} view={view} selected={selected} onPick={pickSlot} onOpen={(s) => { setSelected(s.id); setEditing(s); }} /></div>
           <p className="text-center text-[12px] text-faint xl:hidden">แตะช่อง = ดูรายละเอียด · ดับเบิลคลิก = เปลี่ยนของ</p>

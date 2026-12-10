@@ -36,13 +36,13 @@ function SectionHead({ eyebrow, title, right }: { eyebrow: string; title: string
 }
 
 export function HomeHero() {
-  // การ์ดกิลด์เป็นแถบกว้างปิดท้ายกริด
+  // การ์ดแรก (จัดชุดตัวละคร) สูง 2 แถวบนจอกว้าง → 7 เครื่องมือพอดีกริด 4×2
   const tools = NAV.filter((l) => l.href !== '/').sort((a, b) => Number(a.href === '/guild/') - Number(b.href === '/guild/'));
   return (
-    <div className="flex flex-col gap-14 lg:gap-20">
+    <div className="flex flex-col gap-12 lg:gap-14">
       {/* ---------- ภาพหลัก ---------- */}
       <section className="relative isolate -mx-3 -mt-4 overflow-hidden bg-obsidian sm:-mx-5 lg:-mx-10 lg:-mt-8">
-        <div className="relative h-[56vw] max-h-[460px] min-h-[260px] lg:h-[min(76vh,760px)] lg:max-h-none">
+        <div className="relative h-[56vw] max-h-[460px] min-h-[260px] lg:h-[min(62vh,600px)] lg:max-h-none">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={charArt('healer', 'full')} alt="นักเยียวยาแห่งป่า — ภาพตัวละครของเว็บ" fetchPriority="high" decoding="async"
             className="absolute inset-0 h-full w-full object-cover object-[60%_22%] lg:left-auto lg:w-[64%] lg:object-[50%_20%]" />
@@ -70,13 +70,13 @@ export function HomeHero() {
       {/* ---------- เครื่องมือ ---------- */}
       <section aria-labelledby="tools-h">
         <SectionHead eyebrow="Tools" title="เครื่องมือทั้งหมด" right={<span className="text-[13px] text-faint tabular-nums" lang="en">0{tools.length} TOOLS</span>} />
-        <nav aria-label="เครื่องมือทั้งหมด" id="tools-h" className="grid grid-cols-1 gap-x-6 gap-y-10 sm:grid-cols-2 xl:grid-cols-3">
+        <nav aria-label="เครื่องมือทั้งหมด" id="tools-h" className="grid grid-cols-1 gap-x-6 gap-y-8 sm:grid-cols-2 xl:grid-cols-4">
           {tools.map((p, i) => {
             const a = TOOL_ART[p.href];
             const src = a?.char ? charArt(a.char) : a?.scene ? sceneArt(a.scene) : null;
             return (
-              <Link key={p.href} href={p.href} className={`group flex flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem ${p.href === '/guild/' ? 'sm:col-span-2 xl:col-span-3' : ''}`}>
-                <span className={`relative block overflow-hidden bg-panel ${p.href === '/guild/' ? 'aspect-[16/10] sm:aspect-[21/7]' : 'aspect-[16/10]'}`}>
+              <Link key={p.href} href={p.href} className={`group flex flex-col focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-gem ${i === 0 ? 'xl:row-span-2' : ''}`}>
+                <span className={`relative block aspect-[16/9] overflow-hidden bg-panel ${i === 0 ? 'xl:aspect-auto xl:flex-1' : ''}`}>
                   {src && (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img src={src} alt="" aria-hidden loading="lazy" decoding="async" className="h-full w-full object-cover object-[50%_45%] transition-transform duration-700 ease-out group-hover:scale-[1.04]" />
@@ -97,12 +97,13 @@ export function HomeHero() {
         </nav>
       </section>
 
+      <div className="grid grid-cols-1 gap-14 xl:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] xl:gap-10">
       {/* ---------- ทางลัด ---------- */}
       <section>
         <SectionHead eyebrow="Shortcuts" title="ทางลัด" />
-        <div className="grid grid-cols-1 gap-px bg-bronze-dim sm:grid-cols-3">
+        <div className="grid grid-cols-1 gap-2 sm:grid-cols-3 xl:grid-cols-1">
           {QUICK.map((q) => (
-            <Link key={q.href} href={q.href} className="group flex min-h-24 items-center gap-4 bg-obsidian p-4 transition hover:bg-panel focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem sm:p-5">
+            <Link key={q.href} href={q.href} className="group flex min-h-20 items-center gap-4 border border-bronze-dim bg-obsidian p-3 transition hover:bg-panel focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem sm:p-5">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img src={artIcon(q.icon)} alt="" aria-hidden width={64} height={64} loading="lazy" decoding="async" className="size-16 shrink-0 object-cover" />
               <span className="min-w-0 flex-1">
@@ -125,20 +126,21 @@ export function HomeHero() {
 
       {/* ---------- ตัวละคร ---------- */}
       <section>
-        <SectionHead eyebrow="Characters" title="ตัวละครประจำเว็บ" right={<span className="max-w-[44ch] text-[13px] text-faint">เลือกใช้เป็นภาพบนการ์ดตัวละคร รูปโพสต์ตลาด และฉากหน้าจัดชุด</span>} />
-        <ul className="grid grid-cols-2 gap-4 sm:grid-cols-3 xl:grid-cols-6">
+        <SectionHead eyebrow="Characters" title="ตัวละครประจำเว็บ" />
+        <ul className="grid grid-cols-3 gap-3">
           {CHARACTERS.map((c) => (
             <li key={c.id} className="group">
               <div className="aspect-square overflow-hidden bg-panel">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img src={charArt(c.id, 400)} alt={c.th} loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]" />
               </div>
-              <p className="mt-2 text-[14px] font-semibold text-parchment-hi">{c.th}</p>
-              <p className="text-[12px] text-faint" lang="en">{c.en}</p>
+              <p className="mt-1.5 truncate text-[13px] font-semibold text-parchment-hi">{c.th}</p>
             </li>
           ))}
         </ul>
+        <p className="mt-3 text-[12px] text-faint">เลือกใช้เป็นภาพบนการ์ดตัวละคร รูปโพสต์ตลาด และฉากหน้าจัดชุด</p>
       </section>
+      </div>
     </div>
   );
 }

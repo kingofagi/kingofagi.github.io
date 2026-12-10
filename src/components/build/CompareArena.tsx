@@ -39,7 +39,7 @@ function BuildTag({ i, name }: { i: number; name: string }) {
   );
 }
 
-export function CompareArena({ builds, combat, skills }: { builds: ArenaBuild[]; combat: CombatData; skills: SkillData[] }) {
+export function CompareArena({ builds, combat, skills, view = 'monster' }: { builds: ArenaBuild[]; combat: CombatData; skills: SkillData[]; view?: 'monster' | 'farm' }) {
   const monsters = useMemo(() => [...combat.monsters].sort((a, b) => (a.level ?? 0) - (b.level ?? 0) || a.name.localeCompare(b.name)), [combat.monsters]);
   const [targetName, setTargetName] = useState('');
   useEffect(() => {
@@ -58,6 +58,7 @@ export function CompareArena({ builds, combat, skills }: { builds: ArenaBuild[];
   const quick = useMemo(() => monsters.filter((m) => m.category === 'MiniBoss' || m.category === 'Boss' || m.category === 'Elite'), [monsters]);
 
   if (!builds.length) return null;
+  if (view === 'farm') return <FarmCompare builds={builds} rows={rows} monsters={monsters} />;
   return (
     <>
       {target && mon && <Summary builds={builds} rows={rows} mon={mon} />}
@@ -111,7 +112,7 @@ export function CompareArena({ builds, combat, skills }: { builds: ArenaBuild[];
                     <Big label="TTK" value={fmtDuration(best?.result.ttkSec ?? null)} />
                   </div>
                   {best && <p className="text-[13px] text-muted">สกิลหลัก <b className="text-parchment">{best.name}{best.level ? ` Lv.${best.level}` : ''}</b> · {best.result.damageType === 'magic' ? 'เวท' : 'กายภาพ'} ธาตุ {best.result.element} · ต่อครั้ง ~{fmt(perCast)}</p>}
-                  <ul className="flex flex-col gap-1.5">
+                  <ul className="flex max-h-52 flex-col gap-1.5 overflow-y-auto pr-1">
                     {r.map((x) => (
                       <li key={x.name} className="min-w-0">
                         <div className="flex items-baseline justify-between gap-2 text-[13px]">
@@ -130,8 +131,6 @@ export function CompareArena({ builds, combat, skills }: { builds: ArenaBuild[];
         )}
         <p className="mt-3 text-xs text-faint">TTK / ตีกี่ทีตาย คิดจากสกิลหลัก (DPS สูงสุด) ใช้อย่างเดียว · ดาเมจเป็นค่าเฉลี่ยรวมโอกาสคริ · หลอดเทียบกับค่าสูงสุดของทุกบิลด์</p>
       </Card>
-
-      <FarmCompare builds={builds} rows={rows} monsters={monsters} />
     </>
   );
 }

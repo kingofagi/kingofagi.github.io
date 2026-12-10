@@ -41,3 +41,14 @@ export function skillRowsOf(w: WebBuild, st: BuildStats, skills: SkillData[], t:
   }
   return rows.sort((x, y) => y.result.dps - x.result.dps);
 }
+
+/** เป้าหมายเป็นผู้เล่น (PvP) จากบิลด์: DEF/MDEF/HP/PvP Resist ของบิลด์นั้น · ขนาดผู้เล่น = Medium · ธาตุเกราะ = Neutral */
+export function playerTarget(w: WebBuild, st: BuildStats): Target {
+  const d = st.derived;
+  return {
+    kind: 'player', name: w.name || 'ผู้เล่น', def: d.DEF.value, mdef: d.MDEF.value, hp: Math.max(1, d['Max HP'].value),
+    defenceElement: 'Neutral', race: w.race || null, size: 'Medium',
+    raceResistPct: 0, physDmgTakenPct: 0, magicDmgTakenPct: 0, rangedDmgTakenPct: 0, dmgReductionBuffPct: 0,
+    pvpResistPct: d['PvP Resist']?.value ?? 0,
+  };
+}

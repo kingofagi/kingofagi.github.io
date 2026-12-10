@@ -47,6 +47,7 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
   const ranked = useMemo(() => farmTable(filtered as MonsterData[], profile), [filtered, profile]);
   const best = ranked[0]?.expPerEffHp ?? 0;
   const [q, setQ] = useState('');
+  const [more, setMore] = useState(false);
   const rows = useMemo(() => { const k = q.trim().toLowerCase(); return ranked.map((r, i) => ({ ...r, rank: i + 1 })).filter((r) => !k || r.monster.name.toLowerCase().includes(k) || (r.monster.zone ?? '').toLowerCase().includes(k)); }, [ranked, q]);
   const MEDAL = ['#ffd36a', '#d9dde3', '#d08b52'];
 
@@ -118,7 +119,7 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
 
       {/* มือถือ: การ์ด */}
       <ol className="space-y-2 md:hidden">
-        {rows.map((r) => (
+        {(more || q ? rows : rows.slice(0, 8)).map((r) => (
           <li key={r.monster.name} className="clip-oct-sm bg-panel p-3">
             <div className="flex items-baseline justify-between gap-2">
               <span className="flex min-w-0 items-center gap-2 font-semibold"><ItemIcon name={r.monster.name} size={32} /><span className="break-words">{r.rank}. {r.monster.name}</span></span>
@@ -132,6 +133,9 @@ export function FarmTable({ data, rules }: { data: CombatData; rules: Src[] }) {
           </li>
         ))}
       </ol>
+      {!more && !q && rows.length > 8 && (
+        <button type="button" onClick={() => setMore(true)} className="min-h-11 w-full border border-rune text-[14px] text-parchment-hi md:hidden">แสดงทั้งหมด ({rows.length} รายการ)</button>
+      )}
 
       {/* แท็บเล็ต/คอม: ตาราง */}
       <div className="clip-oct hidden overflow-auto bg-panel md:block lg:max-h-[calc(100dvh/var(--z,1)-330px)] lg:min-h-[360px]">

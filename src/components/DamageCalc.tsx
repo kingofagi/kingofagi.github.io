@@ -3,7 +3,7 @@
 import { CodexEditor } from './CodexEditor.tsx';
 import { stoneEffectText } from '@/lib/stone-text.ts';
 import { codexIsEmpty, codexPctFor } from '@/engine/codex.ts';
-import { useEffect, useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { jobSkills, resolveAction } from '@/lib/resolve-action.ts';
 import { t } from '@/i18n/th.ts';
 import { useCalc } from '@/lib/store.ts';
@@ -23,6 +23,8 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
   setImageMap(build.images);
   const hydrated = useHydrated();
   const s = useCalc();
+  // แบ่งฝั่งกรอกค่าเป็นแท็บย่อย → ไม่ต้องเลื่อนยาว (ผลลัพธ์อยู่ข้างๆ เสมอ)
+  const [sec, setSec] = useState<'attacker' | 'action' | 'target' | 'options'>('target');
   const attacker = useAttacker(data.stones);
   const target = useTarget(data.monsters);
   const skills = useMemo(() => jobSkills(data.skills as (SkillData & { source: Src })[], s.job), [data.skills, s.job]);
@@ -61,7 +63,13 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
       </div>
       <div className="min-w-0 space-y-4">
         <BuildLinkCard build={build} stones={data.stones} target={target} compact={embedded} />
-        <Card title={t.attacker.title}>
+        <div role="tablist" aria-label="ส่วนที่กรอก" className="grid grid-cols-4 border border-bronze-dim">
+          {([['target', 'เป้าหมาย'], ['action', 'การโจมตี'], ['attacker', 'ผู้โจมตี'], ['options', 'ตัวเลือก']] as const).map(([k, l]) => (
+            <button key={k} type="button" role="tab" aria-selected={sec === k} onClick={() => setSec(k)}
+              className={`min-h-11 text-[13px] ${sec === k ? 'bg-parchment-hi font-semibold text-black' : 'text-muted hover:text-parchment-hi'}`}>{l}</button>
+          ))}
+        </div>
+        {sec === 'attacker' && <Card title={t.attacker.title}>
           <p className="mb-3 text-xs text-faint">{s.fromBuild ? 'ค่ามาจากหน้าจัดชุดตัวละคร (รวมบัฟแล้ว) — แก้เลขเองได้ แต่จะถูกทับเมื่อบิลด์เปลี่ยน' : t.attacker.hint}</p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
             <Field label={t.attacker.job}><IconSelect aria-label={t.attacker.job} value={s.job} onChange={(v) => s.set('job', v)} options={data.jobs.map((j) => ({ value: j.name, label: j.name }))} /></Field>
@@ -112,9 +120,9 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
             ))}
           </div>
           {!s.fromBuild && <p className="mt-2 text-xs text-faint">โหมดกรอกเอง: นับเฉพาะดาเมจ vs เผ่า/ขนาด ธาตุ และ proc ของหิน — ค่าสเตตัสของหิน เช่น P.ATK ให้ใส่รวมในช่องผู้โจมตีเอง</p>}
-        </Card>
+        </Card>}
 
-        <Card title={t.action.title}>
+        {sec === 'action' && <Card title={t.action.title}>
           <div className="grid grid-cols-2 gap-3">
             <Field label={t.action.skill}><IconSelect aria-label={t.action.skill} value={action.kind === 'basic' ? '__basic' : action.skill.name}
               onChange={(v) => s.set('action', v === '__basic' ? { kind: 'basic' } : { kind: 'skill', skill: v, level: action.kind === 'skill' ? action.level : SKILL.maxLevel })}
@@ -126,9 +134,9 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
             {action.kind === 'skill' && <NumberField label={<>{t.action.charge} <Unconfirmed /></>} value={s.options.chargeSec} onChange={(v) => s.patch('options', { chargeSec: v })} min={0} max={60} />}
             {action.kind === 'skill' && result.hits > 1 && <NumberField label={HIT_WORDS[result.hitUnit].ratio} value={Math.round(s.options.hitRatio * 100)} onChange={(v) => s.patch('options', { hitRatio: v / 100 })} min={0} max={100} />}
           </div>
-        </Card>
+        </Card>}
 
-        <Card title={t.target.title}>
+        {sec === 'target' && <Card title={t.target.title}>
           <Segmented value={s.target.kind} onChange={(v) => s.patch('target', { kind: v })} options={[{ value: 'monster', label: t.target.monster }, { value: 'custom', label: t.target.custom }, { value: 'player', label: t.target.player }]} />
           <div className="mt-3 grid grid-cols-2 gap-3 sm:grid-cols-3">
             {s.target.kind === 'monster' ? (
@@ -156,13 +164,13 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
               </>
             )}
           </div>
-        </Card>
+        </Card>}
 
-        <Card title={t.unconfirmed.title}>
+        {sec === 'options' && <Card title={t.unconfirmed.title}>
           <p className="mb-1 text-xs text-faint">{t.unconfirmed.hint}</p>
           <Toggle badge label={UNCONFIRMED.elementStoneChangesSkillElement.label} checked={s.options.stoneElementAppliesToSkills} onChange={(v) => s.patch('options', { stoneElementAppliesToSkills: v })} />
           <Toggle badge label={UNCONFIRMED.skillDamageIsPerHit.label} checked={s.options.skillDamageIsPerHit} onChange={(v) => s.patch('options', { skillDamageIsPerHit: v })} />
-        </Card>
+        </Card>}
       </div>
 
       <div id="result" className="min-w-0 scroll-mt-20 space-y-4 pb-16 lg:sticky lg:top-[84px] lg:self-start lg:pb-0">

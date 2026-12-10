@@ -16,6 +16,8 @@ import { ALL_SLOTS } from './GearBoard.tsx';
 import { Diamond } from '../fantasy.tsx';
 import { inputCls } from '../ui.tsx';
 import { CompareArena, BUILD_COLORS } from './CompareArena.tsx';
+import { PvpArena } from './PvpArena.tsx';
+import { Tabs, useHashTab } from '../Tabs.tsx';
 import { COMPARE_MAX_BUILDS } from '@/lib/limits.ts';
 import { GearImageButton, imgPiecesFrom } from './GearImage.tsx';
 
@@ -23,10 +25,13 @@ const inp = inputCls;
 const KEYS: DerivedKey[] = ['M.ATK', 'P.ATK', 'Crit Rate', 'Crit Dmg', 'Dmg Up', 'Ign DEF', 'Cast Spd', 'Atk Spd', 'Max HP', 'Max MP', 'MP/s', 'DEF', 'MDEF', 'Move Spd', 'PvE Dmg', 'PvP Dmg', 'PvP Resist'];
 const LOWER_IS_BETTER = new Set(['TTK']);
 const MAX_BUILDS = COMPARE_MAX_BUILDS;
+/** ผลเทียบแบ่งเป็นแท็บ (ไม่ต้องเลื่อนยาว) */
+const VIEWS = ['monster', 'pvp', 'farm', 'gear', 'stats'] as const;
 
 export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageData; combat: CombatData; plan: PlannerData }) {
   setImageMap(bd.images);
   const [ready, setReady] = useState(false);
+  const [view, setView] = useHashTab(VIEWS, 'monster');
   const [hashCode, setHashCode] = useState('');
   useEffect(() => {
     Promise.resolve(useBuild.persist.rehydrate()).finally(() => setReady(true));
@@ -120,9 +125,17 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
           })}
         </div>
       </Card>
-      {cols.length > 0 && <CompareArena builds={cols.map((c) => ({ w: c.r!.w, st: c.r!.st }))} combat={combat} skills={plan.skills as SkillData[]} />}
-      {cols.length > 0 && <GearCompare builds={cols.map((c) => c.r!.w)} stats={cols.map((c) => c.r!.st)} />}
       {cols.length === 0 ? <p className="text-sm text-faint">เลือกอย่างน้อย 1 บิลด์ — บันทึกบิลด์ลงคลังได้ที่หน้าจัดชุดตัวละคร</p> : (
+        <>
+          <Tabs label="ผลการเทียบ" value={view} onChange={setView} tabs={[
+            { id: 'monster', label: 'ทดสอบกับมอน' }, { id: 'pvp', label: 'ดวล PvP' }, { id: 'farm', label: 'มอนแนะนำ' },
+            { id: 'gear', label: 'ของที่ใส่' }, { id: 'stats', label: 'ตารางสเตตัส' },
+          ]} />
+          <div key={view} className="space-y-4 motion-safe:animate-[page-in_.25s_ease-out]">
+            {(view === 'monster' || view === 'farm') && <CompareArena view={view} builds={cols.map((c) => ({ w: c.r!.w, st: c.r!.st }))} combat={combat} skills={plan.skills as SkillData[]} />}
+            {view === 'pvp' && <PvpArena builds={cols.map((c) => ({ w: c.r!.w, st: c.r!.st }))} skills={plan.skills as SkillData[]} />}
+            {view === 'gear' && <GearCompare builds={cols.map((c) => c.r!.w)} stats={cols.map((c) => c.r!.st)} />}
+            {view === 'stats' && (
         <Card title="เทียบ">
           <div className="overflow-x-auto">
           <table className="w-full table-fixed text-sm" style={{ minWidth: `${180 + cols.length * 110}px` }}>
@@ -140,6 +153,9 @@ export function CompareBuilds({ build: bd, combat, plan }: { build: BuildPageDat
           </div>
           <p className="mt-2 text-xs text-faint">ตัวหนาสีเขียว = ดีที่สุดในแถว (TTK ยิ่งน้อยยิ่งดี) · DPS = สกิลโจมตีที่บิลด์นั้นลงไว้รวมกัน · TTK = ใช้สกิลแรงสุดอย่างเดียว · รวมบัฟที่เปิดในบิลด์และสกิลแฝง (Mastery) แล้ว · ไม่รวม Codex</p>
         </Card>
+            )}
+          </div>
+        </>
       )}
       <WikiCredit sources={bosses.map((m) => m.source)} />
     </div>
