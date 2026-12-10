@@ -36,7 +36,7 @@ import { WikiCredit, type Src } from '../WikiCredit.tsx';
 import { Tabs, useHashTab, type TabDef } from '../Tabs.tsx';
 import { Icon } from '../shell/icons.tsx';
 
-const BUILD_TABS = ['gear', 'char', 'stats', 'skills', 'buff', 'damage'] as const;
+const BUILD_TABS = ['gear', 'char', 'stats', 'skills', 'buff', 'codex', 'damage'] as const;
 type BuildTab = (typeof BUILD_TABS)[number];
 
 const DUMMY: Target = { kind: 'custom', name: 'หุ่นฝึก', def: 0, mdef: 0, hp: 1_000_000, defenceElement: 'Neutral', race: null, size: 'Medium', raceResistPct: 0, physDmgTakenPct: 0, magicDmgTakenPct: 0, rangedDmgTakenPct: 0, dmgReductionBuffPct: 0, pvpResistPct: 0 };
@@ -66,7 +66,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   const share = useShareActions(data.races, flash);
   // เครื่องคำนวณดาเมจละเอียด (รวมจากหน้าเดิม /damage/) — สร้างเมื่อเปิดเท่านั้น ประหยัด CPU
   const [calcOpen, setCalcOpen] = useState(false);
-  const [tab, setTab] = useHashTab(BUILD_TABS, 'gear', { damage: 'damage', codex: 'buff', skills: 'skills', buffs: 'buff' });
+  const [tab, setTab] = useHashTab(BUILD_TABS, 'gear', { damage: 'damage', codex: 'codex', skills: 'skills', buffs: 'buff' });
   const [skillGroup, setSkillGroup] = useState<'attack' | 'support' | 'passive'>('attack');
   const tabsRef = useRef<HTMLDivElement>(null);
 
@@ -228,12 +228,14 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   };
   useEffect(() => { if (tab === 'damage') setCalcOpen(true); }, [tab]);
   const equipped = ALL_SLOTS.filter((s) => view(s.id)).length;
+  const codexDone = Object.values(b.codex?.tiers ?? {}).filter((v) => v > 0).length;
   const tabs: TabDef<BuildTab>[] = [
     { id: 'gear', label: 'ใส่ของ', badge: `${equipped}/${ALL_SLOTS.length}`, tone: equipped > 0 ? 'done' : 'todo' },
     { id: 'char', label: 'ตั้งค่าตัวละคร', badge: pointsLeft > 0 ? `เหลือ ${pointsLeft}` : pointsLeft < 0 ? `เกิน ${-pointsLeft}` : '', tone: pointsLeft === 0 ? 'done' : 'todo' },
     { id: 'stats', label: 'ดูสเตตัส' },
     { id: 'skills', label: 'อัปสกิล', badge: sp.left > 0 ? `เหลือ ${sp.left}` : sp.left < 0 ? `เกิน ${-sp.left}` : '', tone: sp.left === 0 ? 'done' : 'todo' },
-    { id: 'buff', label: 'เปิดบัฟ' },
+    { id: 'buff', label: 'เปิดบัฟ', badge: (b.buffs?.foods?.length ?? 0) + Object.values(b.buffs?.skills ?? {}).filter((v) => v.level > 0).length || '' },
+    { id: 'codex', label: 'ลงโคเด็กซ์', badge: codexDone || '' },
     { id: 'damage', label: 'คำนวณดาเมจ' },
   ];
   // ขั้นถัดไปที่ควรทำ (บอกผู้ใช้ว่าต้องทำอะไรต่อ)
@@ -243,7 +245,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
         : sp.left !== 0 ? { id: 'skills', text: sp.left > 0 ? `อัปสกิลอีก ${sp.left} แต้ม` : `แต้มสกิลเกิน ${-sp.left} แต้ม — ลดลงให้พอดี` }
           : { id: 'damage', text: 'บิลด์พร้อมแล้ว — ดูดาเมจกับมอน/บอส' };
   // แท็บที่ต้องการพื้นที่กว้าง (ตาราง/ฟอร์มหลายคอลัมน์) → ซ่อนกระดานบนจอคอม
-  const wide = tab === 'damage' || tab === 'buff';
+  const wide = tab === 'damage' || tab === 'buff' || tab === 'codex';
   const pickSlot = (s: SlotDef) => { setSelected(s.id); if (tab !== 'gear') goTab('gear'); };
   const D = stats.derived;
   const quick: { k: string; v: string; gem?: boolean }[] = [
@@ -455,8 +457,17 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
   );
 
   const buffTab = (
-    <div className="grid items-start gap-5 xl:grid-cols-2">
+    <div className="flex flex-col gap-4">
       <BuffPanel foods={data.buffFoods} skills={data.buffSkills} buffs={b.buffs} stats={stats} onChange={(v) => b.setField('buffs', v)} />
+      <button type="button" onClick={() => goTab('codex')} className="flex items-center justify-between gap-3 border border-bronze-dim bg-panel px-4 py-3 text-left hover:bg-panel-2">
+        <span className="text-[14px] text-muted">โคเด็กซ์ (Codex) ย้ายไปแท็บ <b className="text-parchment-hi">ลงโคเด็กซ์</b> · ผ่านแล้ว <b className="text-parchment-hi tabular-nums">{codexDone}</b> ตัว</span>
+        <span className="text-parchment-hi">ไปที่ ลงโคเด็กซ์ →</span>
+      </button>
+    </div>
+  );
+
+  const codexTab = (
+    <div className="flex flex-col gap-4">
       <div id="codex" className="scroll-mt-24">
         <Card title="โคเด็กซ์ (Codex)" right={<span className="text-xs text-faint">ดาเมจ + สเตตัสจากสมุดมอน</span>}>
           <CodexEditor value={b.codex} onChange={(c) => b.setField('codex', c)} />
@@ -476,7 +487,7 @@ export function BuildPlanner({ data, combat, allSkills, rules }: { data: BuildPa
 
   const panels: Record<BuildTab, React.ReactNode> = {
     gear: gearTab, char: charTab, stats: <><StatsSheet stats={stats} base={statsBase} race={b.race} codex={b.codex} /><div className="mt-5"><WikiCredit sources={sources} /></div></>,
-    skills: skillsTab, buff: buffTab, damage: damageTab,
+    skills: skillsTab, buff: buffTab, codex: codexTab, damage: damageTab,
   };
 
   return (

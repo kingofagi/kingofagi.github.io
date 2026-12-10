@@ -17,6 +17,7 @@ import { Diamond } from '../fantasy.tsx';
 import { inputCls } from '../ui.tsx';
 import { CompareArena, BUILD_COLORS } from './CompareArena.tsx';
 import { PvpArena } from './PvpArena.tsx';
+import { BuffCompare, ItemDetail, type DetailRef } from './CompareDetails.tsx';
 import { Tabs, useHashTab } from '../Tabs.tsx';
 import { COMPARE_MAX_BUILDS } from '@/lib/limits.ts';
 import { GearImageButton, imgPiecesFrom } from './GearImage.tsx';
@@ -173,10 +174,12 @@ const sig = (c: Cell | null) => (c ? `${c.name}|${c.upgrade ?? ''}|${c.level ?? 
 
 /** ของที่ใส่ + หิน (Spirit Stone) ของแต่ละบิลด์ แถวละช่อง — แถวที่ต่างกันมีเพชรสีเขียวนำหน้า */
 function GearCompare({ builds, stats }: { builds: WebBuild[]; stats: BuildStats[] }) {
+  const [open, setOpen] = useState<DetailRef | null>(null);
   const rows = ALL_SLOTS.map((s) => ({ s, cells: builds.map((w) => cellOf(w, s.id)) })).filter((r) => r.cells.some(Boolean));
   const stoneCount = builds.map((w) => Object.values(w.gear).reduce((n, g) => n + (g.stones ?? []).filter(Boolean).length, 0));
   return (
-    <Card title="ของที่ใส่ & หิน" right={<span className="text-xs text-faint"><Diamond size={8} color="var(--color-gem)" className="mr-1 inline" />= ช่องที่ต่างกัน</span>}>
+    <>
+    <Card title="ของที่ใส่ & หิน" right={<span className="text-xs text-faint">กดที่ของเพื่อดูสเตตัส · <Diamond size={8} color="var(--color-signal)" className="mr-1 inline" />= ช่องที่ต่างกัน</span>}>
       {rows.length === 0 ? <p className="text-sm text-faint">ยังไม่มีบิลด์ไหนใส่ของ</p> : (
         <div className="overflow-x-auto">
           <table className="w-full table-fixed text-sm" style={{ minWidth: `${150 + builds.length * 200}px` }}>
@@ -186,18 +189,18 @@ function GearCompare({ builds, stats }: { builds: WebBuild[]; stats: BuildStats[
               {rows.map(({ s, cells }) => {
                 const diff = builds.length > 1 && new Set(cells.map(sig)).size > 1;
                 return (
-                  <tr key={s.id} className={`border-t border-rune align-top ${diff ? 'bg-gem/[0.04]' : ''}`}>
+                  <tr key={s.id} className={`border-t border-rune align-top ${diff ? 'bg-signal/[0.05]' : ''}`}>
                     <th className="py-2.5 pr-2 text-left text-[14px] font-normal text-bronze-hi">
-                      {diff && <Diamond size={8} color="var(--color-gem)" className="mr-1.5 inline" />}{s.label}
+                      {diff && <Diamond size={8} color="var(--color-signal)" className="mr-1.5 inline" />}{s.label}
                     </th>
                     {cells.map((c, i) => (
                       <td key={i} className="py-2.5 pr-3">
                         {c ? (
-                          <div className="flex min-w-0 flex-col gap-1.5">
+                          <button type="button" onClick={() => setOpen({ build: i, slot: s.id })} title="ดูสเตตัสของชิ้นนี้" className="-m-1.5 flex w-[calc(100%+12px)] min-w-0 flex-col gap-1.5 p-1.5 text-left transition hover:bg-panel-2 focus-visible:outline-2 focus-visible:outline-gem">
                             <span className="flex min-w-0 items-center gap-2">
-                              <span className="clip-oct-sm flex size-9 shrink-0 items-center justify-center bg-card"><ItemIcon name={c.name} size={30} /></span>
+                              <span className="flex size-9 shrink-0 items-center justify-center bg-card"><ItemIcon name={c.name} size={30} /></span>
                               <span className="min-w-0 break-words text-parchment">{c.name}</span>
-                              {c.upgrade ? <span className="shrink-0 font-display text-[14px] font-bold text-gem">+{c.upgrade}</span> : null}
+                              {c.upgrade ? <span className="shrink-0 font-display text-[14px] font-bold text-signal">+{c.upgrade}</span> : null}<span aria-hidden className="ml-auto shrink-0 text-faint">›</span>
                               {c.level ? <span className="shrink-0 text-[14px] text-gem">Lv.{c.level}</span> : null}
                             </span>
                             {c.stones.length > 0 && (
@@ -205,7 +208,7 @@ function GearCompare({ builds, stats }: { builds: WebBuild[]; stats: BuildStats[
                                 {c.stones.map((st, k) => <span key={k} className="clip-oct-sm flex items-center gap-1 bg-panel-2 px-1.5 py-0.5 text-[13px] text-muted"><ItemIcon name={st} size={16} />{st}</span>)}
                               </span>
                             )}
-                          </div>
+                          </button>
                         ) : <span className="text-faint">—</span>}
                       </td>
                     ))}
@@ -221,5 +224,8 @@ function GearCompare({ builds, stats }: { builds: WebBuild[]; stats: BuildStats[
         </div>
       )}
     </Card>
+    <BuffCompare builds={builds} stats={stats} />
+    {open && <ItemDetail at={open} builds={builds} stats={stats} onClose={() => setOpen(null)} />}
+    </>
   );
 }
