@@ -3,7 +3,7 @@
  * ชื่อไอเท็ม/สกิล/มอน ใช้ภาษาอังกฤษตามเกม (ไม่แปล)
  */
 export const th = {
-  site: { title: 'The Portal Toolkit', tagline: 'เครื่องมือแฟนเกม The Portal (Roblox)', home: 'หน้าแรก', damage: 'คำนวณดาเมจ', farm: 'หามอนฟาร์ม' },
+  site: { title: 'THE PORTAL TOOLKIT BY KINGOFAGI', tagline: 'เครื่องมือแฟนเกม The Portal (Roblox)', home: 'หน้าแรก', damage: 'คำนวณดาเมจ', farm: 'หามอนฟาร์ม' },
   credit: {
     general: 'ข้อมูลเกมจาก The Portal Wiki — สัญญาอนุญาต CC BY-SA 3.0 · เว็บนี้เป็นเครื่องมือแฟน ไม่เกี่ยวข้องกับผู้พัฒนาเกมหรือ Roblox',
     sources: 'แหล่งข้อมูลในหน้านี้', fetched: 'ดึงเมื่อ', license: 'CC BY-SA 3.0',

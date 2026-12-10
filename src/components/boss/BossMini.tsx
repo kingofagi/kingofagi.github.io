@@ -29,7 +29,7 @@ export function useMiniWindow(onError: (msg: string) => void) {
     } catch (e) { onError(`เปิดจอเล็กไม่ได้: ${(e as Error).message}`); return; }
     if (!w) { onError('เบราว์เซอร์บล็อกป๊อปอัป — อนุญาตป๊อปอัปของเว็บนี้แล้วกดอีกครั้ง'); return; }
     const d = w.document;
-    d.title = 'จับเวลาบอส · Portal Toolkit';
+    d.title = 'จับเวลาบอส · The Portal Toolkit by KingOfAgi';
     d.documentElement.lang = 'th';
     d.documentElement.className = document.documentElement.className;
     copyStyles(d);

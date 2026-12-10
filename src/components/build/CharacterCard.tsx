@@ -235,14 +235,14 @@ function draw(cv: HTMLCanvasElement, d: CardData, o: Opts, imgs: Map<string, HTM
       else { c.fillStyle = '#5a4330'; c.font = `700 ${Math.round(isz * 0.42)}px ${DISP}`; c.textAlign = 'center'; c.fillText(it.name.slice(0, 1), ix + isz / 2, iy + isz * 0.64); c.textAlign = 'left'; }
     });
     if (o.about.trim()) { c.font = `24px ${SANS}`; c.fillStyle = st.text; wrap(c, o.about, tw, 3).forEach((l, i) => c.fillText(l, tx, 820 + i * 36)); }
-    c.textAlign = 'right'; c.font = `700 20px ${sans ? SANS : DISP}`; c.fillStyle = st.brand; c.fillText('PORTAL TOOLKIT', W - P, H - P); c.textAlign = 'left';
+    c.textAlign = 'right'; c.font = `700 20px ${sans ? SANS : DISP}`; c.fillStyle = st.brand; c.fillText('THE PORTAL TOOLKIT BY KINGOFAGI', W - P, H - P); c.textAlign = 'left';
   } else if (layout === 'side') {
     const sx = P, sw = 980, rx = sx + sw + 28, rw = W - P - rx;
     stage(sx, P, sw, H - P * 2);
     const secs = sections(rw, 6, 2);
     column(secs, rx, P, rw, H - P - 40, 6, 2, true);
     rarityLegend(rx + 8, H - P - 6);
-    c.textAlign = 'right'; c.font = `700 18px ${sans ? SANS : DISP}`; c.fillStyle = st.brand; c.fillText('PORTAL TOOLKIT', W - P, H - P - 6); c.textAlign = 'left';
+    c.textAlign = 'right'; c.font = `700 18px ${sans ? SANS : DISP}`; c.fillStyle = st.brand; c.fillText('THE PORTAL TOOLKIT BY KINGOFAGI', W - P, H - P - 6); c.textAlign = 'left';
   } else if (layout === 'center') {
     const lw = 520, cw = W - P * 2 - lw * 2 - 56, cx = P + lw + 28, rx = cx + cw + 28;
     stage(cx, P, cw, H - P * 2);
@@ -265,7 +265,7 @@ function draw(cv: HTMLCanvasElement, d: CardData, o: Opts, imgs: Map<string, HTM
     const [ax, ay] = yL <= yR ? [rx, yL] : [rx + colW + 20, yR];
     if (o.about.trim() && H - P - 40 - ay >= 100) drawSection('about', ax, ay, colW, H - P - 40 - ay, 4, 1);
     rarityLegend(rx + 4, H - P - 6);
-    c.textAlign = 'right'; c.font = `700 18px ${DISP}`; c.fillStyle = st.brand; c.fillText('PORTAL TOOLKIT', W - P, H - P - 6); c.textAlign = 'left';
+    c.textAlign = 'right'; c.font = `700 18px ${DISP}`; c.fillStyle = st.brand; c.fillText('THE PORTAL TOOLKIT BY KINGOFAGI', W - P, H - P - 6); c.textAlign = 'left';
   }
   st.frame(c, W, H);
 }

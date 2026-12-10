@@ -30,7 +30,7 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
         <Link href="/" className="flex min-h-[76px] items-center gap-3 border-b border-bronze-dim px-4 focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-gem" title="หน้าแรก">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={brand('logo-96.webp')} alt="" width={44} height={44} decoding="async" className="size-11 shrink-0 drop-shadow-[0_0_8px_rgba(233,90,160,0.35)]" />
-          {!collapsed && <span className="font-display text-[17px] leading-tight font-bold tracking-[0.1em] text-parchment-hi">PORTAL<br /><span className="text-[13px] tracking-[0.32em] text-bronze">TOOLKIT</span></span>}
+          {!collapsed && <span className="font-display text-[15px] leading-tight font-bold tracking-[0.08em] text-parchment-hi" lang="en">THE PORTAL<br /><span className="text-[12px] tracking-[0.22em] text-bronze">TOOLKIT</span><br /><span className="text-[10px] tracking-[0.2em] text-faint">BY KINGOFAGI</span></span>}
         </Link>
         <nav aria-label="เมนูหลัก" className="flex flex-1 flex-col gap-1 overflow-y-auto px-3 py-4 [scrollbar-width:thin]">
           {NAV.map((l) => {
@@ -62,7 +62,7 @@ export function AppShell({ children, footer }: { children: ReactNode; footer: Re
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={brand('logo-96.webp')} alt="" width={34} height={34} decoding="async" className="size-[34px] shrink-0" />
         </Link>
-        <span className="min-w-0 flex-1 truncate font-display text-[16px] font-bold tracking-[0.1em] text-parchment-hi" lang="en">PORTAL TOOLKIT</span>
+        <span className="min-w-0 flex-1 truncate font-display text-[16px] font-bold tracking-[0.1em] text-parchment-hi" lang="en">THE PORTAL TOOLKIT <span className="text-[11px] tracking-[0.12em] text-bronze">BY KINGOFAGI</span></span>
         <ThemePicker compact />
         <LangToggle />
       </header>

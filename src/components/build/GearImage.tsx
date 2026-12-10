@@ -335,7 +335,7 @@ function draw(cv: HTMLCanvasElement, items: ImgPiece[], o: Opts, icons: Map<stri
   for (const k of TIERS) {
     const col = TIER_COLORS[k]; diamond(c, lx + 8, ly + 52, 7, col); c.fillStyle = col; const label = T.rar[k]; c.fillText(label, lx + 22, ly + 59); lx += c.measureText(label).width + 50;
   }
-  c.textAlign = 'right'; c.font = `700 ${F.legend}px ${st.titleSans ? SANS : DISP}`; c.fillStyle = st.brand; c.fillText('PORTAL TOOLKIT', W - P - 8, ly + 59); c.textAlign = 'left';
+  c.textAlign = 'right'; c.font = `700 ${F.legend}px ${st.titleSans ? SANS : DISP}`; c.fillStyle = st.brand; c.fillText('THE PORTAL TOOLKIT BY KINGOFAGI', W - P - 8, ly + 59); c.textAlign = 'left';
 }
 
 /** ปุ่ม + หน้าต่างสร้างรูป */

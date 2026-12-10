@@ -57,6 +57,7 @@ export function HomeHero() {
             <p className="font-display text-[12px] font-bold tracking-orn text-bronze-hi" lang="en">GAME UTILITY FOR THE PORTAL</p>
             <h1 className="mt-1 bg-gradient-to-b from-parchment-hi via-bronze-hi to-bronze bg-clip-text font-display text-[34px] leading-[1.05] font-bold text-transparent drop-shadow-[0_2px_12px_rgba(0,0,0,.6)] sm:text-[46px] xl:text-[56px]" lang="en">
               THE PORTAL <span className="block text-[0.62em] tracking-[0.28em]">TOOLKIT</span>
+              <span className="mt-1 block text-[0.3em] tracking-[0.4em] text-bronze-hi">BY KINGOFAGI</span>
             </h1>
             <p className="mt-2 text-sm text-muted sm:text-base">{T.home.intro}</p>
           </div>
