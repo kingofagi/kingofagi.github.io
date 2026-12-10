@@ -8,6 +8,7 @@ import { Card, Unconfirmed, fmt } from '../ui.tsx';
 import { ItemIcon } from '../ItemIcon.tsx';
 import { IconSelect } from '../IconSelect.tsx';
 import { TIER_COLORS } from '../build/GearImage.tsx';
+import { CraftBatch } from './CraftBatch.tsx';
 
 type Item = ToolsData['craftables'][number];
 const KEY = 'portal-craft-v1';
@@ -20,13 +21,13 @@ const CONF = [0.5, 0.75, 0.9, 0.99];
 const pct = (p: number) => (p >= 0.995 ? fmt(p * 100, 0) : p >= 0.1 ? fmt(p * 100, 1) : fmt(p * 100, 2)) + '%';
 const n = (x: number) => (Number.isFinite(x) ? fmt(x) : '∞');
 
-interface Saved { tier: string; item: string; needs: Record<string, CraftNeed>; conf: number; have: number; slots: number }
+interface Saved { tier: string; item: string; needs: Record<string, CraftNeed>; conf: number; have: number; slots: number; batch: number }
 
 export function CraftTab({ data }: { data: ToolsData }) {
   const items = data.craftables;
   const tiers = useMemo(() => [...new Set(items.map((i) => i.tier))].filter(Boolean), [items]);
   const first = items.find((i) => i.tier === 'T4' && i.recipe.length) ?? items[0];
-  const [s, setS] = useState<Saved>({ tier: first?.tier ?? '', item: first?.name ?? '', needs: {}, conf: 0.9, have: 10, slots: 0 });
+  const [s, setS] = useState<Saved>({ tier: first?.tier ?? '', item: first?.name ?? '', needs: {}, conf: 0.9, have: 10, slots: 0, batch: 100 });
   useEffect(() => { try { const v = JSON.parse(localStorage.getItem(KEY) || 'null'); if (v && typeof v === 'object' && items.some((i) => i.name === v.item)) setS((o) => ({ ...o, ...v })); } catch { /* ignore */ } }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const set = (p: Partial<Saved>) => setS((o) => { const nx = { ...o, ...p }; try { localStorage.setItem(KEY, JSON.stringify(nx)); } catch { /* ignore */ } return nx; });
 
@@ -58,6 +59,7 @@ export function CraftTab({ data }: { data: ToolsData }) {
   const pickTier = (t: string) => { const f = items.find((i) => i.tier === t); set({ tier: t, item: f?.name ?? '', needs: {} }); };
 
   return (
+    <div className="flex flex-col gap-4">
     <div className="grid items-start gap-4 xl:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]">
       <Card title="อยากได้ของแบบไหน" right={<span className="text-xs text-faint">1 · เลือกของ + สเตตัส</span>}>
         <div className="flex flex-wrap gap-1" role="radiogroup" aria-label="Tier">
@@ -178,6 +180,8 @@ export function CraftTab({ data }: { data: ToolsData }) {
         </Card>
         <p className="text-xs text-faint">คิดจากโอกาสออกของแต่ละสเตตัสในวิกิ · รูสุ่มตอนคราฟ 1 รู 10% / 2 รู 1% (ตามวิกิ) และสมมติว่าค่าสุ่มกระจายเท่ากันในช่วง (ระดับสีตามช่วง 20/40/60/80%) · สเตตัสแต่ละตัวสุ่มแยกกัน <Unconfirmed /></p>
       </div>
+    </div>
+    {it && <CraftBatch stats={rolled} needs={needs} slots={s.slots ?? 0} n={s.batch ?? 100} onN={(v) => set({ batch: v })} />}
     </div>
   );
 }

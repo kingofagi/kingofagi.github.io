@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { slotChance, craftChance, craftsFor, chanceWithin, rarityFloor, statChance, type CraftStat } from '../../src/engine/craft.ts';
+import { expectedOf, expectedSlots, simulate, slotChance, craftChance, craftsFor, chanceWithin, rarityFloor, statChance, type CraftStat } from '../../src/engine/craft.ts';
 
 const stats: CraftStat[] = [
   { stat: 'Physical Damage', min: 73.2, max: 146, type: 'Primary', chance: 'Always' },
@@ -8,6 +8,16 @@ const stats: CraftStat[] = [
 ];
 describe('craft', () => {
   it('slot chance', () => { expect(slotChance(0)).toBe(1); expect(slotChance(1)).toBeCloseTo(0.11); expect(slotChance(2)).toBeCloseTo(0.01); });
+  it('expected + simulate', () => {
+    const e = expectedOf(stats, 100);
+    expect(e[1].appear).toBeCloseTo(20);
+    expect(e[1].byRarity!.Legendary).toBeCloseTo(4);
+    expect(expectedSlots(100)[1]).toBeCloseTo(10);
+    let x = 0; const rng = () => ((x = (x * 9301 + 49297) % 233280) / 233280);
+    const ps = simulate(stats, { 'Crit Rate': 'has' }, 0, 2000, rng);
+    const hit = ps.filter((p) => p.ok).length / 2000;
+    expect(hit).toBeGreaterThan(0.15); expect(hit).toBeLessThan(0.25);
+  });
   it('rarity floors', () => { expect(rarityFloor('Common')).toBe(0); expect(rarityFloor('Epic')).toBe(60); expect(rarityFloor('Legendary')).toBe(80); });
   it('stat chance', () => {
     expect(statChance(stats[1], 'has')).toBeCloseTo(0.2);
