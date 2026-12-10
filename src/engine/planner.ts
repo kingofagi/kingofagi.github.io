@@ -11,7 +11,7 @@ import { emptyStats, totalStatPoints, type StatBlock } from './stats.ts';
 export function attackerFromStats(st: BuildStats): Attacker {
   const D = st.derived;
   return {
-    pAtk: D['P.ATK'].value, mAtk: D['M.ATK'].value, maxHp: D['Max HP'].value, maxMp: D['Max MP'].value, critRate: D['Crit Rate'].value, critDmg: D['Crit Dmg'].value,
+    pAtk: D['P.ATK'].value, mAtk: D['M.ATK'].value, def: D['DEF'].value, maxHp: D['Max HP'].value, maxMp: D['Max MP'].value, critRate: D['Crit Rate'].value, critDmg: D['Crit Dmg'].value,
     dmgUp: D['Dmg Up'].value, buffPct: 0, ignDef: D['Ign DEF'].value, atkSpd: D['Atk Spd'].value, mpRegen: D['MP/s'].value, pveDmg: D['PvE Dmg'].value, pvpDmg: D['PvP Dmg'].value,
     weaponType: (WEAPON_TYPES as readonly string[]).includes(st.weaponType ?? '') ? (st.weaponType as WeaponType) : null,
     offHandWeaponType: st.dualWield && (WEAPON_TYPES as readonly string[]).includes(st.offWeaponType ?? '') ? (st.offWeaponType as WeaponType) : null, dualWield: st.dualWield,

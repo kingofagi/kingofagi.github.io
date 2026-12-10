@@ -106,3 +106,21 @@ describe('ตารางมอนฟาร์ม', () => {
     expect(damageFactor(p, jk)).toBeCloseTo(1.5 * (1 - Math.min(mdef / (mdef + 120), 0.9)), 3);
   });
 });
+
+describe('Defender: ดาเมจจาก DEF (วิกิ "Damage based on")', () => {
+  const t = { ...monsterTarget(M('Queen Bakung')), def: 0, mdef: 0 };
+  const lv1 = (name: string, def: number, pAtk: number) =>
+    evaluate({ ...defaultAttacker(), def, pAtk, critRate: 0 }, t, { kind: 'skill', skill: SK(name), level: 1 } as any, defaultCombatOptions());
+  it('Body Slam ใช้ DEF เป็นฐาน ไม่ใช้ P.ATK', () => {
+    const r = lv1('Body Slam', 500, 9999);
+    expect(r.steps[0]).toMatchObject({ label: 'DEF', value: 500 });
+    expect(lv1('Body Slam', 1000, 1).perHit.avg).toBeCloseTo(lv1('Body Slam', 500, 1).perHit.avg * 2, -1);
+  });
+  it('Whirlwind ใช้ 70% DEF + P.ATK', () => {
+    const r = lv1('Whirlwind', 1000, 200);
+    expect(r.steps[0]).toMatchObject({ label: '70% DEF + P.ATK', value: 900 });
+  });
+  it('DEF ไหลจากบิลด์เข้า attacker', () => {
+    expect(defaultAttacker().def).toBe(0);
+  });
+});

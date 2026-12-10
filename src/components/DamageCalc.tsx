@@ -67,6 +67,7 @@ export function DamageCalc({ data, build, rules, embedded }: { data: CombatData;
             <Field label={t.attacker.job}><IconSelect aria-label={t.attacker.job} value={s.job} onChange={(v) => s.set('job', v)} options={data.jobs.map((j) => ({ value: j.name, label: j.name }))} /></Field>
             <NumberField label={t.attacker.pAtk} value={A.pAtk} onChange={pa('pAtk')} min={0} />
             <NumberField label={t.attacker.mAtk} value={A.mAtk} onChange={pa('mAtk')} min={0} />
+            <NumberField label="DEF (ตัวเอง)" value={A.def ?? 0} onChange={pa('def')} min={0} />
             <NumberField label={t.attacker.critRate} value={A.critRate} onChange={pa('critRate')} min={0} />
             <NumberField label={t.attacker.critDmg} value={A.critDmg} onChange={pa('critDmg')} min={0} />
             <NumberField label={t.attacker.dmgUp} value={A.dmgUp} onChange={pa('dmgUp')} />

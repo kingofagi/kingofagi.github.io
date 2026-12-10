@@ -21,7 +21,7 @@ export function useHydrated() {
 export function useAttacker(stones: StoneRow[]): Attacker {
   const a = useCalc((s) => s.attacker);
   return useMemo(() => ({
-    pAtk: n(a.pAtk), mAtk: n(a.mAtk), maxHp: n(a.maxHp, 120), maxMp: n(a.maxMp, 60), critRate: n(a.critRate, 5), critDmg: n(a.critDmg, 120),
+    pAtk: n(a.pAtk), mAtk: n(a.mAtk), def: n(a.def), maxHp: n(a.maxHp, 120), maxMp: n(a.maxMp, 60), critRate: n(a.critRate, 5), critDmg: n(a.critDmg, 120),
     dmgUp: n(a.dmgUp), buffPct: n(a.buffPct), ignDef: n(a.ignDef), atkSpd: n(a.atkSpd, 1.5), mpRegen: n(a.mpRegen, 1), pveDmg: n(a.pveDmg), pvpDmg: n(a.pvpDmg),
     weaponType: a.weaponType ?? null, offHandWeaponType: a.offHandWeaponType ?? null, dualWield: !!a.dualWield,
     weaponElement: (ELEMENTS as readonly string[]).includes(a.weaponElement) ? a.weaponElement : 'Neutral',

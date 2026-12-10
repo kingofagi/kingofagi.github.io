@@ -8,6 +8,8 @@ import { clamp, effectiveDefence, elementPct, shareRemoved, sizePct } from './de
 export type DamageType = 'physical' | 'magic' | 'true';
 
 export interface DamageInput {
+  /** ป้ายขั้นที่ 1 เมื่อฐานดาเมจไม่ใช่ P.ATK/M.ATK ตรงๆ (เช่น DEF, Max HP) */
+  atkLabel?: string;
   /** P.ATK (กายภาพ/true) หรือ M.ATK (เวท) — หรือค่าที่สกิลกำหนดแทน */
   atk: number;
   damageType: DamageType;
@@ -60,7 +62,7 @@ export function computeDamage(i: DamageInput): DamageResult {
   const isTrue = i.damageType === 'true';
   const push = (step: number, label: string, value: number, extra: Partial<DamageStep> = {}) => { steps.push({ step, label, value, ...extra }); return value; };
 
-  let d = push(1, i.damageType === 'magic' ? 'M.ATK' : 'P.ATK', f(Math.max(0, i.atk)));
+  let d = push(1, i.atkLabel ?? (i.damageType === 'magic' ? 'M.ATK' : 'P.ATK'), f(Math.max(0, i.atk)));
   const roll = clamp(i.roll ?? 1, DAMAGE.rollMin, DAMAGE.rollMax);
   d = f(d * roll);
   if (i.dualWield) d = f(d * DAMAGE.dualWieldMult);

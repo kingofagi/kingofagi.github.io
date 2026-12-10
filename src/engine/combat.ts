@@ -19,6 +19,8 @@ export interface StoneData { name: string; vsRace: { race: string; pct: number }
 
 export interface Attacker {
   pAtk: number; mAtk: number; maxHp: number; maxMp: number;
+  /** DEF ของผู้โจมตีเอง — ใช้กับสกิลที่คิดดาเมจจาก DEF (Defender: Body Slam, Whirlwind) */
+  def?: number;
   critRate: number; critDmg: number; dmgUp: number; buffPct: number; ignDef: number;
   atkSpd: number; mpRegen: number;
   pveDmg: number; pvpDmg: number;
@@ -34,7 +36,7 @@ export interface Attacker {
   ranged: boolean;
 }
 export const defaultAttacker = (): Attacker => ({
-  pAtk: 100, mAtk: 100, maxHp: BASE.maxHp, maxMp: BASE.maxMp, critRate: BASE.critRate, critDmg: BASE.critDmg, dmgUp: 0, buffPct: 0, ignDef: 0,
+  pAtk: 100, mAtk: 100, def: 0, maxHp: BASE.maxHp, maxMp: BASE.maxMp, critRate: BASE.critRate, critDmg: BASE.critDmg, dmgUp: 0, buffPct: 0, ignDef: 0,
   atkSpd: BASE.atkSpd, mpRegen: BASE.mpRegen, pveDmg: 0, pvpDmg: 0, weaponType: null, offHandWeaponType: null, dualWield: false,
   weaponElement: 'Neutral', stones: [], foodSizePct: 0, codexPct: 0, ranged: false,
 });
@@ -72,6 +74,15 @@ export function monsterTarget(m: MonsterData): Target {
 
 /* ---------- สกิล ---------- */
 const MAX_HP_KEY = 'Damage (% of Max HP)';
+/**
+ * สกิลที่ฐานดาเมจไม่ใช่ P.ATK/M.ATK ตรงๆ (วิกิ "Damage based on")
+ * - Body Slam: "Damage (%) here is a share of your DEF, not of your attack power"
+ * - Whirlwind: "a percentage of this skill's base, which is 70% of your DEF plus your physical attack"
+ */
+export const SKILL_ATK_BASE: Record<string, { def: number; pAtk: number; label: string }> = {
+  'Body Slam': { def: 1, pAtk: 0, label: 'DEF' },
+  Whirlwind: { def: 0.7, pAtk: 1, label: '70% DEF + P.ATK' },
+};
 /** คีย์จำนวนครั้งโดนในตารางวิกิ → ชนิดการโดน (ใช้เรียกคำให้ตรงกับกลไกสกิล) */
 const HIT_KEYS: [string, HitUnit][] = [['Slashes', 'slash'], ['Hits', 'hit'], ['Max Projectiles', 'projectile']];
 
@@ -154,7 +165,7 @@ export function combatMpRegenPerSec(a: Pick<Attacker, 'mpRegen' | 'maxMp'>): num
 export function evaluate(a: Attacker, t: Target, action: Action, o: CombatOptions = defaultCombatOptions()): CombatResult {
   const notes: string[] = [];
   const stoneEl = a.stones.find((s) => s.grantsElement)?.grantsElement;
-  let damageType: DamageType, element: Element, skillPct: number | null = null, atk: number, hits = 1, hitUnit: HitUnit = 'hit', cycleSec: number, mpCost = 0, label: string;
+  let damageType: DamageType, element: Element, skillPct: number | null = null, atk: number, atkLabel: string | undefined, hits = 1, hitUnit: HitUnit = 'hit', cycleSec: number, mpCost = 0, label: string;
 
   if (action.kind === 'basic') {
     label = 'โจมตีปกติ';
@@ -174,7 +185,15 @@ export function evaluate(a: Attacker, t: Target, action: Action, o: CombatOption
     if (o.stoneElementAppliesToSkills && stoneEl) notes.push(`ใช้ธาตุ ${stoneEl} จากหิน (ยังไม่ยืนยันว่าเปลี่ยนธาตุสกิล)`);
     if (sl.maxHpPct != null && sl.damagePct == null) {
       atk = (a.maxHp * sl.maxHpPct) / 100;
+      atkLabel = `${sl.maxHpPct}% Max HP`;
       notes.push(`ดาเมจคิดจาก ${sl.maxHpPct}% ของ Max HP แทน ATK (ยังไม่ยืนยัน)`);
+    } else if (SKILL_ATK_BASE[action.skill.name]) {
+      const b = SKILL_ATK_BASE[action.skill.name], def = a.def ?? 0;
+      atk = def * b.def + a.pAtk * b.pAtk;
+      atkLabel = b.label;
+      skillPct = sl.damagePct;
+      notes.push(`ฐานดาเมจ = ${b.label} (ตามวิกิ) = ${b.def !== 1 ? `${b.def * 100}% × ` : ''}DEF ${def}${b.pAtk ? ` + P.ATK ${a.pAtk}` : ''} = ${Math.round(atk * 100) / 100}`);
+      if (!def) notes.push('DEF = 0 — ใส่ DEF ของตัวเองในช่องผู้โจมตี ไม่งั้นดาเมจสกิลนี้จะต่ำกว่าจริง');
     } else {
       atk = damageType === 'magic' ? a.mAtk : a.pAtk;
       skillPct = sl.damagePct;
@@ -191,7 +210,7 @@ export function evaluate(a: Attacker, t: Target, action: Action, o: CombatOption
   const isPlayer = t.kind === 'player';
   const input: DamageInput = {
     // ถือคู่: ดาเมจต่อครั้ง ×0.8 ทุก hit (Weapon Rules) — โจมตีปกติฟันทั้ง 2 มือ
-    atk, damageType, skillPct, dualWield: a.dualWield,
+    atk, atkLabel, damageType, skillPct, dualWield: a.dualWield,
     critDmg: a.critDmg, buffPct: a.buffPct, dmgUpPct: a.dmgUp,
     attackElement: element, defenceElement: t.defenceElement,
     weaponType: a.weaponType, offHandWeaponType: a.dualWield ? a.offHandWeaponType : null, targetSize: t.size,

@@ -10,7 +10,7 @@ const r = (v: number) => Math.round(v * 100) / 100;
 export function calcPatchFromBuild(stats: BuildStats, codex: Codex): Partial<AttackerInput> {
   const a = attackerFromStats(stats);
   return {
-    pAtk: r(a.pAtk), mAtk: r(a.mAtk), maxHp: r(a.maxHp), maxMp: r(a.maxMp), critRate: r(a.critRate), critDmg: r(a.critDmg),
+    pAtk: r(a.pAtk), mAtk: r(a.mAtk), def: r(a.def ?? 0), maxHp: r(a.maxHp), maxMp: r(a.maxMp), critRate: r(a.critRate), critDmg: r(a.critDmg),
     dmgUp: r(a.dmgUp), buffPct: 0, foodSizePct: r(a.foodSizePct), ignDef: r(a.ignDef), atkSpd: r(a.atkSpd), mpRegen: r(a.mpRegen),
     pveDmg: r(a.pveDmg), pvpDmg: r(a.pvpDmg), weaponType: a.weaponType, dualWield: a.dualWield, offHandWeaponType: a.offHandWeaponType,
     codex, codexPct: 0,
