@@ -1883,4 +1883,10 @@ export const EN: Record<string, string> = {
   'ไม่ออก': 'Not rolled',
   'สีกรอบ': 'frame color',
   'จุดขาว': 'white dots',
+  'ดูของที่ต้องใช้สำหรับ': 'See materials for',
+  'กำหนดเอง': 'Custom',
+  'คิดจากกี่ชิ้น': 'Count by pieces',
+  'จำนวนชิ้นที่จะคราฟ': 'Pieces to craft',
+  'ตามที่ต้องทำ': 'As needed',
+  'ยังไม่ได้เลือกสเตตัส': 'No stats picked yet',
 };

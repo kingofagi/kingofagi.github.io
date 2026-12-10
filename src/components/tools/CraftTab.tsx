@@ -21,13 +21,13 @@ const CONF = [0.5, 0.75, 0.9, 0.99];
 const pct = (p: number) => (p >= 0.995 ? fmt(p * 100, 0) : p >= 0.1 ? fmt(p * 100, 1) : fmt(p * 100, 2)) + '%';
 const n = (x: number) => (Number.isFinite(x) ? fmt(x) : '∞');
 
-interface Saved { tier: string; item: string; needs: Record<string, CraftNeed>; conf: number; have: number; slots: number; batch: number }
+interface Saved { tier: string; item: string; needs: Record<string, CraftNeed>; conf: number; have: number; slots: number; batch: number; mat: 'need' | 'custom' }
 
 export function CraftTab({ data }: { data: ToolsData }) {
   const items = data.craftables;
   const tiers = useMemo(() => [...new Set(items.map((i) => i.tier))].filter(Boolean), [items]);
   const first = items.find((i) => i.tier === 'T4' && i.recipe.length) ?? items[0];
-  const [s, setS] = useState<Saved>({ tier: first?.tier ?? '', item: first?.name ?? '', needs: {}, conf: 0.9, have: 10, slots: 0, batch: 100 });
+  const [s, setS] = useState<Saved>({ tier: first?.tier ?? '', item: first?.name ?? '', needs: {}, conf: 0.9, have: 10, slots: 0, batch: 100, mat: 'need' });
   useEffect(() => { try { const v = JSON.parse(localStorage.getItem(KEY) || 'null'); if (v && typeof v === 'object' && items.some((i) => i.name === v.item)) setS((o) => ({ ...o, ...v })); } catch { /* ignore */ } }, []); // eslint-disable-line react-hooks/exhaustive-deps
   const set = (p: Partial<Saved>) => setS((o) => { const nx = { ...o, ...p }; try { localStorage.setItem(KEY, JSON.stringify(nx)); } catch { /* ignore */ } return nx; });
 
@@ -48,7 +48,9 @@ export function CraftTab({ data }: { data: ToolsData }) {
     if (!t) return [];
     return [...(t.baseRecipe.length ? t.baseRecipe : [{ item: t.base, qty: 1 }]), { item: t.heart, qty: t.qty }];
   }, [it]);
-  const total = Number.isFinite(N) ? N : 0;
+  const needN = Number.isFinite(N) && picked.length ? N : 0;
+  const custom = (s.mat ?? 'need') === 'custom' || !needN;
+  const total = custom ? (s.batch ?? 100) : needN;
   const raw = useMemo(() => {
     const acc = { raw: new Map<string, number>(), steps: new Map<string, { qty: number; hours: number; station: string }>() };
     for (const m of perPiece) breakdown(m.item, m.qty * total, data.recipes, 1, acc);
@@ -151,7 +153,18 @@ export function CraftTab({ data }: { data: ToolsData }) {
           )}
         </Card>
 
+        <div id="craft-mats" className="scroll-mt-24" />
         <Card title="ต้องใช้ของ" right={<span className="text-xs text-faint">3 · วัตถุดิบ × {n(total)} ชิ้น</span>}>
+          <div className="mb-4 grid grid-cols-2 gap-1" role="radiogroup" aria-label="คิดจากกี่ชิ้น">
+            <button type="button" role="radio" aria-checked={!custom} disabled={!needN} onClick={() => set({ mat: 'need' })} className="min-h-14 border border-bronze-dim px-3 text-left text-muted hover:text-parchment-hi disabled:opacity-40">
+              <span className="block text-xs">ตามที่ต้องทำ (มั่นใจ {fmt(s.conf * 100)}%)</span>
+              <b className="tabular-nums">{needN ? `${n(needN)} ชิ้น` : 'ยังไม่ได้เลือกสเตตัส'}</b>
+            </button>
+            <div role="radio" aria-checked={custom} tabIndex={0} onClick={() => set({ mat: 'custom' })} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') set({ mat: 'custom' }); }} className="flex min-h-14 cursor-pointer flex-col justify-center border border-bronze-dim px-3 text-muted hover:text-parchment-hi">
+              <span className="block text-xs">กำหนดเอง</span>
+              <span className="flex items-center gap-2"><input type="number" aria-label="จำนวนชิ้นที่จะคราฟ" min={1} max={10000} value={s.batch ?? 100} onFocus={() => set({ mat: 'custom' })} onChange={(e) => set({ mat: 'custom', batch: Math.min(10000, Math.max(1, Math.floor(Number(e.target.value) || 1))) })} className="h-8 w-24 border border-bronze-dim bg-obsidian px-2 font-semibold text-parchment-hi tabular-nums" /><b>ชิ้น</b></span>
+            </div>
+          </div>
           {perPiece.length === 0 ? (
             <p className="text-sm text-muted">ของชิ้นนี้ไม่มีสูตรคราฟในวิกิ · ได้จาก {it?.via.join(', ') || '—'}</p>
           ) : (
@@ -181,7 +194,7 @@ export function CraftTab({ data }: { data: ToolsData }) {
         <p className="text-xs text-faint">คิดจากโอกาสออกของแต่ละสเตตัสในวิกิ · รูสุ่มตอนคราฟ 1 รู 10% / 2 รู 1% (ตามวิกิ) และสมมติว่าค่าสุ่มกระจายเท่ากันในช่วง (ระดับสีตามช่วง 20/40/60/80%) · สเตตัสแต่ละตัวสุ่มแยกกัน <Unconfirmed /></p>
       </div>
     </div>
-    {it && <CraftBatch item={it.name} stats={rolled} needs={needs} slots={s.slots ?? 0} n={s.batch ?? 100} onN={(v) => set({ batch: v })} />}
+    {it && <CraftBatch item={it.name} stats={rolled} needs={needs} slots={s.slots ?? 0} n={s.batch ?? 100} onN={(v) => set({ batch: v })} onMats={() => { set({ mat: 'custom' }); document.getElementById('craft-mats')?.scrollIntoView({ behavior: 'smooth' }); }} />}
     </div>
   );
 }

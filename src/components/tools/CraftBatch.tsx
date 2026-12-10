@@ -37,7 +37,7 @@ function Bar({ segs, total }: { segs: [string, number, string][]; total: number 
   );
 }
 
-export function CraftBatch({ item, stats, needs, slots, n, onN }: { item: string; stats: CraftStat[]; needs: Record<string, CraftNeed>; slots: number; n: number; onN: (v: number) => void }) {
+export function CraftBatch({ item, stats, needs, slots, n, onN, onMats }: { item: string; stats: CraftStat[]; needs: Record<string, CraftNeed>; slots: number; n: number; onN: (v: number) => void; onMats?: () => void }) {
   const [sim, setSim] = useState<{ key: string; pieces: Piece[] } | null>(null);
   const [mode, setMode] = useState<'avg' | 'sim'>('avg');
   const [pick, setPick] = useState<number | null>(null);
@@ -98,6 +98,7 @@ export function CraftBatch({ item, stats, needs, slots, n, onN }: { item: string
             <input type="number" aria-label="จำนวนชิ้น" min={1} max={10000} value={n} onChange={(e) => onN(Math.min(10000, Math.max(1, Math.floor(Number(e.target.value) || 1))))} className="h-10 w-24 border border-bronze-dim bg-obsidian px-2 text-[20px] text-parchment-hi tabular-nums" />
             <span>ชิ้น</span>
           </p>
+          {onMats && <button type="button" onClick={onMats} className="mt-1 text-sm text-muted underline underline-offset-4 hover:text-parchment-hi">ดูของที่ต้องใช้สำหรับ {fmt(n)} ชิ้น →</button>}
         </div>
         <div className="flex flex-wrap items-center gap-2">
           <div className="flex gap-1 bg-panel-2 p-1" role="radiogroup" aria-label="ดูแบบ">
