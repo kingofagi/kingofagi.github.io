@@ -3,7 +3,7 @@
   "dataset": "jobs",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-10T21:00:32.936Z",
+  "generatedAt": "2026-12-12T10:38:44.271Z",
   "count": 5
  },
  "items": [
@@ -25,7 +25,7 @@
      "name": "Arrow Shower",
      "type": "Active",
      "scales": "AGI",
-     "description": "Shoot arrows into the sky that rain down on the aimed spot 10 times, hitting every enemy inside. Uses 5 arrows."
+     "description": "Shoot arrows into the sky that rain down 10 times on a red circle that follows your aim, hitting every enemy inside. Use the skill again to stop early. Uses 5 arrows."
     },
     {
      "name": "Backstep",
@@ -37,7 +37,7 @@
      "name": "Camouflage",
      "type": "Active",
      "scales": "AGI",
-     "description": "Hide from monsters and enemy players so they cannot see or target you, and move slower at low levels and faster at high levels. Hitting an enemy, taking damage or casting a skill ends it."
+     "description": "Hide from monsters and enemy players so they cannot see or target you, and move slower at low levels and faster at high levels. Hitting an enemy, taking damage or casting a skill ends it. The attack or damage skill that ends it deals double damage."
     },
     {
      "name": "Detect",
@@ -55,7 +55,7 @@
    "source": {
     "title": "Archer",
     "url": "https://roblox-the-portal.fandom.com/wiki/Archer",
-    "fetchedAt": "2026-12-10T21:00:30.530Z"
+    "fetchedAt": "2026-12-12T10:38:41.868Z"
    }
   },
   {
@@ -100,7 +100,7 @@
    "source": {
     "title": "Cleric",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cleric",
-    "fetchedAt": "2026-12-10T21:00:31.128Z"
+    "fetchedAt": "2026-12-12T10:38:42.538Z"
    }
   },
   {
@@ -145,7 +145,7 @@
    "source": {
     "title": "Defender",
     "url": "https://roblox-the-portal.fandom.com/wiki/Defender",
-    "fetchedAt": "2026-12-10T21:00:31.748Z"
+    "fetchedAt": "2026-12-12T10:38:43.057Z"
    }
   },
   {
@@ -196,7 +196,7 @@
    "source": {
     "title": "Enchanter",
     "url": "https://roblox-the-portal.fandom.com/wiki/Enchanter",
-    "fetchedAt": "2026-12-10T21:00:32.367Z"
+    "fetchedAt": "2026-12-12T10:38:43.667Z"
    }
   },
   {
@@ -241,7 +241,7 @@
    "source": {
     "title": "Warrior",
     "url": "https://roblox-the-portal.fandom.com/wiki/Warrior",
-    "fetchedAt": "2026-12-10T21:00:32.932Z"
+    "fetchedAt": "2026-12-12T10:38:44.269Z"
    }
   }
  ]
