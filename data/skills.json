@@ -3,7 +3,7 @@
   "dataset": "skills",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-10T21:01:40.568Z",
+  "generatedAt": "2026-12-18T23:47:03.491Z",
   "count": 41
  },
  "items": [
@@ -15,7 +15,7 @@
    "type": "Active",
    "scalingStat": "AGI",
    "damageType": "Physical",
-   "element": "Wind",
+   "element": "Neutral",
    "castType": "Cast bar",
    "range": 80,
    "attack": "Ranged",
@@ -223,7 +223,7 @@
    "source": {
     "title": "Aim",
     "url": "https://roblox-the-portal.fandom.com/wiki/Aim",
-    "fetchedAt": "2026-12-10T21:01:15.930Z"
+    "fetchedAt": "2026-12-18T23:46:38.887Z"
    }
   },
   {
@@ -555,7 +555,7 @@
    "source": {
     "title": "Aqua Bloom",
     "url": "https://roblox-the-portal.fandom.com/wiki/Aqua_Bloom",
-    "fetchedAt": "2026-12-10T21:01:16.549Z"
+    "fetchedAt": "2026-12-18T23:46:39.492Z"
    }
   },
   {
@@ -839,7 +839,7 @@
    "source": {
     "title": "Arrow Shower",
     "url": "https://roblox-the-portal.fandom.com/wiki/Arrow_Shower",
-    "fetchedAt": "2026-12-10T21:01:17.138Z"
+    "fetchedAt": "2026-12-18T23:46:40.084Z"
    }
   },
   {
@@ -1094,7 +1094,7 @@
    "source": {
     "title": "Aurora Wave",
     "url": "https://roblox-the-portal.fandom.com/wiki/Aurora_Wave",
-    "fetchedAt": "2026-12-10T21:01:17.739Z"
+    "fetchedAt": "2026-12-18T23:46:40.683Z"
    }
   },
   {
@@ -1450,7 +1450,7 @@
    "source": {
     "title": "Backstep",
     "url": "https://roblox-the-portal.fandom.com/wiki/Backstep",
-    "fetchedAt": "2026-12-10T21:01:18.356Z"
+    "fetchedAt": "2026-12-18T23:46:41.244Z"
    }
   },
   {
@@ -1830,7 +1830,7 @@
    "source": {
     "title": "Bash",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bash",
-    "fetchedAt": "2026-12-10T21:01:18.927Z"
+    "fetchedAt": "2026-12-18T23:46:41.855Z"
    }
   },
   {
@@ -2186,7 +2186,7 @@
    "source": {
     "title": "Battle Cry",
     "url": "https://roblox-the-portal.fandom.com/wiki/Battle_Cry",
-    "fetchedAt": "2026-12-10T21:01:19.578Z"
+    "fetchedAt": "2026-12-18T23:46:42.489Z"
    }
   },
   {
@@ -2441,7 +2441,7 @@
    "source": {
     "title": "Blade Circuit",
     "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Circuit",
-    "fetchedAt": "2026-12-10T21:01:20.140Z"
+    "fetchedAt": "2026-12-18T23:46:43.128Z"
    }
   },
   {
@@ -2725,7 +2725,7 @@
    "source": {
     "title": "Blade Fury",
     "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Fury",
-    "fetchedAt": "2026-12-10T21:01:20.719Z"
+    "fetchedAt": "2026-12-18T23:46:43.687Z"
    }
   },
   {
@@ -3009,7 +3009,7 @@
    "source": {
     "title": "Blade Rush",
     "url": "https://roblox-the-portal.fandom.com/wiki/Blade_Rush",
-    "fetchedAt": "2026-12-10T21:01:21.348Z"
+    "fetchedAt": "2026-12-18T23:46:44.278Z"
    }
   },
   {
@@ -3365,7 +3365,7 @@
    "source": {
     "title": "Bless",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bless",
-    "fetchedAt": "2026-12-10T21:01:21.936Z"
+    "fetchedAt": "2026-12-18T23:46:44.951Z"
    }
   },
   {
@@ -3697,7 +3697,7 @@
    "source": {
     "title": "Blunt Mastery",
     "url": "https://roblox-the-portal.fandom.com/wiki/Blunt_Mastery",
-    "fetchedAt": "2026-12-10T21:01:22.551Z"
+    "fetchedAt": "2026-12-18T23:46:45.522Z"
    }
   },
   {
@@ -4077,7 +4077,7 @@
    "source": {
     "title": "Body Slam",
     "url": "https://roblox-the-portal.fandom.com/wiki/Body_Slam",
-    "fetchedAt": "2026-12-10T21:01:23.137Z"
+    "fetchedAt": "2026-12-18T23:46:46.104Z"
    }
   },
   {
@@ -4409,7 +4409,7 @@
    "source": {
     "title": "Bow Mastery",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bow_Mastery",
-    "fetchedAt": "2026-12-10T21:01:23.749Z"
+    "fetchedAt": "2026-12-18T23:46:46.678Z"
    }
   },
   {
@@ -4765,7 +4765,7 @@
    "source": {
     "title": "Camouflage",
     "url": "https://roblox-the-portal.fandom.com/wiki/Camouflage",
-    "fetchedAt": "2026-12-10T21:01:24.325Z"
+    "fetchedAt": "2026-12-18T23:46:47.328Z"
    }
   },
   {
@@ -4787,7 +4787,7 @@
    "source": {
     "title": "Cripple",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cripple",
-    "fetchedAt": "2026-12-10T21:01:24.975Z"
+    "fetchedAt": "2026-12-18T23:46:47.959Z"
    }
   },
   {
@@ -5143,7 +5143,7 @@
    "source": {
     "title": "Critical Mastery",
     "url": "https://roblox-the-portal.fandom.com/wiki/Critical_Mastery",
-    "fetchedAt": "2026-12-10T21:01:25.535Z"
+    "fetchedAt": "2026-12-18T23:46:48.476Z"
    }
   },
   {
@@ -5165,7 +5165,7 @@
    "source": {
     "title": "Crystal Shell",
     "url": "https://roblox-the-portal.fandom.com/wiki/Crystal_Shell",
-    "fetchedAt": "2026-12-10T21:01:26.144Z"
+    "fetchedAt": "2026-12-18T23:46:49.112Z"
    }
   },
   {
@@ -5497,7 +5497,7 @@
    "source": {
     "title": "Dagger Mastery",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dagger_Mastery",
-    "fetchedAt": "2026-12-10T21:01:26.746Z"
+    "fetchedAt": "2026-12-18T23:46:49.744Z"
    }
   },
   {
@@ -5519,7 +5519,7 @@
    "source": {
     "title": "Detect",
     "url": "https://roblox-the-portal.fandom.com/wiki/Detect",
-    "fetchedAt": "2026-12-10T21:01:27.354Z"
+    "fetchedAt": "2026-12-18T23:46:50.258Z"
    }
   },
   {
@@ -5899,7 +5899,7 @@
    "source": {
     "title": "Doombell",
     "url": "https://roblox-the-portal.fandom.com/wiki/Doombell",
-    "fetchedAt": "2026-12-10T21:01:28.002Z"
+    "fetchedAt": "2026-12-18T23:46:50.862Z"
    }
   },
   {
@@ -6279,7 +6279,7 @@
    "source": {
     "title": "Enchant Weapon",
     "url": "https://roblox-the-portal.fandom.com/wiki/Enchant_Weapon",
-    "fetchedAt": "2026-12-10T21:01:28.519Z"
+    "fetchedAt": "2026-12-18T23:46:51.513Z"
    }
   },
   {
@@ -6659,7 +6659,7 @@
    "source": {
     "title": "Entangle",
     "url": "https://roblox-the-portal.fandom.com/wiki/Entangle",
-    "fetchedAt": "2026-12-10T21:01:29.134Z"
+    "fetchedAt": "2026-12-18T23:46:52.088Z"
    }
   },
   {
@@ -7039,7 +7039,7 @@
    "source": {
     "title": "Heal",
     "url": "https://roblox-the-portal.fandom.com/wiki/Heal",
-    "fetchedAt": "2026-12-10T21:01:29.737Z"
+    "fetchedAt": "2026-12-18T23:46:52.700Z"
    }
   },
   {
@@ -7061,7 +7061,7 @@
    "source": {
     "title": "Holy Aegis",
     "url": "https://roblox-the-portal.fandom.com/wiki/Holy_Aegis",
-    "fetchedAt": "2026-12-10T21:01:30.363Z"
+    "fetchedAt": "2026-12-18T23:46:53.238Z"
    }
   },
   {
@@ -7345,7 +7345,7 @@
    "source": {
     "title": "Holy Wounds",
     "url": "https://roblox-the-portal.fandom.com/wiki/Holy_Wounds",
-    "fetchedAt": "2026-12-10T21:01:31.019Z"
+    "fetchedAt": "2026-12-18T23:46:53.872Z"
    }
   },
   {
@@ -7701,7 +7701,7 @@
    "source": {
     "title": "Iron Wall",
     "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Wall",
-    "fetchedAt": "2026-12-10T21:01:31.537Z"
+    "fetchedAt": "2026-12-18T23:46:54.497Z"
    }
   },
   {
@@ -8081,7 +8081,7 @@
    "source": {
     "title": "Keen Eye",
     "url": "https://roblox-the-portal.fandom.com/wiki/Keen_Eye",
-    "fetchedAt": "2026-12-10T21:01:32.129Z"
+    "fetchedAt": "2026-12-18T23:46:55.068Z"
    }
   },
   {
@@ -8437,7 +8437,7 @@
    "source": {
     "title": "Mana Shield",
     "url": "https://roblox-the-portal.fandom.com/wiki/Mana_Shield",
-    "fetchedAt": "2026-12-10T21:01:32.749Z"
+    "fetchedAt": "2026-12-18T23:46:55.715Z"
    }
   },
   {
@@ -8692,7 +8692,7 @@
    "source": {
     "title": "Meteor Shower",
     "url": "https://roblox-the-portal.fandom.com/wiki/Meteor_Shower",
-    "fetchedAt": "2026-12-10T21:01:33.340Z"
+    "fetchedAt": "2026-12-18T23:46:56.270Z"
    }
   },
   {
@@ -8714,7 +8714,7 @@
    "source": {
     "title": "Recall",
     "url": "https://roblox-the-portal.fandom.com/wiki/Recall",
-    "fetchedAt": "2026-12-10T21:01:33.948Z"
+    "fetchedAt": "2026-12-18T23:46:56.945Z"
    }
   },
   {
@@ -8736,7 +8736,7 @@
    "source": {
     "title": "Resurrect",
     "url": "https://roblox-the-portal.fandom.com/wiki/Resurrect",
-    "fetchedAt": "2026-12-10T21:01:34.691Z"
+    "fetchedAt": "2026-12-18T23:46:57.546Z"
    }
   },
   {
@@ -9092,7 +9092,7 @@
    "source": {
     "title": "Sacrifice",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sacrifice",
-    "fetchedAt": "2026-12-10T21:01:35.158Z"
+    "fetchedAt": "2026-12-18T23:46:58.071Z"
    }
   },
   {
@@ -9424,7 +9424,7 @@
    "source": {
     "title": "Smite",
     "url": "https://roblox-the-portal.fandom.com/wiki/Smite",
-    "fetchedAt": "2026-12-10T21:01:36.318Z"
+    "fetchedAt": "2026-12-18T23:46:59.288Z"
    }
   },
   {
@@ -9446,7 +9446,7 @@
    "source": {
     "title": "Snowman Hex",
     "url": "https://roblox-the-portal.fandom.com/wiki/Snowman_Hex",
-    "fetchedAt": "2026-12-10T21:01:36.939Z"
+    "fetchedAt": "2026-12-18T23:46:59.868Z"
    }
   },
   {
@@ -9778,7 +9778,7 @@
    "source": {
     "title": "Staff Mastery",
     "url": "https://roblox-the-portal.fandom.com/wiki/Staff_Mastery",
-    "fetchedAt": "2026-12-10T21:01:37.546Z"
+    "fetchedAt": "2026-12-18T23:47:00.482Z"
    }
   },
   {
@@ -10062,7 +10062,7 @@
    "source": {
     "title": "Sword Mastery",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sword_Mastery",
-    "fetchedAt": "2026-12-10T21:01:38.152Z"
+    "fetchedAt": "2026-12-18T23:47:01.167Z"
    }
   },
   {
@@ -10346,7 +10346,7 @@
    "source": {
     "title": "Tailwind",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tailwind",
-    "fetchedAt": "2026-12-10T21:01:38.745Z"
+    "fetchedAt": "2026-12-18T23:47:01.709Z"
    }
   },
   {
@@ -10637,7 +10637,7 @@
    "source": {
     "title": "Timber Charge",
     "url": "https://roblox-the-portal.fandom.com/wiki/Timber_Charge",
-    "fetchedAt": "2026-12-10T21:01:39.397Z"
+    "fetchedAt": "2026-12-18T23:47:02.329Z"
    }
   },
   {
@@ -10659,7 +10659,7 @@
    "source": {
     "title": "Warp",
     "url": "https://roblox-the-portal.fandom.com/wiki/Warp",
-    "fetchedAt": "2026-12-10T21:01:39.996Z"
+    "fetchedAt": "2026-12-18T23:47:02.956Z"
    }
   },
   {
@@ -11015,7 +11015,7 @@
    "source": {
     "title": "Whirlwind",
     "url": "https://roblox-the-portal.fandom.com/wiki/Whirlwind",
-    "fetchedAt": "2026-12-10T21:01:40.558Z"
+    "fetchedAt": "2026-12-18T23:47:03.484Z"
    }
   }
  ]
