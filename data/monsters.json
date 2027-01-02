@@ -3,7 +3,7 @@
   "dataset": "monsters",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-10T20:52:53.197Z",
+  "generatedAt": "2027-01-02T01:17:51.356Z",
   "count": 31
  },
  "items": [
@@ -34,13 +34,13 @@
      "Attack": "Attack 1",
      "Type": "Melee",
      "Cooldown (sec)": "2.2",
-     "Damage multiplier": "2"
+     "Damage multiplier": "3"
     },
     {
      "Attack": "Skill 1",
      "Type": "Melee",
      "Cooldown (sec)": "2.6",
-     "Damage multiplier": "3"
+     "Damage multiplier": "4"
     }
    ],
    "drops": [
@@ -233,7 +233,7 @@
    "source": {
     "title": "Anemone",
     "url": "https://roblox-the-portal.fandom.com/wiki/Anemone",
-    "fetchedAt": "2026-12-10T20:52:25.201Z"
+    "fetchedAt": "2027-01-02T01:17:32.350Z"
    }
   },
   {
@@ -538,7 +538,7 @@
    "source": {
     "title": "Barrel Champion",
     "url": "https://roblox-the-portal.fandom.com/wiki/Barrel_Champion",
-    "fetchedAt": "2026-12-10T20:52:26.237Z"
+    "fetchedAt": "2027-01-02T01:17:32.852Z"
    }
   },
   {
@@ -751,7 +751,7 @@
    "source": {
     "title": "Bellrope",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bellrope",
-    "fetchedAt": "2026-12-10T20:52:27.315Z"
+    "fetchedAt": "2027-01-02T01:17:33.435Z"
    }
   },
   {
@@ -964,7 +964,7 @@
    "source": {
     "title": "Brittlecap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Brittlecap",
-    "fetchedAt": "2026-12-10T20:52:28.315Z"
+    "fetchedAt": "2027-01-02T01:17:34.075Z"
    }
   },
   {
@@ -1223,7 +1223,7 @@
    "source": {
     "title": "Buckethead Goblin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Buckethead_Goblin",
-    "fetchedAt": "2026-12-10T20:52:28.529Z"
+    "fetchedAt": "2027-01-02T01:17:34.581Z"
    }
   },
   {
@@ -1478,7 +1478,7 @@
    "source": {
     "title": "Clinker",
     "url": "https://roblox-the-portal.fandom.com/wiki/Clinker",
-    "fetchedAt": "2026-12-10T20:52:29.938Z"
+    "fetchedAt": "2027-01-02T01:17:35.153Z"
    }
   },
   {
@@ -1721,7 +1721,7 @@
    "source": {
     "title": "Cog Crab",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cog_Crab",
-    "fetchedAt": "2026-12-10T20:52:30.935Z"
+    "fetchedAt": "2027-01-02T01:17:35.854Z"
    }
   },
   {
@@ -1994,7 +1994,7 @@
    "source": {
     "title": "Critter Goblin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Critter_Goblin",
-    "fetchedAt": "2026-12-10T20:52:31.988Z"
+    "fetchedAt": "2027-01-02T01:17:36.367Z"
    }
   },
   {
@@ -2257,7 +2257,7 @@
    "source": {
     "title": "Cup Snail",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cup_Snail",
-    "fetchedAt": "2026-12-10T20:52:33.094Z"
+    "fetchedAt": "2027-01-02T01:17:36.967Z"
    }
   },
   {
@@ -2371,7 +2371,7 @@
    "source": {
     "title": "Duskcap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskcap",
-    "fetchedAt": "2026-12-10T20:52:33.259Z"
+    "fetchedAt": "2027-01-02T01:17:37.535Z"
    }
   },
   {
@@ -2590,7 +2590,7 @@
    "source": {
     "title": "Ghostfrog",
     "url": "https://roblox-the-portal.fandom.com/wiki/Ghostfrog",
-    "fetchedAt": "2026-12-10T20:52:34.769Z"
+    "fetchedAt": "2027-01-02T01:17:38.120Z"
    }
   },
   {
@@ -2803,7 +2803,7 @@
    "source": {
     "title": "Glasscap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Glasscap",
-    "fetchedAt": "2026-12-10T20:52:35.636Z"
+    "fetchedAt": "2027-01-02T01:17:38.754Z"
    }
   },
   {
@@ -3016,7 +3016,7 @@
    "source": {
     "title": "Inklash",
     "url": "https://roblox-the-portal.fandom.com/wiki/Inklash",
-    "fetchedAt": "2026-12-10T20:52:36.660Z"
+    "fetchedAt": "2027-01-02T01:17:39.334Z"
    }
   },
   {
@@ -3300,7 +3300,7 @@
    "source": {
     "title": "Junk King",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junk_King",
-    "fetchedAt": "2026-12-10T20:52:36.839Z"
+    "fetchedAt": "2027-01-02T01:17:39.922Z"
    }
   },
   {
@@ -3548,7 +3548,7 @@
    "source": {
     "title": "Kettle Beetle",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Beetle",
-    "fetchedAt": "2026-12-10T20:52:38.241Z"
+    "fetchedAt": "2027-01-02T01:17:40.703Z"
    }
   },
   {
@@ -3771,7 +3771,7 @@
    "source": {
     "title": "Lilac",
     "url": "https://roblox-the-portal.fandom.com/wiki/Lilac",
-    "fetchedAt": "2026-12-10T20:52:39.320Z"
+    "fetchedAt": "2027-01-02T01:17:41.161Z"
    }
   },
   {
@@ -3818,7 +3818,7 @@
    "source": {
     "title": "Lycaros",
     "url": "https://roblox-the-portal.fandom.com/wiki/Lycaros",
-    "fetchedAt": "2026-12-10T20:52:39.490Z"
+    "fetchedAt": "2027-01-02T01:17:41.712Z"
    }
   },
   {
@@ -3932,7 +3932,7 @@
    "source": {
     "title": "Mosscap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Mosscap",
-    "fetchedAt": "2026-12-10T20:52:41.315Z"
+    "fetchedAt": "2027-01-02T01:17:43.523Z"
    }
   },
   {
@@ -4186,7 +4186,7 @@
    "source": {
     "title": "Nocturne",
     "url": "https://roblox-the-portal.fandom.com/wiki/Nocturne",
-    "fetchedAt": "2026-12-10T20:52:42.802Z"
+    "fetchedAt": "2027-01-02T01:17:44.198Z"
    }
   },
   {
@@ -4440,7 +4440,7 @@
    "source": {
     "title": "Parasol",
     "url": "https://roblox-the-portal.fandom.com/wiki/Parasol",
-    "fetchedAt": "2026-12-10T20:52:43.945Z"
+    "fetchedAt": "2027-01-02T01:17:44.735Z"
    }
   },
   {
@@ -4708,7 +4708,7 @@
    "source": {
     "title": "Patch Hound",
     "url": "https://roblox-the-portal.fandom.com/wiki/Patch_Hound",
-    "fetchedAt": "2026-12-10T20:52:45.010Z"
+    "fetchedAt": "2027-01-02T01:17:45.427Z"
    }
   },
   {
@@ -4941,7 +4941,7 @@
    "source": {
     "title": "Queen Bakung",
     "url": "https://roblox-the-portal.fandom.com/wiki/Queen_Bakung",
-    "fetchedAt": "2026-12-10T20:52:45.198Z"
+    "fetchedAt": "2027-01-02T01:17:45.976Z"
    }
   },
   {
@@ -5154,7 +5154,7 @@
    "source": {
     "title": "Rootlash",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rootlash",
-    "fetchedAt": "2026-12-10T20:52:46.639Z"
+    "fetchedAt": "2027-01-02T01:17:46.579Z"
    }
   },
   {
@@ -5373,7 +5373,7 @@
    "source": {
     "title": "Sagefrog",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sagefrog",
-    "fetchedAt": "2026-12-10T20:52:47.631Z"
+    "fetchedAt": "2027-01-02T01:17:47.166Z"
    }
   },
   {
@@ -5642,7 +5642,7 @@
    "source": {
     "title": "Scarecrow Goblin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scarecrow_Goblin",
-    "fetchedAt": "2026-12-10T20:52:48.652Z"
+    "fetchedAt": "2027-01-02T01:17:47.751Z"
    }
   },
   {
@@ -5911,7 +5911,7 @@
    "source": {
     "title": "Sir Brankal",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sir_Brankal",
-    "fetchedAt": "2026-12-10T20:52:48.878Z"
+    "fetchedAt": "2027-01-02T01:17:48.339Z"
    }
   },
   {
@@ -5941,7 +5941,7 @@
      "Attack": "Attack 1",
      "Type": "Ranged",
      "Cooldown (sec)": "2",
-     "Damage multiplier": "1.5"
+     "Damage multiplier": "2.2"
     }
    ],
    "drops": [
@@ -6124,7 +6124,7 @@
    "source": {
     "title": "Spigot",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spigot",
-    "fetchedAt": "2026-12-10T20:52:50.233Z"
+    "fetchedAt": "2027-01-02T01:17:48.911Z"
    }
   },
   {
@@ -6379,7 +6379,7 @@
    "source": {
     "title": "Splinter",
     "url": "https://roblox-the-portal.fandom.com/wiki/Splinter",
-    "fetchedAt": "2026-12-10T20:52:51.273Z"
+    "fetchedAt": "2027-01-02T01:17:49.528Z"
    }
   },
   {
@@ -6647,7 +6647,7 @@
    "source": {
     "title": "Spore Deer",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spore_Deer",
-    "fetchedAt": "2026-12-10T20:52:52.393Z"
+    "fetchedAt": "2027-01-02T01:17:50.180Z"
    }
   },
   {
@@ -6761,7 +6761,7 @@
    "source": {
     "title": "Spotcap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spotcap",
-    "fetchedAt": "2026-12-10T20:52:52.592Z"
+    "fetchedAt": "2027-01-02T01:17:50.749Z"
    }
   },
   {
@@ -7031,7 +7031,7 @@
    "source": {
     "title": "Tin Tortoise",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tin_Tortoise",
-    "fetchedAt": "2026-12-10T20:52:53.190Z"
+    "fetchedAt": "2027-01-02T01:17:51.346Z"
    }
   }
  ]

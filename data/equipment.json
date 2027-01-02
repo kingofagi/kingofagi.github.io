@@ -3,8 +3,8 @@
   "dataset": "equipment",
   "license": "CC BY-SA 3.0",
   "attribution": "ข้อมูลจาก The Portal Wiki (https://roblox-the-portal.fandom.com) โดยผู้ร่วมเขียนวิกิ — สัญญาอนุญาต CC BY-SA 3.0 · ดูลิงก์ต้นทางในฟิลด์ source ของแต่ละรายการ",
-  "generatedAt": "2026-12-10T20:56:26.924Z",
-  "count": 278
+  "generatedAt": "2027-01-02T01:21:16.482Z",
+  "count": 280
  },
  "items": [
   {
@@ -42,7 +42,7 @@
    "source": {
     "title": "Aegis Wings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Aegis_Wings",
-    "fetchedAt": "2026-12-10T20:53:33.656Z"
+    "fetchedAt": "2027-01-02T01:18:22.556Z"
    }
   },
   {
@@ -162,7 +162,7 @@
    "source": {
     "title": "Amber Carapace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Amber_Carapace",
-    "fetchedAt": "2026-12-10T20:53:34.370Z"
+    "fetchedAt": "2027-01-02T01:18:23.184Z"
    }
   },
   {
@@ -258,7 +258,7 @@
    "source": {
     "title": "Amber Fists",
     "url": "https://roblox-the-portal.fandom.com/wiki/Amber_Fists",
-    "fetchedAt": "2026-12-10T20:53:34.851Z"
+    "fetchedAt": "2027-01-02T01:18:23.749Z"
    }
   },
   {
@@ -361,7 +361,7 @@
    "source": {
     "title": "Amber Mallet",
     "url": "https://roblox-the-portal.fandom.com/wiki/Amber_Mallet",
-    "fetchedAt": "2026-12-10T20:53:35.511Z"
+    "fetchedAt": "2027-01-02T01:18:24.331Z"
    }
   },
   {
@@ -455,7 +455,7 @@
    "source": {
     "title": "Amethyst Dirk",
     "url": "https://roblox-the-portal.fandom.com/wiki/Amethyst_Dirk",
-    "fetchedAt": "2026-12-10T20:53:36.107Z"
+    "fetchedAt": "2027-01-02T01:18:24.939Z"
    }
   },
   {
@@ -515,7 +515,7 @@
    "source": {
     "title": "Angry Pumpkin Head",
     "url": "https://roblox-the-portal.fandom.com/wiki/Angry_Pumpkin_Head",
-    "fetchedAt": "2026-12-10T20:53:36.658Z"
+    "fetchedAt": "2027-01-02T01:18:25.561Z"
    }
   },
   {
@@ -562,7 +562,7 @@
    "source": {
     "title": "Archivist Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Archivist_Hat",
-    "fetchedAt": "2026-12-10T20:53:37.265Z"
+    "fetchedAt": "2027-01-02T01:18:26.111Z"
    }
   },
   {
@@ -592,7 +592,7 @@
    "source": {
     "title": "Archivist Robe (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Archivist_Robe_(Feminine)",
-    "fetchedAt": "2026-12-10T20:53:37.927Z"
+    "fetchedAt": "2027-01-02T01:18:26.780Z"
    }
   },
   {
@@ -625,7 +625,7 @@
    "source": {
     "title": "Axe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Axe",
-    "fetchedAt": "2026-12-10T20:53:39.069Z"
+    "fetchedAt": "2027-01-02T01:18:27.977Z"
    }
   },
   {
@@ -707,7 +707,7 @@
    "source": {
     "title": "Azrael Dagger",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Dagger",
-    "fetchedAt": "2026-12-10T20:53:39.667Z"
+    "fetchedAt": "2027-01-02T01:18:28.595Z"
    }
   },
   {
@@ -781,7 +781,7 @@
    "source": {
     "title": "Azrael Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Greatsword",
-    "fetchedAt": "2026-12-10T20:53:40.289Z"
+    "fetchedAt": "2027-01-02T01:18:29.134Z"
    }
   },
   {
@@ -871,7 +871,7 @@
    "source": {
     "title": "Azrael Longbow",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Longbow",
-    "fetchedAt": "2026-12-10T20:53:40.881Z"
+    "fetchedAt": "2027-01-02T01:18:29.737Z"
    }
   },
   {
@@ -945,7 +945,7 @@
    "source": {
     "title": "Azrael Mace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Mace",
-    "fetchedAt": "2026-12-10T20:53:41.491Z"
+    "fetchedAt": "2027-01-02T01:18:30.341Z"
    }
   },
   {
@@ -1019,7 +1019,7 @@
    "source": {
     "title": "Azrael Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Maul",
-    "fetchedAt": "2026-12-10T20:53:42.078Z"
+    "fetchedAt": "2027-01-02T01:18:30.919Z"
    }
   },
   {
@@ -1100,7 +1100,7 @@
    "source": {
     "title": "Azrael Shield",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Shield",
-    "fetchedAt": "2026-12-10T20:53:42.664Z"
+    "fetchedAt": "2027-01-02T01:18:31.511Z"
    }
   },
   {
@@ -1182,7 +1182,7 @@
    "source": {
     "title": "Azrael Staff",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Staff",
-    "fetchedAt": "2026-12-10T20:53:43.285Z"
+    "fetchedAt": "2027-01-02T01:18:32.105Z"
    }
   },
   {
@@ -1256,7 +1256,7 @@
    "source": {
     "title": "Azrael Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Sword",
-    "fetchedAt": "2026-12-10T20:53:43.874Z"
+    "fetchedAt": "2027-01-02T01:18:32.704Z"
    }
   },
   {
@@ -1338,7 +1338,7 @@
    "source": {
     "title": "Azrael Wand",
     "url": "https://roblox-the-portal.fandom.com/wiki/Azrael_Wand",
-    "fetchedAt": "2026-12-10T20:53:44.476Z"
+    "fetchedAt": "2027-01-02T01:18:33.332Z"
    }
   },
   {
@@ -1385,7 +1385,7 @@
    "source": {
     "title": "Bakung Mask",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bakung_Mask",
-    "fetchedAt": "2026-12-10T20:53:45.110Z"
+    "fetchedAt": "2027-01-02T01:18:33.959Z"
    }
   },
   {
@@ -1432,7 +1432,7 @@
    "source": {
     "title": "Bandit Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bandit_Hat",
-    "fetchedAt": "2026-12-10T20:53:45.684Z"
+    "fetchedAt": "2027-01-02T01:18:34.535Z"
    }
   },
   {
@@ -1516,7 +1516,7 @@
    "source": {
     "title": "Barrel Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Barrel_Boots",
-    "fetchedAt": "2026-12-10T20:53:46.253Z"
+    "fetchedAt": "2027-01-02T01:18:35.201Z"
    }
   },
   {
@@ -1632,7 +1632,7 @@
    "source": {
     "title": "Barrel Plate",
     "url": "https://roblox-the-portal.fandom.com/wiki/Barrel_Plate",
-    "fetchedAt": "2026-12-10T20:53:46.843Z"
+    "fetchedAt": "2027-01-02T01:18:35.747Z"
    }
   },
   {
@@ -1679,7 +1679,7 @@
    "source": {
     "title": "Batwing Headband",
     "url": "https://roblox-the-portal.fandom.com/wiki/Batwing_Headband",
-    "fetchedAt": "2026-12-10T20:53:47.464Z"
+    "fetchedAt": "2027-01-02T01:18:36.293Z"
    }
   },
   {
@@ -1708,7 +1708,7 @@
    "source": {
     "title": "Batwing Pickaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Batwing_Pickaxe",
-    "fetchedAt": "2026-12-10T20:53:48.124Z"
+    "fetchedAt": "2027-01-02T01:18:36.998Z"
    }
   },
   {
@@ -1790,7 +1790,7 @@
    "source": {
     "title": "Behemoth Dagger",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Dagger",
-    "fetchedAt": "2026-12-10T20:53:48.733Z"
+    "fetchedAt": "2027-01-02T01:18:37.553Z"
    }
   },
   {
@@ -1864,7 +1864,7 @@
    "source": {
     "title": "Behemoth Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Greatsword",
-    "fetchedAt": "2026-12-10T20:53:49.297Z"
+    "fetchedAt": "2027-01-02T01:18:38.108Z"
    }
   },
   {
@@ -1954,7 +1954,7 @@
    "source": {
     "title": "Behemoth Longbow",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Longbow",
-    "fetchedAt": "2026-12-10T20:53:49.870Z"
+    "fetchedAt": "2027-01-02T01:18:38.707Z"
    }
   },
   {
@@ -2028,7 +2028,7 @@
    "source": {
     "title": "Behemoth Mace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Mace",
-    "fetchedAt": "2026-12-10T20:53:50.487Z"
+    "fetchedAt": "2027-01-02T01:18:39.341Z"
    }
   },
   {
@@ -2102,7 +2102,7 @@
    "source": {
     "title": "Behemoth Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Maul",
-    "fetchedAt": "2026-12-10T20:53:51.090Z"
+    "fetchedAt": "2027-01-02T01:18:39.967Z"
    }
   },
   {
@@ -2183,7 +2183,7 @@
    "source": {
     "title": "Behemoth Shield",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Shield",
-    "fetchedAt": "2026-12-10T20:53:51.669Z"
+    "fetchedAt": "2027-01-02T01:18:40.517Z"
    }
   },
   {
@@ -2265,7 +2265,7 @@
    "source": {
     "title": "Behemoth Staff",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Staff",
-    "fetchedAt": "2026-12-10T20:53:52.274Z"
+    "fetchedAt": "2027-01-02T01:18:41.129Z"
    }
   },
   {
@@ -2339,7 +2339,7 @@
    "source": {
     "title": "Behemoth Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Sword",
-    "fetchedAt": "2026-12-10T20:53:52.964Z"
+    "fetchedAt": "2027-01-02T01:18:41.848Z"
    }
   },
   {
@@ -2421,7 +2421,7 @@
    "source": {
     "title": "Behemoth Wand",
     "url": "https://roblox-the-portal.fandom.com/wiki/Behemoth_Wand",
-    "fetchedAt": "2026-12-10T20:53:53.515Z"
+    "fetchedAt": "2027-01-02T01:18:42.417Z"
    }
   },
   {
@@ -2456,7 +2456,7 @@
    "source": {
     "title": "Bib Apron (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bib_Apron_(Unisex)",
-    "fetchedAt": "2026-12-10T20:53:54.109Z"
+    "fetchedAt": "2027-01-02T01:18:42.907Z"
    }
   },
   {
@@ -2507,7 +2507,7 @@
    "source": {
     "title": "Bone Bite",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bone_Bite",
-    "fetchedAt": "2026-12-10T20:53:54.683Z"
+    "fetchedAt": "2027-01-02T01:18:43.553Z"
    }
   },
   {
@@ -2554,7 +2554,7 @@
    "source": {
     "title": "Brankal Mask",
     "url": "https://roblox-the-portal.fandom.com/wiki/Brankal_Mask",
-    "fetchedAt": "2026-12-10T20:53:55.216Z"
+    "fetchedAt": "2027-01-02T01:18:44.104Z"
    }
   },
   {
@@ -2657,7 +2657,7 @@
    "source": {
     "title": "Briar Blade",
     "url": "https://roblox-the-portal.fandom.com/wiki/Briar_Blade",
-    "fetchedAt": "2026-12-10T20:53:55.878Z"
+    "fetchedAt": "2027-01-02T01:18:44.706Z"
    }
   },
   {
@@ -2777,7 +2777,7 @@
    "source": {
     "title": "Briar Hauberk",
     "url": "https://roblox-the-portal.fandom.com/wiki/Briar_Hauberk",
-    "fetchedAt": "2026-12-10T20:53:56.534Z"
+    "fetchedAt": "2027-01-02T01:18:45.456Z"
    }
   },
   {
@@ -2842,7 +2842,7 @@
    "source": {
     "title": "Bronze Tribridge Trophy",
     "url": "https://roblox-the-portal.fandom.com/wiki/Bronze_Tribridge_Trophy",
-    "fetchedAt": "2026-12-10T20:53:57.081Z"
+    "fetchedAt": "2027-01-02T01:18:45.917Z"
    }
   },
   {
@@ -2889,7 +2889,7 @@
    "source": {
     "title": "Buried Axe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Buried_Axe",
-    "fetchedAt": "2026-12-10T20:53:57.786Z"
+    "fetchedAt": "2027-01-02T01:18:46.500Z"
    }
   },
   {
@@ -2983,7 +2983,7 @@
    "source": {
     "title": "Caged Prism",
     "url": "https://roblox-the-portal.fandom.com/wiki/Caged_Prism",
-    "fetchedAt": "2026-12-10T20:53:58.296Z"
+    "fetchedAt": "2027-01-02T01:18:47.157Z"
    }
   },
   {
@@ -3021,7 +3021,7 @@
    "source": {
     "title": "Camp Rucksack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Camp_Rucksack",
-    "fetchedAt": "2026-12-10T20:53:58.914Z"
+    "fetchedAt": "2027-01-02T01:18:47.765Z"
    }
   },
   {
@@ -3113,7 +3113,7 @@
    "source": {
     "title": "Can Crushers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Can_Crushers",
-    "fetchedAt": "2026-12-10T20:53:59.481Z"
+    "fetchedAt": "2027-01-02T01:18:48.328Z"
    }
   },
   {
@@ -3147,7 +3147,7 @@
    "source": {
     "title": "Candlestick",
     "url": "https://roblox-the-portal.fandom.com/wiki/Candlestick",
-    "fetchedAt": "2026-12-10T20:54:00.123Z"
+    "fetchedAt": "2027-01-02T01:18:48.964Z"
    }
   },
   {
@@ -3176,7 +3176,7 @@
    "source": {
     "title": "Candy Cane Axe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Candy_Cane_Axe",
-    "fetchedAt": "2026-12-10T20:54:00.759Z"
+    "fetchedAt": "2027-01-02T01:18:49.604Z"
    }
   },
   {
@@ -3214,7 +3214,7 @@
    "source": {
     "title": "Caravan Pack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Caravan_Pack",
-    "fetchedAt": "2026-12-10T20:54:01.265Z"
+    "fetchedAt": "2027-01-02T01:18:50.144Z"
    }
   },
   {
@@ -3261,7 +3261,7 @@
    "source": {
     "title": "Cat Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cat_Hood",
-    "fetchedAt": "2026-12-10T20:54:01.915Z"
+    "fetchedAt": "2027-01-02T01:18:50.719Z"
    }
   },
   {
@@ -3290,7 +3290,7 @@
    "source": {
     "title": "Christmas Fishing Rod",
     "url": "https://roblox-the-portal.fandom.com/wiki/Christmas_Fishing_Rod",
-    "fetchedAt": "2026-12-10T20:54:02.491Z"
+    "fetchedAt": "2027-01-02T01:18:51.308Z"
    }
   },
   {
@@ -3376,7 +3376,7 @@
    "source": {
     "title": "Claymore",
     "url": "https://roblox-the-portal.fandom.com/wiki/Claymore",
-    "fetchedAt": "2026-12-10T20:54:03.069Z"
+    "fetchedAt": "2027-01-02T01:18:51.922Z"
    }
   },
   {
@@ -3406,7 +3406,7 @@
    "source": {
     "title": "Commoner Trousers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Commoner_Trousers",
-    "fetchedAt": "2026-12-10T20:54:03.674Z"
+    "fetchedAt": "2027-01-02T01:18:52.549Z"
    }
   },
   {
@@ -3436,7 +3436,7 @@
    "source": {
     "title": "Commoner Tunic",
     "url": "https://roblox-the-portal.fandom.com/wiki/Commoner_Tunic",
-    "fetchedAt": "2026-12-10T20:54:04.280Z"
+    "fetchedAt": "2027-01-02T01:18:53.114Z"
    }
   },
   {
@@ -3494,7 +3494,7 @@
    "source": {
     "title": "Copper Band",
     "url": "https://roblox-the-portal.fandom.com/wiki/Copper_Band",
-    "fetchedAt": "2026-12-10T20:54:04.891Z"
+    "fetchedAt": "2027-01-02T01:18:53.793Z"
    }
   },
   {
@@ -3532,7 +3532,7 @@
    "source": {
     "title": "Crystal Wings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Crystal_Wings",
-    "fetchedAt": "2026-12-10T20:54:05.443Z"
+    "fetchedAt": "2027-01-02T01:18:54.289Z"
    }
   },
   {
@@ -3614,7 +3614,7 @@
    "source": {
     "title": "Cyanbloom",
     "url": "https://roblox-the-portal.fandom.com/wiki/Cyanbloom",
-    "fetchedAt": "2026-12-10T20:54:06.063Z"
+    "fetchedAt": "2027-01-02T01:18:54.950Z"
    }
   },
   {
@@ -3722,7 +3722,7 @@
    "source": {
     "title": "Damascus Blade",
     "url": "https://roblox-the-portal.fandom.com/wiki/Damascus_Blade",
-    "fetchedAt": "2026-12-10T20:54:06.715Z"
+    "fetchedAt": "2027-01-02T01:18:55.498Z"
    }
   },
   {
@@ -3838,7 +3838,7 @@
    "source": {
     "title": "Damascus Dirk",
     "url": "https://roblox-the-portal.fandom.com/wiki/Damascus_Dirk",
-    "fetchedAt": "2026-12-10T20:54:07.295Z"
+    "fetchedAt": "2027-01-02T01:18:56.173Z"
    }
   },
   {
@@ -3946,7 +3946,7 @@
    "source": {
     "title": "Damascus Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Damascus_Greatsword",
-    "fetchedAt": "2026-12-10T20:54:07.876Z"
+    "fetchedAt": "2027-01-02T01:18:56.688Z"
    }
   },
   {
@@ -3976,7 +3976,7 @@
    "source": {
     "title": "Denim Overalls (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Denim_Overalls_(Unisex)",
-    "fetchedAt": "2026-12-10T20:54:08.517Z"
+    "fetchedAt": "2027-01-02T01:18:57.340Z"
    }
   },
   {
@@ -4023,7 +4023,7 @@
    "source": {
     "title": "Detective Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Detective_Hat",
-    "fetchedAt": "2026-12-10T20:54:09.127Z"
+    "fetchedAt": "2027-01-02T01:18:57.926Z"
    }
   },
   {
@@ -4105,7 +4105,7 @@
    "source": {
     "title": "Dewdrop",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dewdrop",
-    "fetchedAt": "2026-12-10T20:54:09.699Z"
+    "fetchedAt": "2027-01-02T01:18:58.557Z"
    }
   },
   {
@@ -4193,7 +4193,7 @@
    "source": {
     "title": "Dewstep Slippers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dewstep_Slippers",
-    "fetchedAt": "2026-12-10T20:54:10.347Z"
+    "fetchedAt": "2027-01-02T01:18:59.207Z"
    }
   },
   {
@@ -4267,7 +4267,7 @@
    "source": {
     "title": "Driftwood Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Driftwood_Maul",
-    "fetchedAt": "2026-12-10T20:54:10.925Z"
+    "fetchedAt": "2027-01-02T01:18:59.705Z"
    }
   },
   {
@@ -4343,7 +4343,7 @@
    "source": {
     "title": "Duskmantle Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Boots",
-    "fetchedAt": "2026-12-10T20:54:11.543Z"
+    "fetchedAt": "2027-01-02T01:19:00.382Z"
    }
   },
   {
@@ -4451,7 +4451,7 @@
    "source": {
     "title": "Duskmantle Coat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Coat",
-    "fetchedAt": "2026-12-10T20:54:12.100Z"
+    "fetchedAt": "2027-01-02T01:19:00.950Z"
    }
   },
   {
@@ -4535,7 +4535,7 @@
    "source": {
     "title": "Duskmantle Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Gloves",
-    "fetchedAt": "2026-12-10T20:54:12.757Z"
+    "fetchedAt": "2027-01-02T01:19:01.562Z"
    }
   },
   {
@@ -4643,7 +4643,7 @@
    "source": {
     "title": "Duskmantle Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Hat",
-    "fetchedAt": "2026-12-10T20:54:13.289Z"
+    "fetchedAt": "2027-01-02T01:19:02.142Z"
    }
   },
   {
@@ -4751,7 +4751,7 @@
    "source": {
     "title": "Duskmantle Skirt",
     "url": "https://roblox-the-portal.fandom.com/wiki/Duskmantle_Skirt",
-    "fetchedAt": "2026-12-10T20:54:13.909Z"
+    "fetchedAt": "2027-01-02T01:19:02.761Z"
    }
   },
   {
@@ -4818,7 +4818,7 @@
    "source": {
     "title": "Dustwalker Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Boots",
-    "fetchedAt": "2026-12-10T20:54:14.541Z"
+    "fetchedAt": "2027-01-02T01:19:03.331Z"
    }
   },
   {
@@ -4893,7 +4893,7 @@
    "source": {
     "title": "Dustwalker Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Gloves",
-    "fetchedAt": "2026-12-10T20:54:15.073Z"
+    "fetchedAt": "2027-01-02T01:19:03.984Z"
    }
   },
   {
@@ -4992,7 +4992,7 @@
    "source": {
     "title": "Dustwalker Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Hood",
-    "fetchedAt": "2026-12-10T20:54:15.684Z"
+    "fetchedAt": "2027-01-02T01:19:04.579Z"
    }
   },
   {
@@ -5091,7 +5091,7 @@
    "source": {
     "title": "Dustwalker Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Pants",
-    "fetchedAt": "2026-12-10T20:54:16.308Z"
+    "fetchedAt": "2027-01-02T01:19:05.162Z"
    }
   },
   {
@@ -5190,7 +5190,7 @@
    "source": {
     "title": "Dustwalker Vest",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dustwalker_Vest",
-    "fetchedAt": "2026-12-10T20:54:16.880Z"
+    "fetchedAt": "2027-01-02T01:19:05.718Z"
    }
   },
   {
@@ -5220,7 +5220,7 @@
    "source": {
     "title": "Dwarven Dress (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Dwarven_Dress_(Feminine)",
-    "fetchedAt": "2026-12-10T20:54:17.500Z"
+    "fetchedAt": "2027-01-02T01:19:06.335Z"
    }
   },
   {
@@ -5340,7 +5340,7 @@
    "source": {
     "title": "Elder Bark Helm",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elder_Bark_Helm",
-    "fetchedAt": "2026-12-10T20:54:18.059Z"
+    "fetchedAt": "2027-01-02T01:19:06.927Z"
    }
   },
   {
@@ -5456,7 +5456,7 @@
    "source": {
     "title": "Electrum Orrery",
     "url": "https://roblox-the-portal.fandom.com/wiki/Electrum_Orrery",
-    "fetchedAt": "2026-12-10T20:54:18.722Z"
+    "fetchedAt": "2027-01-02T01:19:07.536Z"
    }
   },
   {
@@ -5572,7 +5572,7 @@
    "source": {
     "title": "Electrum Scepter",
     "url": "https://roblox-the-portal.fandom.com/wiki/Electrum_Scepter",
-    "fetchedAt": "2026-12-10T20:54:19.396Z"
+    "fetchedAt": "2027-01-02T01:19:08.187Z"
    }
   },
   {
@@ -5619,7 +5619,7 @@
    "source": {
     "title": "Elf Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Hat",
-    "fetchedAt": "2026-12-10T20:54:19.920Z"
+    "fetchedAt": "2027-01-02T01:19:08.705Z"
    }
   },
   {
@@ -5649,7 +5649,7 @@
    "source": {
     "title": "Elf Shoes (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Shoes_(Unisex)",
-    "fetchedAt": "2026-12-10T20:54:20.543Z"
+    "fetchedAt": "2027-01-02T01:19:09.369Z"
    }
   },
   {
@@ -5679,7 +5679,7 @@
    "source": {
     "title": "Elf Shorts (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Shorts_(Unisex)",
-    "fetchedAt": "2026-12-10T20:54:21.121Z"
+    "fetchedAt": "2027-01-02T01:19:09.966Z"
    }
   },
   {
@@ -5714,7 +5714,7 @@
    "source": {
     "title": "Elf Stockings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Stockings",
-    "fetchedAt": "2026-12-10T20:54:21.699Z"
+    "fetchedAt": "2027-01-02T01:19:10.547Z"
    }
   },
   {
@@ -5744,7 +5744,7 @@
    "source": {
     "title": "Elf Tunic (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Elf_Tunic_(Unisex)",
-    "fetchedAt": "2026-12-10T20:54:22.374Z"
+    "fetchedAt": "2027-01-02T01:19:11.107Z"
    }
   },
   {
@@ -5826,7 +5826,7 @@
    "source": {
     "title": "Emerald Amulet",
     "url": "https://roblox-the-portal.fandom.com/wiki/Emerald_Amulet",
-    "fetchedAt": "2026-12-10T20:54:22.900Z"
+    "fetchedAt": "2027-01-02T01:19:11.709Z"
    }
   },
   {
@@ -5868,7 +5868,7 @@
    "source": {
     "title": "Errand Pack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Errand_Pack",
-    "fetchedAt": "2026-12-10T20:54:24.533Z"
+    "fetchedAt": "2027-01-02T01:19:12.923Z"
    }
   },
   {
@@ -5906,7 +5906,7 @@
    "source": {
     "title": "Expedition Pack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Expedition_Pack",
-    "fetchedAt": "2026-12-10T20:54:25.070Z"
+    "fetchedAt": "2027-01-02T01:19:13.496Z"
    }
   },
   {
@@ -5940,7 +5940,7 @@
    "source": {
     "title": "Feather Duster",
     "url": "https://roblox-the-portal.fandom.com/wiki/Feather_Duster",
-    "fetchedAt": "2026-12-10T20:54:25.609Z"
+    "fetchedAt": "2027-01-02T01:19:14.096Z"
    }
   },
   {
@@ -5987,7 +5987,7 @@
    "source": {
     "title": "Feather Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Feather_Hat",
-    "fetchedAt": "2026-12-10T20:54:26.289Z"
+    "fetchedAt": "2027-01-02T01:19:14.758Z"
    }
   },
   {
@@ -6079,7 +6079,7 @@
    "source": {
     "title": "Fingerless Rags",
     "url": "https://roblox-the-portal.fandom.com/wiki/Fingerless_Rags",
-    "fetchedAt": "2026-12-10T20:54:26.929Z"
+    "fetchedAt": "2027-01-02T01:19:15.391Z"
    }
   },
   {
@@ -6112,7 +6112,7 @@
    "source": {
     "title": "Fishing Rod",
     "url": "https://roblox-the-portal.fandom.com/wiki/Fishing_Rod",
-    "fetchedAt": "2026-12-10T20:54:27.462Z"
+    "fetchedAt": "2027-01-02T01:19:15.885Z"
    }
   },
   {
@@ -6142,7 +6142,7 @@
    "source": {
     "title": "Flannel Shirt (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Flannel_Shirt_(Unisex)",
-    "fetchedAt": "2026-12-10T20:54:28.093Z"
+    "fetchedAt": "2027-01-02T01:19:16.537Z"
    }
   },
   {
@@ -6258,7 +6258,7 @@
    "source": {
     "title": "Floppsy Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Floppsy_Hood",
-    "fetchedAt": "2026-12-10T20:54:28.674Z"
+    "fetchedAt": "2027-01-02T01:19:17.179Z"
    }
   },
   {
@@ -6369,7 +6369,7 @@
    "source": {
     "title": "Forest Stag",
     "url": "https://roblox-the-portal.fandom.com/wiki/Forest_Stag",
-    "fetchedAt": "2026-12-10T20:54:29.279Z"
+    "fetchedAt": "2027-01-02T01:19:17.714Z"
    }
   },
   {
@@ -6416,7 +6416,7 @@
    "source": {
     "title": "Forgemaster Cap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Forgemaster_Cap",
-    "fetchedAt": "2026-12-10T20:54:29.891Z"
+    "fetchedAt": "2027-01-02T01:19:18.301Z"
    }
   },
   {
@@ -6446,7 +6446,7 @@
    "source": {
     "title": "Forgemaster Cuirass (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Forgemaster_Cuirass_(Masculine)",
-    "fetchedAt": "2026-12-10T20:54:30.491Z"
+    "fetchedAt": "2027-01-02T01:19:18.909Z"
    }
   },
   {
@@ -6476,7 +6476,7 @@
    "source": {
     "title": "Forgemaster Kilt (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Forgemaster_Kilt_(Masculine)",
-    "fetchedAt": "2026-12-10T20:54:31.037Z"
+    "fetchedAt": "2027-01-02T01:19:19.533Z"
    }
   },
   {
@@ -6527,7 +6527,7 @@
    "source": {
     "title": "Fortune Clover",
     "url": "https://roblox-the-portal.fandom.com/wiki/Fortune_Clover",
-    "fetchedAt": "2026-12-10T20:54:31.774Z"
+    "fetchedAt": "2027-01-02T01:19:20.156Z"
    }
   },
   {
@@ -6574,7 +6574,7 @@
    "source": {
     "title": "Fox Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Fox_Hood",
-    "fetchedAt": "2026-12-10T20:54:32.329Z"
+    "fetchedAt": "2027-01-02T01:19:20.767Z"
    }
   },
   {
@@ -6693,7 +6693,7 @@
    "source": {
     "title": "Gearstring",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gearstring",
-    "fetchedAt": "2026-12-10T20:54:32.914Z"
+    "fetchedAt": "2027-01-02T01:19:21.339Z"
    }
   },
   {
@@ -6722,7 +6722,7 @@
    "source": {
     "title": "Glow Bat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Glow_Bat",
-    "fetchedAt": "2026-12-10T20:54:34.110Z"
+    "fetchedAt": "2027-01-02T01:19:22.572Z"
    }
   },
   {
@@ -6751,7 +6751,7 @@
    "source": {
     "title": "Glow Wisp",
     "url": "https://roblox-the-portal.fandom.com/wiki/Glow_Wisp",
-    "fetchedAt": "2026-12-10T20:54:34.671Z"
+    "fetchedAt": "2027-01-02T01:19:23.113Z"
    }
   },
   {
@@ -6862,7 +6862,7 @@
    "source": {
     "title": "Goblin Fork Stabber",
     "url": "https://roblox-the-portal.fandom.com/wiki/Goblin_Fork_Stabber",
-    "fetchedAt": "2026-12-10T20:54:35.321Z"
+    "fetchedAt": "2027-01-02T01:19:23.754Z"
    }
   },
   {
@@ -6924,7 +6924,7 @@
    "source": {
     "title": "Gold Pendant",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gold_Pendant",
-    "fetchedAt": "2026-12-10T20:54:35.996Z"
+    "fetchedAt": "2027-01-02T01:19:24.385Z"
    }
   },
   {
@@ -6989,7 +6989,7 @@
    "source": {
     "title": "Gold Tribridge Trophy",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gold_Tribridge_Trophy",
-    "fetchedAt": "2026-12-10T20:54:36.490Z"
+    "fetchedAt": "2027-01-02T01:19:24.906Z"
    }
   },
   {
@@ -7019,7 +7019,7 @@
    "source": {
     "title": "Gothic Blouse (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Blouse_(Feminine)",
-    "fetchedAt": "2026-12-10T20:54:37.110Z"
+    "fetchedAt": "2027-01-02T01:19:25.528Z"
    }
   },
   {
@@ -7066,7 +7066,7 @@
    "source": {
     "title": "Gothic Cavalier Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Cavalier_Hat",
-    "fetchedAt": "2026-12-10T20:54:37.650Z"
+    "fetchedAt": "2027-01-02T01:19:26.122Z"
    }
   },
   {
@@ -7105,7 +7105,7 @@
    "source": {
     "title": "Gothic Headdress",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Headdress",
-    "fetchedAt": "2026-12-10T20:54:38.277Z"
+    "fetchedAt": "2027-01-02T01:19:26.709Z"
    }
   },
   {
@@ -7135,7 +7135,7 @@
    "source": {
     "title": "Gothic Skirt (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Skirt_(Feminine)",
-    "fetchedAt": "2026-12-10T20:54:38.905Z"
+    "fetchedAt": "2027-01-02T01:19:27.310Z"
    }
   },
   {
@@ -7165,7 +7165,7 @@
    "source": {
     "title": "Gothic Waistcoat (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Gothic_Waistcoat_(Masculine)",
-    "fetchedAt": "2026-12-10T20:54:39.483Z"
+    "fetchedAt": "2027-01-02T01:19:27.958Z"
    }
   },
   {
@@ -7204,7 +7204,7 @@
    "source": {
     "title": "Green Santa Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Green_Santa_Hat",
-    "fetchedAt": "2026-12-10T20:54:40.102Z"
+    "fetchedAt": "2027-01-02T01:19:28.516Z"
    }
   },
   {
@@ -7237,7 +7237,7 @@
    "source": {
     "title": "Harvest Basket",
     "url": "https://roblox-the-portal.fandom.com/wiki/Harvest_Basket",
-    "fetchedAt": "2026-12-10T20:54:40.699Z"
+    "fetchedAt": "2027-01-02T01:19:29.114Z"
    }
   },
   {
@@ -7340,7 +7340,7 @@
    "source": {
     "title": "Heartwood Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Heartwood_Maul",
-    "fetchedAt": "2026-12-10T20:54:41.262Z"
+    "fetchedAt": "2027-01-02T01:19:29.720Z"
    }
   },
   {
@@ -7373,7 +7373,7 @@
    "source": {
     "title": "Hoe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Hoe",
-    "fetchedAt": "2026-12-10T20:54:41.848Z"
+    "fetchedAt": "2027-01-02T01:19:30.288Z"
    }
   },
   {
@@ -7484,7 +7484,7 @@
    "source": {
     "title": "Hummingbird Bloom",
     "url": "https://roblox-the-portal.fandom.com/wiki/Hummingbird_Bloom",
-    "fetchedAt": "2026-12-10T20:54:42.496Z"
+    "fetchedAt": "2027-01-02T01:19:30.917Z"
    }
   },
   {
@@ -7586,7 +7586,66 @@
    "source": {
     "title": "Hunting Bow",
     "url": "https://roblox-the-portal.fandom.com/wiki/Hunting_Bow",
-    "fetchedAt": "2026-12-10T20:54:43.063Z"
+    "fetchedAt": "2027-01-02T01:19:31.494Z"
+   }
+  },
+  {
+   "name": "Ice Fairy",
+   "tier": "T1",
+   "type": "Tool",
+   "slot": "Lantern",
+   "weaponType": null,
+   "handType": null,
+   "statRequirement": null,
+   "stats": [],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [],
+   "sources": [
+    {
+     "source": "Event",
+     "details": "A prize of the Christmas Party on 26 December 2026, only given that night."
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Tools",
+    "T1 Equipment"
+   ],
+   "source": {
+    "title": "Ice Fairy",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Ice_Fairy",
+    "fetchedAt": "2027-01-02T01:19:32.134Z"
+   }
+  },
+  {
+   "name": "Ice Skates (Unisex)",
+   "tier": "T3",
+   "type": "Cosmetic Shoes",
+   "slot": "Outer Shoes",
+   "weaponType": null,
+   "handType": null,
+   "statRequirement": null,
+   "stats": [],
+   "attributes": {},
+   "transmute": [],
+   "recipe": [],
+   "sources": [
+    {
+     "source": "Event",
+     "details": "A prize of the Christmas Party on 26 December 2026, only given that night."
+    }
+   ],
+   "categories": [
+    "Equipment",
+    "Cosmetics",
+    "Outer Shoes",
+    "T3 Equipment"
+   ],
+   "source": {
+    "title": "Ice Skates (Unisex)",
+    "url": "https://roblox-the-portal.fandom.com/wiki/Ice_Skates_(Unisex)",
+    "fetchedAt": "2027-01-02T01:19:32.779Z"
    }
   },
   {
@@ -7648,7 +7707,7 @@
    "source": {
     "title": "Iron Cuff",
     "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Cuff",
-    "fetchedAt": "2026-12-10T20:54:43.674Z"
+    "fetchedAt": "2027-01-02T01:19:33.304Z"
    }
   },
   {
@@ -7734,7 +7793,7 @@
    "source": {
     "title": "Iron Hammer",
     "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Hammer",
-    "fetchedAt": "2026-12-10T20:54:44.340Z"
+    "fetchedAt": "2027-01-02T01:19:33.934Z"
    }
   },
   {
@@ -7812,7 +7871,7 @@
    "source": {
     "title": "Iron Mace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Mace",
-    "fetchedAt": "2026-12-10T20:54:44.945Z"
+    "fetchedAt": "2027-01-02T01:19:34.663Z"
    }
   },
   {
@@ -7898,7 +7957,7 @@
    "source": {
     "title": "Iron Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Iron_Sword",
-    "fetchedAt": "2026-12-10T20:54:45.473Z"
+    "fetchedAt": "2027-01-02T01:19:35.144Z"
    }
   },
   {
@@ -8009,7 +8068,7 @@
    "source": {
     "title": "Junk Totem",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junk_Totem",
-    "fetchedAt": "2026-12-10T20:54:46.082Z"
+    "fetchedAt": "2027-01-02T01:19:35.770Z"
    }
   },
   {
@@ -8112,7 +8171,7 @@
    "source": {
     "title": "Junkblade",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junkblade",
-    "fetchedAt": "2026-12-10T20:54:46.739Z"
+    "fetchedAt": "2027-01-02T01:19:36.283Z"
    }
   },
   {
@@ -8228,7 +8287,7 @@
    "source": {
     "title": "Junker Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junker_Pants",
-    "fetchedAt": "2026-12-10T20:54:47.282Z"
+    "fetchedAt": "2027-01-02T01:19:36.980Z"
    }
   },
   {
@@ -8257,7 +8316,7 @@
    "source": {
     "title": "Junkgear Pickaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Junkgear_Pickaxe",
-    "fetchedAt": "2026-12-10T20:54:48.023Z"
+    "fetchedAt": "2027-01-02T01:19:37.532Z"
    }
   },
   {
@@ -8360,7 +8419,7 @@
    "source": {
     "title": "Kettle Crown",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Crown",
-    "fetchedAt": "2026-12-10T20:54:48.483Z"
+    "fetchedAt": "2027-01-02T01:19:38.110Z"
    }
   },
   {
@@ -8463,7 +8522,7 @@
    "source": {
     "title": "Kettle Greaves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Greaves",
-    "fetchedAt": "2026-12-10T20:54:49.047Z"
+    "fetchedAt": "2027-01-02T01:19:38.698Z"
    }
   },
   {
@@ -8542,7 +8601,7 @@
    "source": {
     "title": "Kettle Mitts",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Mitts",
-    "fetchedAt": "2026-12-10T20:54:49.672Z"
+    "fetchedAt": "2027-01-02T01:19:39.321Z"
    }
   },
   {
@@ -8613,7 +8672,7 @@
    "source": {
     "title": "Kettle Stompers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Kettle_Stompers",
-    "fetchedAt": "2026-12-10T20:54:50.333Z"
+    "fetchedAt": "2027-01-02T01:19:39.945Z"
    }
   },
   {
@@ -8694,7 +8753,7 @@
    "source": {
     "title": "Knotwood Round",
     "url": "https://roblox-the-portal.fandom.com/wiki/Knotwood_Round",
-    "fetchedAt": "2026-12-10T20:54:50.926Z"
+    "fetchedAt": "2027-01-02T01:19:40.530Z"
    }
   },
   {
@@ -8727,7 +8786,7 @@
    "source": {
     "title": "Lantern",
     "url": "https://roblox-the-portal.fandom.com/wiki/Lantern",
-    "fetchedAt": "2026-12-10T20:54:51.492Z"
+    "fetchedAt": "2027-01-02T01:19:41.184Z"
    }
   },
   {
@@ -8769,7 +8828,7 @@
    "source": {
     "title": "Leather Knapsack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leather_Knapsack",
-    "fetchedAt": "2026-12-10T20:54:52.125Z"
+    "fetchedAt": "2027-01-02T01:19:41.686Z"
    }
   },
   {
@@ -8843,7 +8902,7 @@
    "source": {
     "title": "Leviathan Cutlass",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Cutlass",
-    "fetchedAt": "2026-12-10T20:54:52.709Z"
+    "fetchedAt": "2027-01-02T01:19:42.366Z"
    }
   },
   {
@@ -8925,7 +8984,7 @@
    "source": {
     "title": "Leviathan Dagger",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Dagger",
-    "fetchedAt": "2026-12-10T20:54:53.286Z"
+    "fetchedAt": "2027-01-02T01:19:42.915Z"
    }
   },
   {
@@ -8999,7 +9058,7 @@
    "source": {
     "title": "Leviathan Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Greatsword",
-    "fetchedAt": "2026-12-10T20:54:53.890Z"
+    "fetchedAt": "2027-01-02T01:19:43.486Z"
    }
   },
   {
@@ -9073,7 +9132,7 @@
    "source": {
     "title": "Leviathan Hammer",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Hammer",
-    "fetchedAt": "2026-12-10T20:54:54.552Z"
+    "fetchedAt": "2027-01-02T01:19:44.164Z"
    }
   },
   {
@@ -9163,7 +9222,7 @@
    "source": {
     "title": "Leviathan Longbow",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Longbow",
-    "fetchedAt": "2026-12-10T20:54:55.045Z"
+    "fetchedAt": "2027-01-02T01:19:44.681Z"
    }
   },
   {
@@ -9237,7 +9296,7 @@
    "source": {
     "title": "Leviathan Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Maul",
-    "fetchedAt": "2026-12-10T20:54:55.702Z"
+    "fetchedAt": "2027-01-02T01:19:45.409Z"
    }
   },
   {
@@ -9318,7 +9377,7 @@
    "source": {
     "title": "Leviathan Shield",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Shield",
-    "fetchedAt": "2026-12-10T20:54:56.332Z"
+    "fetchedAt": "2027-01-02T01:19:45.990Z"
    }
   },
   {
@@ -9400,7 +9459,7 @@
    "source": {
     "title": "Leviathan Trident",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Trident",
-    "fetchedAt": "2026-12-10T20:54:56.972Z"
+    "fetchedAt": "2027-01-02T01:19:46.520Z"
    }
   },
   {
@@ -9482,7 +9541,7 @@
    "source": {
     "title": "Leviathan Wand",
     "url": "https://roblox-the-portal.fandom.com/wiki/Leviathan_Wand",
-    "fetchedAt": "2026-12-10T20:54:57.475Z"
+    "fetchedAt": "2027-01-02T01:19:47.152Z"
    }
   },
   {
@@ -9511,7 +9570,7 @@
    "source": {
     "title": "Living Candles",
     "url": "https://roblox-the-portal.fandom.com/wiki/Living_Candles",
-    "fetchedAt": "2026-12-10T20:54:58.122Z"
+    "fetchedAt": "2027-01-02T01:19:47.699Z"
    }
   },
   {
@@ -9540,7 +9599,7 @@
    "source": {
     "title": "Milk Pail",
     "url": "https://roblox-the-portal.fandom.com/wiki/Milk_Pail",
-    "fetchedAt": "2026-12-10T20:54:58.619Z"
+    "fetchedAt": "2027-01-02T01:19:48.386Z"
    }
   },
   {
@@ -9660,7 +9719,7 @@
    "source": {
     "title": "Moss Veil",
     "url": "https://roblox-the-portal.fandom.com/wiki/Moss_Veil",
-    "fetchedAt": "2026-12-10T20:54:59.238Z"
+    "fetchedAt": "2027-01-02T01:19:48.984Z"
    }
   },
   {
@@ -9734,7 +9793,7 @@
    "source": {
     "title": "Mossback",
     "url": "https://roblox-the-portal.fandom.com/wiki/Mossback",
-    "fetchedAt": "2026-12-10T20:54:59.895Z"
+    "fetchedAt": "2027-01-02T01:19:49.496Z"
    }
   },
   {
@@ -9781,7 +9840,7 @@
    "source": {
     "title": "Noble Beret",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Beret",
-    "fetchedAt": "2026-12-10T20:55:00.507Z"
+    "fetchedAt": "2027-01-02T01:19:50.213Z"
    }
   },
   {
@@ -9811,7 +9870,7 @@
    "source": {
     "title": "Noble Blouse (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Blouse_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:01.127Z"
+    "fetchedAt": "2027-01-02T01:19:50.713Z"
    }
   },
   {
@@ -9841,7 +9900,7 @@
    "source": {
     "title": "Noble Boots (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Boots_(Masculine)",
-    "fetchedAt": "2026-12-10T20:55:01.709Z"
+    "fetchedAt": "2027-01-02T01:19:51.335Z"
    }
   },
   {
@@ -9871,7 +9930,7 @@
    "source": {
     "title": "Noble Breeches (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Breeches_(Masculine)",
-    "fetchedAt": "2026-12-10T20:55:02.290Z"
+    "fetchedAt": "2027-01-02T01:19:51.953Z"
    }
   },
   {
@@ -9901,7 +9960,7 @@
    "source": {
     "title": "Noble Coat (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Coat_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:02.920Z"
+    "fetchedAt": "2027-01-02T01:19:52.605Z"
    }
   },
   {
@@ -9931,7 +9990,7 @@
    "source": {
     "title": "Noble Coat (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Coat_(Masculine)",
-    "fetchedAt": "2026-12-10T20:55:03.527Z"
+    "fetchedAt": "2027-01-02T01:19:53.128Z"
    }
   },
   {
@@ -9961,7 +10020,7 @@
    "source": {
     "title": "Noble Court Gloves (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Court_Gloves_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:04.079Z"
+    "fetchedAt": "2027-01-02T01:19:53.760Z"
    }
   },
   {
@@ -10008,7 +10067,7 @@
    "source": {
     "title": "Noble Ribbon",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Ribbon",
-    "fetchedAt": "2026-12-10T20:55:04.744Z"
+    "fetchedAt": "2027-01-02T01:19:54.450Z"
    }
   },
   {
@@ -10038,7 +10097,7 @@
    "source": {
     "title": "Noble Shoes (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Shoes_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:05.286Z"
+    "fetchedAt": "2027-01-02T01:19:54.908Z"
    }
   },
   {
@@ -10068,7 +10127,7 @@
    "source": {
     "title": "Noble Skirt (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Skirt_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:05.880Z"
+    "fetchedAt": "2027-01-02T01:19:55.511Z"
    }
   },
   {
@@ -10098,7 +10157,7 @@
    "source": {
     "title": "Noble Trousers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Trousers",
-    "fetchedAt": "2026-12-10T20:55:06.517Z"
+    "fetchedAt": "2027-01-02T01:19:56.120Z"
    }
   },
   {
@@ -10128,7 +10187,7 @@
    "source": {
     "title": "Noble Vest (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Vest_(Masculine)",
-    "fetchedAt": "2026-12-10T20:55:07.114Z"
+    "fetchedAt": "2027-01-02T01:19:56.735Z"
    }
   },
   {
@@ -10158,7 +10217,7 @@
    "source": {
     "title": "Noble Vestments",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Vestments",
-    "fetchedAt": "2026-12-10T20:55:07.683Z"
+    "fetchedAt": "2027-01-02T01:19:57.289Z"
    }
   },
   {
@@ -10188,7 +10247,7 @@
    "source": {
     "title": "Noble Winter Gloves (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Noble_Winter_Gloves_(Masculine)",
-    "fetchedAt": "2026-12-10T20:55:08.276Z"
+    "fetchedAt": "2027-01-02T01:19:57.930Z"
    }
   },
   {
@@ -10227,7 +10286,7 @@
    "source": {
     "title": "Nutcracker Mustache",
     "url": "https://roblox-the-portal.fandom.com/wiki/Nutcracker_Mustache",
-    "fetchedAt": "2026-12-10T20:55:09.047Z"
+    "fetchedAt": "2027-01-02T01:19:58.603Z"
    }
   },
   {
@@ -10274,7 +10333,7 @@
    "source": {
     "title": "Nutcracker Shako",
     "url": "https://roblox-the-portal.fandom.com/wiki/Nutcracker_Shako",
-    "fetchedAt": "2026-12-10T20:55:09.520Z"
+    "fetchedAt": "2027-01-02T01:19:59.124Z"
    }
   },
   {
@@ -10384,7 +10443,7 @@
    "source": {
     "title": "Oakward",
     "url": "https://roblox-the-portal.fandom.com/wiki/Oakward",
-    "fetchedAt": "2026-12-10T20:55:10.106Z"
+    "fetchedAt": "2027-01-02T01:19:59.841Z"
    }
   },
   {
@@ -10460,7 +10519,7 @@
    "source": {
     "title": "Outrider Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Boots",
-    "fetchedAt": "2026-12-10T20:55:12.508Z"
+    "fetchedAt": "2027-01-02T01:20:02.126Z"
    }
   },
   {
@@ -10544,7 +10603,7 @@
    "source": {
     "title": "Outrider Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Gloves",
-    "fetchedAt": "2026-12-10T20:55:13.200Z"
+    "fetchedAt": "2027-01-02T01:20:02.799Z"
    }
   },
   {
@@ -10652,7 +10711,7 @@
    "source": {
     "title": "Outrider Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Hood",
-    "fetchedAt": "2026-12-10T20:55:13.726Z"
+    "fetchedAt": "2027-01-02T01:20:03.310Z"
    }
   },
   {
@@ -10760,7 +10819,7 @@
    "source": {
     "title": "Outrider Jerkin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Jerkin",
-    "fetchedAt": "2026-12-10T20:55:14.360Z"
+    "fetchedAt": "2027-01-02T01:20:03.904Z"
    }
   },
   {
@@ -10868,7 +10927,7 @@
    "source": {
     "title": "Outrider Skirt",
     "url": "https://roblox-the-portal.fandom.com/wiki/Outrider_Skirt",
-    "fetchedAt": "2026-12-10T20:55:14.909Z"
+    "fetchedAt": "2027-01-02T01:20:04.509Z"
    }
   },
   {
@@ -10897,7 +10956,7 @@
    "source": {
     "title": "Pale Wisp",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pale_Wisp",
-    "fetchedAt": "2026-12-10T20:55:15.502Z"
+    "fetchedAt": "2027-01-02T01:20:05.137Z"
    }
   },
   {
@@ -10944,7 +11003,7 @@
    "source": {
     "title": "Patchhound Cap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Patchhound_Cap",
-    "fetchedAt": "2026-12-10T20:55:16.126Z"
+    "fetchedAt": "2027-01-02T01:20:05.709Z"
    }
   },
   {
@@ -11060,7 +11119,7 @@
    "source": {
     "title": "Patchwork Robe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Patchwork_Robe",
-    "fetchedAt": "2026-12-10T20:55:16.705Z"
+    "fetchedAt": "2027-01-02T01:20:06.291Z"
    }
   },
   {
@@ -11090,7 +11149,7 @@
    "source": {
     "title": "Peasant Blouse (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Blouse_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:17.371Z"
+    "fetchedAt": "2027-01-02T01:20:06.983Z"
    }
   },
   {
@@ -11120,7 +11179,7 @@
    "source": {
     "title": "Peasant Boots (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Boots_(Masculine)",
-    "fetchedAt": "2026-12-10T20:55:18.032Z"
+    "fetchedAt": "2027-01-02T01:20:07.618Z"
    }
   },
   {
@@ -11150,7 +11209,7 @@
    "source": {
     "title": "Peasant Farm Gloves (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Farm_Gloves_(Masculine)",
-    "fetchedAt": "2026-12-10T20:55:18.486Z"
+    "fetchedAt": "2027-01-02T01:20:08.145Z"
    }
   },
   {
@@ -11197,7 +11256,7 @@
    "source": {
     "title": "Peasant Flat Cap",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Flat_Cap",
-    "fetchedAt": "2026-12-10T20:55:19.068Z"
+    "fetchedAt": "2027-01-02T01:20:08.688Z"
    }
   },
   {
@@ -11244,7 +11303,7 @@
    "source": {
     "title": "Peasant Headscarf",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Headscarf",
-    "fetchedAt": "2026-12-10T20:55:19.679Z"
+    "fetchedAt": "2027-01-02T01:20:09.341Z"
    }
   },
   {
@@ -11291,7 +11350,7 @@
    "source": {
     "title": "Peasant Kerchief",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Kerchief",
-    "fetchedAt": "2026-12-10T20:55:20.407Z"
+    "fetchedAt": "2027-01-02T01:20:10.015Z"
    }
   },
   {
@@ -11321,7 +11380,7 @@
    "source": {
     "title": "Peasant Shoes (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Shoes_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:20.892Z"
+    "fetchedAt": "2027-01-02T01:20:10.519Z"
    }
   },
   {
@@ -11351,7 +11410,7 @@
    "source": {
     "title": "Peasant Skirt (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Skirt_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:21.550Z"
+    "fetchedAt": "2027-01-02T01:20:11.131Z"
    }
   },
   {
@@ -11381,7 +11440,7 @@
    "source": {
     "title": "Peasant Smock (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Smock_(Masculine)",
-    "fetchedAt": "2026-12-10T20:55:22.079Z"
+    "fetchedAt": "2027-01-02T01:20:11.720Z"
    }
   },
   {
@@ -11411,7 +11470,7 @@
    "source": {
     "title": "Peasant Trousers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Trousers",
-    "fetchedAt": "2026-12-10T20:55:22.753Z"
+    "fetchedAt": "2027-01-02T01:20:12.314Z"
    }
   },
   {
@@ -11441,7 +11500,7 @@
    "source": {
     "title": "Peasant Tunic",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Tunic",
-    "fetchedAt": "2026-12-10T20:55:23.384Z"
+    "fetchedAt": "2027-01-02T01:20:12.968Z"
    }
   },
   {
@@ -11471,7 +11530,7 @@
    "source": {
     "title": "Peasant Work Gloves (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Work_Gloves_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:23.884Z"
+    "fetchedAt": "2027-01-02T01:20:13.531Z"
    }
   },
   {
@@ -11501,7 +11560,7 @@
    "source": {
     "title": "Peasant Workpants (Masculine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peasant_Workpants_(Masculine)",
-    "fetchedAt": "2026-12-10T20:55:24.569Z"
+    "fetchedAt": "2027-01-02T01:20:14.143Z"
    }
   },
   {
@@ -11612,7 +11671,7 @@
    "source": {
     "title": "Peekaboo",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peekaboo",
-    "fetchedAt": "2026-12-10T20:55:25.168Z"
+    "fetchedAt": "2027-01-02T01:20:14.735Z"
    }
   },
   {
@@ -11650,7 +11709,7 @@
    "source": {
     "title": "Peppermint Wings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Peppermint_Wings",
-    "fetchedAt": "2026-12-10T20:55:25.731Z"
+    "fetchedAt": "2027-01-02T01:20:15.302Z"
    }
   },
   {
@@ -11770,7 +11829,7 @@
    "source": {
     "title": "Petrified Greaves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Petrified_Greaves",
-    "fetchedAt": "2026-12-10T20:55:26.370Z"
+    "fetchedAt": "2027-01-02T01:20:15.904Z"
    }
   },
   {
@@ -11803,7 +11862,7 @@
    "source": {
     "title": "Pickaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pickaxe",
-    "fetchedAt": "2026-12-10T20:55:26.906Z"
+    "fetchedAt": "2027-01-02T01:20:16.526Z"
    }
   },
   {
@@ -11855,7 +11914,7 @@
    "source": {
     "title": "Pig Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pig_Hat",
-    "fetchedAt": "2026-12-10T20:55:27.581Z"
+    "fetchedAt": "2027-01-02T01:20:17.183Z"
    }
   },
   {
@@ -11899,7 +11958,7 @@
    "source": {
     "title": "Pig Snout",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pig_Snout",
-    "fetchedAt": "2026-12-10T20:55:28.126Z"
+    "fetchedAt": "2027-01-02T01:20:17.779Z"
    }
   },
   {
@@ -12015,7 +12074,7 @@
    "source": {
     "title": "Pipe Greaves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pipe_Greaves",
-    "fetchedAt": "2026-12-10T20:55:28.695Z"
+    "fetchedAt": "2027-01-02T01:20:18.330Z"
    }
   },
   {
@@ -12062,7 +12121,7 @@
    "source": {
     "title": "Plague Mask",
     "url": "https://roblox-the-portal.fandom.com/wiki/Plague_Mask",
-    "fetchedAt": "2026-12-10T20:55:29.333Z"
+    "fetchedAt": "2027-01-02T01:20:18.883Z"
    }
   },
   {
@@ -12101,7 +12160,7 @@
    "source": {
     "title": "Plaid Santa Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Plaid_Santa_Hat",
-    "fetchedAt": "2026-12-10T20:55:29.894Z"
+    "fetchedAt": "2027-01-02T01:20:19.510Z"
    }
   },
   {
@@ -12131,7 +12190,7 @@
    "source": {
     "title": "Plaid Scarf (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Plaid_Scarf_(Unisex)",
-    "fetchedAt": "2026-12-10T20:55:30.546Z"
+    "fetchedAt": "2027-01-02T01:20:20.085Z"
    }
   },
   {
@@ -12234,7 +12293,7 @@
    "source": {
     "title": "Pot Armor",
     "url": "https://roblox-the-portal.fandom.com/wiki/Pot_Armor",
-    "fetchedAt": "2026-12-10T20:55:31.116Z"
+    "fetchedAt": "2027-01-02T01:20:20.755Z"
    }
   },
   {
@@ -12318,7 +12377,7 @@
    "source": {
     "title": "Ragwrap Sandals",
     "url": "https://roblox-the-portal.fandom.com/wiki/Ragwrap_Sandals",
-    "fetchedAt": "2026-12-10T20:55:31.777Z"
+    "fetchedAt": "2027-01-02T01:20:21.344Z"
    }
   },
   {
@@ -12426,7 +12485,7 @@
    "source": {
     "title": "Raven Cuirass",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Cuirass",
-    "fetchedAt": "2026-12-10T20:55:32.342Z"
+    "fetchedAt": "2027-01-02T01:20:21.913Z"
    }
   },
   {
@@ -12510,7 +12569,7 @@
    "source": {
     "title": "Raven Gauntlets",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Gauntlets",
-    "fetchedAt": "2026-12-10T20:55:33.077Z"
+    "fetchedAt": "2027-01-02T01:20:22.620Z"
    }
   },
   {
@@ -12586,7 +12645,7 @@
    "source": {
     "title": "Raven Sabatons",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Sabatons",
-    "fetchedAt": "2026-12-10T20:55:33.520Z"
+    "fetchedAt": "2027-01-02T01:20:23.085Z"
    }
   },
   {
@@ -12694,7 +12753,7 @@
    "source": {
     "title": "Raven Sallet",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Sallet",
-    "fetchedAt": "2026-12-10T20:55:34.104Z"
+    "fetchedAt": "2027-01-02T01:20:23.744Z"
    }
   },
   {
@@ -12802,7 +12861,7 @@
    "source": {
     "title": "Raven Tassets",
     "url": "https://roblox-the-portal.fandom.com/wiki/Raven_Tassets",
-    "fetchedAt": "2026-12-10T20:55:34.735Z"
+    "fetchedAt": "2027-01-02T01:20:24.278Z"
    }
   },
   {
@@ -12917,7 +12976,7 @@
    "source": {
     "title": "Ravencrest",
     "url": "https://roblox-the-portal.fandom.com/wiki/Ravencrest",
-    "fetchedAt": "2026-12-10T20:55:35.478Z"
+    "fetchedAt": "2027-01-02T01:20:25.028Z"
    }
   },
   {
@@ -12959,7 +13018,7 @@
    "source": {
     "title": "Rolling Pin",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rolling_Pin",
-    "fetchedAt": "2026-12-10T20:55:35.965Z"
+    "fetchedAt": "2027-01-02T01:20:25.518Z"
    }
   },
   {
@@ -13062,7 +13121,7 @@
    "source": {
     "title": "Rootcleaver",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rootcleaver",
-    "fetchedAt": "2026-12-10T20:55:36.517Z"
+    "fetchedAt": "2027-01-02T01:20:26.074Z"
    }
   },
   {
@@ -13150,7 +13209,7 @@
    "source": {
     "title": "Rootwalkers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rootwalkers",
-    "fetchedAt": "2026-12-10T20:55:37.107Z"
+    "fetchedAt": "2027-01-02T01:20:26.764Z"
    }
   },
   {
@@ -13270,7 +13329,7 @@
    "source": {
     "title": "Rootweave Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rootweave_Pants",
-    "fetchedAt": "2026-12-10T20:55:37.720Z"
+    "fetchedAt": "2027-01-02T01:20:27.303Z"
    }
   },
   {
@@ -13344,7 +13403,7 @@
    "source": {
     "title": "Ruby Bangle",
     "url": "https://roblox-the-portal.fandom.com/wiki/Ruby_Bangle",
-    "fetchedAt": "2026-12-10T20:55:38.332Z"
+    "fetchedAt": "2027-01-02T01:20:27.966Z"
    }
   },
   {
@@ -13447,7 +13506,7 @@
    "source": {
     "title": "Rusty Cleaver",
     "url": "https://roblox-the-portal.fandom.com/wiki/Rusty_Cleaver",
-    "fetchedAt": "2026-12-10T20:55:39.032Z"
+    "fetchedAt": "2027-01-02T01:20:28.547Z"
    }
   },
   {
@@ -13477,7 +13536,7 @@
    "source": {
     "title": "Santa Breeches (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Santa_Breeches_(Unisex)",
-    "fetchedAt": "2026-12-10T20:55:39.552Z"
+    "fetchedAt": "2027-01-02T01:20:29.281Z"
    }
   },
   {
@@ -13507,7 +13566,7 @@
    "source": {
     "title": "Santa Coat (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Santa_Coat_(Unisex)",
-    "fetchedAt": "2026-12-10T20:55:40.180Z"
+    "fetchedAt": "2027-01-02T01:20:29.737Z"
    }
   },
   {
@@ -13546,7 +13605,7 @@
    "source": {
     "title": "Santa Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Santa_Hat",
-    "fetchedAt": "2026-12-10T20:55:40.750Z"
+    "fetchedAt": "2027-01-02T01:20:30.292Z"
    }
   },
   {
@@ -13636,7 +13695,7 @@
    "source": {
     "title": "Sapling Bow",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sapling_Bow",
-    "fetchedAt": "2026-12-10T20:55:41.372Z"
+    "fetchedAt": "2027-01-02T01:20:30.930Z"
    }
   },
   {
@@ -13665,7 +13724,7 @@
    "source": {
     "title": "Scissors",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scissors",
-    "fetchedAt": "2026-12-10T20:55:41.929Z"
+    "fetchedAt": "2027-01-02T01:20:31.529Z"
    }
   },
   {
@@ -13757,7 +13816,7 @@
    "source": {
     "title": "Scrap Gauntlets",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scrap_Gauntlets",
-    "fetchedAt": "2026-12-10T20:55:42.553Z"
+    "fetchedAt": "2027-01-02T01:20:32.126Z"
    }
   },
   {
@@ -13860,7 +13919,7 @@
    "source": {
     "title": "Scrap Sledge",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scrap_Sledge",
-    "fetchedAt": "2026-12-10T20:55:43.152Z"
+    "fetchedAt": "2027-01-02T01:20:32.765Z"
    }
   },
   {
@@ -13976,7 +14035,7 @@
    "source": {
     "title": "Scrapmail",
     "url": "https://roblox-the-portal.fandom.com/wiki/Scrapmail",
-    "fetchedAt": "2026-12-10T20:55:43.729Z"
+    "fetchedAt": "2027-01-02T01:20:33.278Z"
    }
   },
   {
@@ -14058,7 +14117,7 @@
    "source": {
     "title": "Seraph Dagger",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Dagger",
-    "fetchedAt": "2026-12-10T20:55:44.290Z"
+    "fetchedAt": "2027-01-02T01:20:33.910Z"
    }
   },
   {
@@ -14132,7 +14191,7 @@
    "source": {
     "title": "Seraph Greatsword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Greatsword",
-    "fetchedAt": "2026-12-10T20:55:45.010Z"
+    "fetchedAt": "2027-01-02T01:20:34.518Z"
    }
   },
   {
@@ -14222,7 +14281,7 @@
    "source": {
     "title": "Seraph Longbow",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Longbow",
-    "fetchedAt": "2026-12-10T20:55:45.576Z"
+    "fetchedAt": "2027-01-02T01:20:35.078Z"
    }
   },
   {
@@ -14296,7 +14355,7 @@
    "source": {
     "title": "Seraph Mace",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Mace",
-    "fetchedAt": "2026-12-10T20:55:46.186Z"
+    "fetchedAt": "2027-01-02T01:20:35.735Z"
    }
   },
   {
@@ -14370,7 +14429,7 @@
    "source": {
     "title": "Seraph Maul",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Maul",
-    "fetchedAt": "2026-12-10T20:55:46.730Z"
+    "fetchedAt": "2027-01-02T01:20:36.302Z"
    }
   },
   {
@@ -14451,7 +14510,7 @@
    "source": {
     "title": "Seraph Shield",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Shield",
-    "fetchedAt": "2026-12-10T20:55:47.357Z"
+    "fetchedAt": "2027-01-02T01:20:36.918Z"
    }
   },
   {
@@ -14533,7 +14592,7 @@
    "source": {
     "title": "Seraph Staff",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Staff",
-    "fetchedAt": "2026-12-10T20:55:47.933Z"
+    "fetchedAt": "2027-01-02T01:20:37.494Z"
    }
   },
   {
@@ -14607,7 +14666,7 @@
    "source": {
     "title": "Seraph Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Sword",
-    "fetchedAt": "2026-12-10T20:55:48.605Z"
+    "fetchedAt": "2027-01-02T01:20:38.106Z"
    }
   },
   {
@@ -14689,7 +14748,7 @@
    "source": {
     "title": "Seraph Wand",
     "url": "https://roblox-the-portal.fandom.com/wiki/Seraph_Wand",
-    "fetchedAt": "2026-12-10T20:55:49.148Z"
+    "fetchedAt": "2027-01-02T01:20:38.679Z"
    }
   },
   {
@@ -14749,7 +14808,7 @@
    "source": {
     "title": "Silly Pumpkin Head",
     "url": "https://roblox-the-portal.fandom.com/wiki/Silly_Pumpkin_Head",
-    "fetchedAt": "2026-12-10T20:55:50.907Z"
+    "fetchedAt": "2027-01-02T01:20:40.495Z"
    }
   },
   {
@@ -14807,7 +14866,7 @@
    "source": {
     "title": "Silver Chain",
     "url": "https://roblox-the-portal.fandom.com/wiki/Silver_Chain",
-    "fetchedAt": "2026-12-10T20:55:51.539Z"
+    "fetchedAt": "2027-01-02T01:20:41.111Z"
    }
   },
   {
@@ -14872,7 +14931,7 @@
    "source": {
     "title": "Silver Tribridge Trophy",
     "url": "https://roblox-the-portal.fandom.com/wiki/Silver_Tribridge_Trophy",
-    "fetchedAt": "2026-12-10T20:55:52.104Z"
+    "fetchedAt": "2027-01-02T01:20:41.694Z"
    }
   },
   {
@@ -14901,7 +14960,7 @@
    "source": {
     "title": "Skullbone Pickaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Skullbone_Pickaxe",
-    "fetchedAt": "2026-12-10T20:55:52.711Z"
+    "fetchedAt": "2027-01-02T01:20:42.296Z"
    }
   },
   {
@@ -14961,7 +15020,7 @@
    "source": {
     "title": "Sneaky Pumpkin Head",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sneaky_Pumpkin_Head",
-    "fetchedAt": "2026-12-10T20:55:53.305Z"
+    "fetchedAt": "2027-01-02T01:20:42.885Z"
    }
   },
   {
@@ -15000,7 +15059,7 @@
    "source": {
     "title": "Snowflake Santa Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Snowflake_Santa_Hat",
-    "fetchedAt": "2026-12-10T20:55:53.954Z"
+    "fetchedAt": "2027-01-02T01:20:43.535Z"
    }
   },
   {
@@ -15116,7 +15175,7 @@
    "source": {
     "title": "Soupbucket",
     "url": "https://roblox-the-portal.fandom.com/wiki/Soupbucket",
-    "fetchedAt": "2026-12-10T20:55:54.525Z"
+    "fetchedAt": "2027-01-02T01:20:44.078Z"
    }
   },
   {
@@ -15179,7 +15238,7 @@
    "source": {
     "title": "Spirit Glider",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spirit_Glider",
-    "fetchedAt": "2026-12-10T20:55:55.115Z"
+    "fetchedAt": "2027-01-02T01:20:44.770Z"
    }
   },
   {
@@ -15299,7 +15358,7 @@
    "source": {
     "title": "Spore Vest",
     "url": "https://roblox-the-portal.fandom.com/wiki/Spore_Vest",
-    "fetchedAt": "2026-12-10T20:55:55.756Z"
+    "fetchedAt": "2027-01-02T01:20:45.306Z"
    }
   },
   {
@@ -15415,7 +15474,7 @@
    "source": {
     "title": "Stitched Leggings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Stitched_Leggings",
-    "fetchedAt": "2026-12-10T20:55:56.418Z"
+    "fetchedAt": "2027-01-02T01:20:45.938Z"
    }
   },
   {
@@ -15503,7 +15562,7 @@
    "source": {
     "title": "Stonebark Greaves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Stonebark_Greaves",
-    "fetchedAt": "2026-12-10T20:55:56.960Z"
+    "fetchedAt": "2027-01-02T01:20:46.470Z"
    }
   },
   {
@@ -15558,7 +15617,7 @@
    "source": {
     "title": "Straw Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Straw_Hat",
-    "fetchedAt": "2026-12-10T20:55:57.522Z"
+    "fetchedAt": "2027-01-02T01:20:47.102Z"
    }
   },
   {
@@ -15588,7 +15647,7 @@
    "source": {
     "title": "Sylvan Bodice (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sylvan_Bodice_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:58.165Z"
+    "fetchedAt": "2027-01-02T01:20:47.736Z"
    }
   },
   {
@@ -15618,7 +15677,7 @@
    "source": {
     "title": "Sylvan Skirt (Feminine)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Sylvan_Skirt_(Feminine)",
-    "fetchedAt": "2026-12-10T20:55:58.741Z"
+    "fetchedAt": "2027-01-02T01:20:48.297Z"
    }
   },
   {
@@ -15726,7 +15785,7 @@
    "source": {
     "title": "Tempered Hammer",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tempered_Hammer",
-    "fetchedAt": "2026-12-10T20:55:59.432Z"
+    "fetchedAt": "2027-01-02T01:20:48.895Z"
    }
   },
   {
@@ -15850,7 +15909,7 @@
    "source": {
     "title": "Tempered Longbow",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tempered_Longbow",
-    "fetchedAt": "2026-12-10T20:55:59.910Z"
+    "fetchedAt": "2027-01-02T01:20:49.573Z"
    }
   },
   {
@@ -15958,7 +16017,7 @@
    "source": {
     "title": "Tempered Poleaxe",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tempered_Poleaxe",
-    "fetchedAt": "2026-12-10T20:56:00.785Z"
+    "fetchedAt": "2027-01-02T01:20:50.107Z"
    }
   },
   {
@@ -16054,7 +16113,7 @@
    "source": {
     "title": "Thorngrasp",
     "url": "https://roblox-the-portal.fandom.com/wiki/Thorngrasp",
-    "fetchedAt": "2026-12-10T20:56:01.149Z"
+    "fetchedAt": "2027-01-02T01:20:50.800Z"
    }
   },
   {
@@ -16174,7 +16233,7 @@
    "source": {
     "title": "Thornguard Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Thornguard_Hood",
-    "fetchedAt": "2026-12-10T20:56:01.763Z"
+    "fetchedAt": "2027-01-02T01:20:51.365Z"
    }
   },
   {
@@ -16285,7 +16344,7 @@
    "source": {
     "title": "Thornprick",
     "url": "https://roblox-the-portal.fandom.com/wiki/Thornprick",
-    "fetchedAt": "2026-12-10T20:56:02.402Z"
+    "fetchedAt": "2027-01-02T01:20:51.964Z"
    }
   },
   {
@@ -16380,7 +16439,7 @@
    "source": {
     "title": "Tin Can Smasher",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tin_Can_Smasher",
-    "fetchedAt": "2026-12-10T20:56:02.986Z"
+    "fetchedAt": "2027-01-02T01:20:52.560Z"
    }
   },
   {
@@ -16464,7 +16523,7 @@
    "source": {
     "title": "Tin Treaders",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tin_Treaders",
-    "fetchedAt": "2026-12-10T20:56:03.535Z"
+    "fetchedAt": "2027-01-02T01:20:53.197Z"
    }
   },
   {
@@ -16511,7 +16570,7 @@
    "source": {
     "title": "Tinker's Goggles",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tinker's_Goggles",
-    "fetchedAt": "2026-12-10T20:56:04.150Z"
+    "fetchedAt": "2027-01-02T01:20:53.688Z"
    }
   },
   {
@@ -16582,7 +16641,7 @@
    "source": {
     "title": "Trailblazer Boots",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Boots",
-    "fetchedAt": "2026-12-10T20:56:05.338Z"
+    "fetchedAt": "2027-01-02T01:20:54.947Z"
    }
   },
   {
@@ -16661,7 +16720,7 @@
    "source": {
     "title": "Trailblazer Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Gloves",
-    "fetchedAt": "2026-12-10T20:56:05.943Z"
+    "fetchedAt": "2027-01-02T01:20:55.552Z"
    }
   },
   {
@@ -16764,7 +16823,7 @@
    "source": {
     "title": "Trailblazer Hood",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Hood",
-    "fetchedAt": "2026-12-10T20:56:06.521Z"
+    "fetchedAt": "2027-01-02T01:20:56.142Z"
    }
   },
   {
@@ -16867,7 +16926,7 @@
    "source": {
     "title": "Trailblazer Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Pants",
-    "fetchedAt": "2026-12-10T20:56:07.131Z"
+    "fetchedAt": "2027-01-02T01:20:56.722Z"
    }
   },
   {
@@ -16970,7 +17029,7 @@
    "source": {
     "title": "Trailblazer Vest",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trailblazer_Vest",
-    "fetchedAt": "2026-12-10T20:56:07.719Z"
+    "fetchedAt": "2027-01-02T01:20:57.276Z"
    }
   },
   {
@@ -17076,7 +17135,7 @@
    "source": {
     "title": "Trashcan Lid",
     "url": "https://roblox-the-portal.fandom.com/wiki/Trashcan_Lid",
-    "fetchedAt": "2026-12-10T20:56:08.375Z"
+    "fetchedAt": "2027-01-02T01:20:57.922Z"
    }
   },
   {
@@ -17123,7 +17182,7 @@
    "source": {
     "title": "Traveler Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Traveler_Hat",
-    "fetchedAt": "2026-12-10T20:56:08.947Z"
+    "fetchedAt": "2027-01-02T01:20:58.514Z"
    }
   },
   {
@@ -17153,7 +17212,7 @@
    "source": {
     "title": "Traveler Trousers",
     "url": "https://roblox-the-portal.fandom.com/wiki/Traveler_Trousers",
-    "fetchedAt": "2026-12-10T20:56:09.482Z"
+    "fetchedAt": "2027-01-02T01:20:59.101Z"
    }
   },
   {
@@ -17183,7 +17242,7 @@
    "source": {
     "title": "Traveler Tunic",
     "url": "https://roblox-the-portal.fandom.com/wiki/Traveler_Tunic",
-    "fetchedAt": "2026-12-10T20:56:10.142Z"
+    "fetchedAt": "2027-01-02T01:20:59.737Z"
    }
   },
   {
@@ -17225,7 +17284,7 @@
    "source": {
     "title": "Tree Branch",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tree_Branch",
-    "fetchedAt": "2026-12-10T20:56:10.744Z"
+    "fetchedAt": "2027-01-02T01:21:00.288Z"
    }
   },
   {
@@ -17254,7 +17313,7 @@
    "source": {
     "title": "Truffle Trowel",
     "url": "https://roblox-the-portal.fandom.com/wiki/Truffle_Trowel",
-    "fetchedAt": "2026-12-10T20:56:11.346Z"
+    "fetchedAt": "2027-01-02T01:21:00.900Z"
    }
   },
   {
@@ -17309,7 +17368,7 @@
    "source": {
     "title": "Tumpeng Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tumpeng_Hat",
-    "fetchedAt": "2026-12-10T20:56:11.957Z"
+    "fetchedAt": "2027-01-02T01:21:01.505Z"
    }
   },
   {
@@ -17339,7 +17398,7 @@
    "source": {
     "title": "Tweed Cape (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Tweed_Cape_(Unisex)",
-    "fetchedAt": "2026-12-10T20:56:12.592Z"
+    "fetchedAt": "2027-01-02T01:21:02.086Z"
    }
   },
   {
@@ -17373,7 +17432,7 @@
    "source": {
     "title": "Twig Slingshot",
     "url": "https://roblox-the-portal.fandom.com/wiki/Twig_Slingshot",
-    "fetchedAt": "2026-12-10T20:56:13.143Z"
+    "fetchedAt": "2027-01-02T01:21:02.707Z"
    }
   },
   {
@@ -17420,7 +17479,7 @@
    "source": {
     "title": "Vagabond Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Vagabond_Hat",
-    "fetchedAt": "2026-12-10T20:56:13.743Z"
+    "fetchedAt": "2027-01-02T01:21:03.385Z"
    }
   },
   {
@@ -17539,7 +17598,7 @@
    "source": {
     "title": "Vinecurl",
     "url": "https://roblox-the-portal.fandom.com/wiki/Vinecurl",
-    "fetchedAt": "2026-12-10T20:56:14.386Z"
+    "fetchedAt": "2027-01-02T01:21:03.893Z"
    }
   },
   {
@@ -17635,7 +17694,7 @@
    "source": {
     "title": "Vinetouch Gloves",
     "url": "https://roblox-the-portal.fandom.com/wiki/Vinetouch_Gloves",
-    "fetchedAt": "2026-12-10T20:56:14.952Z"
+    "fetchedAt": "2027-01-02T01:21:04.466Z"
    }
   },
   {
@@ -17755,7 +17814,7 @@
    "source": {
     "title": "Vineweave Pants",
     "url": "https://roblox-the-portal.fandom.com/wiki/Vineweave_Pants",
-    "fetchedAt": "2026-12-10T20:56:15.556Z"
+    "fetchedAt": "2027-01-02T01:21:05.144Z"
    }
   },
   {
@@ -17840,7 +17899,7 @@
    "source": {
     "title": "Voidguard",
     "url": "https://roblox-the-portal.fandom.com/wiki/Voidguard",
-    "fetchedAt": "2026-12-10T20:56:16.172Z"
+    "fetchedAt": "2027-01-02T01:21:05.782Z"
    }
   },
   {
@@ -17934,7 +17993,7 @@
    "source": {
     "title": "Voidlantern",
     "url": "https://roblox-the-portal.fandom.com/wiki/Voidlantern",
-    "fetchedAt": "2026-12-10T20:56:16.769Z"
+    "fetchedAt": "2027-01-02T01:21:06.325Z"
    }
   },
   {
@@ -17964,7 +18023,7 @@
    "source": {
     "title": "Warden Legguards",
     "url": "https://roblox-the-portal.fandom.com/wiki/Warden_Legguards",
-    "fetchedAt": "2026-12-10T20:56:17.300Z"
+    "fetchedAt": "2027-01-02T01:21:06.904Z"
    }
   },
   {
@@ -17994,7 +18053,7 @@
    "source": {
     "title": "Warden Robes",
     "url": "https://roblox-the-portal.fandom.com/wiki/Warden_Robes",
-    "fetchedAt": "2026-12-10T20:56:18.004Z"
+    "fetchedAt": "2027-01-02T01:21:07.590Z"
    }
   },
   {
@@ -18032,7 +18091,7 @@
    "source": {
     "title": "Warp Wings",
     "url": "https://roblox-the-portal.fandom.com/wiki/Warp_Wings",
-    "fetchedAt": "2026-12-10T20:56:18.604Z"
+    "fetchedAt": "2027-01-02T01:21:08.145Z"
    }
   },
   {
@@ -18065,7 +18124,7 @@
    "source": {
     "title": "Watering Can",
     "url": "https://roblox-the-portal.fandom.com/wiki/Watering_Can",
-    "fetchedAt": "2026-12-10T20:56:19.252Z"
+    "fetchedAt": "2027-01-02T01:21:08.775Z"
    }
   },
   {
@@ -18103,7 +18162,7 @@
    "source": {
     "title": "Wayfarer Pack",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wayfarer_Pack",
-    "fetchedAt": "2026-12-10T20:56:19.725Z"
+    "fetchedAt": "2027-01-02T01:21:09.244Z"
    }
   },
   {
@@ -18150,7 +18209,7 @@
    "source": {
     "title": "Witch Hat",
     "url": "https://roblox-the-portal.fandom.com/wiki/Witch_Hat",
-    "fetchedAt": "2026-12-10T20:56:21.616Z"
+    "fetchedAt": "2027-01-02T01:21:11.188Z"
    }
   },
   {
@@ -18204,7 +18263,7 @@
    "source": {
     "title": "Wooden Beads",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Beads",
-    "fetchedAt": "2026-12-10T20:56:22.120Z"
+    "fetchedAt": "2027-01-02T01:21:11.709Z"
    }
   },
   {
@@ -18270,7 +18329,7 @@
    "source": {
     "title": "Wooden Club",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Club",
-    "fetchedAt": "2026-12-10T20:56:22.780Z"
+    "fetchedAt": "2027-01-02T01:21:12.291Z"
    }
   },
   {
@@ -18329,7 +18388,7 @@
    "source": {
     "title": "Wooden Glider",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Glider",
-    "fetchedAt": "2026-12-10T20:56:23.344Z"
+    "fetchedAt": "2027-01-02T01:21:12.955Z"
    }
   },
   {
@@ -18411,7 +18470,7 @@
    "source": {
     "title": "Wooden Shiv",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Shiv",
-    "fetchedAt": "2026-12-10T20:56:24.073Z"
+    "fetchedAt": "2027-01-02T01:21:13.465Z"
    }
   },
   {
@@ -18493,7 +18552,7 @@
    "source": {
     "title": "Wooden Slingshot",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Slingshot",
-    "fetchedAt": "2026-12-10T20:56:24.541Z"
+    "fetchedAt": "2027-01-02T01:21:14.100Z"
    }
   },
   {
@@ -18567,7 +18626,7 @@
    "source": {
     "title": "Wooden Sword",
     "url": "https://roblox-the-portal.fandom.com/wiki/Wooden_Sword",
-    "fetchedAt": "2026-12-10T20:56:25.173Z"
+    "fetchedAt": "2027-01-02T01:21:14.684Z"
    }
   },
   {
@@ -18597,7 +18656,7 @@
    "source": {
     "title": "Work Boots (Unisex)",
     "url": "https://roblox-the-portal.fandom.com/wiki/Work_Boots_(Unisex)",
-    "fetchedAt": "2026-12-10T20:56:25.749Z"
+    "fetchedAt": "2027-01-02T01:21:15.282Z"
    }
   },
   {
@@ -18651,7 +18710,7 @@
    "source": {
     "title": "Woven Bracelet",
     "url": "https://roblox-the-portal.fandom.com/wiki/Woven_Bracelet",
-    "fetchedAt": "2026-12-10T20:56:26.367Z"
+    "fetchedAt": "2027-01-02T01:21:15.926Z"
    }
   },
   {
@@ -18767,7 +18826,7 @@
    "source": {
     "title": "X-Eyes Sack",
     "url": "https://roblox-the-portal.fandom.com/wiki/X-Eyes_Sack",
-    "fetchedAt": "2026-12-10T20:56:26.917Z"
+    "fetchedAt": "2027-01-02T01:21:16.474Z"
    }
   }
  ]
